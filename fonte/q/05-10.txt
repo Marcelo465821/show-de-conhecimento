@@ -1,0 +1,51 @@
+#TEMA Ilhas e arquipélagos pelo mundo
+1|Qual é a maior ilha do mundo?|Groenlândia|Austrália|Madagascar|Bornéu|A Austrália é considerada um continente.
+1|O arquipélago de Fernando de Noronha pertence a qual estado brasileiro?|Pernambuco|Rio Grande do Norte|Bahia|Ceará|É Patrimônio Natural da Humanidade.
+1|O Havaí é um estado de qual país?|Estados Unidos|Japão|Austrália|México|Tornou-se o 50º estado americano em 1959.
+1|As Ilhas Galápagos pertencem a qual país?|Equador|Peru|Chile|Colômbia|Inspiraram a teoria da evolução de Darwin.
+1|A Sicília é uma ilha de qual país?|Itália|Grécia|Espanha|Malta|É a maior ilha do Mediterrâneo.
+1|Os arquipélagos dos Açores e da Madeira pertencem a qual país?|Portugal|Espanha|Brasil|França|São regiões autônomas portuguesas.
+1|As Ilhas Canárias pertencem a qual país?|Espanha|Portugal|Marrocos|França|Ficam no Atlântico, perto da costa africana.
+1|Qual é a maior ilha do Caribe?|Cuba|Jamaica|Porto Rico|Hispaniola|Sua capital é Havana.
+1|Madagascar é famosa por quais animais exclusivos?|Lêmures|Cangurus|Pandas|Pinguins|Cerca de 90% de suas espécies são endêmicas.
+1|O Japão é formado por quatro ilhas principais. Qual é a maior?|Honshu|Hokkaido|Kyushu|Shikoku|Tóquio fica em Honshu.
+2|Qual país insular é considerado o mais baixo do mundo, ameaçado pela elevação do mar?|Maldivas|Japão|Islândia|Cuba|A altitude média é de cerca de 1,5 m.
+2|A Tasmânia é uma ilha que pertence a qual país?|Austrália|Nova Zelândia|Reino Unido|Indonésia|Fica ao sul do continente australiano.
+2|Em qual ilha Napoleão Bonaparte morreu exilado?|Santa Helena|Elba|Córsega|Malta|Elba foi seu primeiro exílio, em 1814.
+2|Napoleão nasceu em qual ilha?|Córsega|Sardenha|Elba|Sicília|A Córsega pertence à França.
+2|As Ilhas Malvinas (Falklands) são disputadas entre:|Reino Unido e Argentina|Chile e Argentina|Uruguai e Reino Unido|Brasil e Argentina|Houve uma guerra em 1982.
+2|Creta, berço da civilização minoica, pertence a qual país?|Grécia|Turquia|Chipre|Itália|É a maior ilha grega.
+2|Bali é uma ilha famosa de qual país?|Indonésia|Tailândia|Filipinas|Malásia|É conhecida pela cultura hindu e pelos arrozais em terraços.
+2|Qual arquipélago brasileiro, no sul da Bahia, é famoso pela observação de baleias-jubarte?|Abrolhos|Fernando de Noronha|Trindade|São Pedro e São Paulo|Foi o primeiro parque nacional marinho do Brasil, em 1983.
+2|A Ilha de Marajó, no Pará, é famosa pela criação de qual animal?|Búfalos|Camelos|Cangurus|Lhamas|A polícia local chega a usar búfalos em patrulhas.
+2|A Nova Zelândia é formada por duas ilhas principais chamadas:|Ilha Norte e Ilha Sul|Ilha Leste e Ilha Oeste|Ilha Grande e Ilha Pequena|Auckland e Wellington|Wellington fica na Ilha Norte.
+3|Quantas ilhas compõem as Filipinas, aproximadamente?|Mais de 7.600|Cerca de 50|Cerca de 300|Mais de 50.000|O número oficial foi revisado para 7.641 em 2016.
+3|Qual é a quarta maior ilha do mundo?|Madagascar|Bornéu|Sumatra|Grã-Bretanha|Separou-se da África há milhões de anos.
+3|O que é um atol?|Ilha de coral em forma de anel, cercando uma laguna|Uma ilha vulcânica alta|Um banco de areia de rio|Uma geleira flutuante|Forma-se sobre vulcões que afundaram.
+3|Qual é o único atol do Atlântico Sul, localizado no Brasil?|Atol das Rocas|Abrolhos|Fernando de Noronha|Trindade|Fica no Rio Grande do Norte, a cerca de 260 km de Natal.
+3|A Islândia é atravessada por qual estrutura geológica, que a torna cheia de vulcões?|Dorsal Mesoatlântica|Círculo de Fogo do Pacífico|Falha de San Andreas|Cordilheira dos Andes|As placas Norte-Americana e Euroasiática se afastam ali.
+3|Qual ilha surgiu de uma erupção vulcânica submarina perto da Islândia, em 1963?|Surtsey|Heimaey|Vestmannaeyjar|Grímsey|É estudada como laboratório de colonização natural da vida.
+3|O arquipélago de Svalbard, onde fica o "cofre global de sementes", pertence a qual país?|Noruega|Dinamarca|Rússia|Islândia|Fica no Oceano Ártico.
+3|Zanzibar, famosa pelas especiarias, faz parte de qual país?|Tanzânia|Quênia|Moçambique|Madagascar|É conhecida como "Ilha das Especiarias".
+3|Qual ilha brasileira, no litoral de São Paulo, é proibida à visitação por abrigar uma cobra venenosa exclusiva?|Queimada Grande|Ilhabela|Ilha Anchieta|Ilha do Cardoso|Lá vive a jararaca-ilhoa.
+3|Qual país africano é formado por ilhas no Atlântico e tem o português como língua oficial, além de Cabo Verde?|São Tomé e Príncipe|Madagascar|Seicheles|Maurício|Fica no Golfo da Guiné.
+4|Qual ilha da Indonésia é o habitat natural do dragão-de-komodo?|Komodo (e ilhas vizinhas)|Bali|Java|Sumatra|É o maior lagarto do mundo.
+4|Qual arquipélago do Iêmen é famoso pelas árvores "sangue-de-dragão"?|Socotra|Zanzibar|Seicheles|Comores|Cerca de um terço de suas plantas é endêmica.
+4|A Ilha Christmas, da Austrália, é famosa por qual fenômeno?|A migração anual de milhões de caranguejos-vermelhos|Auroras boreais|Gêiseres|Neve no verão|Os caranguejos vão da floresta ao mar para se reproduzir.
+4|As Ilhas Faroé são um território autônomo de qual país?|Dinamarca|Noruega|Reino Unido|Islândia|Ficam entre a Escócia e a Islândia.
+4|Qual é o arquipélago mais remoto do Brasil, formado por pequenos rochedos perto da Linha do Equador?|São Pedro e São Paulo|Trindade e Martim Vaz|Fernando de Noronha|Abrolhos|A Marinha mantém uma estação científica ali.
+4|A Ilha da Trindade, no Atlântico, pertence a qual estado brasileiro?|Espírito Santo|Rio de Janeiro|Bahia|São Paulo|Fica a cerca de 1.100 km do litoral.
+4|Qual ilha caribenha foi dividida entre Espanha e França e hoje abriga dois países?|Hispaniola|Cuba|São Martinho|Trinidad|Haiti e República Dominicana.
+4|As Bermudas são um território de qual país?|Reino Unido|Estados Unidos|Canadá|Espanha|Ficam no Atlântico Norte.
+4|Qual ilha é a maior da Europa?|Grã-Bretanha|Islândia|Irlanda|Sicília|A Islândia é a segunda.
+4|Qual é a maior ilha da Polinésia Francesa?|Taiti|Bora Bora|Moorea|Rangiroa|Sua capital é Papeete.
+5|Qual é a segunda maior ilha do mundo?|Nova Guiné|Bornéu|Madagascar|Baffin|Bornéu é a terceira.
+5|Qual país insular do Pacífico é considerado um dos mais ameaçados de desaparecer pela elevação do mar, com altitude máxima de poucos metros?|Tuvalu|Fiji|Samoa|Papua-Nova Guiné|Em 2023, firmou acordo de mobilidade com a Austrália.
+5|O arquipélago dos Bijagós, com sociedades matriarcais tradicionais, pertence a qual país?|Guiné-Bissau|Cabo Verde|Senegal|Gâmbia|Foi reconhecido como Patrimônio Mundial em 2025.
+5|A Ilha de Man, no Mar da Irlanda, tem que status?|Dependência da Coroa britânica, com governo próprio|Parte da Irlanda|Estado independente|Condado inglês|Seu parlamento, o Tynwald, é um dos mais antigos do mundo.
+5|Qual é a maior ilha do Mar Mediterrâneo depois da Sicília?|Sardenha|Chipre|Córsega|Creta|Pertence à Itália.
+5|Qual ilha canadense é a maior do país e a quinta maior do mundo?|Ilha de Baffin|Terra Nova|Ilha Vitória|Ilha de Ellesmere|Fica no Ártico canadense.
+5|O arquipélago de Tristão da Cunha é famoso por ser:|O povoado permanente mais isolado do mundo|O lugar mais quente da Terra|Uma ilha artificial|Um território da Argentina|Pertence ao território britânico de Santa Helena.
+5|As Ilhas Selvagens, disputadas diplomaticamente com a Espanha, pertencem a qual país?|Portugal|Marrocos|Espanha|Reino Unido|Fazem parte da Região Autônoma da Madeira.
+5|Qual é a maior ilha fluviomarinha do mundo, na foz do Amazonas?|Marajó|Bananal|Ilha do Governador|Ilha Comprida|Tem área semelhante à da Suíça.
+5|As Ilhas Curilas são disputadas entre quais países?|Rússia e Japão|China e Japão|Coreia e Japão|Rússia e China|O Japão chama as ilhas do sul de "Territórios do Norte".

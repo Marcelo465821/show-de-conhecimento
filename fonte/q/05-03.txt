@@ -1,0 +1,51 @@
+#TEMA Símbolos e cores nas bandeiras nacionais
+1|O que representam as estrelas na bandeira do Brasil?|Os estados e o Distrito Federal|Os presidentes|As capitais do mundo|As regiões|São 27 estrelas, que mostram o céu do Rio na manhã de 15/11/1889.
+1|Qual frase aparece na bandeira do Brasil?|Ordem e Progresso|Independência ou Morte|Deus, Pátria e Família|Liberdade e União|O lema vem do positivismo de Auguste Comte.
+1|Qual é a forma geométrica amarela da bandeira brasileira?|Losango|Círculo|Triângulo|Quadrado|O círculo azul fica dentro do losango.
+1|Qual animal aparece no centro da bandeira do México?|Águia comendo uma serpente sobre um cacto|Onça|Condor|Leão|Lembra a lenda da fundação de Tenochtitlán.
+1|Qual figura aparece na bandeira do Canadá?|Folha de bordo|Urso|Alce|Pinheiro|Foi adotada em 1965.
+1|O círculo vermelho da bandeira do Japão representa:|O Sol|A Lua|O sangue|Uma flor|O Japão é chamado de "Terra do Sol Nascente".
+1|Qual símbolo aparece na bandeira da Turquia?|Lua crescente e estrela|Sol|Cruz|Águia|Símbolo tradicional associado ao Império Otomano.
+1|Qual é a cor predominante das bandeiras de muitos países islâmicos, como Arábia Saudita e Paquistão?|Verde|Roxo|Laranja|Cinza|O verde é tradicionalmente associado ao islã.
+1|A bandeira de Israel tem qual símbolo no centro?|Estrela de Davi|Lua crescente|Cruz|Sol|A estrela é azul sobre fundo branco.
+1|Qual símbolo aparece no centro da bandeira da Índia?|Uma roda azul (Ashoka Chakra)|Um elefante|Uma flor de lótus|Um tigre|A roda tem 24 raios.
+2|O que significa o verde da bandeira do Brasil, segundo a tradição popular?|As matas e florestas|O ouro|O céu|O mar|Historicamente, o verde vinha da Casa de Bragança, de Dom Pedro I.
+2|O amarelo da bandeira do Brasil, originalmente, representava:|A Casa de Habsburgo, da imperatriz Leopoldina|O ouro das minas|O Sol|O café|A leitura popular associa o amarelo às riquezas minerais.
+2|Qual estrela da bandeira brasileira fica acima da faixa "Ordem e Progresso"?|Espiga (Spica), representando o Pará|Estrela do Cruzeiro do Sul|Sírius|Estrela Polar|É a única acima da faixa branca.
+2|Qual constelação aparece com destaque na bandeira do Brasil e também nas da Austrália e da Nova Zelândia?|Cruzeiro do Sul|Órion|Ursa Maior|Escorpião|É visível no Hemisfério Sul.
+2|O que significam as cores pan-africanas, verde, amarelo e vermelho, em várias bandeiras africanas?|Inspiradas na bandeira da Etiópia, símbolo de independência africana|Cores do império britânico|Cores da França|Cores aleatórias|A Etiópia nunca foi colonizada de forma duradoura.
+2|As cores pan-eslavas, presentes nas bandeiras de Rússia, Sérvia e Eslováquia, são:|Branco, azul e vermelho|Verde, branco e vermelho|Preto, vermelho e dourado|Amarelo e azul|Inspiradas na bandeira russa.
+2|A bandeira da Ucrânia, azul e amarela, costuma ser interpretada como:|Céu azul sobre campos de trigo|Mar e areia|Rio e Sol|Montanhas e neve|As cores ganharam destaque mundial após 2022.
+2|Qual animal está na bandeira do País de Gales?|Dragão vermelho|Leão dourado|Unicórnio|Águia preta|É o "Y Ddraig Goch".
+2|O sol com rosto da bandeira da Argentina é chamado de:|Sol de Maio|Sol Inca|Sol Nascente|Sol Dourado|Representa Inti, deus-sol inca, e a Revolução de Maio.
+2|Qual cor da bandeira da Itália simboliza, segundo uma tradição, a esperança?|Verde|Branco|Vermelho|Azul|O branco seria a fé e o vermelho a caridade, numa leitura popular.
+3|Quantas listras tem a bandeira dos Estados Unidos?|13|50|10|7|Representam as 13 colônias originais.
+3|Qual país tem a bandeira com um cedro no centro?|Líbano|Síria|Jordânia|Chipre|O cedro aparece na Bíblia e em textos antigos.
+3|Qual país caribenho tem um papagaio-imperial (sisserou) na bandeira?|Dominica|Jamaica|Barbados|Granada|É uma das poucas bandeiras nacionais com a cor roxa.
+3|O tridente na bandeira de Barbados representa:|A ruptura com o passado colonial (tridente quebrado)|A pesca|O deus Netuno apenas|Três ilhas|A haste quebrada simboliza a independência.
+3|Qual bandeira nacional mostra um leão dourado segurando uma espada?|Sri Lanka|Índia|Quênia|Nepal|O leão simboliza a herança cingalesa.
+3|A bandeira do Brasil foi adotada em qual data?|19 de novembro de 1889|7 de setembro de 1822|15 de novembro de 1889|1º de janeiro de 1900|O 19 de novembro é o Dia da Bandeira.
+3|Qual país tem um templo (Angkor Wat) desenhado na bandeira?|Camboja|Tailândia|Laos|Vietnã|É uma das poucas bandeiras com um edifício.
+3|A estrela vermelha de cinco pontas costuma simbolizar, em bandeiras como a do Vietnã:|O comunismo e a união do povo|O Sol|O deserto|Uma religião|As pontas são associadas a grupos sociais.
+3|Qual país do Cáucaso tem a "bandeira das cinco cruzes"?|Geórgia|Armênia|Azerbaijão|Rússia|Inspirada em símbolos medievais.
+3|O yin-yang aparece no centro de qual bandeira?|Coreia do Sul|Japão|China|Mongólia|É cercado por quatro trigramas.
+4|A Lei 5.700/1971 trata de quê?|Dos símbolos nacionais brasileiros|Do salário mínimo|Do Código Florestal|Das eleições|Bandeira, Hino, Armas e Selo nacionais.
+4|Em que ano a bandeira brasileira passou a ter 27 estrelas?|1992|1889|1960|1968|A Lei 8.421/1992 incluiu estrelas para os novos estados.
+4|Qual era a bandeira usada no Brasil durante o Império?|Fundo verde, losango amarelo e brasão imperial no centro|Azul com estrelas|Vermelha com cruz|Branca com coroa|O desenho foi criado por Debret.
+4|A primeira bandeira republicana brasileira, usada por quatro dias em 1889, lembrava:|A bandeira dos Estados Unidos, com listras verdes e amarelas|A francesa|A portuguesa|A argentina|Foi substituída pela atual em 19 de novembro.
+4|O que significa a estrela branca solitária na bandeira do Chile?|Um guia para o progresso e a honra|Uma religião|O deserto do Atacama|A Ilha de Páscoa|O vermelho representaria o sangue dos heróis.
+4|A bandeira do Peru tem faixas verticais:|Vermelha, branca e vermelha|Azul e branca|Verde e amarela|Preta e vermelha|O Peru civil usa a bandeira sem brasão.
+4|Qual bandeira tem um sol branco de 12 pontas num retângulo azul, no canto sobre fundo vermelho?|Taiwan (República da China)|Japão|Argentina|Filipinas|O desenho é conhecido como "céu azul, sol branco e terra toda vermelha".
+4|A bandeira das Filipinas tem uma particularidade em tempo de guerra:|É hasteada invertida, com o vermelho em cima|Fica a meio mastro|Muda de cor|É retirada|O vermelho simboliza coragem e patriotismo.
+4|O que representa o "Druk" na bandeira do Butão?|O dragão do trovão|Um tigre|O Himalaia|Um rio|O nome do país em butanês é Druk Yul.
+4|A bandeira da Jamaica é a única nacional que não tem nenhuma destas cores:|Vermelho, branco ou azul|Verde|Preto|Amarelo|Usa apenas preto, verde e dourado.
+5|O lema "Ordem e Progresso" foi inspirado em qual filósofo?|Auguste Comte|Karl Marx|Jean-Jacques Rousseau|John Locke|A frase resume o lema positivista "O amor por princípio, a ordem por base e o progresso por fim".
+5|Quem idealizou a bandeira brasileira atual, ao lado de outros positivistas?|Raimundo Teixeira Mendes|Rui Barbosa|Olavo Bilac|Benjamin Constant sozinho|O astrônomo Manuel Pereira Reis e o pintor Décio Villares também participaram.
+5|A estrela que representa o Distrito Federal na bandeira do Brasil é:|Sigma do Oitante, a "estrela polar do sul"|Espiga|Sírius|Canopus|Fica no polo celestial sul aparente.
+5|Qual estrela de primeira grandeza representa o estado de Mato Grosso na bandeira?|Sírius|Canopus|Antares|Procyon|Canopus representa Goiás.
+5|O losango amarelo da bandeira brasileira teria inspiração em:|Bandeiras das casas reais e na bandeira imperial de Debret|Em mapas antigos|Na bandeira francesa|Na bandeira de Portugal|Debret criou o primeiro desenho com o losango.
+5|Qual é a única bandeira nacional com uma imagem do próprio mapa do país junto com ramos de oliveira?|Chipre|Kosovo|Bósnia|Malta|Kosovo também tem mapa, mas com estrelas.
+5|A bandeira do Nepal tem quais símbolos?|Sol e Lua|Estrela e cruz|Águia e serpente|Dragão e tigre|Formas de dois triângulos sobrepostos.
+5|A bandeira do Quênia traz qual símbolo central?|Escudo massai com duas lanças cruzadas|Leão|Elefante|Monte Quênia|As cores preta, vermelha e verde vêm do movimento de independência.
+5|Um sol com oito raios principais, que lembram oito províncias que se rebelaram contra a Espanha, aparece na bandeira de qual país?|Filipinas|Uruguai|Argentina|Malawi|As três estrelas representam as grandes regiões do país.
+5|O que aparece no canto superior da bandeira de Malta?|A Cruz de São Jorge, condecoração britânica|A Cruz de Malta de oito pontas|Uma coroa|Uma estrela|Foi concedida pelo rei Jorge VI em 1942, pela resistência na Segunda Guerra.

@@ -1,0 +1,51 @@
+#TEMA Capitais do mundo que costumam ser confundidas com outras cidades
+1|Qual é a capital da Austrália?|Camberra|Sydney|Melbourne|Perth|Foi construída para resolver a disputa entre Sydney e Melbourne.
+1|Qual é a capital dos Estados Unidos?|Washington, D.C.|Nova York|Los Angeles|Chicago|Nova York é a maior cidade, mas não a capital.
+1|Qual é a capital do Canadá?|Ottawa|Toronto|Vancouver|Montreal|Toronto é a maior cidade canadense.
+1|Qual é a capital da Turquia?|Ancara|Istambul|Esmirna|Antália|Istambul foi capital do Império Otomano, mas Ancara é capital desde 1923.
+1|Qual é a capital da Suíça (cidade federal)?|Berna|Zurique|Genebra|Basileia|Zurique é o centro financeiro.
+1|Qual é a capital da Argentina?|Buenos Aires|Córdoba|Rosário|Mendoza|É também a maior cidade do país.
+1|Qual é a capital da Itália?|Roma|Milão|Veneza|Nápoles|Milão é o grande centro econômico.
+1|Qual é a capital da Espanha?|Madri|Barcelona|Sevilha|Valência|Barcelona é a capital da Catalunha.
+1|Qual é a capital do Japão?|Tóquio|Osaka|Kyoto|Hiroshima|Kyoto foi capital imperial por mais de mil anos.
+1|Qual é a capital da China?|Pequim|Xangai|Hong Kong|Cantão|Xangai é a maior cidade em população urbana.
+2|Qual é a capital da Nova Zelândia?|Wellington|Auckland|Christchurch|Queenstown|Auckland é a maior cidade.
+2|Qual é a capital da Índia?|Nova Délhi|Mumbai|Calcutá|Bangalore|Mumbai é a capital financeira.
+2|Qual é a capital do Marrocos?|Rabat|Casablanca|Marrakech|Fez|Casablanca é a maior cidade.
+2|Qual é a capital da Nigéria?|Abuja|Lagos|Kano|Ibadan|Lagos foi capital até 1991.
+2|Qual é a capital do Vietnã?|Hanói|Ho Chi Minh (Saigon)|Da Nang|Hue|Ho Chi Minh é a maior cidade.
+2|Qual é a capital do Paquistão?|Islamabad|Karachi|Lahore|Peshawar|Karachi foi a primeira capital.
+2|Qual é a capital da África do Sul que sedia o Poder Executivo?|Pretória|Joanesburgo|Durban|Port Elizabeth|O país tem três capitais: Pretória, Cidade do Cabo e Bloemfontein.
+2|Qual é a capital da Bolívia que sedia o governo?|La Paz|Santa Cruz de la Sierra|Cochabamba|Potosí|Sucre é a capital constitucional.
+2|Qual é a capital do Equador?|Quito|Guayaquil|Cuenca|Manta|Guayaquil é a maior cidade e principal porto.
+2|Qual é a capital da Colômbia?|Bogotá|Medellín|Cali|Cartagena|Fica a cerca de 2.600 m de altitude.
+3|Qual é a capital da Tanzânia?|Dodoma|Dar es Salaam|Zanzibar|Arusha|Dar es Salaam continua sendo o principal centro econômico.
+3|Qual é a capital do Brasil antes de 1960 e que muitos estrangeiros ainda confundem como capital atual?|Rio de Janeiro|São Paulo|Salvador|Belo Horizonte|Brasília é a capital desde 1960.
+3|Qual é a capital do Cazaquistão?|Astana|Almaty|Shymkent|Karaganda|Almaty foi capital até 1997; Astana já se chamou Nursultan (2019-2022).
+3|Qual é a capital de Mianmar desde 2005-2006?|Naypyidaw|Yangon|Mandalay|Bagan|Yangon (Rangum) era a capital anterior.
+3|Qual é a capital da Costa do Marfim?|Yamoussoukro|Abidjan|Bouaké|Dakar|Abidjan é o centro econômico e sede de muitos órgãos.
+3|Qual é a capital da Escócia?|Edimburgo|Glasgow|Aberdeen|Dundee|Glasgow é a maior cidade escocesa.
+3|Qual é a capital dos Emirados Árabes Unidos?|Abu Dhabi|Dubai|Sharjah|Doha|Doha é a capital do Catar.
+3|Qual é a capital de Israel segundo o governo israelense, embora a maioria das embaixadas fique em outra cidade?|Jerusalém|Tel Aviv|Haifa|Eilat|O status de Jerusalém é disputado internacionalmente.
+3|Qual é a capital da Arábia Saudita?|Riad|Meca|Jidá|Medina|Meca é a cidade sagrada do islã.
+3|Qual é a capital do Uruguai?|Montevidéu|Punta del Este|Colônia do Sacramento|Salto|Concentra cerca de metade da população do país.
+4|Qual é a capital do Belize?|Belmopan|Belize City|San Ignacio|Orange Walk|Foi construída após um furacão devastar Belize City em 1961.
+4|Qual é a capital de Malta?|Valeta|Sliema|Mdina|Birgu|É uma das menores capitais da União Europeia.
+4|Qual é a capital da Holanda (Países Baixos) segundo a Constituição?|Amsterdã|Haia|Roterdã|Utrecht|O governo e o Parlamento ficam em Haia.
+4|Qual é a capital da Bélgica e sede de órgãos da União Europeia?|Bruxelas|Antuérpia|Bruges|Liège|Antuérpia é o grande porto do país.
+4|Qual é a capital do Camarões?|Iaundé|Duala|Garoua|Bamenda|Duala é a maior cidade e principal porto.
+4|Qual é a capital do Benin, conforme a Constituição?|Porto Novo|Cotonou|Parakou|Lomé|Cotonou é sede de grande parte do governo; Lomé é a capital do Togo.
+4|Qual é a capital da Turquia antes de 1923, quando era capital do Império Otomano?|Istambul (Constantinopla)|Ancara|Bursa|Edirne|Ancara foi escolhida por Atatürk.
+4|Qual é a capital da Coreia do Sul?|Seul|Busan|Incheon|Pyongyang|Pyongyang é a capital da Coreia do Norte.
+4|Qual é a capital da Sérvia?|Belgrado|Novi Sad|Zagreb|Sarajevo|Zagreb é capital da Croácia; Sarajevo, da Bósnia.
+4|Qual é a capital do Sri Lanka (capital legislativa oficial)?|Sri Jayawardenepura Kotte|Colombo|Kandy|Galle|Colombo é a capital comercial e maior cidade.
+5|Qual é a capital da Libéria?|Monróvia|Freetown|Conacri|Bamako|O nome homenageia o presidente americano James Monroe.
+5|Qual é a capital da Mongólia?|Ulan Bator|Astana|Bishkek|Hohhot|Hohhot é capital da Mongólia Interior, região da China.
+5|Qual é a capital do Butão?|Thimphu|Katmandu|Daca|Paro|Katmandu é a capital do Nepal.
+5|Qual é a capital da Eslovênia?|Liubliana|Bratislava|Zagreb|Maribor|Bratislava é a capital da Eslováquia.
+5|Qual é a capital de Burkina Faso?|Uagadugu|Bamako|Niamei|Bobo-Dioulasso|Niamei é a capital do Níger.
+5|Qual é a capital da Indonésia em processo de transferência, na ilha de Bornéu?|Nusantara|Jacarta|Surabaya|Bandung|Jacarta, em Java, sofre com afundamento do solo e superlotação.
+5|Qual é a capital da Bolívia definida pela Constituição?|Sucre|La Paz|Potosí|El Alto|La Paz é a sede do governo.
+5|Qual é a capital do Quirguistão?|Bishkek|Tashkent|Dushanbe|Ashgabat|Tashkent é do Uzbequistão; Dushanbe, do Tajiquistão.
+5|Qual é a capital de Palau, uma das menos populosas do mundo?|Ngerulmud|Koror|Majuro|Palikir|Koror foi a capital até 2006.
+5|Qual é a capital do Suriname?|Paramaribo|Georgetown|Caiena|Albina|Georgetown é a capital da Guiana; Caiena, da Guiana Francesa.

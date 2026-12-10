@@ -1,0 +1,51 @@
+#TEMA Cidades famosas vistas de cima
+1|Vista do alto, qual capital tem um plano urbano que lembra um avião?|Brasília|Rio de Janeiro|Buenos Aires|Lima|O Plano Piloto foi projetado por Lúcio Costa.
+1|Do alto, você vê uma estátua de braços abertos sobre um morro, uma grande baía e um morro em forma de pão. Que cidade é?|Rio de Janeiro|Salvador|Lisboa|Cidade do Cabo|Cristo Redentor, Baía de Guanabara e Pão de Açúcar.
+1|Qual cidade, vista de cima, mostra uma ilha comprida cortada por ruas em grade e um grande parque retangular no meio?|Nova York (Manhattan)|Paris|Londres|Tóquio|O Central Park tem cerca de 4 km de comprimento.
+1|Do alto, uma cidade aparece cortada por canais e sem carros, com um grande canal em forma de "S". Qual?|Veneza|Amsterdã|Bruges|Estocolmo|O Grande Canal atravessa a cidade.
+1|Qual cidade tem uma ilha artificial em forma de palmeira, visível do espaço?|Dubai|Abu Dhabi|Doha|Mônaco|É a Palm Jumeirah.
+1|Do alto, um rio largo passa ao lado de três grandes pirâmides no deserto, junto a uma enorme cidade. Qual?|Cairo|Lima|Cidade do México|Bagdá|As pirâmides ficam em Gizé, na região metropolitana.
+1|Qual cidade, vista de cima, mostra uma casa de ópera com "velas" brancas e uma grande ponte em arco sobre a baía?|Sydney|Auckland|San Francisco|Vancouver|A Opera House foi inaugurada em 1973.
+1|Do alto, uma ponte vermelha alaranjada cruza a entrada de uma baía com neblina frequente. Que cidade é?|San Francisco|Lisboa|Nova York|Sydney|É a Golden Gate, inaugurada em 1937.
+1|Qual cidade é dividida por um estreito que separa a Europa da Ásia?|Istambul|Atenas|Cairo|Moscou|O Estreito de Bósforo corta a cidade.
+1|Vista de cima, qual cidade sul-africana fica ao pé de uma montanha de topo reto?|Cidade do Cabo|Joanesburgo|Durban|Pretória|É a Table Mountain (Montanha da Mesa).
+2|Qual cidade, vista do alto, tem um arco no centro de uma praça em forma de estrela, de onde saem 12 avenidas?|Paris|Roma|Berlim|Madri|O Arco do Triunfo fica na Place Charles de Gaulle (Étoile).
+2|Do alto, uma cidade aparece com quarteirões octogonais (com cantos cortados) em grade regular. Qual?|Barcelona|Madri|Lisboa|Nova York|O bairro Eixample foi planejado por Ildefons Cerdà no século XIX.
+2|Qual cidade, vista de cima, tem anéis de canais concêntricos em forma de meia-lua?|Amsterdã|Veneza|Copenhague|Hamburgo|O cinturão de canais do século XVII é Patrimônio Mundial.
+2|Do alto, uma praça em forma de "fechadura", cercada por colunatas, fica diante de uma grande basílica. Onde?|Vaticano|Paris|Londres|Moscou|A colunata da Praça de São Pedro foi projetada por Bernini.
+2|Qual cidade, vista de cima, é dividida pelo rio Danúbio em duas partes antigas que lhe deram o nome?|Budapeste|Viena|Bratislava|Belgrado|Buda, na margem com colinas, e Pest, na planície.
+2|Qual cidade brasileira, vista do alto, tem uma grande avenida circular que contorna o centro planejado?|Belo Horizonte|Curitiba|Goiânia|Porto Alegre|É a Avenida do Contorno.
+2|Do alto, você vê um museu em forma de disco voador à beira-mar, de frente para o Rio de Janeiro. Que cidade é?|Niterói|Petrópolis|Angra dos Reis|Cabo Frio|O MAC foi projetado por Oscar Niemeyer.
+2|Qual cidade, vista de cima, tem três torres unidas no topo por uma estrutura em forma de navio?|Singapura|Hong Kong|Dubai|Xangai|É o Marina Bay Sands.
+2|Qual cidade, vista do alto, tem duas torres gêmeas ligadas por uma passarela?|Kuala Lumpur|Nova York|Dubai|Taipei|As Torres Petronas já foram as mais altas do mundo.
+2|Do alto, uma longa avenida com cassinos atravessa uma cidade em pleno deserto. Qual?|Las Vegas|Phoenix|Dubai|Monte Carlo|A avenida é conhecida como The Strip.
+3|Qual cidade, vista de cima, tem um eixo com um grande gramado retangular entre um obelisco, o Capitólio e um memorial?|Washington, D.C.|Londres|Ottawa|Buenos Aires|É o National Mall.
+3|Qual capital, vista do alto, tem uma fortaleza triangular com muralhas vermelhas e catedrais com cúpulas douradas no centro?|Moscou|São Petersburgo|Kiev|Varsóvia|O Kremlin fica ao lado da Praça Vermelha.
+3|Do alto, um grande conjunto de palácios cercado por um fosso retangular fica no eixo central de uma capital asiática. Qual?|Pequim (Cidade Proibida)|Tóquio|Seul|Bangcoc|A Cidade Proibida tem cerca de 72 hectares.
+3|Qual cidade brasileira tem, à beira-mar, um calçadão com desenho de ondas em pedras portuguesas pretas e brancas?|Rio de Janeiro (Copacabana)|Santos|Salvador|Fortaleza|O desenho atual foi ampliado por Roberto Burle Marx em 1970.
+3|Qual cidade, vista de cima, tem uma parte alta e uma parte baixa ligadas por um grande elevador art déco?|Salvador|Lisboa|Valparaíso|Ouro Preto|O Elevador Lacerda foi inaugurado em 1873.
+3|Qual cidade brasileira tem canais de drenagem que cortam a cidade até a praia, projetados por Saturnino de Brito?|Santos|Recife|Vitória|Florianópolis|Os canais ajudaram a combater epidemias no início do século XX.
+3|Qual capital, vista do alto, tem uma grande avenida circular (Ringstraße) no lugar das antigas muralhas?|Viena|Berlim|Praga|Munique|Foi construída a partir de 1857.
+3|Do alto, uma cidade aparece com uma grande lagoa entre a montanha e a praia de Ipanema e Leblon. Qual é a lagoa?|Rodrigo de Freitas|Lagoa da Conceição|Lagoa dos Patos|Lagoa Mirim|Fica no Rio de Janeiro.
+3|Qual cidade, vista de cima, mostra o rio Tejo cruzado por uma ponte suspensa vermelha parecida com a Golden Gate?|Lisboa|Porto|Sevilha|Bilbao|É a Ponte 25 de Abril.
+3|Qual cidade brasileira, vista do alto, tem uma ponte pênsil histórica ligando a ilha ao continente?|Florianópolis|Vitória|São Luís|Ilhabela|A Ponte Hercílio Luz foi inaugurada em 1926.
+4|Qual cidade italiana, vista do alto, tem formato perfeito de estrela de nove pontas, por ser uma fortaleza renascentista?|Palmanova|Florença|Siena|Lucca|Foi fundada pelos venezianos em 1593.
+4|Qual cidade argentina, planejada no século XIX, é famosa por sua grade com diagonais, visível de cima?|La Plata|Córdoba|Rosário|Mendoza|É a capital da província de Buenos Aires.
+4|Qual capital, vista do alto, foi planejada em torno de um lago artificial por um casal de arquitetos americanos?|Camberra|Ottawa|Wellington|Brasília|O lago Burley Griffin leva o nome do arquiteto Walter Burley Griffin.
+4|Qual cidade indiana foi planejada por Le Corbusier, com setores em grade?|Chandigarh|Nova Délhi|Mumbai|Jaipur|Foi construída nos anos 1950.
+4|Do alto, uma cidade aparece sobre o leito de um antigo lago, rodeada por montanhas e vulcões. Qual?|Cidade do México|Bogotá|Quito|La Paz|Foi erguida sobre Tenochtitlán, no Lago Texcoco.
+4|Qual capital brasileira, planejada nos anos 1930, tem um traçado com avenidas radiais e muitas construções art déco?|Goiânia|Brasília|Belo Horizonte|Palmas|O plano inicial é de Attílio Corrêa Lima.
+4|Do alto, uma vila fortificada fica num rochedo cercado por areias e maré, com uma abadia no topo. Onde?|Mont-Saint-Michel, França|Dubrovnik, Croácia|Carcassonne, França|Óbidos, Portugal|Na maré alta, o rochedo vira uma ilha.
+4|Qual cidade, vista do alto, é cercada por muralhas medievais à beira do Mar Adriático?|Dubrovnik|Split|Veneza|Kotor|O centro histórico é Patrimônio Mundial.
+4|Qual cidade, vista de cima, tem o rio Tâmisa formando uma grande curva ao redor da "Isle of Dogs"?|Londres|Oxford|Dublin|Edimburgo|O distrito financeiro de Canary Wharf fica ali.
+4|Qual cidade japonesa, antiga capital imperial, tem ruas em grade inspiradas na capital chinesa Chang'an?|Kyoto|Osaka|Hiroshima|Nagoya|Foi capital de 794 a 1868.
+5|Qual fortaleza holandesa em forma de estrela de cinco pontas, cercada por fossos, é famosa vista de cima?|Bourtange|Maastricht|Delft|Utrecht|Foi restaurada como museu a céu aberto.
+5|Qual cidade dinamarquesa tem um plano urbano chamado "Plano dos Dedos" (Finger Plan)?|Copenhague|Aarhus|Odense|Aalborg|Desde 1947, a expansão segue "dedos" ao longo das ferrovias.
+5|Qual capital, vista de cima, tem um palácio imperial cercado por fossos e muralhas de pedra no centro da cidade?|Tóquio|Pequim|Bangcoc|Hanói|Fica no local do antigo Castelo de Edo.
+5|Qual cidade brasileira, vista do alto, tem uma grande estufa de vidro e ferro em estilo art nouveau num jardim geométrico?|Curitiba|Porto Alegre|São Paulo|Petrópolis|É o cartão-postal do Jardim Botânico, inaugurado em 1991.
+5|Do alto, uma medina com ruelas labirínticas e uma grande praça central agitada (Jemaa el-Fna) caracteriza qual cidade?|Marrakech|Túnis|Fez|Cairo|A praça é Patrimônio Imaterial da Humanidade.
+5|Qual cidade, vista de cima, tem um traçado em leque com avenidas diagonais planejado por Pierre L'Enfant?|Washington, D.C.|Filadélfia|Boston|Chicago|O plano é de 1791.
+5|Qual cidade, vista de cima, tem um palácio no fim de uma longa avenida de jardins geométricos com canais em forma de cruz?|Versalhes|Viena|Madri|Potsdam|O Grande Canal de Versalhes tem 1,6 km.
+5|Do alto, um templo com uma grande cúpula dourada se destaca na Cidade Velha murada. Qual é a cidade?|Jerusalém|Istambul|Damasco|Meca|É o Domo da Rocha.
+5|Qual cidade, vista do alto, tem o Lago Michigan de um lado e uma grade urbana quase perfeita do outro?|Chicago|Toronto|Detroit|Milwaukee|A grade foi ampliada após o grande incêndio de 1871.
+5|Qual cidade costeira brasileira, vista de cima, é uma ilha com uma ponte histórica e lagoas, e tem o apelido de "Ilha da Magia"?|Florianópolis|Ilhabela|São Luís|Vitória|A Lagoa da Conceição fica no centro da ilha.

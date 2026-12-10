@@ -1,0 +1,51 @@
+#TEMA Países sem saída para o mar
+1|Quais são os países da América do Sul sem saída para o mar?|Bolívia e Paraguai|Uruguai e Paraguai|Bolívia e Equador|Paraguai e Guiana|Todos os outros têm litoral.
+1|Qual destes países europeus não tem saída para o mar?|Suíça|Itália|Portugal|Grécia|Fica cercada por montanhas e pelos Alpes.
+1|Qual destes países asiáticos não tem litoral?|Nepal|Japão|Índia|Tailândia|Fica no Himalaia, entre Índia e China.
+1|A Áustria tem saída para o mar?|Não|Sim, pelo Mar Adriático|Sim, pelo Mar do Norte|Sim, pelo Báltico|Perdeu o acesso ao mar após a Primeira Guerra.
+1|Qual destes países africanos não tem saída para o mar?|Uganda|Egito|Nigéria|Quênia|Faz fronteira com o Lago Vitória.
+1|A Hungria tem litoral?|Não|Sim, no Mar Negro|Sim, no Adriático|Sim, no Báltico|O rio Danúbio atravessa o país.
+1|O Paraguai tem marinha?|Sim, que atua em rios|Não, por lei|Só aviões|Só submarinos|Os rios Paraguai e Paraná são vitais para o país.
+1|Qual destes países tem litoral?|Chile|Bolívia|Paraguai|Mongólia|Tem mais de 4.000 km de costa.
+1|Qual é o país mais populoso do mundo sem saída para o mar?|Etiópia|Bolívia|Suíça|Nepal|Tem mais de 120 milhões de habitantes.
+1|O Vaticano, cercado por Roma, tem saída para o mar?|Não|Sim|Só por um canal|Só pelo rio Tibre|É o menor país do mundo.
+2|Qual país sul-americano perdeu sua saída para o mar numa guerra no século XIX?|Bolívia|Paraguai|Peru|Equador|Foi na Guerra do Pacífico (1879-1884), contra o Chile.
+2|Qual país vizinho ficou com o litoral boliviano após a Guerra do Pacífico?|Chile|Peru|Argentina|Brasil|A região de Antofagasta passou ao Chile.
+2|Qual continente tem o maior número de países sem saída para o mar?|África|Europa|Ásia|América do Sul|São 16 países africanos.
+2|Qual é o único país do Sudeste Asiático sem litoral?|Laos|Camboja|Tailândia|Vietnã|É atravessado pelo rio Mekong.
+2|Qual país da Europa Oriental, sem litoral, fica entre a Romênia e a Ucrânia?|Moldávia|Bulgária|Belarus|Eslováquia|Fica muito perto do Mar Negro, mas sem acesso direto.
+2|Qual destes países tem o Mar Cáspio, que muitos consideram um lago, como único "litoral"?|Turcomenistão|Irã|Rússia|Armênia|O Irã e a Rússia têm também outros litorais.
+2|Por que a Etiópia perdeu seu litoral?|Pela independência da Eritreia, em 1993|Por uma guerra com o Egito|Por um tratado com a Itália em 2000|Pela elevação do mar|A Eritreia fica às margens do Mar Vermelho.
+2|Quais dois países sem litoral ficam inteiramente dentro da Itália?|Vaticano e San Marino|Mônaco e Andorra|Malta e San Marino|Liechtenstein e Vaticano|Ambos são microestados.
+2|Qual destes países da América Central tem saída para o mar?|Todos têm; não há países sem litoral na América Central|Nenhum tem|Só Honduras|Só Costa Rica|A América do Sul tem dois sem litoral; a Central, nenhum.
+2|Qual país sem litoral fica entre a Espanha e a França?|Andorra|Mônaco|Luxemburgo|Liechtenstein|Mônaco tem litoral no Mediterrâneo.
+3|O que significa um país ser "duplamente sem litoral"?|Ele está cercado apenas por países que também não têm litoral|Não tem rios nem lagos|Fica em duas montanhas|Não tem aeroportos|Só dois países no mundo estão nessa situação.
+3|Quais são os dois países duplamente sem litoral do mundo?|Liechtenstein e Uzbequistão|Suíça e Áustria|Bolívia e Paraguai|Nepal e Butão|O Uzbequistão é cercado por cinco países sem litoral.
+3|Qual país sem litoral é famoso pelo Delta do Okavango, um delta que não chega ao mar?|Botsuana|Zâmbia|Namíbia|Zimbábue|O rio se espalha no deserto do Kalahari.
+3|As Cataratas Vitória ficam na fronteira entre quais países sem litoral?|Zâmbia e Zimbábue|Uganda e Ruanda|Malawi e Moçambique|Botsuana e Namíbia|São formadas pelo rio Zambeze.
+3|Qual país sem litoral da África tem o Lago Malawi ocupando grande parte do seu território?|Malawi|Uganda|Burundi|Chade|O lago é um dos maiores da África.
+3|O Paraguai usa qual porto brasileiro como entreposto, com área de depósito franco?|Paranaguá|Santos|Rio Grande|Itajaí|O país também escoa produção pela hidrovia Paraguai-Paraná.
+3|A Bolívia celebra o "Dia do Mar" em qual data, lembrando a perda do litoral?|23 de março|7 de setembro|1º de maio|12 de outubro|A data lembra a morte do herói Eduardo Abaroa, em 1879.
+3|Qual país perdeu o acesso ao mar quando Montenegro se tornou independente, em 2006?|Sérvia|Croácia|Bósnia|Eslovênia|Montenegro fica às margens do Adriático.
+3|Qual dos "Stans" da Ásia Central é o único que faz fronteira com a China, o Afeganistão e o Uzbequistão ao mesmo tempo?|Tajiquistão|Cazaquistão|Turcomenistão|Quirguistão|É montanhoso e sem litoral.
+3|Qual país sem litoral do Cáucaso fica entre a Turquia, a Geórgia, o Azerbaijão e o Irã?|Armênia|Geórgia|Azerbaijão|Chechênia|O Monte Ararate, símbolo armênio, fica hoje na Turquia.
+4|Qual país sem litoral da África tem a capital Kigali?|Ruanda|Burundi|Uganda|Malawi|É conhecido como "terra das mil colinas".
+4|O Lesoto tem uma curiosidade geográfica relacionada à altitude. Qual?|Todo o seu território fica acima de 1.000 m|Fica abaixo do nível do mar|Não tem montanhas|Tem a maior montanha da África|Seu ponto mais baixo fica a cerca de 1.400 m.
+4|A Suíça, mesmo sem litoral, mantém:|Uma frota mercante de navios registrados sob sua bandeira|Uma base naval no Mediterrâneo|Um porto em Gênova|Um litoral alugado|Os navios operam a partir de portos estrangeiros.
+4|Qual convenção da ONU garante aos países sem litoral direito de acesso ao mar e liberdade de trânsito?|Convenção das Nações Unidas sobre o Direito do Mar (1982)|Convenção de Genebra de 1949|Acordo de Paris|Tratado de Roma|O tema está na Parte X da convenção.
+4|Em 2018, a Corte Internacional de Justiça decidiu, no caso Bolívia contra Chile, que:|O Chile não era obrigado a negociar uma saída soberana para o mar|O Chile devia devolver o litoral|A Bolívia ganharia um porto|O Peru devia ceder território|A Bolívia não conseguiu a decisão que buscava.
+4|Qual país sem litoral abriga o ponto mais distante do mar em todo o planeta (polo continental de inacessibilidade)?|China|Mongólia|Cazaquistão|Afeganistão|Fica na região de Xinjiang, a mais de 2.500 km do oceano.
+4|Qual país sem saída para o mar da Ásia Central tem o Mar de Aral em seu território, dividido com o Cazaquistão?|Uzbequistão|Turcomenistão|Tajiquistão|Quirguistão|O Aral encolheu drasticamente pelo desvio de rios.
+4|Qual país sem litoral é um dos maiores produtores de café da África e berço do café arábica?|Etiópia|Uganda|Ruanda|Burundi|A lenda do pastor Kaldi tem origem etíope.
+4|Qual país sem litoral da Europa tem a capital Bratislava?|Eslováquia|Tchéquia|Hungria|Áustria|Fica às margens do Danúbio, perto da Áustria e da Hungria.
+4|Qual era o principal porto do antigo Império Austro-Húngaro, hoje na Itália?|Trieste|Veneza|Gênova|Nápoles|Fiume (Rijeka), hoje na Croácia, também pertencia ao império.
+5|Qual país sem litoral do Himalaia é chamado pelos habitantes de Druk Yul, a "Terra do Dragão do Trovão"?|Butão|Nepal|Tibete|Sikkim|Fica entre a Índia e a China.
+5|Qual país sul-americano sem litoral mantém a "Armada Boliviana" com bases no Lago Titicaca?|Bolívia|Paraguai|Peru|Equador|A força também patrulha rios amazônicos.
+5|Qual peça de Shakespeare tem uma cena no "litoral da Boêmia", região que não tem mar?|Conto de Inverno|Hamlet|Otelo|Rei Lear|A Boêmia corresponde hoje a parte da Tchéquia.
+5|Qual país africano sem litoral tem como capital N'Djamena?|Chade|Níger|Mali|Sudão do Sul|O Lago Chade encolheu muito nas últimas décadas.
+5|Qual é o segundo maior país sem saída para o mar em área?|Mongólia|Chade|Níger|Bolívia|Também é o país com menor densidade demográfica do mundo.
+5|Qual destes países europeus também não tem saída para o mar?|Luxemburgo|Bélgica|Holanda|Dinamarca|Fica entre Bélgica, França e Alemanha.
+5|O Sudão do Sul, sem litoral, tornou-se independente em qual ano?|2011|1993|2001|2020|Separou-se do Sudão após um referendo.
+5|Qual país sem litoral da África Ocidental tem Uagadugu como capital?|Burkina Faso|Mali|Níger|Chade|O nome significa "terra dos homens íntegros".
+5|Qual cidade de um país sem litoral, às margens do rio Níger, foi um grande centro de estudos islâmicos?|Tombuctu, no Mali|Niamei, no Níger|Bamako, no Mali|Agadez, no Níger|Suas mesquitas são Patrimônio Mundial.
+5|Qual país sem litoral tem a capital Vientiane, às margens do rio Mekong?|Laos|Camboja|Tailândia|Mianmar|O Mekong forma parte da fronteira com a Tailândia.

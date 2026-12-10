@@ -1,0 +1,51 @@
+#TEMA Monumentos e os países onde ficam
+1|Em qual país fica a Torre Eiffel?|França|Itália|Inglaterra|Espanha|Foi construída para a Exposição Universal de 1889, em Paris.
+1|Em qual país fica a Estátua da Liberdade?|Estados Unidos|França|Canadá|Inglaterra|Foi um presente da França, inaugurado em 1886.
+1|Em qual país fica o Coliseu?|Itália|Grécia|Egito|Turquia|Fica em Roma.
+1|Em qual país fica o Taj Mahal?|Índia|Paquistão|Irã|Egito|Fica em Agra e é um mausoléu.
+1|Em qual país fica Machu Picchu?|Peru|Bolívia|México|Chile|É uma cidadela inca nos Andes.
+1|Em qual país fica o Big Ben?|Reino Unido (Inglaterra)|Escócia independente|Irlanda|França|O nome é, na verdade, o do grande sino da torre.
+1|Em qual país fica a Grande Muralha?|China|Japão|Mongólia|Coreia|Tem milhares de quilômetros de extensão.
+1|Em qual país fica o Partenon?|Grécia|Itália|Turquia|Egito|Fica na Acrópole de Atenas.
+1|Em qual país fica a Torre de Pisa?|Itália|Espanha|França|Portugal|É famosa por sua inclinação.
+1|Em qual país fica a cidade de Petra, esculpida na rocha?|Jordânia|Egito|Israel|Arábia Saudita|Foi uma das Novas Sete Maravilhas do Mundo.
+2|Em qual país fica a Sagrada Família, de Antoni Gaudí?|Espanha|Portugal|Itália|França|Fica em Barcelona e está em construção desde 1882.
+2|Em qual país fica Chichén Itzá, com a pirâmide de Kukulcán?|México|Guatemala|Peru|Honduras|É uma cidade maia na Península de Iucatã.
+2|Em qual país fica Angkor Wat?|Camboja|Tailândia|Vietnã|Laos|É o maior monumento religioso do mundo.
+2|Em qual país fica o Portão de Brandemburgo?|Alemanha|Áustria|Polônia|Holanda|Fica em Berlim.
+2|Em qual país fica a Ópera de Sydney?|Austrália|Nova Zelândia|Reino Unido|Canadá|Foi projetada pelo dinamarquês Jørn Utzon.
+2|Em qual país fica Stonehenge?|Reino Unido (Inglaterra)|Irlanda|França|Escócia|É um círculo de pedras pré-histórico.
+2|Em qual país fica a Torre de Belém?|Portugal|Espanha|Brasil|Itália|Fica em Lisboa, à beira do Tejo.
+2|Em qual país fica a Basílica de Santa Sofia (Hagia Sophia)?|Turquia|Grécia|Itália|Rússia|Fica em Istambul.
+2|Em qual país fica o Monte Rushmore, com rostos de presidentes esculpidos?|Estados Unidos|Canadá|México|Reino Unido|Mostra Washington, Jefferson, Theodore Roosevelt e Lincoln.
+2|Em qual país ficam as estátuas Moai?|Chile (Ilha de Páscoa)|Peru|Nova Zelândia|Polinésia Francesa|A ilha fica no Pacífico, a mais de 3.500 km do continente.
+3|Em qual país fica o Cristo Redentor, eleito uma das Novas Sete Maravilhas?|Brasil|Portugal|Bolívia|Argentina|Foi inaugurado em 1931.
+3|Em qual país fica o Atomium, estrutura em forma de átomo?|Bélgica|Holanda|Suíça|Luxemburgo|Foi construído para a Expo 58, em Bruxelas.
+3|Em qual país fica a Alhambra?|Espanha|Marrocos|Portugal|Turquia|É um palácio mouro em Granada.
+3|Em qual país fica a Catedral de São Basílio, com cúpulas coloridas em forma de cebola?|Rússia|Ucrânia|Polônia|Romênia|Fica na Praça Vermelha, em Moscou.
+3|Em qual país fica o Burj Khalifa, prédio mais alto do mundo?|Emirados Árabes Unidos|Arábia Saudita|Catar|China|Tem cerca de 828 m e fica em Dubai.
+3|Em qual país fica o templo de Borobudur?|Indonésia|Índia|Tailândia|Sri Lanka|É o maior templo budista do mundo, em Java.
+3|Em qual país fica o Castelo de Neuschwanstein, que inspirou castelos de contos de fada?|Alemanha|Áustria|Suíça|Hungria|Foi construído pelo rei Luís II da Baviera.
+3|Em qual país ficam os templos de Abu Simbel, transferidos para não serem inundados?|Egito|Sudão|Etiópia|Jordânia|Foram removidos nos anos 1960 por causa da represa de Assuã.
+3|Em qual país fica o Muro das Lamentações?|Israel (em Jerusalém)|Jordânia|Egito|Líbano|O status de Jerusalém é disputado.
+3|Em qual país fica o Pavilhão Dourado (Kinkaku-ji)?|Japão|China|Coreia do Sul|Tailândia|Fica em Kyoto.
+4|Em qual país fica o Obelisco de Buenos Aires?|Argentina|Uruguai|Chile|Paraguai|Foi erguido em 1936 na Avenida 9 de Julho.
+4|Em qual país fica o Mausoléu de Halicarnasso, uma das Sete Maravilhas Antigas (hoje em ruínas)?|Turquia|Grécia|Egito|Itália|Fica na atual cidade de Bodrum.
+4|Em qual país fica a Cidade Proibida?|China|Japão|Coreia do Norte|Vietnã|Foi residência dos imperadores Ming e Qing.
+4|Em qual país fica o Palácio de Potala, antiga residência do Dalai Lama?|China (Tibete)|Nepal|Índia|Butão|Fica em Lhasa, a mais de 3.600 m de altitude.
+4|Em qual país fica o Grande Buda de Kamakura?|Japão|China|Tailândia|Mianmar|É uma estátua de bronze do século XIII.
+4|Em qual país fica a Mesquita Sheikh Zayed?|Emirados Árabes Unidos|Arábia Saudita|Omã|Catar|Fica em Abu Dhabi.
+4|Em qual país fica Persépolis?|Irã|Iraque|Síria|Turquia|Era capital cerimonial do Império Persa.
+4|Em qual país fica a Grande Mesquita de Djenné, a maior construção de barro do mundo?|Mali|Níger|Marrocos|Senegal|É reformada anualmente pela comunidade.
+4|Em qual país fica o Templo do Céu?|China|Japão|Coreia do Sul|Tailândia|Fica em Pequim.
+4|Em qual país fica o Arco do Triunfo do Carrossel e o Museu do Louvre?|França|Itália|Bélgica|Espanha|A pirâmide de vidro do Louvre é de 1989.
+5|Em qual país ficam as igrejas escavadas na rocha de Lalibela?|Etiópia|Egito|Sudão|Eritreia|Foram esculpidas por volta dos séculos XII e XIII.
+5|Em qual país fica o Grande Zimbábue, ruínas de uma cidade de pedra medieval?|Zimbábue|Moçambique|África do Sul|Zâmbia|O país adotou o nome em homenagem a essas ruínas.
+5|Em qual país fica a cidade antiga de Bagan, com milhares de templos?|Mianmar|Laos|Tailândia|Camboja|Fica às margens do rio Irrawaddy.
+5|Em qual país fica a Ponte Carlos, decorada com 30 estátuas?|Tchéquia|Hungria|Áustria|Polônia|Fica em Praga, sobre o rio Moldava.
+5|Em qual país fica Göbekli Tepe, um dos mais antigos templos conhecidos?|Turquia|Iraque|Síria|Israel|Tem cerca de 11 mil anos.
+5|Em qual país fica a Praça do Registan, cercada por três madraçais de azulejos azuis?|Uzbequistão|Cazaquistão|Irã|Afeganistão|Fica em Samarcanda, na antiga Rota da Seda.
+5|Em qual país fica o sítio arqueológico de Tiwanaku?|Bolívia|Peru|Equador|Chile|Fica perto do Lago Titicaca.
+5|Em qual país ficam as ruínas de Leptis Magna, uma grande cidade romana?|Líbia|Tunísia|Argélia|Egito|É um dos sítios romanos mais bem conservados do Mediterrâneo.
+5|Em qual país fica a Ponte do Rio Kwai, famosa pela Segunda Guerra?|Tailândia|Mianmar|Vietnã|Malásia|Fazia parte da "Ferrovia da Morte".
+5|Em qual país fica a Sé Velha e a Biblioteca Joanina, da Universidade de Coimbra?|Portugal|Espanha|Brasil|Itália|A universidade é Patrimônio Mundial desde 2013.

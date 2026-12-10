@@ -1,0 +1,51 @@
+#TEMA Desertos, montanhas e outras paisagens famosas
+1|Qual é a montanha mais alta do mundo em altitude?|Monte Everest|K2|Aconcágua|Kilimanjaro|Fica no Himalaia, na fronteira entre Nepal e China.
+1|Qual é o maior deserto quente do mundo?|Saara|Atacama|Gobi|Kalahari|Ocupa grande parte do norte da África.
+1|Em qual continente fica a Cordilheira dos Andes?|América do Sul|África|Ásia|Europa|É a cordilheira continental mais longa do mundo.
+1|O Grand Canyon fica em qual país?|Estados Unidos|México|Canadá|Austrália|Foi escavado pelo rio Colorado, no Arizona.
+1|Qual é a montanha mais alta da África?|Kilimanjaro|Monte Quênia|Atlas|Ruwenzori|Fica na Tanzânia e tem cerca de 5.895 m.
+1|O Monte Fuji, símbolo nacional, fica em qual país?|Japão|China|Coreia do Sul|Indonésia|É um vulcão ativo, mas sem erupções desde 1707.
+1|As Cataratas do Niágara ficam na fronteira entre:|Estados Unidos e Canadá|Brasil e Argentina|Zâmbia e Zimbábue|México e Estados Unidos|São três quedas próximas.
+1|Os fiordes, vales profundos invadidos pelo mar, são famosos em qual país?|Noruega|Itália|Egito|Brasil|Foram esculpidos por geleiras.
+1|A Grande Barreira de Corais fica no litoral de qual país?|Austrália|Brasil|México|Filipinas|É o maior sistema de recifes de coral do mundo.
+1|O Uluru, enorme rocha avermelhada sagrada para os aborígenes, fica em qual país?|Austrália|Estados Unidos|África do Sul|Namíbia|Também é conhecido como Ayers Rock.
+2|Qual é o deserto mais seco do mundo (não polar)?|Atacama|Saara|Gobi|Namíbia|Algumas estações quase nunca registraram chuva.
+2|Qual é a maior planície de sal do mundo?|Salar de Uyuni|Salinas Grandes|Bonneville|Lago Salgado|Fica na Bolívia, a mais de 3.600 m de altitude.
+2|Qual é a cachoeira mais alta do mundo, com quase mil metros de queda?|Salto Ángel|Cataratas do Iguaçu|Niágara|Cataratas Vitória|Fica na Venezuela.
+2|Qual é a montanha mais alta das Américas?|Aconcágua|Chimborazo|Denali|Huascarán|Fica na Argentina, com cerca de 6.961 m.
+2|Qual é o ponto terrestre mais baixo do planeta?|Margens do Mar Morto|Vale da Morte|Depressão de Danakil|Fossa das Marianas|Fica a mais de 400 m abaixo do nível do mar.
+2|Por que se flutua com facilidade no Mar Morto?|A água tem altíssima concentração de sal, ficando muito densa|A água é quente|Há correntes fortes|O fundo é raso|A salinidade passa de 30%.
+2|Qual é a segunda montanha mais alta do mundo?|K2|Kangchenjunga|Lhotse|Makalu|Fica entre Paquistão e China.
+2|O Deserto de Gobi fica em quais países?|Mongólia e China|Índia e Paquistão|Irã e Iraque|Cazaquistão e Rússia|É um deserto frio, com invernos rigorosos.
+2|A Capadócia, famosa por passeios de balão e "chaminés de fada", fica em qual país?|Turquia|Grécia|Irã|Marrocos|As formações foram esculpidas pela erosão em rochas vulcânicas.
+2|O Glaciar Perito Moreno, que avança e "desmorona" em blocos, fica em qual país?|Argentina|Chile|Islândia|Noruega|Fica no Parque Nacional Los Glaciares, na Patagônia.
+3|Qual é o maior deserto do mundo, considerando também os desertos frios?|Antártida|Saara|Ártico|Gobi|Desertos são definidos pela pouca precipitação, não pelo calor.
+3|A Baía de Ha Long, com milhares de ilhotas de calcário, fica em qual país?|Vietnã|Tailândia|Filipinas|China|É Patrimônio Mundial da Unesco.
+3|Qual é a montanha mais alta da Europa, considerando o Cáucaso?|Elbrus|Mont Blanc|Matterhorn|Etna|Fica na Rússia, com cerca de 5.642 m.
+3|Qual é o vulcão ativo mais alto da Europa continental e insular do Mediterrâneo?|Etna|Vesúvio|Stromboli|Teide|Fica na Sicília, na Itália.
+3|A Calçada dos Gigantes, com colunas hexagonais de basalto, fica em:|Irlanda do Norte|Islândia|Escócia|Noruega|As colunas se formaram pelo resfriamento de lava.
+3|Pamukkale, com terraços brancos de calcário e águas termais, fica em qual país?|Turquia|Grécia|Itália|Jordânia|O nome significa "castelo de algodão".
+3|Qual é o nome do imenso deserto de areia da Península Arábica, conhecido como "Quarto Vazio"?|Rub' al-Khali|Negev|Sinai|Thar|É um dos maiores desertos de areia contínua do mundo.
+3|O Deserto do Namib é considerado:|Um dos desertos mais antigos do mundo|O mais frio do mundo|Um deserto de gelo|O mais jovem do mundo|Fica na Namíbia, com dunas vermelhas enormes.
+3|O Monte Denali, o mais alto da América do Norte, fica em qual estado americano?|Alasca|Colorado|Washington|Montana|Tem cerca de 6.190 m.
+3|O Parque Nacional Torres del Paine, com picos de granito, fica em qual país?|Chile|Argentina|Peru|Bolívia|Fica na Patagônia chilena.
+4|Qual montanha é a mais alta do mundo se medida da base, no fundo do mar, até o topo?|Mauna Kea, no Havaí|Everest|K2|Kilimanjaro|Tem mais de 10.000 m da base ao cume.
+4|Qual montanha tem o cume mais distante do centro da Terra, por causa do achatamento do planeta?|Chimborazo, no Equador|Everest|Aconcágua|Kilimanjaro|A Terra é mais "larga" no Equador.
+4|Qual é a altitude oficial do Everest anunciada por China e Nepal em 2020?|8.848,86 m|8.611 m|9.000 m|8.000 m|A medição foi feita em conjunto pelos dois países.
+4|Quantas montanhas no mundo ultrapassam 8.000 m de altitude?|14|7|30|3|Todas ficam no Himalaia e no Karakoram.
+4|O gêiser Old Faithful, famoso pela regularidade, fica em qual parque?|Yellowstone|Yosemite|Grand Canyon|Banff|Fica sobre um supervulcão.
+4|O termo "gêiser" vem do nome de uma fonte termal de qual país?|Islândia|Nova Zelândia|Japão|Chile|A fonte se chama Geysir.
+4|Qual planície africana é palco da grande migração anual de gnus e zebras?|Serengeti|Kalahari|Sahel|Karoo|Fica na Tanzânia e continua no Masai Mara, no Quênia.
+4|A Depressão de Danakil, um dos lugares mais quentes do planeta, fica em qual país?|Etiópia|Egito|Arábia Saudita|Sudão|Tem lagos ácidos coloridos e vulcões ativos.
+4|O Wadi Rum, deserto de areia vermelha usado em filmes que se passam em Marte, fica em qual país?|Jordânia|Egito|Marrocos|Omã|É também chamado de Vale da Lua.
+4|O Matterhorn, de formato piramidal, fica na fronteira entre quais países?|Suíça e Itália|França e Itália|Áustria e Alemanha|Suíça e França|Tem cerca de 4.478 m.
+5|Qual foi a maior temperatura do ar já registrada na Terra, reconhecida pela Organização Meteorológica Mundial?|56,7 °C, no Vale da Morte, EUA (1913)|70 °C, no Saara|50 °C, no Atacama|62 °C, em Danakil|O registro é contestado por alguns pesquisadores.
+5|Qual é a menor temperatura natural registrada na superfície da Terra?|Cerca de −89,2 °C, na estação Vostok, Antártida|−50 °C, na Sibéria|−120 °C, no Polo Norte|−60 °C, no Canadá|Foi registrada em 1983.
+5|O Kangchenjunga, terceira montanha mais alta do mundo, fica entre quais países?|Nepal e Índia|Nepal e China|Paquistão e China|Butão e China|Tem cerca de 8.586 m.
+5|Qual é o maior cânion do mundo em profundidade, segundo muitos geógrafos?|Cânion Yarlung Tsangpo, no Tibete|Grand Canyon|Cânion do Colca|Fish River Canyon|O Cânion do Colca, no Peru, também está entre os mais profundos.
+5|Qual é o nome da cordilheira que separa a Europa da Ásia na Rússia?|Montes Urais|Cáucaso|Cárpatos|Altai|Estende-se por cerca de 2.500 km de norte a sul.
+5|Qual deserto da África do Norte avança para o Sul por uma faixa semiárida chamada Sahel, sujeita à desertificação?|Saara|Kalahari|Namib|Ogaden|O Sahel vai do Senegal ao Sudão.
+5|O "Altiplano" é um planalto elevado que se estende principalmente por quais países?|Bolívia e Peru|Chile e Argentina|Equador e Colômbia|Brasil e Paraguai|Tem altitude média de cerca de 3.750 m.
+5|Qual é a cachoeira de maior vazão média do mundo, entre as famosas, situada no rio Congo?|Cataratas de Boyoma|Niágara|Iguaçu|Vitória|Na verdade são uma série de corredeiras e quedas na República Democrática do Congo.
+5|Os "Tsingy" de Bemaraha, florestas de pedras pontiagudas de calcário, ficam em qual país?|Madagascar|Tanzânia|Moçambique|Quênia|"Tsingy" significa "onde não se pode andar descalço".
+5|O Kilauea, um dos vulcões mais ativos do mundo, fica em:|Havaí|Islândia|Japão|Indonésia|Suas erupções de lava fluida atraem turistas.

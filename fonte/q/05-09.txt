@@ -1,0 +1,51 @@
+#TEMA Viagens entre fusos horários e a Linha Internacional de Data
+1|Por que existem fusos horários?|Porque a Terra gira e o Sol ilumina regiões diferentes em horários diferentes|Por decisão de cada cidade, sem motivo|Por causa da Lua|Por causa das estações|Cada lugar tem seu meio-dia solar em um momento diferente.
+1|Quantos fusos horários "padrão" de uma hora dividem a Terra?|24|12|36|48|Um para cada hora do dia.
+1|Quantos graus de longitude tem, em média, cada fuso horário?|15°|10°|30°|1°|360° ÷ 24 horas = 15°.
+1|Qual é o fuso horário oficial de Brasília em relação ao UTC?|UTC−3|UTC+3|UTC 0|UTC−5|Desde 2019, o Brasil não adota horário de verão.
+1|Quando se viaja para o leste, os relógios geralmente:|Adiantam|Atrasam|Ficam iguais|Param|O Sol nasce antes em lugares mais a leste.
+1|Qual meridiano é a referência para os fusos horários?|Greenwich|Equador|Trópico de Câncer|Linha de Data|Passa por Londres.
+1|Como se chama o mal-estar causado por viagens longas entre fusos horários?|Jet lag|Enjoo|Labirintite|Vertigem|O relógio biológico demora a se ajustar.
+1|Quando é meio-dia em Brasília, que horas são no Acre?|10h|11h|13h|14h|O Acre fica em UTC−5, duas horas atrás de Brasília.
+1|Quando é meio-dia em Brasília, que horas são em Fernando de Noronha?|13h|11h|12h|14h|Noronha fica em UTC−2.
+1|A Linha Internacional de Data fica aproximadamente sobre qual longitude?|180°|0°|90° Leste|45° Oeste|Fica no meio do Oceano Pacífico.
+2|Ao cruzar a Linha Internacional de Data indo da América para a Ásia (rumo oeste), o calendário:|Avança um dia|Volta um dia|Não muda|Avança uma semana|Indo para o leste, repete-se um dia.
+2|Quando é meio-dia em Brasília, que horas são em Lisboa no inverno europeu?|15h|9h|12h|18h|No verão europeu, Lisboa fica 4 horas à frente.
+2|Quando é meio-dia em Brasília, que horas são em Tóquio?|Meia-noite (0h) do dia seguinte|18h|6h|15h|Tóquio fica em UTC+9: 12 horas à frente de Brasília.
+2|Quando é meio-dia em Brasília, que horas são em Manaus?|11h|12h|10h|13h|O Amazonas fica em UTC−4.
+2|A China, mesmo sendo muito extensa, usa quantos fusos horários oficiais?|1|5|3|8|Todo o país segue o horário de Pequim (UTC+8).
+2|Qual é o fuso horário da Índia, que tem uma meia hora "quebrada"?|UTC+5:30|UTC+5|UTC+6|UTC+4|O Nepal vai além: UTC+5:45.
+2|O que significa a sigla UTC?|Tempo Universal Coordenado|Unidade de Tempo Central|Universal Time Calendar|Uso Terrestre Comum|É a referência mundial, mantida por relógios atômicos.
+2|O que é o horário de verão?|Adiantar os relógios em uma hora nos meses de mais luz para aproveitar a luz do dia|Atrasar os relógios no inverno para economizar|Um fuso exclusivo de praias|Um feriado|Ainda é usado nos EUA e na Europa.
+2|Um voo sai de São Paulo às 22h e chega a Lisboa após 10 horas de viagem, no inverno europeu. Que horas são em Lisboa na chegada?|11h do dia seguinte|8h do dia seguinte|10h do dia seguinte|14h do dia seguinte|22h + 10h = 8h em São Paulo; Lisboa está 3 horas à frente.
+2|Quando é meio-dia em Londres no inverno, que horas são em Nova York?|7h|17h|12h|9h|Nova York fica em UTC−5 no inverno.
+3|Por que a Linha Internacional de Data não é uma reta perfeita?|Desvia para não dividir países e arquipélagos em datas diferentes|Por erro de cálculo|Por causa das correntes marítimas|Por causa do Polo Norte|Contorna, por exemplo, partes da Rússia e de Kiribati.
+3|Qual país do Pacífico "pulou" o dia 30 de dezembro de 2011 ao mudar de lado na Linha de Data?|Samoa|Fiji|Tonga|Tuvalu|Queria ficar no mesmo dia que Austrália e Nova Zelândia, seus parceiros comerciais.
+3|Qual país é um dos primeiros do mundo a ver o Ano-Novo, por estar em UTC+14?|Kiribati (Ilhas da Linha)|Japão|Austrália|Nova Zelândia|Kiribati ajustou seu fuso em 1995.
+3|Na obra "A Volta ao Mundo em 80 Dias", de Júlio Verne, Phileas Fogg pensa ter perdido a aposta porque:|Não percebeu que, viajando para o leste, ganhou um dia|Perdeu o navio final|Errou o caminho|O relógio quebrou|Descobre a tempo e chega ao clube no prazo.
+3|A tripulação de Fernão de Magalhães notou, em 1522, que seu diário de bordo estava:|Um dia atrasado em relação ao calendário da Europa|Um dia adiantado|Uma semana adiantado|Correto|Foi a primeira circum-navegação, viajando para o oeste.
+3|Qual país, contando seus territórios ultramarinos, tem o maior número de fusos horários?|França|Rússia|Estados Unidos|China|São 12 fusos, graças a territórios no mundo todo.
+3|Quantos fusos horários tem a Rússia continental?|11|9|5|24|Vai de Kaliningrado ao estreito de Bering.
+3|Em que ano a Conferência Internacional do Meridiano escolheu Greenwich como meridiano zero?|1884|1776|1922|1945|A conferência foi realizada em Washington.
+3|Por que a Espanha usa o fuso da Europa Central, apesar de estar geograficamente alinhada com Greenwich?|Mudança feita em 1940, durante o governo de Franco, alinhando-se à Alemanha|Por causa das Ilhas Canárias|Por decisão da União Europeia em 2000|Por causa do clima|Por isso os espanhóis jantam "tarde" em relação ao Sol.
+3|Quantos minutos de diferença de horário solar há para cada grau de longitude?|4 minutos|1 minuto|15 minutos|60 minutos|60 minutos ÷ 15° = 4 minutos por grau.
+4|Samoa e a Samoa Americana, ilhas vizinhas, têm diferença de horário de:|24 horas (um dia inteiro)|1 hora|12 horas|Nenhuma|Ficam em lados opostos da Linha de Data.
+4|Um voo sai de Sydney às 10h de 1º de janeiro (verão australiano, UTC+11) e voa 14 horas até Los Angeles (UTC−8). Quando chega, a data e a hora locais são:|1º de janeiro, às 5h da manhã|31 de dezembro, às 15h|2 de janeiro, às 4h|1º de janeiro, às 24h|10h de 1º/1 em Sydney equivalem a 15h de 31/12 em Los Angeles; somando 14 horas, chega-se às 5h de 1º/1.
+4|Qual fuso horário tem 45 minutos "quebrados" na Nova Zelândia?|Ilhas Chatham (UTC+12:45)|Auckland|Wellington|Christchurch|No horário de verão, passa a UTC+13:45.
+4|Qual província canadense tem fuso com meia hora "quebrada" (UTC−3:30)?|Terra Nova (Newfoundland)|Quebec|Ontário|Colúmbia Britânica|É um dos poucos fusos com meia hora nas Américas.
+4|A Coreia do Norte criou em 2015 seu próprio fuso, de UTC+8:30. O que aconteceu em 2018?|Voltou a usar o mesmo horário da Coreia do Sul (UTC+9)|Adotou o horário chinês|Aboliu os relógios|Mudou para UTC+10|Foi um gesto de aproximação diplomática.
+4|O Acre mudou seu fuso em 2008 e depois voltou atrás. Por que voltou ao UTC−5 em 2013?|Após um referendo em que a população rejeitou a mudança|Por ordem da ONU|Por erro técnico|Por pedido da Bolívia|O referendo foi realizado em 2010.
+4|Qual fuso horário a Estação Espacial Internacional usa como referência?|UTC (Tempo Universal Coordenado)|Horário de Houston|Horário de Moscou|Não usa horário|Os astronautas veem cerca de 16 nascer do sol por dia.
+4|O Irã usa qual fuso horário, com meia hora "quebrada"?|UTC+3:30|UTC+3|UTC+4|UTC+2:30|O Afeganistão usa UTC+4:30.
+4|Quando é meio-dia em Brasília, que horas são em Pequim?|23h|20h|1h|12h|Pequim fica em UTC+8: 11 horas à frente.
+4|Em geral, o jet lag costuma ser pior ao viajar para qual direção?|Leste|Oeste|Norte|Sul|É mais fácil atrasar o relógio biológico do que adiantá-lo.
+5|Qual é a "diferença máxima" teórica entre os fusos oficiais do mundo, de UTC−12 a UTC+14?|26 horas|24 horas|12 horas|48 horas|Por isso, em certos momentos, há três datas diferentes ao mesmo tempo no planeta.
+5|O que é o "segundo intercalar" (leap second)?|Um segundo acrescentado ocasionalmente ao UTC para acompanhar a rotação da Terra|Um segundo a menos por ano|Um fuso novo|O tempo do Sol|Em 2022, decidiu-se aboli-lo até 2035.
+5|Por que a hora oficial de Greenwich (GMT) foi substituída pelo UTC como referência científica?|O UTC é baseado em relógios atômicos, mais precisos que a rotação da Terra|Porque Greenwich mudou de lugar|Por decisão política inglesa|Não foi substituída|Na prática, GMT e UTC diferem em menos de um segundo.
+5|Qual é o fuso horário mais "a oeste" usado oficialmente, em ilhas desabitadas dos EUA, como Baker e Howland?|UTC−12|UTC−10|UTC−11|UTC−9|É chamado de "Anywhere on Earth" em prazos acadêmicos.
+5|O que significa o prazo "AoE" (Anywhere on Earth), comum em congressos científicos?|O prazo vale até acabar o dia no último lugar da Terra, em UTC−12|O prazo segue o horário de Greenwich|O prazo vale até o meio-dia de Brasília|O prazo é em horário de verão|Assim, ninguém perde o prazo por causa do fuso.
+5|Qual país europeu tem o maior desalinhamento entre o horário oficial e o solar, por usar UTC+1 estando a oeste de Greenwich?|Espanha|Portugal|Irlanda|França|A Galícia fica bem a oeste do meridiano zero.
+5|No Polo Sul, a base americana Amundsen-Scott usa o horário de qual país?|Nova Zelândia|Estados Unidos (Washington)|Chile|Austrália|Os voos de abastecimento partem de Christchurch.
+5|Em 1883, as ferrovias dos Estados Unidos e do Canadá adotaram:|Fusos horários padronizados para organizar os horários dos trens|O relógio atômico|O horário de verão|A Linha de Data|Antes, cada cidade usava seu próprio horário solar.
+5|Quem é considerado o idealizador do sistema mundial de fusos horários, no século XIX?|Sandford Fleming|Isaac Newton|John Harrison|Galileu|Engenheiro canadense, propôs a ideia em 1879.
+5|John Harrison ficou famoso no século XVIII por inventar:|O cronômetro marítimo, que permitiu calcular a longitude no mar|O relógio de pulso|O fuso horário|O telescópio refrator|Seu relógio H4 venceu o desafio do Parlamento britânico.

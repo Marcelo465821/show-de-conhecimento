@@ -1,0 +1,51 @@
+#TEMA Países que fazem fronteira entre si
+1|Quais dois países da América do Sul não fazem fronteira com o Brasil?|Chile e Equador|Peru e Colômbia|Uruguai e Bolívia|Paraguai e Argentina|Todos os outros países sul-americanos são vizinhos do Brasil.
+1|Qual é o único país com que Portugal faz fronteira terrestre?|Espanha|França|Marrocos|Andorra|Os dois dividem a Península Ibérica.
+1|Com qual país o Canadá faz fronteira terrestre?|Estados Unidos|México|Rússia|Groenlândia|É a fronteira terrestre mais longa do mundo.
+1|Quais países se encontram na Tríplice Fronteira de Foz do Iguaçu?|Brasil, Argentina e Paraguai|Brasil, Uruguai e Argentina|Brasil, Bolívia e Peru|Brasil, Colômbia e Venezuela|O encontro dos rios Paraná e Iguaçu marca o ponto.
+1|Com quais países o México faz fronteira?|Estados Unidos, Guatemala e Belize|Canadá e Estados Unidos|Cuba e Guatemala|Honduras e Panamá|Ao norte fica a famosa fronteira com os EUA.
+1|Qual país divide a ilha de Hispaniola com o Haiti?|República Dominicana|Cuba|Jamaica|Porto Rico|A ilha fica no Caribe.
+1|Com quais países o Uruguai faz fronteira terrestre?|Brasil e Argentina|Brasil e Paraguai|Argentina e Chile|Paraguai e Bolívia|A divisa com a Argentina é marcada pelo rio Uruguai.
+1|A França faz fronteira terrestre com o Brasil por meio de:|Guiana Francesa|Suriname|Ilha de Martinica|Nenhum território|A Guiana Francesa é parte integrante da França.
+1|Qual país fica entre o Brasil e o Chile no caminho mais comum por terra pelo sul?|Argentina|Uruguai|Paraguai|Peru|A Cordilheira dos Andes separa Argentina e Chile.
+1|Com qual país a Coreia do Sul faz fronteira terrestre?|Coreia do Norte|China|Japão|Rússia|A Zona Desmilitarizada separa as duas Coreias.
+2|Com qual país sul-americano o Brasil tem a maior fronteira terrestre?|Bolívia|Argentina|Peru|Venezuela|São mais de 3.400 km de divisa.
+2|Com quais países o Chile faz fronteira?|Peru, Bolívia e Argentina|Argentina e Uruguai|Peru e Equador|Bolívia e Paraguai|É um país longo e estreito entre os Andes e o Pacífico.
+2|Quais são os vizinhos do Equador?|Colômbia e Peru|Brasil e Peru|Venezuela e Colômbia|Bolívia e Peru|O país é banhado pelo Pacífico.
+2|Com quais países a Mongólia faz fronteira?|Rússia e China|Cazaquistão e China|Rússia e Cazaquistão|China e Coreia do Norte|O país fica "espremido" entre esses dois gigantes.
+2|Com quais países o Nepal faz fronteira?|Índia e China|Índia e Paquistão|China e Butão|Bangladesh e Índia|O Monte Everest fica na fronteira com a China.
+2|Qual é o único país vizinho da Dinamarca por terra?|Alemanha|Suécia|Noruega|Holanda|A Dinamarca liga-se à Suécia por uma ponte-túnel.
+2|Liechtenstein fica entre quais países?|Suíça e Áustria|Alemanha e França|Itália e Áustria|Suíça e Itália|Usa o franco suíço como moeda.
+2|Qual cidade brasileira fica colada à cidade uruguaia de Rivera?|Santana do Livramento|Chuí|Jaguarão|Uruguaiana|As duas formam uma "fronteira da paz", separadas por uma praça.
+2|Qual ponte liga Foz do Iguaçu a Ciudad del Este?|Ponte da Amizade|Ponte Rio-Niterói|Ponte da Integração|Ponte Hercílio Luz|Inaugurada em 1965.
+2|Qual cidade colombiana forma uma conurbação com Tabatinga, no Amazonas?|Letícia|Bogotá|Iquitos|Medellín|A fronteira entre as duas é praticamente uma avenida.
+3|Quais países dividem a ilha de Bornéu?|Indonésia, Malásia e Brunei|Filipinas, Malásia e Brunei|Indonésia e Papua-Nova Guiné|Tailândia, Malásia e Indonésia|É a terceira maior ilha do mundo.
+3|Qual é a fronteira terrestre mais longa da França?|Com o Brasil|Com a Espanha|Com a Bélgica|Com a Alemanha|São cerca de 730 km pela Guiana Francesa.
+3|Com quais países a Suíça faz fronteira?|Alemanha, França, Itália, Áustria e Liechtenstein|Alemanha, França e Bélgica|Itália, Áustria e Eslovênia|França, Espanha e Itália|Não tem saída para o mar.
+3|Quais países dividem a ilha da Nova Guiné?|Indonésia e Papua-Nova Guiné|Austrália e Indonésia|Papua-Nova Guiné e Filipinas|Indonésia e Timor-Leste|É a segunda maior ilha do mundo.
+3|O enclave russo de Kaliningrado faz fronteira com:|Polônia e Lituânia|Letônia e Estônia|Belarus e Ucrânia|Finlândia e Suécia|Fica separado do resto da Rússia.
+3|Qual cidade brasileira forma par com Ponta Porã, na fronteira com o Paraguai?|Pedro Juan Caballero (paraguaia)|Encarnación|Asunción|Concepción|Muitas vezes, basta atravessar uma rua.
+3|Qual cidade argentina fica em frente a Uruguaiana (RS)?|Paso de los Libres|Posadas|Corrientes|Rosário|A ponte internacional liga as duas.
+3|Qual é o único país com que a Irlanda faz fronteira terrestre?|Reino Unido (Irlanda do Norte)|França|Escócia como país independente|Islândia|A fronteira ganhou atenção após o Brexit.
+3|O Panamá faz fronteira com:|Colômbia e Costa Rica|Venezuela e Nicarágua|Colômbia e Equador|Honduras e Costa Rica|O Panamá liga a América Central à do Sul.
+3|O Timor-Leste divide sua ilha com qual país?|Indonésia|Austrália|Filipinas|Papua-Nova Guiné|É um país de língua oficial portuguesa.
+4|Com quantos países a Alemanha faz fronteira terrestre?|9|5|12|7|Dinamarca, Polônia, Tchéquia, Áustria, Suíça, França, Luxemburgo, Bélgica e Holanda.
+4|Qual ilha caribenha é dividida entre França e Países Baixos?|São Martinho (Saint-Martin/Sint Maarten)|Aruba|Curaçao|Guadalupe|É a menor ilha habitada dividida entre dois países.
+4|Qual cidade holandesa-belga é famosa por enclaves que cortam casas e lojas?|Baarle-Nassau/Baarle-Hertog|Maastricht|Antuérpia|Liège|A fronteira passa até por dentro de edifícios.
+4|Qual país asiático faz fronteira com a China por um estreito corredor montanhoso, o corredor de Wakhan?|Afeganistão|Paquistão|Irã|Tajiquistão|Foi criado no século XIX como zona-tampão.
+4|Quais são as cidades vizinhas na fronteira entre Brasil e Guiana Francesa?|Oiapoque e Saint-Georges|Macapá e Caiena|Laranjal e Kourou|Clevelândia e Maripasoula|Uma ponte sobre o rio Oiapoque liga as duas.
+4|O Catar faz fronteira terrestre com apenas um país. Qual?|Arábia Saudita|Emirados Árabes Unidos|Omã|Kuwait|O bloqueio de 2017 a 2021 fechou essa fronteira.
+4|Quais países dividem o Lago Titicaca?|Peru e Bolívia|Peru e Chile|Bolívia e Argentina|Bolívia e Brasil|É um dos lagos navegáveis mais altos do mundo.
+4|Com quais países a Espanha faz fronteira terrestre, considerando Ceuta e Melilla?|Portugal, França, Andorra, Marrocos e o território britânico de Gibraltar|Apenas Portugal e França|Portugal e Marrocos|França, Itália e Portugal|Ceuta e Melilla são cidades espanholas no norte da África.
+4|Qual país sul-americano faz fronteira com Venezuela, Brasil e Suriname?|Guiana|Colômbia|Guiana Francesa|Equador|A Venezuela reivindica grande parte de seu território, o Essequibo.
+4|Qual cidade boliviana fica junto a Corumbá (MS)?|Puerto Quijarro|Santa Cruz de la Sierra|Cobija|Trinidad|A região é porta de entrada do Pantanal.
+5|Quais são os dois países do mundo que fazem fronteira com o maior número de vizinhos (14 cada)?|China e Rússia|Brasil e Alemanha|Índia e China|Rússia e Cazaquistão|O Brasil tem 10 vizinhos.
+5|Qual é a cidade acriana na fronteira com Cobija, na Bolívia?|Brasileia (e Epitaciolândia)|Rio Branco|Cruzeiro do Sul|Xapuri|Cobija é a capital do departamento de Pando.
+5|Com quantos países a Áustria faz fronteira?|8|5|6|10|Alemanha, Tchéquia, Eslováquia, Hungria, Eslovênia, Itália, Suíça e Liechtenstein.
+5|Qual cidade rondoniense fica de frente para Guayaramerín, na Bolívia?|Guajará-Mirim|Porto Velho|Ji-Paraná|Costa Marques|O rio Mamoré separa as duas.
+5|A fronteira entre Índia e Paquistão tem uma cerimônia diária famosa de fechamento em:|Wagah-Attari|Caxemira|Délhi|Karachi|É um espetáculo de passos marciais.
+5|Quais países se encontram no ponto conhecido como "Três Fronteiras" no extremo norte do Brasil, no Monte Roraima?|Brasil, Venezuela e Guiana|Brasil, Colômbia e Venezuela|Brasil, Guiana e Suriname|Brasil, Suriname e Guiana Francesa|O monte é um tepui de topo plano.
+5|Quais países se encontram na tríplice fronteira de Tabatinga?|Brasil, Colômbia e Peru|Brasil, Venezuela e Colômbia|Brasil, Peru e Bolívia|Brasil, Equador e Peru|O rio Solimões passa pela região.
+5|Qual país africano fica completamente cercado pelo Senegal, exceto pelo litoral?|Gâmbia|Guiné-Bissau|Mali|Mauritânia|O país acompanha o curso do rio Gâmbia.
+5|Com quantos países a Argentina faz fronteira?|5|3|4|6|Chile, Bolívia, Paraguai, Brasil e Uruguai.
+5|Quais países sul-americanos dividem o Deserto do Atacama?|Principalmente Chile, com pequenas partes no Peru, na Bolívia e na Argentina|Só o Peru|Brasil e Bolívia|Equador e Colômbia|É um dos lugares mais secos do planeta.

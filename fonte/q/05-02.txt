@@ -1,0 +1,51 @@
+#TEMA Bandeiras parecidas e os detalhes que as diferenciam
+1|A bandeira da Itália tem as cores verde, branco e vermelho em faixas verticais. Qual país usa as mesmas cores, na mesma ordem, mas com um brasão no centro?|México|Irlanda|Hungria|Portugal|A Irlanda usa verde, branco e laranja.
+1|A bandeira da Irlanda tem faixas verticais verde, branca e laranja. Qual país usa laranja, branco e verde, na ordem inversa?|Costa do Marfim|Itália|Índia|Níger|Por isso é fácil confundi-las.
+1|Qual destas bandeiras tem uma folha de bordo vermelha?|Canadá|Estados Unidos|Peru|Áustria|A folha de bordo é símbolo nacional do Canadá.
+1|A bandeira do Japão tem:|Um círculo vermelho sobre fundo branco|Uma estrela amarela sobre fundo vermelho|Faixas azuis e brancas|Uma cruz vermelha|O círculo representa o Sol.
+1|A bandeira de Bangladesh se parece com a do Japão, mas tem:|Um círculo vermelho sobre fundo verde|Um círculo azul|Uma lua crescente|Duas estrelas|O círculo fica levemente deslocado para o lado do mastro.
+1|Qual destas bandeiras tem uma cruz branca sobre fundo vermelho?|Suíça|Suécia|Finlândia|Grécia|A da Dinamarca tem cruz branca deslocada, em forma nórdica.
+1|Quais países têm bandeiras com faixas horizontais vermelha e branca, que se diferenciam só pela ordem e proporção?|Indonésia e Mônaco (vermelho em cima) e Polônia (branco em cima)|Itália e França|Brasil e Portugal|Japão e China|Indonésia e Mônaco são quase idênticas, diferindo na proporção.
+1|A bandeira dos Estados Unidos tem quantas estrelas?|50|13|48|27|Uma para cada estado; as 13 listras lembram as colônias originais.
+1|A bandeira da Libéria se parece com a dos Estados Unidos, mas tem:|Uma única estrela branca|Cinquenta estrelas|Uma folha|Um sol|A Libéria foi fundada com apoio de americanos.
+1|A bandeira da França tem as cores:|Azul, branco e vermelho em faixas verticais|Verde, branco e vermelho|Vermelho, branco e azul horizontais|Preto, vermelho e dourado|É conhecida como "tricolor".
+2|A bandeira da Alemanha tem faixas horizontais preta, vermelha e dourada. Qual país usa as mesmas cores em faixas verticais?|Bélgica|Áustria|Holanda|Polônia|Na Bélgica, a ordem é preto, amarelo e vermelho.
+2|A bandeira da Holanda (vermelho, branco e azul horizontais) é parecida com a de qual país, que usa um azul mais claro e proporção diferente?|Luxemburgo|França|Rússia|Croácia|O azul de Luxemburgo é bem mais claro.
+2|A bandeira da Rússia tem faixas horizontais branca, azul e vermelha. Qual país usa as mesmas faixas com um brasão quadriculado?|Croácia|Eslovênia|Sérvia|Eslováquia|A Eslováquia e a Eslovênia também usam essas cores, com brasões diferentes.
+2|A bandeira do Chade é quase idêntica à de qual país, mudando só o tom do azul?|Romênia|Moldávia|Andorra|Bélgica|Ambas são azul, amarelo e vermelho em faixas verticais.
+2|As bandeiras da Austrália e da Nova Zelândia diferem principalmente em:|As estrelas: a Nova Zelândia tem quatro estrelas vermelhas, a Austrália tem estrelas brancas|A cor do fundo|A presença da bandeira britânica|O número de faixas|Ambas têm a Union Jack no canto superior.
+2|Qual país tem uma bandeira com fundo vermelho e uma estrela grande amarela no canto, acompanhada de quatro estrelas menores?|China|Vietnã|Coreia do Norte|Cuba|O Vietnã tem uma única estrela amarela no centro.
+2|A bandeira da Bolívia (vermelho, amarelo e verde em faixas horizontais) lembra a de Gana. O que a de Gana tem a mais?|Uma estrela preta no centro|Um sol dourado|Uma lança|Um brasão com condor|Em Gana, as cores seguem a mesma ordem: vermelho, amarelo e verde.
+2|A bandeira da Colômbia tem a faixa amarela ocupando quanto da bandeira?|Metade|Um terço|Um quarto|Toda a bandeira|As do Equador e da Venezuela têm faixas de proporções diferentes.
+2|Como diferenciar as bandeiras da Colômbia e do Equador?|A do Equador tem um brasão com um condor no centro|A do Equador não tem amarelo|A da Colômbia tem estrelas|São idênticas|A da Venezuela tem estrelas brancas em arco.
+2|A bandeira da Venezuela se diferencia das da Colômbia e do Equador por ter:|Estrelas brancas em arco na faixa azul e faixas iguais|Uma folha|Um sol central|Uma cruz|Atualmente são oito estrelas.
+3|As bandeiras da Noruega e da Islândia têm cruzes nórdicas. Qual é a diferença?|A da Noruega tem fundo vermelho com cruz azul contornada de branco; a da Islândia, fundo azul com cruz vermelha contornada de branco|São idênticas|A da Islândia não tem cruz|A da Noruega é verde|As cores estão invertidas.
+3|A bandeira da Finlândia tem:|Cruz nórdica azul sobre fundo branco|Cruz amarela sobre fundo azul|Cruz branca sobre fundo vermelho|Cruz vermelha sobre fundo branco|A da Suécia tem cruz amarela sobre azul.
+3|O Senegal e o Mali usam verde, amarelo e vermelho verticais. O que diferencia a do Senegal?|Uma estrela verde no centro|Um sol|Uma lança|Nenhuma diferença|A da Guiné usa as cores em ordem inversa (vermelho, amarelo e verde).
+3|As bandeiras do Iêmen, do Egito, da Síria e do Iraque têm faixas vermelha, branca e preta. O que caracteriza a do Iêmen?|Não tem nenhum símbolo|Tem uma águia dourada|Tem duas estrelas verdes|Tem uma inscrição árabe|O Egito tem a Águia de Saladino; a Síria, duas estrelas.
+3|As bandeiras da Irlanda e da Costa do Marfim também diferem em:|Proporção, sendo a irlandesa mais alongada|Número de faixas|Presença de estrela|Cor de fundo|Na prática, a ordem das cores é a forma mais segura de distingui-las.
+3|A bandeira da Eslovênia tem faixas branca, azul e vermelha. O que a diferencia da Eslováquia?|O brasão: na Eslovênia aparece o monte Triglav; na Eslováquia, uma cruz dupla|A cor do fundo|O número de faixas|O tamanho da bandeira|Ambas lembram a bandeira da Rússia.
+3|A bandeira do Líbano tem faixas vermelhas e branca e, no centro, qual árvore?|Cedro|Oliveira|Palmeira|Carvalho|O cedro-do-líbano é símbolo da região há milênios.
+3|A bandeira de Chipre se destaca por:|Mostrar o mapa da ilha em cor de cobre|Ter três estrelas|Ter uma cruz|Ter um sol|Os ramos de oliveira simbolizam a paz.
+3|As bandeiras do Haiti e de Liechtenstein já foram idênticas até 1936. O que mudou?|Liechtenstein acrescentou uma coroa|O Haiti mudou de cor|Liechtenstein trocou o azul por verde|Ambas mudaram para faixas verticais|O problema foi percebido nos Jogos Olímpicos de 1936.
+3|Qual é a diferença básica entre as bandeiras da Indonésia e de Mônaco?|A proporção: a da Indonésia é 2:3; a de Mônaco, 4:5|As cores|A ordem das faixas|A da Indonésia tem estrela|É um caso famoso de bandeiras praticamente iguais.
+4|A bandeira da Romênia e a de Andorra também são parecidas. O que diferencia Andorra?|Um brasão no centro|A ausência de azul|Faixas horizontais|Uma estrela|A da Moldávia também tem brasão, com uma águia.
+4|As bandeiras do Kuwait, dos Emirados Árabes e da Jordânia usam verde, branco, preto e vermelho. A da Jordânia tem:|Um triângulo vermelho com uma estrela branca de sete pontas|Uma faixa vertical vermelha|Um trapézio preto sem estrela|Uma lua crescente|A da Palestina é igual, mas sem a estrela.
+4|Qual destas bandeiras tem um dragão vermelho?|País de Gales|Escócia|Irlanda do Norte|Inglaterra|Por isso Gales não aparece na Union Jack.
+4|A Union Jack combina as cruzes de quais santos?|São Jorge, Santo André e São Patrício|São Pedro, São Paulo e São João|São Jorge, São Bento e São Tiago|Santo Antônio, São José e São Francisco|Representam Inglaterra, Escócia e Irlanda.
+4|A bandeira da Escócia é:|Uma cruz diagonal branca (aspa) sobre fundo azul|Uma cruz vermelha sobre branco|Um leão dourado|Um dragão|É a Cruz de Santo André.
+4|A bandeira de Mauritânia, até 2017, e a do Paquistão tinham em comum:|Lua crescente e estrela|Faixas tricolores|Um sol|Uma cruz|Em 2017 a Mauritânia acrescentou faixas vermelhas.
+4|A bandeira da Turquia e a da Tunísia se diferenciam porque:|A da Tunísia tem a lua e a estrela dentro de um círculo branco|A da Turquia é verde|A da Tunísia não tem estrela|São idênticas|Ambas são vermelhas.
+4|Qual país tem bandeira com uma "estrela de Davi" azul sobre fundo branco com duas faixas azuis?|Israel|Grécia|Finlândia|Argentina|As faixas lembram o talit, xale de oração judaico.
+4|Como diferenciar as bandeiras da Grécia e do Uruguai?|A da Grécia tem cruz branca no canto; a do Uruguai tem o "Sol de Maio"|A do Uruguai é vermelha|A da Grécia tem sol|São idênticas|Ambas têm listras azuis e brancas.
+4|O "Sol de Maio" aparece nas bandeiras de:|Argentina e Uruguai|Brasil e Chile|Peru e Bolívia|Paraguai e Equador|Lembra a Revolução de Maio de 1810.
+5|A bandeira do Paraguai é rara porque:|Tem brasões diferentes na frente e no verso|É a única quadrada|Não tem cores|Muda com as estações|O verso mostra o selo do Tesouro, com um leão.
+5|Qual país tem bandeira quadrada, junto com o Vaticano?|Suíça|Nepal|Mônaco|Bélgica|A bandeira do Nepal é a única não retangular nem quadrada.
+5|Qual é a única bandeira nacional que não é um retângulo nem um quadrado?|Nepal|Butão|Suíça|Catar|É formada por dois triângulos sobrepostos.
+5|A bandeira do Catar se diferencia da do Bahrein por:|Ter cor grená (vinho) e nove pontas no recorte serrilhado|Ter cor verde|Ter uma estrela|Não ter recorte|O Bahrein usa vermelho e cinco pontas.
+5|A bandeira de Moçambique é a única nacional que mostra:|Um fuzil AK-47|Uma espada|Um canhão|Um avião|Junto com uma enxada e um livro.
+5|A bandeira do Butão mostra qual figura?|Um dragão branco|Um tigre|Uma águia|Um elefante|O dragão do trovão, Druk.
+5|Qual bandeira mostra o mapa do país em dourado e seis estrelas brancas sobre fundo azul?|Kosovo|Chipre|Bósnia e Herzegovina|Montenegro|As estrelas representam os grupos étnicos do país.
+5|A bandeira da Bósnia e Herzegovina tem um triângulo amarelo e estrelas brancas sobre fundo:|Azul|Vermelho|Verde|Preto|O triângulo lembra o formato do país.
+5|Qual país europeu tem bandeira com uma águia de duas cabeças preta sobre fundo vermelho?|Albânia|Sérvia|Montenegro|Rússia|Montenegro tem águia dourada de duas cabeças.
+5|A bandeira da Dinamarca, chamada Dannebrog, é considerada:|A mais antiga bandeira nacional em uso contínuo|A mais nova da Europa|A única com cruz|A primeira quadrada|A lenda situa sua origem em 1219.
