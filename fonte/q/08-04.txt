@@ -1,0 +1,51 @@
+#TEMA Como a imprensa de tipos móveis transformou a circulação de livros
+1|Quem criou a prensa de tipos móveis na Europa, por volta de 1450?|Johannes Gutenberg|Leonardo da Vinci|Martinho Lutero|Galileu Galilei|Trabalhava em Mainz, na Alemanha.
+1|Qual foi o livro mais famoso impresso por Gutenberg?|A Bíblia|Dom Quixote|Os Lusíadas|A Divina Comédia|É conhecida como "Bíblia de 42 linhas".
+1|Como os livros eram feitos na Europa antes da prensa?|Copiados à mão, muitas vezes por monges|Impressos por computador|Fotocopiados|Gravados em disco|Uma cópia podia levar meses.
+1|O que são "tipos móveis"?|Letras e sinais individuais que podiam ser montados e reutilizados|Livros que andam|Máquinas de escrever|Folhas soltas|Montavam-se as páginas letra por letra.
+1|Qual foi um efeito importante da imprensa na Europa?|Livros mais baratos e mais pessoas com acesso à leitura|Fim da escrita à mão para sempre|Proibição dos livros|Desaparecimento das bibliotecas|A alfabetização cresceu ao longo dos séculos seguintes.
+1|Em qual país surgiu o papel?|China|Egito|Grécia|Alemanha|A invenção é atribuída a Cai Lun, por volta do ano 105.
+1|O que os monges copistas faziam nos mosteiros?|Copiavam livros à mão, muitas vezes com ilustrações|Imprimiam jornais|Vendiam livros|Fabricavam papel industrial|Os textos ilustrados são chamados de iluminuras.
+1|Em qual cidade alemã Gutenberg desenvolveu sua prensa?|Mainz (Mogúncia)|Berlim|Munique|Hamburgo|Lá existe hoje o Museu Gutenberg.
+1|Qual foi o material mais comum dos livros medievais antes da difusão do papel na Europa?|Pergaminho, feito de pele de animal|Plástico|Folha de bananeira|Vidro|O papel chegou à Europa pelos árabes.
+1|Qual reformador religioso teve suas ideias espalhadas rapidamente pela imprensa, a partir de 1517?|Martinho Lutero|Francisco de Assis|Tomás de Aquino|Inácio de Loyola|Panfletos impressos circulavam por toda a Alemanha.
+2|Quantas cópias, aproximadamente, Gutenberg imprimiu de sua Bíblia?|Cerca de 180|Cerca de 10|Cerca de 10.000|Cerca de 1 milhão|Cerca de 49 sobreviveram até hoje, completas ou parciais.
+2|Como se chamam os livros impressos na Europa antes de 1501?|Incunábulos|Pergaminhos|Códices|Manuscritos|A palavra vem do latim e significa "berço".
+2|Qual prensa serviu de inspiração para a de Gutenberg?|A prensa de uva usada para fazer vinho|A prensa de papel chinesa|O moinho de vento|O tear|Ele adaptou um equipamento já conhecido.
+2|Qual era a vantagem da tinta criada por Gutenberg?|Era à base de óleo e aderia bem aos tipos de metal|Era invisível|Secava em segundos com luz|Era feita de leite|Tintas à base de água escorriam no metal.
+2|Qual metal formava a base da liga dos tipos de Gutenberg?|Chumbo, com estanho e antimônio|Ouro|Ferro puro|Cobre puro|A liga derretia fácil e endurecia bem.
+2|Qual é o livro impresso mais antigo com data conhecida, feito por xilogravura na China, em 868?|Sutra do Diamante|Bíblia de Gutenberg|Alcorão|Ilíada|Foi impresso com blocos de madeira entalhados.
+2|Quem criou tipos móveis de cerâmica na China, por volta de 1040?|Bi Sheng|Cai Lun|Confúcio|Marco Polo|Séculos antes de Gutenberg.
+2|Qual país asiático produziu o livro mais antigo que existe impresso com tipos móveis de metal, o "Jikji", em 1377?|Coreia|Japão|China|Índia|O livro está hoje na Biblioteca Nacional da França.
+2|Quem levou a imprensa para a Inglaterra, em 1476?|William Caxton|William Shakespeare|Isaac Newton|Thomas More|Imprimiu "Os Contos da Cantuária", de Chaucer.
+2|Qual impressor veneziano criou a letra itálica e livros de bolso mais baratos?|Aldo Manúcio|Gutenberg|Caxton|Plantin|Seus livros pequenos facilitaram a leitura fora das bibliotecas.
+3|Até quando a impressão de livros foi proibida no Brasil colonial?|Até 1808, com a criação da Impressão Régia|Até 1500|Até 1888|Até 1930|A Coroa portuguesa controlava a circulação de ideias.
+3|Qual lista da Igreja Católica, criada em 1559, proibia a leitura de certos livros?|Índice dos Livros Proibidos|Bula Papal|Concordata|Catecismo|Foi abolida em 1966.
+3|De onde vem a expressão "caixa alta" para letras maiúsculas?|Das caixas de tipos: as maiúsculas ficavam na parte de cima|Do tamanho do papel|Do preço das letras|Da altura das prateleiras de livros|As minúsculas ficavam na "caixa baixa".
+3|Quem financiou Gutenberg e depois ficou com sua oficina após um processo judicial?|Johann Fust|Peter Schöffer|Martinho Lutero|Albrecht Dürer|Fust e seu genro, Schöffer, continuaram a imprimir.
+3|Como a imprensa ajudou a Revolução Científica?|Permitiu que descobertas fossem copiadas sem erros e divulgadas rapidamente|Proibiu livros de ciência|Substituiu os cientistas|Não teve relação|As obras de Copérnico e Galileu circularam pela Europa.
+3|Qual lei inglesa de 1710 é considerada a primeira lei moderna de direitos autorais?|Estatuto da Rainha Ana|Magna Carta|Lei Áurea|Código de Hamurábi|Dava aos autores direitos sobre suas obras por tempo limitado.
+3|Em que ano foi impresso o primeiro livro em Portugal, em hebraico?|1487|1300|1600|1808|Foi o Pentateuco, impresso em Faro.
+3|O que a imprensa fez com as línguas nacionais da Europa?|Ajudou a padronizar a ortografia e a gramática|Fez todas desaparecerem|Impôs o latim a todos|Não teve efeito|Livros em línguas locais se multiplicaram.
+3|Qual foi a primeira prensa movida a vapor usada para imprimir um jornal, em 1814?|A prensa de Friedrich Koenig, no jornal The Times|A prensa de Gutenberg|A rotativa de Hoe|A linotipo|Imprimia muito mais rápido que as prensas manuais.
+3|Quem inventou a linotipo, máquina que compunha linhas inteiras de texto, em 1884?|Ottmar Mergenthaler|Friedrich Koenig|Richard Hoe|Aldo Manúcio|Revolucionou a impressão de jornais.
+4|Quantos livros, aproximadamente, foram impressos na Europa até 1500?|Entre cerca de 8 e 20 milhões de exemplares|Cerca de 1.000|Cerca de 100 mil|Mais de 1 bilhão|Em apenas 50 anos após Gutenberg.
+4|Em quantas cidades europeias havia oficinas de impressão por volta de 1500?|Cerca de 250|Cerca de 5|Mais de 10.000|Apenas em Mainz|A tecnologia se espalhou muito rápido.
+4|Qual foi a primeira gráfica oficial do Brasil?|Impressão Régia, criada no Rio de Janeiro em 1808|Imprensa Nacional de 1500|Tipografia de Salvador de 1600|Editora Globo|Hoje é a Imprensa Nacional.
+4|Qual inventor criou a prensa rotativa, que usava cilindros e imprimia milhares de folhas por hora, em 1843?|Richard March Hoe|Friedrich Koenig|Gutenberg|Mergenthaler|A rotativa permitiu os grandes jornais diários.
+4|O que é a impressão offset, criada no início do século XX?|Técnica em que a tinta passa de uma chapa para um cilindro de borracha e depois para o papel|Impressão a laser|Impressão por xilogravura|Fotocópia|Ainda é muito usada em livros e revistas.
+4|Qual era o nome do sistema de produção de livros manuscritos em universidades medievais, em que partes do livro eram copiadas ao mesmo tempo?|Sistema de pecia|Sistema de prensa|Sistema de tipos|Sistema de offset|Cada estudante copiava um caderno de cada vez.
+4|Qual foi o nome do impressor de Antuérpia que montou uma das maiores oficinas do século XVI?|Cristóvão Plantin|Aldo Manúcio|William Caxton|Johann Fust|Sua oficina é hoje um museu e Patrimônio Mundial.
+4|O que o "Projeto Gutenberg", iniciado em 1971, oferece?|Livros digitais gratuitos de obras em domínio público|Prensas antigas para museus|Cursos de tipografia|Bíblias impressas|Foi criado por Michael Hart.
+4|O que eram as "folhas volantes" impressas no século XVI?|Panfletos baratos com notícias, sermões ou propaganda|Livros de luxo|Mapas náuticos|Cartas pessoais|Eram precursoras dos jornais.
+4|Por que a imprensa é considerada uma das bases da Reforma Protestante?|Permitiu a impressão em massa de bíblias e textos em línguas locais|Porque foi inventada por Lutero|Porque foi proibida pela Igreja|Não teve relação|A tradução da Bíblia por Lutero vendeu muito.
+5|Quantas linhas por coluna tem a maior parte das páginas da Bíblia de Gutenberg?|42|10|100|24|Por isso é chamada de "B42".
+5|Onde fica um dos exemplares da Bíblia de Gutenberg nas Américas, adquirido pelo governo dos EUA?|Biblioteca do Congresso, em Washington|Biblioteca Nacional do Rio|Museu do Louvre|Biblioteca de Alexandria|É um dos três exemplares perfeitos em pergaminho.
+5|Qual cidade brasileira teve uma tipografia em 1747, fechada no mesmo ano por ordem da Coroa portuguesa?|Rio de Janeiro|Salvador|Recife|Ouro Preto|A oficina era de Antônio Isidoro da Fonseca.
+5|Qual tipógrafo francês do século XVI deu nome a uma família de letras usada até hoje?|Claude Garamond|Louis Braille|Firmin Didot|Nicolas Jenson|A fonte Garamond é muito usada em livros.
+5|O que é o "colofão" nos livros antigos?|Nota no fim do livro com o nome do impressor, o local e a data|A capa do livro|O índice|O primeiro capítulo|Hoje essas informações ficam na ficha técnica.
+5|Qual papel teve Peter Schöffer na história da impressão?|Assistente de Gutenberg que aperfeiçoou os tipos e imprimiu o primeiro livro com data e marca do impressor|Inventor do papel|Rei da Alemanha|Inimigo da imprensa|O Saltério de Mainz, de 1457, é obra dele e de Fust.
+5|O que a xilogravura usa para imprimir?|Blocos de madeira entalhados|Tipos de metal|Pedras litográficas|Chapas de borracha|No Brasil, é muito usada na literatura de cordel.
+5|Qual técnica de impressão, inventada por Alois Senefelder em 1796, usa a repulsão entre água e gordura numa pedra?|Litografia|Xilogravura|Serigrafia|Tipografia|Foi muito usada em cartazes e mapas.
+5|O que significa a palavra "tipografia"?|Arte e técnica de compor e imprimir com tipos|Estudo dos tipos de papel|Desenho de mapas|Encadernação de livros|Hoje também se refere ao desenho de fontes digitais.
+5|Quanto tempo, aproximadamente, um copista levava para copiar uma Bíblia inteira à mão?|Cerca de um a três anos|Uma semana|Um dia|Mais de vinte anos|Por isso os livros eram raros e caros.

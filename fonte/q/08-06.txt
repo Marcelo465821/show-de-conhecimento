@@ -1,0 +1,51 @@
+#TEMA A história da fotografia e das primeiras câmeras
+1|O que significa a palavra "fotografia"?|Escrever (ou desenhar) com a luz|Pintar com tinta|Imagem rápida|Desenho de pessoas|Vem do grego "photos" (luz) e "graphein" (escrever).
+1|Quem fez a fotografia permanente mais antiga que se conhece, por volta de 1826?|Joseph Nicéphore Niépce|Louis Daguerre|George Eastman|Thomas Edison|A imagem mostra a vista de uma janela em Le Gras, na França.
+1|Qual era o nome do processo fotográfico apresentado por Louis Daguerre em 1839?|Daguerreótipo|Calótipo|Polaroid|Ferrótipo|Produzia uma imagem única numa placa de metal.
+1|O que é a câmara escura?|Caixa ou sala escura com um pequeno furo que projeta a imagem invertida do lado de fora|Um tipo de filme|Uma lâmpada|Uma lente de aumento|O princípio era conhecido desde a Antiguidade.
+1|Qual empresa popularizou as câmeras fotográficas com o slogan "Você aperta o botão, nós fazemos o resto"?|Kodak|Canon|Nikon|Polaroid|George Eastman lançou a primeira Kodak em 1888.
+1|Qual câmera revelava a foto na hora, poucos minutos após o clique?|Polaroid|Kodak Brownie|Leica|Daguerreótipo|Foi criada por Edwin Land.
+1|Qual imperador brasileiro foi um grande entusiasta e colecionador de fotografias?|Dom Pedro II|Dom Pedro I|Dom João VI|Deodoro da Fonseca|Comprou um daguerreótipo ainda adolescente, em 1840.
+1|Quanto tempo de exposição, aproximadamente, exigiu a primeira foto de Niépce?|Muitas horas, possivelmente dias|Um segundo|Um minuto|Um milésimo de segundo|Por isso, só objetos parados apareciam.
+1|O que faz o "flash" de uma câmera?|Produz uma luz rápida e forte para iluminar a cena|Aproxima a imagem|Seca a foto|Muda a cor|No passado, usava-se pó de magnésio que queimava.
+1|Qual invenção permitiu tirar fotos sem filme, gravando a imagem em formato digital?|Câmera digital|Câmera escura|Daguerreótipo|Polaroid|A primeira foi criada na Kodak em 1975.
+2|Qual inventor francês criou, em Campinas, por volta de 1833, um processo fotográfico e usou a palavra "photographie"?|Hercule Florence|Louis Daguerre|Joseph Niépce|Félix Nadar|Seu trabalho ficou esquecido por mais de um século.
+2|Qual inventor inglês criou o processo de negativo e positivo, que permitia fazer várias cópias de uma foto?|William Henry Fox Talbot|Louis Daguerre|George Eastman|John Herschel|O processo chama-se calótipo.
+2|Qual foi a desvantagem do daguerreótipo?|Não permitia cópias: cada foto era única|Era colorido demais|Durava só um dia|Era muito barato|O calótipo resolveu esse problema.
+2|Qual câmera de 1900 custava apenas 1 dólar e popularizou a fotografia entre crianças e famílias?|Kodak Brownie|Leica I|Polaroid 95|Nikon F|Usava filme em rolo.
+2|Qual câmera alemã de 1925 popularizou o filme de 35 mm?|Leica|Rolleiflex|Hasselblad|Zeiss Ikon|Foi criada por Oskar Barnack.
+2|Quem fez a primeira fotografia colorida, em 1861, usando filtros vermelho, verde e azul?|James Clerk Maxwell|Louis Daguerre|Thomas Edison|Marie Curie|A imagem mostrava uma fita xadrez.
+2|Qual foi o primeiro processo colorido comercial, lançado pelos irmãos Lumière em 1907?|Autocromo|Kodachrome|Daguerreótipo|Polaroid|Usava grãos de fécula de batata tingidos.
+2|Quem tirou o primeiro "autorretrato" fotográfico conhecido, em 1839, considerado a primeira "selfie"?|Robert Cornelius|Louis Daguerre|Abraham Lincoln|Dom Pedro II|Ele ficou parado por vários minutos diante da câmera.
+2|Qual fotógrafo usou várias câmeras, em 1878, para mostrar como um cavalo galopa?|Eadweard Muybridge|Thomas Edison|Louis Lumière|Ansel Adams|Provou que o cavalo fica com as quatro patas no ar.
+2|Qual é a primeira fotografia conhecida em que aparecem pessoas?|Uma vista do Boulevard du Temple, em Paris, feita por Daguerre em 1838|Um retrato de Napoleão|Uma foto da Torre Eiffel|Uma foto de Dom Pedro II|Um homem engraxando sapatos ficou parado tempo suficiente para aparecer.
+3|Quem criou a primeira câmera digital, em 1975, na Kodak?|Steven Sasson|Steve Jobs|George Eastman|Edwin Land|Tinha resolução de apenas 0,01 megapixel.
+3|Qual foi a resolução da primeira câmera digital, de 1975?|0,01 megapixel (100 x 100 pixels)|1 megapixel|12 megapixels|0,5 megapixel|Levava 23 segundos para gravar a imagem numa fita.
+3|Qual país lançou o primeiro celular com câmera integrada vendido ao público, por volta de 2000?|Japão|Estados Unidos|Finlândia|Coreia do Sul|O aparelho era da Sharp.
+3|Quem inventou a câmera de filme instantâneo, lançada em 1948?|Edwin Land|George Eastman|Steven Sasson|Oskar Barnack|A filha dele perguntou por que não podia ver a foto na hora.
+3|Qual processo fotográfico com chapas de vidro, criado em 1851, substituiu o daguerreótipo?|Colódio úmido|Calótipo|Autocromo|Kodachrome|Frederick Scott Archer foi o criador.
+3|Qual sensor eletrônico, cujos inventores ganharam o Nobel de Física de 2009, possibilitou as câmeras digitais?|CCD (dispositivo de carga acoplada)|LED|Transistor|Laser|Willard Boyle e George Smith o criaram em 1969.
+3|Por que nas fotos antigas as pessoas raramente sorriam?|Os longos tempos de exposição tornavam difícil manter o sorriso, e havia a tradição dos retratos pintados|Porque eram proibidas de sorrir|Porque estavam sempre tristes|Por causa do frio|Apoios de cabeça ajudavam as pessoas a ficarem imóveis.
+3|Qual filme colorido de slides foi lançado pela Kodak em 1935 e ficou famoso por suas cores vivas?|Kodachrome|Ektachrome|Fujifilm|Autocromo|Foi produzido até 2009.
+3|O que é o diafragma de uma câmera?|Abertura ajustável que controla a quantidade de luz que entra|O botão de disparo|O filme|O flash|Funciona como a pupila do olho.
+3|O que controla o obturador de uma câmera?|O tempo em que a luz atinge o filme ou o sensor|A cor da foto|O tamanho da imagem|O foco|Tempos curtos "congelam" o movimento.
+4|Qual fotógrafo francês fez as primeiras fotografias aéreas, de um balão, em 1858?|Nadar (Gaspard-Félix Tournachon)|Louis Daguerre|Eugène Atget|Henri Cartier-Bresson|Também ficou famoso por retratos de artistas.
+4|Qual fotógrafo brasileiro do século XIX ficou conhecido por documentar o Rio de Janeiro e as ferrovias do Império?|Marc Ferrez|Sebastião Salgado|Militão de Azevedo|Pierre Verger|Também foi pioneiro do cinema no Brasil.
+4|Em que ano o daguerreótipo chegou ao Brasil, trazido por um abade francês?|1840|1890|1820|1900|A demonstração ocorreu no Rio de Janeiro.
+4|Qual fotógrafo brasileiro é famoso mundialmente por séries como "Êxodos" e "Gênesis", em preto e branco?|Sebastião Salgado|Marc Ferrez|Pierre Verger|Cristiano Mascaro|Também fundou o Instituto Terra, que replantou a Mata Atlântica em Minas Gerais.
+4|O que foi o "momento decisivo", conceito de Henri Cartier-Bresson?|O instante exato em que forma e conteúdo de uma cena se juntam para a foto|O momento de revelar o filme|A hora do pôr do sol|O momento de comprar a câmera|Ele fundou a agência Magnum em 1947.
+4|Qual tecnologia de filme flexível, lançada por George Eastman em 1889, também permitiu o cinema?|Filme de celuloide em rolo|Chapa de vidro|Placa de metal|Papel salgado|Edison usou esse filme em suas primeiras câmeras de cinema.
+4|Por que os daguerreótipos precisavam ser vistos de certo ângulo?|A imagem ficava numa superfície espelhada de prata|Porque eram muito pequenos|Porque eram em 3D|Porque eram coloridos|De outro ângulo, a imagem parecia um negativo.
+4|Qual fotógrafo americano é famoso pelas paisagens em preto e branco dos parques nacionais, como Yosemite?|Ansel Adams|Robert Capa|Richard Avedon|Annie Leibovitz|Criou o "sistema de zonas" de exposição.
+4|Qual fotógrafo de guerra ficou famoso por fotos do Dia D, em 1944?|Robert Capa|Ansel Adams|Henri Cartier-Bresson|Dorothea Lange|Das dezenas de fotos que fez, apenas 11 sobreviveram a um erro no laboratório.
+4|Qual foi a primeira fotografia de toda a Terra vista do espaço, tirada por uma tripulação, em 1972?|"A Bolinha Azul" (Blue Marble), da Apollo 17|"Nascer da Terra", da Apollo 8|"Pálido Ponto Azul", da Voyager 1|"Pilares da Criação", do Hubble|Mostra a África e a Antártida.
+5|Qual material sensível à luz era usado nas primeiras fotos de Niépce?|Betume da Judeia, que endurece com a luz|Prata pura|Celuloide|Sensor de silício|As partes não endurecidas eram lavadas depois.
+5|Qual vapor era usado para revelar a imagem no daguerreótipo?|Vapor de mercúrio|Vapor de água|Vapor de álcool|Vapor de iodo apenas|O processo era perigoso para a saúde.
+5|Qual governo comprou a patente do daguerreótipo e a deu de presente ao mundo, em 1839?|O governo francês|O governo inglês|O governo americano|O Império do Brasil|Daguerre recebeu uma pensão vitalícia.
+5|Qual cientista inglês cunhou os termos "negativo", "positivo" e "fotografia" em inglês?|John Herschel|Fox Talbot|Isaac Newton|Charles Darwin|Também descobriu o fixador à base de tiossulfato.
+5|Qual era o papel do "fixador" na revelação fotográfica?|Remover os sais de prata não expostos, para a imagem não escurecer com a luz|Dar cor|Aumentar o brilho|Secar a foto|O tiossulfato de sódio é o fixador clássico.
+5|O que é a "regra dos terços" na fotografia?|Dividir a imagem em nove partes iguais e posicionar o assunto nas linhas ou cruzamentos|Usar três câmeras|Tirar três fotos|Usar três cores|Ajuda a criar composições equilibradas.
+5|Qual fotógrafa americana fez a famosa foto "Mãe Migrante", de 1936?|Dorothea Lange|Diane Arbus|Annie Leibovitz|Margaret Bourke-White|Retrata a Grande Depressão nos EUA.
+5|Qual era o nome do pó usado como flash no século XIX, que fazia uma explosão de luz e fumaça?|Pó de magnésio|Pó de prata|Pólvora|Pó de carvão|As lâmpadas de flash descartáveis surgiram por volta de 1930.
+5|Qual foi o primeiro fotolivro publicado com fotografias reais, por Anna Atkins, em 1843?|Livro de algas em cianotipia|Um livro de retratos|Um livro de paisagens de Paris|Um atlas do corpo humano|Ela é considerada uma das primeiras fotógrafas.
+5|Qual processo produz imagens azuis, criado por John Herschel em 1842 e usado também em plantas de engenharia?|Cianotipia|Daguerreótipo|Autocromo|Colódio|As cópias de projetos ficaram conhecidas como "blueprints".

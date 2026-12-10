@@ -1,0 +1,51 @@
+#TEMA Quem criou objetos que usamos todos os dias
+1|Quem inventou o velcro, inspirado nos carrapichos que grudavam no pelo de seu cachorro?|George de Mestral|Thomas Edison|Alexander Graham Bell|Henry Ford|O engenheiro suíço patenteou a ideia nos anos 1950.
+1|Quem criou a calça jeans com rebites, em 1873?|Levi Strauss e Jacob Davis|Coco Chanel|Calvin Klein|Henry Ford|Eram roupas de trabalho para mineiros e operários.
+1|Quem inventou a caneta esferográfica moderna, nos anos 1930?|László Bíró|Leonardo da Vinci|Benjamin Franklin|Thomas Edison|Em vários países, a caneta é chamada de "biro".
+1|Quem criou a World Wide Web (a "www"), base dos sites da internet?|Tim Berners-Lee|Bill Gates|Steve Jobs|Mark Zuckerberg|Ele a desenvolveu no CERN, entre 1989 e 1991.
+1|Qual inventor brasileiro pilotou o 14-Bis em 1906, em Paris?|Santos Dumont|Bartolomeu de Gusmão|Landell de Moura|Oswaldo Cruz|Também popularizou o relógio de pulso masculino.
+1|Qual brasileiro é considerado o criador do chuveiro elétrico, nos anos 1940?|Francisco Canho|Santos Dumont|Vital Brazil|Carlos Chagas|Ele desenvolveu o aparelho no interior de São Paulo.
+1|Qual empresa sueca criou o cinto de segurança de três pontos, em 1959, e liberou a patente para todos?|Volvo|Ford|Fiat|Toyota|O engenheiro Nils Bohlin desenvolveu o modelo.
+1|Quem inventou o primeiro aspirador de pó motorizado, em 1901?|Hubert Cecil Booth|Thomas Edison|James Dyson|Nikola Tesla|A primeira máquina era tão grande que ficava numa carroça.
+1|Quem inventou o mouse de computador, nos anos 1960?|Douglas Engelbart|Bill Gates|Steve Jobs|Alan Turing|O primeiro modelo era de madeira.
+1|Quem criou a lâmina de barbear descartável, em 1901?|King Camp Gillette|Henry Ford|Thomas Edison|Levi Strauss|A ideia era vender lâminas baratas que seriam trocadas.
+2|Qual mulher inventou a máquina de lavar louça, em 1886?|Josephine Cochrane|Marie Curie|Ada Lovelace|Florence Nightingale|Ela queria evitar que sua louça fina se quebrasse.
+2|Qual mulher inventou o limpador de para-brisa, em 1903?|Mary Anderson|Mary Shelley|Rosa Parks|Hedy Lamarr|Teve a ideia ao ver motoristas parando para limpar o vidro na neve.
+2|Qual química inventou o Kevlar, fibra usada em coletes à prova de balas?|Stephanie Kwolek|Marie Curie|Rosalind Franklin|Dorothy Hodgkin|A descoberta foi em 1965, na DuPont.
+2|Qual atriz de Hollywood coinventou uma técnica de "salto de frequência", base de tecnologias como o Wi-Fi e o Bluetooth?|Hedy Lamarr|Marilyn Monroe|Greta Garbo|Audrey Hepburn|A patente foi registrada em 1942, com o compositor George Antheil.
+2|Quem inventou o curativo adesivo (Band-Aid), em 1920?|Earle Dickson|Joseph Lister|Alexander Fleming|Louis Pasteur|Criou para a esposa, que se cortava na cozinha.
+2|Quem patenteou o lápis com borracha na ponta, em 1858?|Hymen Lipman|Nicolas-Jacques Conté|Thomas Edison|Benjamin Franklin|A patente foi depois anulada por ser uma simples junção de objetos existentes.
+2|Quem inventou o pneu de ar (pneumático) para bicicletas, em 1888?|John Boyd Dunlop|Charles Goodyear|André Michelin|Henry Ford|Era veterinário e fez o pneu para o triciclo do filho.
+2|Quem inventou a garrafa térmica, em 1892?|James Dewar|Thomas Edison|Louis Pasteur|Alessandro Volta|Ela foi criada para guardar substâncias em laboratório.
+2|Quem inventou a máquina que fazia sacos de papel com fundo plano, em 1871?|Margaret Knight|Josephine Cochrane|Mary Anderson|Ada Lovelace|Ela venceu um processo contra um homem que tentou roubar sua invenção.
+2|Qual empresa de cartões criou o primeiro cartão de crédito de uso geral, em 1950?|Diners Club|Visa|Mastercard|American Express|Surgiu após um empresário esquecer a carteira num jantar.
+3|Em que ano o primeiro produto foi vendido com leitura de código de barras num supermercado?|1974|1950|1990|1925|Foi um pacote de chicletes, nos EUA.
+3|Quem patenteou a ideia do código de barras, em 1952?|Norman Woodland e Bernard Silver|Steve Jobs e Steve Wozniak|Bill Gates e Paul Allen|Os irmãos Wright|A primeira ideia teria vindo do código Morse desenhado na areia.
+3|Onde foi instalado o primeiro caixa eletrônico, em 1967?|Londres|Nova York|Tóquio|São Paulo|Funcionava com cheques especiais, pois ainda não havia cartões magnéticos.
+3|Quem inventou o fósforo de segurança, em 1844?|Gustaf Erik Pasch|John Walker|Thomas Edison|Antoine Lavoisier|Foi produzido em massa na Suécia.
+3|Quem inventou o zíper moderno, aperfeiçoando ideias anteriores, em 1913?|Gideon Sundback|Whitcomb Judson|Levi Strauss|Elias Howe|Judson tinha criado uma versão mais simples em 1893.
+3|Quem inventou o liquidificador, em 1922?|Stephen Poplawski|Fred Waring|Thomas Edison|Henry Ford|Fred Waring o popularizou nos anos 1930.
+3|Quem desenvolveu a fralda descartável moderna, com capa impermeável, nos anos 1940?|Marion Donovan|Josephine Cochrane|Coco Chanel|Mary Anderson|Ela usou uma cortina de chuveiro no primeiro protótipo.
+3|Quem é considerado o pai do transistor, invenção que permitiu os aparelhos eletrônicos modernos?|John Bardeen, Walter Brattain e William Shockley|Thomas Edison|Albert Einstein|Alan Turing|Foi criado em 1947, nos Laboratórios Bell.
+3|Qual empresa lançou o primeiro computador pessoal com interface gráfica e mouse popular, em 1984?|Apple (Macintosh)|IBM|Microsoft|Samsung|A Xerox havia criado interfaces gráficas antes, mas sem sucesso comercial.
+3|Quem criou o semáforo de três posições, patenteado em 1923?|Garrett Morgan|Lester Wire|Henry Ford|Thomas Edison|Morgan também inventou uma máscara de proteção contra fumaça.
+4|Qual brasileiro, padre e cientista, fez transmissões de voz sem fio por volta de 1900, em São Paulo?|Roberto Landell de Moura|Bartolomeu de Gusmão|Santos Dumont|Vital Brazil|Obteve patentes nos EUA em 1904.
+4|Qual relojoaria francesa fez o relógio de pulso para Santos Dumont, em 1904?|Cartier|Rolex|Omega|Patek Philippe|O modelo "Santos" é vendido até hoje.
+4|Quem inventou a lata de conserva para alimentos, em 1810?|Peter Durand|Nicolas Appert|Louis Pasteur|Ezra Warner|O abridor de latas só apareceu décadas depois.
+4|Quem patenteou o primeiro abridor de latas, em 1858?|Ezra Warner|Peter Durand|William Lyman|Thomas Edison|Antes, as latas eram abertas com martelo e talhadeira.
+4|Quem criou a máquina de costura que se popularizou no mundo, nos anos 1850?|Isaac Singer|Elias Howe|Levi Strauss|Henry Ford|Elias Howe tinha a patente de um modelo anterior e venceu uma disputa judicial.
+4|Qual sistema de votação o Brasil passou a usar a partir de 1996?|Urna eletrônica|Voto pela internet|Voto por correspondência|Cédulas perfuradas|Foi desenvolvido com participação do TSE e de engenheiros brasileiros.
+4|Quem inventou a geladeira por compressão de vapor, base dos refrigeradores modernos, em 1834?|Jacob Perkins|Thomas Edison|Carl von Linde|Willis Carrier|Willis Carrier é considerado o pai do ar-condicionado.
+4|Quem inventou o ar-condicionado moderno, em 1902?|Willis Carrier|Jacob Perkins|Nikola Tesla|James Watt|O objetivo era controlar a umidade numa gráfica.
+4|Qual inventor brasileiro do século XVIII é chamado "padre voador", por seus experimentos com balões?|Bartolomeu de Gusmão|Landell de Moura|Santos Dumont|José de Anchieta|Fez demonstrações para a corte portuguesa em 1709.
+4|Qual empresa japonesa lançou o Walkman, aparelho de música portátil, em 1979?|Sony|Panasonic|Toshiba|Nintendo|Mudou o jeito de ouvir música na rua.
+5|Quem inventou o primeiro sistema prático de escrita para cegos, publicado em 1829?|Louis Braille|Valentin Haüy|Helen Keller|Samuel Morse|Ele perdeu a visão ainda criança, num acidente.
+5|Quem projetou o orelhão, telefone público icônico do Brasil, nos anos 1970?|Chu Ming Silveira|Oscar Niemeyer|Lina Bo Bardi|Burle Marx|O formato protegia do barulho e da chuva.
+5|Qual inventor alemão criou o primeiro automóvel movido a gasolina patenteado, em 1886?|Karl Benz|Henry Ford|Rudolf Diesel|Gottlieb Daimler|A patente é considerada a "certidão de nascimento" do automóvel.
+5|Quem inventou o fogão a gás de uso doméstico, popularizado no século XIX?|James Sharp|Thomas Edison|Benjamin Thompson|Michael Faraday|Os primeiros modelos comerciais surgiram na Inglaterra.
+5|Qual matemática inglesa escreveu o que é considerado o primeiro algoritmo para computador, no século XIX?|Ada Lovelace|Grace Hopper|Marie Curie|Mary Somerville|Escreveu sobre a Máquina Analítica de Charles Babbage.
+5|Quem criou o primeiro compilador de linguagem de programação e popularizou o termo "bug"?|Grace Hopper|Ada Lovelace|Alan Turing|John von Neumann|Uma mariposa presa num computador, em 1947, virou o "primeiro bug" registrado.
+5|Qual empresa lançou o primeiro telefone celular com tela sensível ao toque e sem teclado físico que mudou o mercado, em 2007?|Apple (iPhone)|Nokia|Motorola|BlackBerry|Outros aparelhos com tela de toque já existiam, mas com menos sucesso.
+5|Quem inventou a etiqueta adesiva (rótulo) autoadesiva, em 1935?|R. Stanton Avery|Earle Dickson|Spencer Silver|Art Fry|Fundou a empresa Avery.
+5|Qual brasileiro é apontado como criador do identificador de chamadas (Bina), patenteado no Brasil nos anos 1980?|Nélio José Nicolai|Landell de Moura|Santos Dumont|Cesar Lattes|A autoria foi alvo de disputas judiciais com operadoras.
+5|Quem inventou o estetoscópio, em 1816?|René Laennec|Louis Pasteur|Hipócrates|Joseph Lister|O primeiro modelo era um tubo de papel enrolado.

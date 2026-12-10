@@ -1,0 +1,51 @@
+#TEMA A corrida pela invenção do telefone
+1|Quem recebeu a patente do telefone nos Estados Unidos, em 1876?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Samuel Morse|A patente tem o número 174.465.
+1|Qual imigrante italiano, nos EUA, também é apontado como inventor do telefone?|Antonio Meucci|Guglielmo Marconi|Alessandro Volta|Galileu Galilei|Ele não teve dinheiro para manter seu registro provisório.
+1|Quem era Thomas Watson na história do telefone?|O assistente de Bell que ouviu a primeira frase|O rival de Bell|O dono da patente|O presidente dos EUA|Bell o chamou da sala ao lado.
+1|Qual imperador brasileiro se encantou com o telefone de Bell numa exposição em 1876?|Dom Pedro II|Dom Pedro I|Dom João VI|Napoleão III|Foi na Exposição do Centenário, na Filadélfia.
+1|Qual foi a invenção de Samuel Morse, anterior ao telefone, que transmitia mensagens por fios?|Telégrafo elétrico|Rádio|Televisão|Fax|Usava o famoso código de pontos e traços.
+1|Quem fez a primeira ligação de um telefone celular, em 1973?|Martin Cooper, da Motorola|Steve Jobs|Alexander Graham Bell|Bill Gates|Ligou para um engenheiro de uma empresa concorrente.
+1|Como se chamava o famoso telefone público brasileiro em forma de concha?|Orelhão|Cabine|Fichário|Telefonão|Funcionava com fichas e, depois, com cartões.
+1|Qual era o trabalho de Bell além de inventor?|Professor de surdos|Médico|Militar|Pintor|Sua mãe e sua esposa eram surdas.
+1|O que era necessário, antes dos sistemas automáticos, para completar uma ligação?|Uma telefonista que conectava os fios na central|Um código secreto|Um satélite|Nada|As centrais manuais tinham painéis de cabos.
+1|Em que país Bell nasceu?|Escócia|Estados Unidos|Canadá|Inglaterra|Depois viveu no Canadá e nos EUA.
+2|Qual inventor americano entregou um registro sobre o telefone no mesmo dia que Bell, em 14 de fevereiro de 1876?|Elisha Gray|Thomas Edison|Nikola Tesla|Samuel Morse|A disputa de horários gerou décadas de controvérsia.
+2|Qual inventor alemão criou, em 1861, um aparelho que transmitia sons e chamou de "telefon"?|Philipp Reis|Werner von Siemens|Heinrich Hertz|Karl Benz|Ele transmitia música, mas a fala saía pouco clara.
+2|Em 2002, o Congresso dos EUA aprovou uma resolução reconhecendo o trabalho de qual inventor no telefone?|Antonio Meucci|Elisha Gray|Philipp Reis|Thomas Edison|A resolução lembrou que ele não conseguiu pagar a renovação de seu registro.
+2|Qual inventor melhorou o microfone do telefone usando carvão, tornando a voz mais clara?|Thomas Edison|Elisha Gray|Bell|Morse|O transmissor de carvão foi usado por décadas.
+2|Qual palavra Edison sugeriu para atender ao telefone, em inglês?|Hello|Ahoy|Hi|Yes|Bell preferia "ahoy", usada por marinheiros.
+2|Em que ano a primeira ligação transcontinental foi feita nos EUA, entre Nova York e São Francisco?|1915|1876|1950|1900|Bell falou novamente com Watson nessa ligação.
+2|Quem inventou a primeira central telefônica automática, em 1891?|Almon Strowger|Bell|Edison|Gray|Era agente funerário e desconfiava das telefonistas.
+2|Em que ano o primeiro cabo telefônico transatlântico entrou em operação?|1956|1876|1910|1990|Antes, as ligações intercontinentais usavam rádio.
+2|Qual foi o primeiro telefone celular vendido ao público, em 1983?|Motorola DynaTAC 8000X|Nokia 3310|iPhone|StarTAC|Pesava cerca de 800 gramas e era chamado de "tijolão".
+2|Em que ano começou a telefonia celular no Brasil?|1990|1970|1980|2000|Começou no Rio de Janeiro.
+3|Qual era o "telettrofono" de Antonio Meucci?|Seu aparelho de comunicação por voz, desenvolvido a partir dos anos 1850|Um tipo de rádio|Uma máquina de escrever|Um relógio|Ele registrou um aviso de patente (caveat) em 1871.
+3|Por que Meucci perdeu os direitos sobre sua ideia?|Não conseguiu pagar a taxa para renovar o registro provisório|Foi preso|Vendeu a ideia a Bell|Esqueceu de registrar|A taxa era de apenas 10 dólares.
+3|Qual empresa foi fundada em 1877 para explorar a patente de Bell?|Bell Telephone Company|General Electric|Western Union|IBM|Deu origem à AT&T.
+3|Qual empresa de telégrafo recusou comprar a patente do telefone por considerá-lo um "brinquedo"?|Western Union|Bell Telephone|AT&T|Siemens|Depois, tentou competir com aparelhos próprios.
+3|Qual outra invenção de Bell transmitia som por um feixe de luz, em 1880?|Fotofone|Fonógrafo|Gramofone|Rádio|Ele a considerava sua maior invenção.
+3|Qual foi a primeira mensagem de texto (SMS) enviada, em 1992?|"Merry Christmas" (Feliz Natal)|"Hello World"|"Mr. Watson"|"Testando"|Foi enviada de um computador para um celular.
+3|Em que cidade foi criada a primeira central telefônica comercial do mundo, em 1878?|New Haven (EUA)|Londres|Paris|Rio de Janeiro|Tinha 21 assinantes.
+3|O telefone de Bell funcionava porque transformava:|Vibrações do som em sinais elétricos e de volta em som|Luz em som|Calor em eletricidade|Magnetismo em luz|Uma membrana vibrava com a voz.
+3|Quem era Mabel Hubbard?|Esposa de Bell, surda, e filha de um dos financiadores do telefone|Assistente de Meucci|Telefonista famosa|Rival de Bell|Seu pai, Gardiner Hubbard, foi o primeiro presidente da Bell Telephone.
+3|Em que ano o iPhone foi lançado, mudando a telefonia móvel?|2007|1999|2010|2003|Juntou telefone, internet e música num só aparelho.
+4|Quantas ações judiciais, aproximadamente, a Bell Telephone enfrentou para defender a patente do telefone?|Cerca de 600|2|10|Nenhuma|Bell venceu todas que chegaram ao fim.
+4|Qual parte central da disputa entre Bell e Gray envolvia um transmissor com:|Líquido (água ácida) para variar a resistência elétrica|Um ímã de geladeira|Luz solar|Vapor|Uma anotação semelhante aparece no caderno de Bell após o registro de Gray.
+4|Quem foi Charles Bourseul na história do telefone?|Telegrafista francês que descreveu em 1854 a ideia de transmitir a voz por eletricidade|O primeiro telefonista|O inventor do celular|O dono da Bell|Sua ideia não chegou a ser construída.
+4|A frase que Philipp Reis transmitiu em seu aparelho, em alemão, dizia que:|"O cavalo não come salada de pepino"|"Olá, mundo"|"Venha aqui"|"Feliz Natal"|Era uma frase escolhida para testar a clareza da transmissão.
+4|O que foi o "caveat" que Elisha Gray registrou em 1876?|Um aviso formal de que estava trabalhando numa invenção, ainda sem patente|Uma patente definitiva|Uma carta ao presidente|Um contrato com Bell|Bell entregou um pedido de patente completo.
+4|Em que ano foram lançados nos EUA os telefones com teclas, no lugar do disco?|1963|1900|1990|1940|O modelo "Touch-Tone" foi lançado pela Bell System.
+4|Qual empresa brasileira estatal controlava a telefonia antes da privatização de 1998?|Telebrás|Petrobras|Embratel apenas|Correios|A privatização dividiu o sistema em várias empresas.
+4|Para que servia a "ficha telefônica" no Brasil?|Para pagar ligações em telefones públicos|Para registrar o número|Para identificar o assinante|Para consertar o aparelho|Foi substituída por cartões nos anos 1990.
+4|Qual foi uma das primeiras cidades brasileiras a ter linhas telefônicas, ainda nos anos 1870?|Rio de Janeiro|Manaus|Curitiba|Porto Alegre|Dom Pedro II mandou instalar aparelhos ligando prédios do governo.
+4|Qual tecnologia permitiu os telefones celulares "falarem" com as antenas?|Ondas de rádio|Fios de cobre|Fibras ópticas apenas|Satélites apenas|As cidades são divididas em "células", cada uma com sua antena.
+5|Qual instituição de pesquisa da Bell, criada em 1925, inventou o transistor, o laser e outras tecnologias?|Bell Labs (Laboratórios Bell)|MIT|Instituto Max Planck|CERN|Seus pesquisadores ganharam vários prêmios Nobel.
+5|Qual era o número da patente de Bell para o telefone, uma das mais valiosas da história?|174.465|1.000.000|500|9.999|Foi concedida em 7 de março de 1876.
+5|Qual frase Bell disse ao assistente na primeira chamada bem-sucedida, em 10 de março de 1876?|"Sr. Watson, venha aqui, quero vê-lo"|"Olá, Watson"|"Está me ouvindo?"|"Deus salve a rainha"|A frase está anotada no caderno de Bell.
+5|Quem fundou a Western Electric, que se tornou a fabricante dos aparelhos da Bell?|Elisha Gray (junto com Enos Barton)|Thomas Edison|Antonio Meucci|Alexander Bell|A empresa foi comprada pelo grupo Bell em 1881.
+5|O padre Landell de Moura obteve nos EUA, em 1904, patentes para:|Telefone sem fio, telégrafo sem fio e transmissor de ondas|Avião|Lâmpada|Câmera fotográfica|É considerado um pioneiro das telecomunicações.
+5|Qual foi a primeira rede de celular comercial do mundo, lançada em 1979?|Rede da NTT, em Tóquio|Rede da Motorola, em Chicago|Rede da Telebrás, no Rio|Rede da Nokia, em Helsinque|Os EUA lançaram sua primeira rede comercial em 1983.
+5|O que significam as letras do padrão "GSM", que popularizou os celulares digitais?|Sistema Global para Comunicações Móveis|Grande Sistema Móvel|Gerador de Sinal Múltiplo|Grupo de Satélites Mundiais|Foi lançado na Europa no início dos anos 1990.
+5|Por que a disputa sobre o telefone é considerada um exemplo de "invenção simultânea"?|Várias pessoas chegaram a soluções parecidas na mesma época, com base nos conhecimentos disponíveis|Porque todos trabalharam juntos|Porque foi inventado em um dia|Porque não houve disputa|O mesmo aconteceu com a lâmpada e o rádio.
+5|Em 1927, foi aberto o primeiro serviço comercial de telefonia transatlântica, por rádio. Ele ligava quais cidades?|Nova York e Londres|Rio de Janeiro e Lisboa|Paris e Tóquio|Berlim e Moscou|Uma ligação de 3 minutos custava 75 dólares, um valor altíssimo na época.
+5|Qual tecnologia de cabo, a partir dos anos 1980, multiplicou a capacidade das ligações internacionais?|Fibra óptica|Cabo de cobre grosso|Rádio de ondas curtas|Telégrafo|O primeiro cabo submarino transatlântico de fibra óptica foi o TAT-8, de 1988.

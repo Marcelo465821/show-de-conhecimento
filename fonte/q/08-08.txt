@@ -1,0 +1,51 @@
+#TEMA A corrida espacial e seus marcos históricos
+1|Quais países disputaram a "corrida espacial" durante a Guerra Fria?|Estados Unidos e União Soviética|China e Japão|Brasil e Argentina|Inglaterra e França|A disputa foi também política e militar.
+1|Qual foi o primeiro satélite artificial da história, lançado em 1957?|Sputnik 1|Explorer 1|Hubble|Apollo 1|Foi lançado pela União Soviética em 4 de outubro de 1957.
+1|Qual foi o primeiro animal a orbitar a Terra, em 1957?|A cadela Laika|O macaco Ham|A gata Félicette|Os cães Belka e Strelka|Ela não sobreviveu à missão.
+1|Qual foi o primeiro satélite americano, lançado em 1958?|Explorer 1|Sputnik 2|Vanguard 2|Telstar|Descobriu os cinturões de radiação de Van Allen.
+1|Em que ano a Nasa foi criada?|1958|1945|1969|1975|Foi uma resposta ao lançamento do Sputnik.
+1|Quem foi o primeiro astronauta brasileiro a ir ao espaço, em 2006?|Marcos Pontes|Santos Dumont|César Lattes|Ayrton Senna|Passou cerca de 10 dias, a maior parte deles na Estação Espacial Internacional.
+1|Qual é o nome da grande estação espacial habitada continuamente desde 2000 por astronautas de vários países?|Estação Espacial Internacional (ISS)|Mir|Skylab|Salyut 1|Orbita a Terra a cerca de 400 km de altura.
+1|Qual foi a primeira pessoa a fazer uma caminhada espacial, em 1965?|Alexei Leonov|Yuri Gagarin|Neil Armstrong|John Glenn|Ficou cerca de 12 minutos fora da nave.
+1|Qual telescópio espacial, lançado em 1990, revolucionou a astronomia?|Hubble|James Webb|Kepler|Spitzer|Foi levado ao espaço pelo ônibus espacial Discovery.
+1|Qual nave americana reutilizável voou de 1981 a 2011?|Ônibus espacial (Space Shuttle)|Saturn V|Soyuz|Gemini|Cinco ônibus espaciais voaram ao espaço.
+2|Quais cães soviéticos foram os primeiros animais a voltar vivos de uma órbita, em 1960?|Belka e Strelka|Laika e Lassie|Rex e Bobi|Ham e Enos|Um filhote de Strelka foi dado de presente à família Kennedy.
+2|Quem foi o primeiro americano a orbitar a Terra, em 1962?|John Glenn|Alan Shepard|Neil Armstrong|Gus Grissom|Em 1998, voltou ao espaço aos 77 anos.
+2|Qual foi a primeira estação espacial da história, lançada em 1971?|Salyut 1|Skylab|Mir|ISS|Era soviética.
+2|Qual estação espacial soviética e depois russa funcionou de 1986 a 2001?|Mir|Salyut 7|Skylab|Tiangong|Recebeu astronautas de vários países.
+2|Qual foi a primeira estação espacial americana, de 1973?|Skylab|Mir|Salyut|Freedom|Caiu na Terra em 1979, sobre o oceano e a Austrália.
+2|Qual missão de 1975 marcou o primeiro "aperto de mão" entre americanos e soviéticos no espaço?|Apollo-Soyuz|Apollo 11|Gemini 4|Vostok 6|Simbolizou a distensão da Guerra Fria.
+2|Qual ônibus espacial explodiu 73 segundos após o lançamento, em 1986?|Challenger|Columbia|Discovery|Atlantis|Entre os mortos estava a professora Christa McAuliffe.
+2|Qual ônibus espacial se desintegrou na reentrada, em 2003?|Columbia|Challenger|Endeavour|Enterprise|Um pedaço de espuma danificou a asa no lançamento.
+2|Quem foi o engenheiro-chefe secreto do programa espacial soviético?|Sergei Korolev|Wernher von Braun|Yuri Gagarin|Konstantin Tsiolkovsky|Sua identidade só foi revelada após sua morte, em 1966.
+2|Qual engenheiro alemão chefiou o desenvolvimento do foguete Saturn V para a Nasa?|Wernher von Braun|Sergei Korolev|Hermann Oberth|Robert Goddard|Antes, trabalhou nos foguetes V-2 da Alemanha nazista.
+3|Quem foi a primeira mulher a fazer uma caminhada espacial, em 1984?|Svetlana Savitskaya|Valentina Tereshkova|Sally Ride|Kathryn Sullivan|Kathryn Sullivan foi a primeira americana, no mesmo ano.
+3|Quem foi a primeira mulher americana a ir ao espaço, em 1983?|Sally Ride|Mae Jemison|Eileen Collins|Christa McAuliffe|Voou no ônibus espacial Challenger.
+3|Qual foi o nome da missão de Marcos Pontes, em homenagem a Santos Dumont?|Missão Centenário|Missão Brasil|Missão 14-Bis|Missão Alcântara|Comemorava os 100 anos do voo do 14-Bis.
+3|Qual é o nome do centro de lançamento brasileiro, no Maranhão?|Centro de Lançamento de Alcântara|Centro de Barreira do Inferno|Cabo Canaveral|Baikonur|Sua localização perto do Equador economiza combustível.
+3|Qual tragédia ocorreu em Alcântara em 2003?|A explosão do foguete VLS-1 na plataforma, que matou 21 técnicos|Um tsunami|Um incêndio florestal|A queda de um avião|Foi o pior acidente do programa espacial brasileiro.
+3|Qual foi o primeiro satélite desenvolvido no Brasil, lançado em 1993?|SCD-1|CBERS-1|Amazonia-1|Brasilsat|Coleta dados ambientais e funcionou por muitos anos além do previsto.
+3|Quem foi o primeiro chinês no espaço, em 2003?|Yang Liwei|Wang Yaping|Zhai Zhigang|Liu Yang|A China se tornou o terceiro país a lançar humanos por conta própria.
+3|Qual foi o primeiro turista espacial pagante, em 2001?|Dennis Tito|Richard Branson|Elon Musk|Jeff Bezos|Pagou cerca de 20 milhões de dólares para ir à ISS.
+3|Em que ano uma empresa privada, a SpaceX, levou astronautas da Nasa à ISS pela primeira vez?|2020|2010|2015|2024|A missão foi a Demo-2, com a nave Crew Dragon.
+3|O que é o "Disco de Ouro" das sondas Voyager, lançadas em 1977?|Discos com sons e imagens da Terra, destinados a possíveis civilizações|Painéis solares|Antenas|Escudos térmicos|O projeto foi coordenado por Carl Sagan.
+4|Qual cientista russo, do início do século XX, é chamado de "pai da cosmonáutica" por calcular a viagem espacial com foguetes?|Konstantin Tsiolkovsky|Sergei Korolev|Yuri Gagarin|Dmitri Mendeleiev|Ele escreveu que "a Terra é o berço da humanidade, mas não se pode viver para sempre no berço".
+4|Qual americano lançou o primeiro foguete de combustível líquido, em 1926?|Robert Goddard|Wernher von Braun|Hermann Oberth|John Glenn|Subiu apenas 12 metros, mas foi histórico.
+4|Qual sonda fez o primeiro sobrevoo bem-sucedido de Marte, em 1965, com as primeiras fotos de perto do planeta?|Mariner 4|Viking 1|Mars 3|Pathfinder|As 21 imagens mostraram um planeta cheio de crateras.
+4|Qual foi a primeira afro-americana a ir ao espaço, em 1992?|Mae Jemison|Sally Ride|Eileen Collins|Peggy Whitson|Era médica e engenheira.
+4|Quantos ônibus espaciais diferentes voaram ao espaço?|5|3|10|2|Columbia, Challenger, Discovery, Atlantis e Endeavour.
+4|Qual era o nome do primeiro módulo da ISS, lançado em 1998?|Zarya|Unity|Destiny|Columbus|Foi lançado pela Rússia; o Unity, americano, veio semanas depois.
+4|Qual é o nome da estação espacial chinesa, concluída em 2022?|Tiangong|Mir 2|Shenzhou|Chang'e|Significa "Palácio Celestial".
+4|O que foi o "Programa Gemini" da Nasa, nos anos 1960?|Missões com dois astronautas para treinar encontros, acoplagens e caminhadas espaciais|Missões à Lua|Lançamento de satélites|Construção da ISS|Preparou o caminho para as missões Apollo.
+4|Qual foi o objetivo do macaco Ham, lançado pelos EUA em 1961?|Testar se um ser vivo podia realizar tarefas no espaço antes dos astronautas|Pousar na Lua|Ficar em órbita por um ano|Testar um traje espacial|Ele voltou vivo.
+4|Qual cosmonauta soviético morreu em 1967 na volta da Soyuz 1, por falha do paraquedas?|Vladimir Komarov|Yuri Gagarin|Gherman Titov|Alexei Leonov|Foi a primeira morte durante um voo espacial.
+5|Qual tratado internacional de 1967 proíbe armas nucleares em órbita e reivindicações de soberania sobre a Lua?|Tratado do Espaço Exterior|Tratado de Tordesilhas|Tratado de Versalhes|Acordo de Paris|O Brasil é signatário.
+5|Qual foi a duração do voo de Yuri Gagarin, em 1961?|Cerca de 108 minutos|Cerca de 10 minutos|Cerca de 24 horas|Cerca de 3 dias|Deu uma volta completa ao redor da Terra.
+5|Qual cosmonauta passou mais tempo contínuo no espaço, cerca de 437 dias, na estação Mir?|Valeri Polyakov|Yuri Gagarin|Gennady Padalka|Scott Kelly|Era médico e estudava os efeitos de voos longos.
+5|O que era o projeto "Vanguard", dos EUA?|Programa de satélites cujo primeiro lançamento explodiu na plataforma, em 1957|Programa de ida à Lua|Uma estação espacial|Um telescópio|A imprensa o apelidou de "Flopnik".
+5|Qual satélite de comunicações de 1962 transmitiu as primeiras imagens de TV ao vivo entre os EUA e a Europa?|Telstar 1|Sputnik 3|Explorer 3|Intelsat|Inspirou até uma música instrumental de sucesso.
+5|Qual foi o primeiro gato enviado ao espaço, pela França, em 1963?|Félicette|Laika|Ham|Belka|Sobreviveu ao voo suborbital.
+5|O que foi o acordo de 2021 entre o Brasil e os EUA relacionado ao programa espacial?|A adesão do Brasil aos Acordos Artemis|Venda de Alcântara|Envio de astronauta à Lua|Construção de uma estação brasileira|Os acordos tratam de princípios para a exploração da Lua.
+5|Qual foi o primeiro satélite brasileiro de observação da Terra totalmente projetado no país, lançado em 2021?|Amazonia-1|SCD-1|CBERS-4A|SGDC|Monitora o desmatamento na Amazônia.
+5|Qual era o principal objetivo militar por trás dos foguetes da corrida espacial?|Desenvolver mísseis balísticos intercontinentais|Fazer turismo|Estudar o clima apenas|Levar correspondência|O foguete do Sputnik derivava de um míssil soviético.
+5|Qual é o nome do centro de lançamento de foguetes de sondagem no Rio Grande do Norte, criado em 1965?|Centro de Lançamento da Barreira do Inferno|Centro de Alcântara|Centro de Cachoeira Paulista|Centro de São José dos Campos|Foi o primeiro centro de lançamento da América do Sul.
