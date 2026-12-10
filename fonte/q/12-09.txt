@@ -1,0 +1,51 @@
+#TEMA Construção de Brasília e a transferência da capital
+1|Qual presidente construiu Brasília?|Juscelino Kubitschek|Getúlio Vargas|Jânio Quadros|Eurico Dutra|Governou de 1956 a 1961.
+1|Qual era o lema do governo Juscelino Kubitschek?|"50 anos em 5"|"Ordem e Progresso"|"Brasil, ame-o ou deixe-o"|"Pra frente, Brasil"|Prometia acelerar o desenvolvimento do país.
+1|Como eram chamados os trabalhadores que vieram de todo o Brasil construir Brasília?|Candangos|Bandeirantes|Retirantes|Tropeiros|Muitos vieram do Nordeste, de Minas e de Goiás.
+1|Qual arquiteto projetou os principais prédios de Brasília?|Oscar Niemeyer|Lúcio Costa|Burle Marx|Lina Bo Bardi|Lúcio Costa fez o plano urbanístico.
+1|Qual urbanista venceu o concurso do Plano Piloto de Brasília?|Lúcio Costa|Oscar Niemeyer|Le Corbusier|Burle Marx|Seu projeto foi entregue em poucas folhas e desenhos simples.
+1|Qual paisagista projetou jardins em Brasília e em vários lugares do Brasil?|Roberto Burle Marx|Oscar Niemeyer|Lúcio Costa|Athos Bulcão|Também criou o calçadão de Copacabana.
+1|Qual artista criou os azulejos que decoram muitos prédios de Brasília?|Athos Bulcão|Di Cavalcanti|Portinari|Tarsila do Amaral|Seus azulejos são marca da cidade.
+1|Qual lago artificial foi criado em Brasília?|Lago Paranoá|Lago de Itaipu|Lagoa dos Patos|Lago de Furnas|Ajuda a amenizar o clima seco.
+1|Em que região do Brasil fica Brasília?|Centro-Oeste|Sudeste|Norte|Nordeste|Fica no Planalto Central.
+1|Qual edifício tem duas cúpulas, uma voltada para cima e outra para baixo, em Brasília?|Congresso Nacional|Palácio do Planalto|Catedral|Itamaraty|A cúpula côncava é da Câmara; a convexa, do Senado.
+2|Qual Constituição já previa a mudança da capital para o interior do Brasil?|A de 1891|A de 1988|A de 1824|A de 1967|A ideia é ainda mais antiga, dos inconfidentes e de José Bonifácio.
+2|Qual expedição demarcou, em 1892, a área da futura capital no Planalto Central?|Missão Cruls|Missão Rondon|Expedição Langsdorff|Bandeira de Anhanguera|A área ficou conhecida como "Quadrilátero Cruls".
+2|Qual santo italiano teria "sonhado", em 1883, com uma grande civilização entre os paralelos 15 e 20, associada depois a Brasília?|Dom Bosco|São Francisco|Santo Antônio|São Bento|Ele é um dos padroeiros de Brasília.
+2|Qual empresa estatal foi criada em 1956 para construir a nova capital?|Novacap|Petrobras|Vale|Eletrobras|Era presidida por Israel Pinheiro.
+2|Qual foi a primeira residência presidencial em Brasília, feita de madeira em poucos dias, em 1956?|Catetinho|Palácio da Alvorada|Granja do Torto|Palácio do Jaburu|Ganhou o apelido de "Palácio de Tábuas".
+2|Qual foi o primeiro palácio de alvenaria concluído em Brasília, residência oficial do presidente?|Palácio da Alvorada|Palácio do Planalto|Palácio do Itamaraty|Palácio da Justiça|JK chamou-o de "a primeira manifestação da nova capital".
+2|Qual é o nome dos conjuntos residenciais de Brasília, com prédios sobre pilotis e áreas verdes?|Superquadras|Favelas|Vilas operárias|Cortiços|Cada uma tem cerca de 11 prédios.
+2|Quais são os dois grandes eixos que se cruzam no Plano Piloto?|Eixo Monumental e Eixo Rodoviário|Eixo Norte e Eixo Sul apenas|Eixo do Lago e Eixo do Cerrado|Eixo Federal e Eixo Estadual|O cruzamento lembra o "sinal da cruz" citado por Lúcio Costa.
+2|Em que ano Brasília foi declarada Patrimônio Mundial pela Unesco?|1987|1960|2000|1999|É um dos maiores conjuntos urbanos modernistas tombados do mundo.
+2|Qual é a altitude aproximada de Brasília?|Cerca de 1.100 m|Cerca de 100 m|Cerca de 3.000 m|Ao nível do mar|O clima tem uma longa estação seca.
+3|Qual escultor fez os anjos suspensos dentro da Catedral de Brasília?|Alfredo Ceschiatti|Victor Brecheret|Aleijadinho|Bruno Giorgi|Também esculpiu os evangelistas na entrada.
+3|Qual escultor criou a famosa escultura "Os Candangos" (ou "Os Guerreiros"), na Praça dos Três Poderes?|Bruno Giorgi|Alfredo Ceschiatti|Victor Brecheret|Franz Weissmann|Homenageia os trabalhadores que construíram a cidade.
+3|Qual engenheiro fez os cálculos estruturais das obras de Niemeyer em Brasília?|Joaquim Cardozo|Lúcio Costa|Israel Pinheiro|Bernardo Sayão|Também foi poeta.
+3|Qual engenheiro e pioneiro de Brasília morreu em 1959 durante a construção da rodovia Belém-Brasília?|Bernardo Sayão|Israel Pinheiro|Joaquim Cardozo|Lúcio Costa|Foi atingido por uma árvore.
+3|Qual forma geométrica caracteriza a estrutura da Catedral de Brasília?|Hiperboloide de revolução, com 16 colunas curvas|Pirâmide|Cubo|Cone simples|As colunas lembram mãos voltadas para o céu.
+3|Quanto tempo, aproximadamente, durou a construção principal de Brasília até a inauguração?|Cerca de 41 meses|Cerca de 10 anos|Cerca de 6 meses|Cerca de 20 anos|A obra funcionava dia e noite.
+3|O que fica na Praça dos Três Poderes?|O Congresso Nacional, o Palácio do Planalto e o Supremo Tribunal Federal|Os três maiores hotéis|Três igrejas|Três shoppings|Representam o Legislativo, o Executivo e o Judiciário.
+3|Qual palácio de Brasília, sede do Ministério das Relações Exteriores, é cercado por um espelho d'água?|Palácio do Itamaraty|Palácio da Justiça|Palácio do Buriti|Palácio do Jaburu|Também é chamado de Palácio dos Arcos.
+3|O que são as "regiões administrativas" do Distrito Federal?|Divisões do DF fora (e dentro) do Plano Piloto, antes chamadas de cidades-satélites|Bairros do Rio|Estados vizinhos|Municípios de Goiás|O DF não é dividido em municípios.
+3|Qual ponte moderna sobre o Lago Paranoá, inaugurada em 2002, tem três grandes arcos?|Ponte JK|Ponte Costa e Silva|Ponte das Garças|Ponte do Bragueto|Recebeu prêmios internacionais de engenharia.
+4|Por que a transferência da capital para o interior era defendida havia muito tempo?|Para integrar e ocupar o interior do país e afastar a capital do litoral vulnerável|Para fugir do calor do Rio|Por ordem da ONU|Para ficar perto da Argentina|O Rio passou a ser o estado da Guanabara.
+4|O que aconteceu com a cidade do Rio de Janeiro após a transferência da capital, em 1960?|Tornou-se o estado da Guanabara|Virou território federal|Foi incorporada a São Paulo|Virou distrito de Brasília|Em 1975, a Guanabara se fundiu com o estado do Rio de Janeiro.
+4|Qual era a principal crítica ao custo da construção de Brasília?|Os gastos aumentaram a inflação e o endividamento do país|Foi barata demais|Não houve gastos|Foi paga por outros países|O tema ainda é debatido por historiadores.
+4|Qual rodovia, chamada de "rodovia da integração", foi aberta para ligar Brasília ao Norte?|Belém-Brasília|Transamazônica|Rio-Santos|Régis Bittencourt|Faz parte da BR-153 e de outras rodovias.
+4|Qual museu em Brasília homenageia o fundador da cidade e guarda seus restos mortais?|Memorial JK|Museu Nacional|Panteão da Pátria|Catetinho|Foi projetado por Niemeyer e inaugurado em 1981.
+4|Qual foi o destino político de Juscelino Kubitschek após o golpe de 1964?|Teve os direitos políticos cassados|Foi eleito presidente de novo|Tornou-se general|Foi embaixador nos EUA|Morreu num acidente de carro em 1976.
+4|Qual monumento de Brasília guarda o Livro dos Heróis e Heroínas da Pátria?|Panteão da Pátria e da Liberdade Tancredo Neves|Memorial JK|Catedral|Torre de TV|Fica na Praça dos Três Poderes.
+4|Qual era o principal instrumento de planejamento econômico do governo JK?|Plano de Metas|Plano Real|Plano Cruzado|PAC|Brasília era a "meta-síntese".
+4|Qual setor industrial cresceu muito no governo JK, com a chegada de montadoras estrangeiras?|Indústria automobilística|Indústria do ouro|Indústria da borracha|Indústria têxtil artesanal|O ABC paulista recebeu muitas fábricas.
+4|Que forma Lúcio Costa disse ter dado ao plano da cidade, segundo seu memorial?|O de dois eixos cruzando-se em ângulo reto, como o sinal da cruz, adaptados à topografia|Um círculo perfeito|Um quadrado|Uma estrela|A semelhança com um avião ou pássaro foi popularizada depois.
+5|Qual é o nome do relatório entregue por Lúcio Costa no concurso, em 1957?|Memorial Descritivo do Plano Piloto|Plano de Metas|Carta de Atenas|Manifesto Pau-Brasil|O texto tem apenas algumas páginas.
+5|Qual documento urbanístico internacional, de 1933, influenciou o plano de Brasília?|Carta de Atenas, dos CIAM|Tratado de Tordesilhas|Carta da ONU|Declaração de Paris|Propunha separar as funções da cidade: morar, trabalhar, circular e recrear.
+5|Qual era o nome do primeiro hotel de Brasília, projetado por Niemeyer?|Brasília Palace Hotel|Copacabana Palace|Hotel Nacional|Hotel Glória|Foi inaugurado em 1958.
+5|Qual foi a primeira missa celebrada em Brasília, em 1957, e onde?|Missa na Praça do Cruzeiro, em 3 de maio de 1957|Na Catedral pronta|No Catetinho|No Congresso|A Catedral só foi inaugurada em 1970.
+5|Qual é o nome do conjunto do Eixo Monumental onde ficam os ministérios?|Esplanada dos Ministérios|Setor Hoteleiro|Asa Norte|Setor de Embaixadas|São blocos padronizados alinhados.
+5|Qual é a escala do plano de Lúcio Costa ligada às moradias e às superquadras?|Escala residencial|Escala monumental|Escala gregária|Escala bucólica|As quatro escalas organizam a cidade.
+5|Qual era o vice-presidente de JK, eleito separadamente, como permitia a Constituição de 1946?|João Goulart|Jânio Quadros|Café Filho|Carlos Lacerda|Jango depois se tornou presidente.
+5|Qual foi o principal opositor de Juscelino e da construção de Brasília no Congresso e na imprensa?|Carlos Lacerda|Ulysses Guimarães|Getúlio Vargas|Tancredo Neves|Era governador da Guanabara depois de 1960.
+5|Qual estado brasileiro "cedeu" a área onde foi criado o Distrito Federal?|Goiás|Minas Gerais|Mato Grosso|Bahia|O DF tem cerca de 5.800 km².
+5|Qual é o nome da pequena igreja em forma de chapéu de freira, uma das primeiras obras de Niemeyer em Brasília?|Igrejinha Nossa Senhora de Fátima|Catedral Metropolitana|Santuário Dom Bosco|Igreja de São Francisco da Pampulha|Fica na Asa Sul e tem azulejos de Athos Bulcão.
