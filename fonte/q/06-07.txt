@@ -1,0 +1,51 @@
+#TEMA Fases da Lua e como elas acontecem
+1|Quais são as quatro fases principais da Lua?|Nova, crescente, cheia e minguante|Nova, velha, média e cheia|Clara, escura, meia e inteira|Alta, baixa, cheia e vazia|Entre elas há fases intermediárias.
+1|Na Lua nova, a Lua:|Fica praticamente invisível no céu|Aparece totalmente iluminada|Fica vermelha|Aparece pela metade|A face iluminada está voltada para o Sol, longe de nós.
+1|Na Lua cheia, a face voltada para a Terra está:|Totalmente iluminada|Totalmente escura|Iluminada pela metade|Só com uma borda iluminada|A Lua fica do lado oposto ao Sol.
+1|A Lua tem luz própria?|Não; ela reflete a luz do Sol|Sim, como uma estrela|Sim, só à noite|Sim, na Lua cheia|O brilho vem da luz solar refletida.
+1|A Lua cheia nasce aproximadamente em que horário?|Ao pôr do sol|Ao meio-dia|Ao nascer do sol|À meia-noite|E se põe por volta do nascer do sol.
+1|Depois da Lua nova, qual é a próxima fase principal?|Quarto crescente|Lua cheia|Quarto minguante|Lua nova de novo|A parte iluminada vai aumentando.
+1|Depois da Lua cheia, qual é a próxima fase principal?|Quarto minguante|Quarto crescente|Lua nova|Lua cheia de novo|A parte iluminada vai diminuindo.
+1|Por que vemos a Lua mudar de forma ao longo do mês?|Vemos partes diferentes de sua metade iluminada pelo Sol conforme ela orbita a Terra|A Lua muda de tamanho|Nuvens cobrem a Lua|A Lua gira e apaga|Metade da Lua está sempre iluminada.
+1|É possível ver a Lua durante o dia?|Sim, em várias fases|Nunca|Só no inverno|Só em eclipses|Na fase de quarto crescente, é comum vê-la à tarde.
+1|Quanto tempo leva, aproximadamente, da Lua nova à Lua cheia?|Cerca de 15 dias|Cerca de 3 dias|Cerca de 30 dias|Cerca de 7 horas|Metade do ciclo de 29,5 dias.
+2|Por que as fases "quarto crescente" e "quarto minguante" têm esse nome?|Ocorrem a um quarto e a três quartos do ciclo lunar|Porque a Lua fica com quatro pontas|Porque duram quatro dias|Porque mostram um quarto da Lua|Nessas fases, vemos metade do disco iluminado.
+2|Como se chama a fase entre o quarto crescente e a Lua cheia, com mais da metade iluminada?|Gibosa crescente|Lua nova|Crescente fina|Minguante|"Gibosa" significa "corcunda".
+2|A parte iluminada da Lua sempre aponta para onde?|Na direção do Sol|Para o norte|Para o sul|Para a Terra|Por isso, ao entardecer, a Lua crescente tem o lado iluminado voltado para o poente.
+2|Em que horário a Lua em quarto minguante costuma nascer?|Por volta da meia-noite|Ao pôr do sol|Ao meio-dia|Ao amanhecer|Por isso é vista principalmente de madrugada e pela manhã.
+2|Qual fase é mais indicada para observar crateras da Lua com telescópio?|Perto dos quartos, quando as sombras são mais longas|Lua cheia|Lua nova|Durante eclipses apenas|Na Lua cheia, a luz frontal "achata" o relevo.
+2|O que é a "luz cinérea" da Lua?|Brilho fraco na parte escura da Lua, causado pela luz refletida pela Terra|Um tipo de eclipse|O brilho das crateras|A cor da Lua cheia|Leonardo da Vinci explicou o fenômeno no século XVI.
+2|O que é uma "superlua"?|Lua cheia que ocorre perto do perigeu, quando a Lua está mais próxima da Terra|Lua de outro planeta|Lua cheia durante o eclipse|Lua azul|Pode parecer cerca de 14% maior que a Lua cheia mais distante.
+2|O que é chamada popularmente de "Lua azul"?|A segunda Lua cheia num mesmo mês do calendário|Lua que fica azul de verdade|Lua do inverno|Lua nova|É um fenômeno de calendário, não de cor.
+2|Por que a Lua parece maior quando está perto do horizonte?|É uma ilusão de óptica do nosso cérebro|Porque está mais perto|Por causa das nuvens|Porque a atmosfera a amplia muito|Medindo com uma régua, o tamanho é praticamente o mesmo.
+2|Como se chamam as marés mais fortes, que ocorrem perto da Lua nova e da Lua cheia?|Marés de sizígia (marés vivas)|Marés de quadratura|Marés mortas|Marés lunares fracas|Sol e Lua somam suas forças.
+3|Como se chamam as marés mais fracas, perto das fases de quarto crescente e minguante?|Marés de quadratura (marés mortas)|Marés vivas|Marés de sizígia|Marés de tempestade|Sol e Lua puxam em direções perpendiculares.
+3|Qual é a duração do mês sideral, o tempo que a Lua leva para dar uma volta em relação às estrelas?|Cerca de 27,3 dias|Cerca de 29,5 dias|Cerca de 30,5 dias|Cerca de 25 dias|O ciclo de fases é maior porque a Terra também se move ao redor do Sol.
+3|Por que conseguimos ver um pouco mais da metade da superfície da Lua ao longo do tempo?|Por causa da libração, pequenas "oscilações" aparentes da Lua|Porque a Lua gira rápido|Porque a Terra é transparente|Não é possível|Ao todo, vemos cerca de 59% da superfície.
+3|Como é definida a data da Páscoa cristã ocidental?|Primeiro domingo após a primeira Lua cheia depois do equinócio de março|Sempre em 25 de março|Primeira Lua nova do ano|Último domingo de abril|Por isso a data muda a cada ano.
+3|Por que o calendário islâmico é cerca de 11 dias mais curto que o solar?|É baseado em 12 meses lunares|Por erro histórico|Porque começa no verão|Porque não tem fevereiro|O ano islâmico tem cerca de 354 dias.
+3|Como se chama a linha que separa a parte iluminada da parte escura da Lua?|Terminador|Equador lunar|Meridiano|Horizonte|É ali que as sombras das crateras são mais visíveis.
+3|Qual é a diferença de brilho entre uma Lua cheia no perigeu e uma no apogeu?|A do perigeu pode ser cerca de 30% mais brilhante|São iguais|A do apogeu é o dobro|A do perigeu é 10 vezes mais brilhante|A diferença de tamanho aparente é de cerca de 14%.
+3|Em qual fase a Lua fica entre a Terra e o Sol?|Lua nova|Lua cheia|Quarto crescente|Quarto minguante|Por isso, nessa fase, podem ocorrer eclipses solares.
+3|Na Lua crescente vista ao entardecer, onde ela aparece no céu?|No lado oeste, perto de onde o Sol se pôs|No leste|No ponto mais alto do céu à meia-noite|Não aparece|Ela segue o Sol e se põe algumas horas depois dele.
+3|Quanto tempo, em média, a Lua "atrasa" seu nascer a cada dia?|Cerca de 50 minutos|Cerca de 5 minutos|Cerca de 3 horas|Nada|Porque ela avança em sua órbita.
+4|No Brasil (Hemisfério Sul), com qual letra se parece a Lua crescente?|C|D|O|L|No Hemisfério Norte, é o contrário. Por isso o ditado europeu diz que "a Lua mente".
+4|O que significa a expressão "Lua de colheita" (Harvest Moon)?|A Lua cheia mais próxima do equinócio de setembro, no Hemisfério Norte|A Lua nova de janeiro|A Lua do eclipse|A Lua azul|Ela nasce em horários próximos por várias noites, ajudando os agricultores.
+4|Qual é a porcentagem iluminada da Lua no quarto crescente?|Cerca de 50%|25%|75%|100%|Apesar do nome "quarto", metade do disco está iluminada.
+4|O que é a "Lua negra", termo popular?|Segunda Lua nova num mesmo mês ou terceira de uma estação com quatro|A Lua durante um eclipse|Lua cheia escura|O lado oculto da Lua|É um termo de calendário, sem importância astronômica.
+4|A Lua cheia de junho, no Hemisfério Sul, fica alta ou baixa no céu à meia-noite?|Alta, porque o Sol está baixo no inverno|Baixa|Sempre no horizonte|Não aparece|A Lua cheia ocupa a posição oposta à do Sol.
+4|Se hoje é Lua cheia, em que fase a Lua estará daqui a cerca de 7 dias?|Quarto minguante|Lua nova|Quarto crescente|Lua cheia de novo|Cada fase principal dura cerca de uma semana.
+4|O que é o perigeu da órbita lunar?|O ponto em que a Lua fica mais próxima da Terra|O ponto mais distante|A fase cheia|O polo sul lunar|O ponto mais distante é o apogeu.
+4|Qual é a distância aproximada da Lua no perigeu?|Cerca de 356 mil km|Cerca de 200 mil km|Cerca de 406 mil km|Cerca de 500 mil km|No apogeu, chega a cerca de 406 mil km.
+4|Qual é o tamanho aparente da Lua no céu, em graus?|Cerca de meio grau|Cerca de 5 graus|Cerca de 30 graus|Cerca de 1 minuto|O mesmo vale para o Sol.
+4|Em que fase se diz que a Lua tem "idade" de 0 dias?|Lua nova|Lua cheia|Quarto crescente|Quarto minguante|A idade da Lua conta os dias desde a última Lua nova.
+5|Por que o ciclo de fases (29,5 dias) é mais longo que a volta da Lua ao redor da Terra em relação às estrelas (27,3 dias)?|A Terra avança em sua órbita, e a Lua precisa andar mais para voltar à mesma posição em relação ao Sol|Porque a Lua desacelera|Por erro de medição|Porque a Terra gira para trás|É a diferença entre mês sinódico e sideral.
+5|Em qual fase da Lua a luz cinérea é mais fácil de observar?|Crescente fina ou minguante fina|Lua cheia|Quarto crescente|Gibosa|Da Lua, a Terra estaria quase "cheia" nesses momentos.
+5|Como seriam as fases da Terra vistas por um astronauta na Lua, durante a Lua nova?|A Terra estaria "cheia"|A Terra estaria "nova"|A Terra estaria em quarto|A Terra não seria visível|As fases da Terra e da Lua são complementares.
+5|Por que, vista da Lua, a Terra fica praticamente parada no céu?|A rotação síncrona da Lua mantém a mesma face voltada para a Terra|A Terra não gira|A Lua não gira|Por causa do Sol|Do lado oculto, a Terra nunca é vista.
+5|O que é a "Lua do caçador"?|A Lua cheia seguinte à "Lua de colheita"|Uma lua de Júpiter|A Lua nova de dezembro|A Lua de eclipse|É um nome tradicional do Hemisfério Norte.
+5|Como se chama o ciclo de 19 anos após o qual as fases da Lua voltam a cair nas mesmas datas do calendário?|Ciclo metônico|Ciclo de Saros|Ciclo solar|Ciclo de Milankovitch|Foi descrito pelo grego Meton, no século V a.C.
+5|Qual é o "ângulo de fase" da Lua cheia?|Cerca de 0°|90°|180°|45°|Na Lua nova, o ângulo de fase é cerca de 180°.
+5|O que é o "efeito de oposição", que torna a Lua cheia muito mais brilhante do que a meia Lua "dobrada"?|Aumento de brilho quando a luz incide e é refletida na mesma direção, sem sombras|O reflexo dos oceanos da Terra|Brilho próprio da Lua|Gelo na superfície|A Lua cheia é cerca de 10 vezes mais brilhante que o quarto, não apenas 2.
+5|Qual é a menor idade (horas após a Lua nova) em que a Lua crescente costuma ser vista a olho nu, em condições excelentes?|Cerca de 15 a 20 horas|Cerca de 1 hora|Cerca de 5 dias|Cerca de 10 minutos|A observação do primeiro crescente define o início dos meses islâmicos.
+5|Por que a Lua cheia de inverno fica mais tempo no céu que a de verão, no mesmo hemisfério?|Ela percorre um caminho alto no céu, como o Sol no verão|Ela gira mais devagar|Ela está mais perto|Não há diferença|A Lua cheia segue o caminho oposto ao do Sol.

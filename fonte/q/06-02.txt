@@ -1,0 +1,51 @@
+#TEMA Luas famosas, como Europa, Titã e Encélado
+1|Qual é a lua de Júpiter que esconde um oceano de água sob uma crosta de gelo?|Europa|Io|Titã|Fobos|É um dos lugares mais promissores para buscar vida.
+1|Titã é a maior lua de qual planeta?|Saturno|Júpiter|Urano|Netuno|É a segunda maior lua do Sistema Solar.
+1|Encélado, que lança jatos de vapor de água no espaço, é uma lua de:|Saturno|Júpiter|Marte|Netuno|Os jatos saem de rachaduras no polo sul.
+1|Quais são as quatro grandes luas de Júpiter, chamadas galileanas?|Io, Europa, Ganimedes e Calisto|Titã, Reia, Jápeto e Dione|Fobos, Deimos, Io e Europa|Tritão, Caronte, Titã e Io|Foram observadas por Galileu em 1610.
+1|Qual é a distância média entre a Terra e a Lua?|Cerca de 384 mil km|Cerca de 38 mil km|Cerca de 3,8 milhões de km|Cerca de 150 milhões de km|A luz percorre essa distância em pouco mais de 1 segundo.
+1|A gravidade na Lua é cerca de quanto da gravidade da Terra?|Um sexto|A metade|O dobro|Um centésimo|Por isso os astronautas davam saltos longos.
+1|Qual lua do Sistema Solar é a mais ativa vulcanicamente?|Io, de Júpiter|Europa|Lua da Terra|Titã|Tem centenas de vulcões ativos.
+1|Os nomes das luas de Marte, Fobos e Deimos, significam:|Medo e terror|Dia e noite|Fogo e gelo|Guerra e paz|Eram filhos de Ares, deus grego da guerra.
+1|Caronte é a maior lua de qual corpo celeste?|Plutão|Netuno|Urano|Ceres|É tão grande em relação a Plutão que os dois giram em torno de um ponto entre eles.
+1|Tritão é a maior lua de qual planeta?|Netuno|Urano|Saturno|Júpiter|Foi descoberta em 1846, logo após o próprio Netuno.
+2|O que torna Titã única entre as luas do Sistema Solar?|Atmosfera densa e lagos de líquidos (metano e etano) na superfície|Ser maior que Júpiter|Ter oceanos de água na superfície|Ser feita de ferro|É o único corpo além da Terra com líquidos estáveis na superfície.
+2|O que causa o intenso vulcanismo de Io?|O aquecimento por forças de maré de Júpiter e das outras luas|O calor do Sol|Impactos de meteoros|Reações nucleares|A lua é "espremida" continuamente pela gravidade.
+2|Qual sonda descobriu os jatos de água de Encélado, em 2005?|Cassini|Voyager 1|Galileo|Juno|Os jatos alimentam o anel E de Saturno.
+2|Qual é a lua com mais crateras do Sistema Solar, uma das mais antigas superfícies conhecidas?|Calisto, de Júpiter|Europa|Io|Titã|Sua superfície quase não mudou em bilhões de anos.
+2|Qual é a hipótese mais aceita para a origem da Lua?|Um grande impacto entre a Terra primitiva e um corpo do tamanho de Marte|Foi capturada de outro sistema solar|Saiu do Oceano Pacífico|Formou-se junto com o Sol|O corpo hipotético é chamado de Theia.
+2|A Lua está se afastando da Terra a um ritmo de cerca de:|3,8 cm por ano|1 metro por ano|1 km por ano|Não está se afastando|A medição é feita com lasers e refletores deixados na Lua.
+2|Qual é o diâmetro aproximado da Lua?|3.474 km|1.000 km|12.742 km|35.000 km|É cerca de um quarto do diâmetro da Terra.
+2|Qual missão europeia, lançada em 2023, vai estudar Ganimedes, Europa e Calisto?|JUICE|Rosetta|Mars Express|Gaia|Deve chegar a Júpiter em 2031.
+2|Qual missão da Nasa, lançada em 2024, vai estudar a lua Europa?|Europa Clipper|Juno|Dragonfly|Lucy|Deve chegar a Júpiter em 2030.
+2|Qual será a missão da Nasa com um drone (helicóptero) para voar em Titã?|Dragonfly|Ingenuity|Europa Clipper|New Horizons|O lançamento está previsto para 2028.
+3|Qual lua de Júpiter é a única do Sistema Solar com campo magnético próprio?|Ganimedes|Europa|Io|Calisto|É maior que o planeta Mercúrio.
+3|Tritão é incomum porque:|Orbita Netuno no sentido contrário ao da rotação do planeta|É a maior lua do Sistema Solar|Não tem gelo|Orbita dois planetas|Isso sugere que foi capturada do Cinturão de Kuiper.
+3|O que a Voyager 2 observou em Tritão, em 1989?|Gêiseres de nitrogênio|Oceanos de água líquida na superfície|Florestas|Vulcões de lava|Tritão é um dos corpos mais frios conhecidos.
+3|A lua Mimas, de Saturno, é famosa por:|Uma cratera gigante, a Herschel, que ocupa um terço de seu diâmetro|Ter anéis próprios|Ser a maior de Saturno|Ter atmosfera densa|A cratera dá à lua uma aparência bem característica.
+3|O que é estranho na lua Jápeto, de Saturno?|Um lado é muito escuro e o outro muito claro, além de uma cordilheira no equador|É perfeitamente cúbica|Brilha no escuro|Tem a forma de um anel|Parece uma "noz" com duas cores.
+3|Hipérion, lua de Saturno, chama atenção por:|Ter aparência de esponja e rotação caótica|Ser perfeitamente esférica|Ter mares de lava|Ser a maior lua do Sistema Solar|É muito porosa.
+3|As luas de Urano têm nomes tirados principalmente de:|Personagens de Shakespeare e de Alexander Pope|Deuses gregos|Heróis indígenas|Cientistas famosos|Entre elas estão Titânia, Oberon, Miranda e Ariel.
+3|A lua Miranda, de Urano, tem uma das maiores escarpas do Sistema Solar. Como ela se chama?|Verona Rupes|Valles Marineris|Olympus Mons|Herschel|Estima-se que tenha cerca de 20 km de altura.
+3|Por que Europa pode ter mais água do que todos os oceanos da Terra juntos?|Seu oceano sob o gelo pode ter dezenas de quilômetros de profundidade|Porque é maior que a Terra|Porque chove muito lá|Porque é feita só de água|Mesmo sendo menor que a Lua.
+3|Qual foi a primeira nave a fotografar o lado oculto da Lua, em 1959?|Luna 3 (URSS)|Apollo 8|Surveyor 1|Chang'e 4|As imagens eram de baixa qualidade, mas históricas.
+4|Qual país pousou pela primeira vez uma sonda no lado oculto da Lua, em 2019?|China|Estados Unidos|Rússia|Índia|A missão Chang'e 4 levou o jipe Yutu-2.
+4|Qual missão trouxe as primeiras amostras do lado oculto da Lua, em 2024?|Chang'e 6|Apollo 17|Luna 24|Artemis I|Foi uma missão chinesa.
+4|O que é a "rotação síncrona" de uma lua?|Ela gira em torno de si no mesmo tempo em que orbita o planeta|Ela não gira|Ela gira duas vezes por órbita|Ela muda de planeta|Plutão e Caronte estão sincronizados entre si.
+4|O que alimenta o anel E de Saturno?|Partículas de gelo lançadas pelos jatos de Encélado|Restos de cometas|Poeira solar|Gelo de Titã|O anel é muito largo e tênue.
+4|Fobos, lua de Marte, está:|Se aproximando lentamente de Marte e pode se despedaçar em dezenas de milhões de anos|Se afastando rapidamente|Parada no céu|Crescendo|Pode formar um anel ao redor de Marte no futuro.
+4|Em que lua a sonda Huygens pousou em 2005?|Titã|Europa|Encélado|Lua da Terra|Foi o pouso mais distante já feito na época.
+4|Qual composto orgânico a Cassini detectou nos jatos de Encélado, reforçando seu interesse para a busca por vida?|Moléculas orgânicas complexas e fosfatos|Petróleo|Clorofila|DNA|Os fosfatos foram confirmados em estudo de 2023.
+4|Quantos quilômetros de diâmetro tem Ganimedes, aproximadamente?|5.268 km|1.000 km|12.000 km|3.474 km|É a maior lua do Sistema Solar.
+4|As luas "pastoras" de Saturno, como Prometeu e Pandora, ajudam a:|Manter a forma dos anéis com sua gravidade|Produzir luz|Aquecer Saturno|Criar tempestades|Elas confinam as partículas em faixas estreitas.
+4|A Lua tem atmosfera?|Praticamente não; tem só uma exosfera extremamente tênue|Sim, igual à da Terra|Sim, de gás carbônico denso|Sim, com nuvens|Por isso o céu lunar é preto mesmo de dia.
+5|O que é o "Lago Ligeia Mare"?|Um dos grandes mares de metano e etano de Titã|Uma cratera da Lua|Um lago congelado em Europa|Um vulcão de Io|Tem área comparável à de grandes lagos terrestres.
+5|Qual vulcão de Io foi visto em erupção pela Voyager 1, em 1979, a primeira erupção ativa vista fora da Terra?|Pele|Olympus Mons|Loki apenas|Etna|Foi o primeiro vulcanismo ativo observado em outro corpo celeste.
+5|As luas Jano e Epimeteu, de Saturno, têm um comportamento raro. Qual?|Trocam de órbita entre si a cada quatro anos|Giram ao contrário|Têm a mesma cor|São unidas por um anel|Suas órbitas são quase iguais.
+5|O que são luas "irregulares"?|Luas distantes, com órbitas inclinadas ou retrógradas, geralmente capturadas|Luas não esféricas|Luas sem nome|Luas que perderam o planeta|A maioria das luas de Saturno e Júpiter é desse tipo.
+5|Qual instrumento deixado pela Apollo 11 ainda é usado para medir a distância Terra-Lua?|Retrorrefletor a laser|Sismógrafo|Bandeira|Câmera|Permite medir a distância com precisão de milímetros.
+5|Qual sonda japonesa, em 2024, pousou na Lua com precisão inédita, mas de cabeça para baixo?|SLIM|Hayabusa2|Kaguya|Hakuto-R|O Japão tornou-se o quinto país a pousar na Lua.
+5|O que causa as "marés de corpo sólido" na Terra?|A gravidade da Lua e do Sol deformando a própria crosta|Os terremotos|Os ventos|O magma|A crosta sobe e desce dezenas de centímetros por dia.
+5|Qual lua de Saturno tem "montanhas" de gelo e um enorme cânion chamado Ithaca Chasma?|Tétis|Reia|Dione|Titã|A cratera Odisseu também fica em Tétis.
+5|Qual instrumento detectou indícios de vapor de água saindo de Europa?|Telescópio Espacial Hubble|Voyager 1|Telescópio de Galileu|Sonda Huygens|As observações foram feitas a partir de 2012.
+5|O que é uma "lua de lua" (submoon)?|Hipotético satélite que orbita outra lua|Uma lua dupla|A sombra de uma lua|Um asteroide|Nenhuma foi confirmada até hoje.

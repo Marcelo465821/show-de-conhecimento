@@ -1,0 +1,51 @@
+#TEMA Diferenças entre cometas, asteroides, meteoros e meteoritos
+1|Do que são feitos principalmente os cometas?|Gelo, poeira e rochas|Ferro puro|Gás hélio|Lava|São chamados de "bolas de neve sujas".
+1|Do que são feitos principalmente os asteroides?|Rochas e metais|Gelo e gás|Luz|Água líquida|A maioria fica entre Marte e Júpiter.
+1|O que é um meteorito?|Um fragmento que sobrevive à passagem pela atmosfera e chega ao chão|Um rastro de luz no céu|Uma estrela|Um cometa inteiro|Enquanto queima no céu, é chamado de meteoro.
+1|O que é um meteoroide?|Pequeno fragmento de rocha ou metal que viaja pelo espaço|Um meteoro no céu|Um planeta-anão|Uma estrela cadente|Quando entra na atmosfera e brilha, vira meteoro.
+1|Por que os cometas desenvolvem cauda?|O calor do Sol vaporiza o gelo, liberando gás e poeira|Porque se movem rápido|Porque queimam como fogo|Porque são empurrados por planetas|Longe do Sol, eles não têm cauda.
+1|Para que lado aponta a cauda de um cometa?|Sempre para longe do Sol|Sempre para trás do movimento|Sempre para a Terra|Para o norte|O vento solar e a luz empurram a cauda.
+1|De quantos em quantos anos, aproximadamente, o Cometa Halley volta a ser visto da Terra?|76 anos|10 anos|200 anos|1.000 anos|Sua próxima passagem será em 2061.
+1|Em que ano o Cometa Halley passou pela última vez perto da Terra?|1986|2000|1910 apenas|2021|Em 1910, sua passagem causou pânico em algumas pessoas.
+1|Qual é o nome do maior meteorito já encontrado no Brasil?|Bendegó|Hoba|Willamette|Santa Luzia|Foi achado em 1784, na Bahia.
+1|Qual impacto de asteroide está ligado à extinção dos dinossauros?|O de Chicxulub, no México, há 66 milhões de anos|O de Tunguska|O de Cheliabinsk|O do Arizona|A cratera fica na Península de Iucatã.
+2|O que aconteceu em Tunguska, na Sibéria, em 1908?|Uma explosão no ar de um asteroide ou cometa derrubou milhões de árvores|Um vulcão entrou em erupção|Caiu um satélite|Houve um terremoto|Atingiu cerca de 2.000 km² de floresta.
+2|O que ocorreu em Cheliabinsk, na Rússia, em 2013?|Um meteoro explodiu no ar e a onda de choque feriu cerca de 1.500 pessoas|Um cometa caiu no mar|Um satélite explodiu|Houve um eclipse|A maioria dos feridos foi atingida por vidros quebrados.
+2|Onde fica o Bendegó hoje?|No Museu Nacional, no Rio de Janeiro|Em Salvador|Em Brasília|Em Londres|Sobreviveu ao incêndio do museu em 2018.
+2|Qual é o maior meteorito já encontrado no mundo, ainda no local onde caiu?|Hoba, na Namíbia|Bendegó|Willamette|Cape York|Pesa cerca de 60 toneladas.
+2|Qual missão da Nasa desviou a órbita de um pequeno asteroide em 2022, num teste de defesa planetária?|DART|OSIRIS-REx|Rosetta|Hayabusa|O alvo foi Dimorfo, lua do asteroide Dídimo.
+2|Qual sonda europeia pousou um módulo (Philae) num cometa, em 2014?|Rosetta|Giotto|Juno|Dawn|O cometa era o 67P/Churyumov-Gerasimenko.
+2|Qual missão da Nasa trouxe amostras do asteroide Bennu para a Terra, em 2023?|OSIRIS-REx|DART|Lucy|New Horizons|A cápsula pousou no deserto de Utah.
+2|Qual país trouxe amostras dos asteroides Itokawa e Ryugu?|Japão|China|Índia|Rússia|Pelas missões Hayabusa e Hayabusa2.
+2|Qual é o maior objeto do cinturão de asteroides?|Ceres|Vesta|Pallas|Eros|É classificado como planeta-anão.
+2|Qual cometa se chocou com Júpiter em 1994, num impacto observado do mundo todo?|Shoemaker-Levy 9|Halley|Hale-Bopp|NEOWISE|Fragmentou-se em mais de 20 pedaços antes do impacto.
+3|Qual é a principal diferença entre a cauda de poeira e a cauda de íons de um cometa?|A de íons é reta e azulada, empurrada pelo vento solar; a de poeira é curva e amarelada|São idênticas|A de poeira aponta para o Sol|A de íons é feita de rochas|Muitos cometas mostram as duas caudas.
+3|Como se chama a "nuvem" de gás e poeira ao redor do núcleo de um cometa?|Coma (cabeleira)|Cauda|Disco|Halo|Pode ser maior que o Sol, embora muito rarefeita.
+3|De onde vêm a maioria dos cometas de período curto (menos de 200 anos)?|Do Cinturão de Kuiper|Da Nuvem de Oort|Do cinturão de asteroides|Do Sol|Os de período longo vêm da Nuvem de Oort.
+3|Qual foi o primeiro objeto interestelar detectado passando pelo Sistema Solar, em 2017?|'Oumuamua|Borisov|Halley|Ceres|O nome havaiano significa "mensageiro que chega primeiro de longe".
+3|Qual foi o terceiro objeto interestelar descoberto, em julho de 2025?|3I/ATLAS|'Oumuamua|2I/Borisov|Apophis|É um cometa vindo de fora do Sistema Solar.
+3|Qual é o tipo de meteorito mais comum?|Rochosos (condritos)|Metálicos|Metálico-rochosos|De gelo|Os metálicos são mais fáceis de reconhecer por serem pesados.
+3|Qual asteroide passará muito perto da Terra em 13 de abril de 2029, visível a olho nu?|Apophis|Bennu|Ceres|Vesta|Não há risco de colisão nessa passagem.
+3|Qual cometa brilhante foi visto a olho nu por muitos meses em 1997?|Hale-Bopp|Halley|NEOWISE|Encke|Ficou visível por cerca de 18 meses.
+3|Qual sonda europeia passou perto do núcleo do Cometa Halley, em 1986?|Giotto|Rosetta|Voyager|Pioneer|Fotografou o núcleo escuro do cometa.
+3|Qual é a maior cratera de impacto confirmada no Brasil?|Domo de Araguainha, entre Mato Grosso e Goiás|Cratera de Colônia (SP)|Cratera de Vargeão (SC)|Serra da Cangalha (TO)|Tem cerca de 40 km de diâmetro.
+4|Qual é a maior cratera de impacto confirmada na Terra?|Vredefort, na África do Sul|Chicxulub|Meteor Crater|Araguainha|Estima-se que tinha cerca de 300 km de diâmetro original.
+4|Qual cratera nos EUA é uma das mais bem preservadas, com cerca de 1,2 km de diâmetro?|Meteor Crater (Cratera de Barringer), no Arizona|Grand Canyon|Crater Lake|Yellowstone|Formou-se há cerca de 50 mil anos.
+4|O que são asteroides "troianos"?|Asteroides que compartilham a órbita de um planeta, à frente ou atrás dele|Asteroides que caíram em Troia|Asteroides de gelo|Cometas extintos|Júpiter tem milhares deles; a missão Lucy vai estudá-los.
+4|Qual missão da Nasa, lançada em 2023, vai estudar um asteroide possivelmente metálico?|Psyche|DART|Lucy|Dawn|O asteroide 16 Psyche pode ser o núcleo exposto de um protoplaneta.
+4|Qual foi o segundo objeto interestelar, um cometa descoberto em 2019 por um astrônomo amador?|2I/Borisov|'Oumuamua|3I/ATLAS|Hale-Bopp|Gennady Borisov o descobriu com telescópio próprio, na Crimeia.
+4|O que são os NEOs?|Objetos próximos da Terra, asteroides ou cometas com órbitas que se aproximam do nosso planeta|Novas estrelas|Satélites artificiais|Nebulosas|Agências espaciais os monitoram continuamente.
+4|Qual escala mede o risco de impacto de um asteroide com a Terra, de 0 a 10?|Escala de Torino|Escala Richter|Escala Kp|Escala Bortle|A maioria dos objetos fica no nível 0.
+4|Em fevereiro de 2025, qual asteroide chegou a ter cerca de 3% de chance estimada de atingir a Terra em 2032, antes de ser descartado?|2024 YR4|Apophis|Bennu|Ryugu|Novas observações reduziram o risco para quase zero.
+4|O que é um "cometa rasante" (sungrazer)?|Cometa que passa extremamente perto do Sol|Cometa que passa perto da Terra|Cometa sem cauda|Cometa de outra galáxia|Muitos se desintegram no processo.
+4|Qual elemento costuma ser abundante em meteoritos metálicos, junto com o ferro?|Níquel|Ouro|Urânio|Chumbo|Ao serem cortados, mostram as "figuras de Widmanstätten".
+5|O que são os "condritos carbonáceos"?|Meteoritos primitivos, ricos em carbono e às vezes com aminoácidos|Meteoritos de ferro|Rochas lunares|Fragmentos de Marte|O meteorito de Murchison (1969) é um exemplo famoso.
+5|Como os cientistas sabem que alguns meteoritos vieram de Marte?|Gases presos neles têm a mesma composição da atmosfera marciana medida pelas sondas Viking|Porque são vermelhos|Porque caíram à noite|Porque têm água|O meteorito ALH84001 ficou famoso por isso.
+5|Em que ano o Bendegó foi transportado da Bahia para o Rio de Janeiro?|1888|1784|1922|1950|A viagem, por terra e por mar, durou meses.
+5|Qual é a massa aproximada do Bendegó?|Cerca de 5,4 toneladas|Cerca de 500 kg|Cerca de 60 toneladas|Cerca de 50 kg|É um meteorito metálico.
+5|O que é o "Cinturão Principal"?|A região de asteroides entre as órbitas de Marte e Júpiter|O cinturão de Kuiper|Os anéis de Saturno|A Nuvem de Oort|Apesar dos filmes, os asteroides ali ficam muito distantes uns dos outros.
+5|Qual sonda visitou os asteroides Vesta e Ceres?|Dawn|Rosetta|NEAR Shoemaker|Hayabusa|Foi a primeira a orbitar dois corpos diferentes além da Terra.
+5|Qual foi a primeira sonda a pousar num asteroide, em 2001?|NEAR Shoemaker, no asteroide Eros|Hayabusa|OSIRIS-REx|Rosetta|O pouso não estava previsto no plano original.
+5|O que a missão europeia Hera vai investigar?|Os efeitos do impacto da DART no sistema Dídimo-Dimorfo|O cometa Halley|A lua Europa|O Sol|Foi lançada em outubro de 2024.
+5|Qual meteorito caiu em Santa Filomena (PE) em 2020, gerando uma "corrida" de caçadores de meteoritos?|Santa Filomena|Bendegó|Uberaba|Angra dos Reis|Caiu em agosto de 2020, numa chuva de fragmentos.
+5|Qual é o nome do grupo de cometas que vêm de fragmentações de um grande cometa e passam rente ao Sol?|Grupo Kreutz|Família Júpiter|Troianos|Centauros|O sungrazer "Grande Cometa de 1882" pertence a esse grupo.

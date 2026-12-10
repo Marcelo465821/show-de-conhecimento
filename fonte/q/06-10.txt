@@ -1,0 +1,51 @@
+#TEMA Constelações e como encontrá-las no céu
+1|Qual constelação é a mais conhecida do céu do Hemisfério Sul e aparece na bandeira do Brasil?|Cruzeiro do Sul|Ursa Maior|Órion|Escorpião|É usada para encontrar o Polo Sul celeste.
+1|Como são chamadas popularmente as três estrelas alinhadas no "cinturão" de Órion?|Três Marias|Três Reis Magos apenas|Três Irmãs|Três Luzes|Em outros lugares, são chamadas de Três Reis Magos.
+1|O que é uma constelação?|Uma região do céu com um grupo de estrelas que formam um desenho imaginário|Um grupo de planetas|Uma galáxia próxima|Um tipo de estrela|As estrelas de uma constelação podem estar a distâncias muito diferentes.
+1|Quantas constelações oficiais são reconhecidas pela União Astronômica Internacional?|88|12|48|100|Elas cobrem todo o céu, sem sobras.
+1|Qual é a estrela mais brilhante do céu noturno?|Sírius|Estrela Polar|Betelgeuse|Antares|Fica na constelação do Cão Maior.
+1|Qual constelação tem a forma de um escorpião, com uma estrela vermelha no "coração"?|Escorpião|Órion|Leão|Touro|A estrela vermelha é Antares.
+1|Qual é a estrela vermelha brilhante no "ombro" de Órion?|Betelgeuse|Rigel|Sírius|Aldebarã|É uma supergigante vermelha.
+1|O aglomerado das Plêiades, chamado no Brasil de "Sete Estrelo", fica em qual constelação?|Touro|Órion|Gêmeos|Escorpião|A olho nu, vemos de seis a sete estrelas.
+1|Quantos signos (constelações do zodíaco tradicional) existem?|12|7|88|24|O Sol também passa pela constelação do Serpentário.
+1|Qual é o sistema estelar mais próximo do Sol?|Alfa Centauri|Sírius|Plêiades|Betelgeuse|A estrela Próxima Centauri fica a cerca de 4,2 anos-luz.
+2|Como encontrar o Polo Sul celeste usando o Cruzeiro do Sul?|Prolongando o braço maior da cruz cerca de quatro vezes e meia|Seguindo as Três Marias|Olhando para a Lua|Seguindo a Via Láctea para o norte|Do ponto encontrado, desce-se uma linha reta até o horizonte para achar o Sul.
+2|Quais estrelas brilhantes, perto do Cruzeiro do Sul, são chamadas de "guardas" ou "ponteiros"?|Alfa e Beta Centauri|Sírius e Canopus|Rigel e Betelgeuse|Vega e Altair|Ajudam a não confundir o Cruzeiro verdadeiro com o "falso cruzeiro".
+2|A Estrela Polar pode ser vista na maior parte do Brasil?|Não; fica abaixo do horizonte para quem está bem ao sul do Equador|Sim, sempre|Sim, só no inverno|Sim, ao meio-dia|Só é visível, bem baixa, no extremo norte do país.
+2|Em que época do ano Órion aparece bem no céu do início da noite, no Brasil?|Verão (dezembro a março)|Inverno (junho a agosto)|Só na primavera|O ano todo, sempre no mesmo lugar|No inverno, quem domina o céu noturno é o Escorpião.
+2|Qual é a segunda estrela mais brilhante do céu noturno, muito alta no céu brasileiro?|Canopus|Sírius|Vega|Polaris|Fica na constelação de Carina (Quilha).
+2|Qual é a constelação com menor área no céu?|Cruzeiro do Sul|Órion|Ursa Menor|Lira|Mesmo pequena, é muito fácil de reconhecer.
+2|Qual é a maior constelação do céu em área?|Hidra|Ursa Maior|Órion|Virgem|Lembra uma serpente marinha comprida.
+2|O "Grande Carro" (ou "Caçarola"), famoso no Hemisfério Norte, faz parte de qual constelação?|Ursa Maior|Ursa Menor|Órion|Cassiopeia|É um asterismo, não uma constelação oficial.
+2|O que é um asterismo?|Um desenho de estrelas conhecido que não é uma constelação oficial|Um asteroide|Uma constelação do zodíaco|Uma nebulosa|As Três Marias são um exemplo.
+2|Por que as constelações visíveis à noite mudam ao longo do ano?|Por causa do movimento da Terra ao redor do Sol|Porque as estrelas se movem rápido|Por causa da Lua|Por causa das nuvens|Em cada época, o lado noturno da Terra aponta para outra parte do céu.
+3|Quais são as duas galáxias-satélite da Via Láctea visíveis a olho nu no céu do Hemisfério Sul?|Nuvens de Magalhães|Andrômeda e Triângulo|Sombrero e Redemoinho|M87 e Centauro A|Parecem pedaços soltos da Via Láctea.
+3|O que é o "Saco de Carvão", ao lado do Cruzeiro do Sul?|Uma nebulosa escura que bloqueia a luz das estrelas atrás dela|Um buraco negro|Uma região sem estrelas de verdade|Uma galáxia|É bem visível em céus escuros.
+3|Na astronomia dos povos Guarani, qual grande ave é formada com o Cruzeiro do Sul e as nuvens escuras da Via Láctea?|Ema|Arara|Tucano|Gavião|Seu aparecimento ao anoitecer marca a chegada do inverno no Sul do Brasil.
+3|Qual é a estrela azulada brilhante no "pé" de Órion?|Rigel|Betelgeuse|Bellatrix|Saiph|É uma supergigante azul.
+3|Quem catalogou 48 constelações clássicas no livro Almagesto, no século II?|Ptolomeu|Galileu|Copérnico|Hiparco|Muitas foram mantidas na lista oficial moderna.
+3|Qual astrônomo francês criou várias constelações do céu austral no século XVIII, como Telescópio e Microscópio?|Nicolas-Louis de Lacaille|Charles Messier|Edmond Halley|Tycho Brahe|Ele observou o céu a partir da Cidade do Cabo.
+3|Qual é a 13ª constelação pela qual o Sol passa, fora dos signos tradicionais?|Serpentário (Ofiúco)|Órion|Baleia|Pégaso|O Sol a atravessa no fim de novembro e início de dezembro.
+3|Qual estrela brilhante marca o "olho" do Touro?|Aldebarã|Antares|Sírius|Arcturo|É uma gigante alaranjada.
+3|Por que, no Brasil, Órion parece estar "de cabeça para baixo" em relação aos desenhos europeus?|Porque o observamos do Hemisfério Sul|Porque a constelação gira com o tempo|Por erro dos livros|Por causa da Lua|No Brasil, Rigel costuma aparecer acima de Betelgeuse.
+3|Qual é o nome da quinta estrela, menos brilhante, do Cruzeiro do Sul?|Intrometida (Épsilon Crucis)|Magalhães|Estrela de Davi|Mimosa|Mimosa é a Beta Crucis.
+4|Em que ano a União Astronômica Internacional oficializou a lista das 88 constelações?|1922|1500|1800|1969|Os limites oficiais foram traçados por Eugène Delporte em 1930.
+4|Qual é a estrela mais brilhante do Cruzeiro do Sul?|Acrux (Alfa Crucis)|Gacrux|Mimosa|Intrometida|Fica no pé da cruz.
+4|Qual estrela do Cruzeiro do Sul tem cor avermelhada?|Gacrux (Gama Crucis)|Acrux|Mimosa|Delta Crucis|Fica no topo da cruz.
+4|O que é o "falso cruzeiro"?|Um asterismo maior, formado por estrelas das constelações Vela e Carina, que pode ser confundido com o Cruzeiro do Sul|Um planeta|Uma constelação oficial|Um cometa|Não tem estrelas "guardas" ao lado.
+4|O mito grego diz que Órion e Escorpião nunca aparecem juntos no céu. Isso se explica porque:|Ficam em lados quase opostos do céu|Um é muito mais fraco|Um só aparece no Hemisfério Norte|Os gregos erraram|Quando um nasce, o outro se põe.
+4|Qual constelação dos povos Tupi, associada ao Órion e às Plêiades, anuncia o verão no Norte do Brasil?|Homem Velho|Ema|Anta do Norte|Veado|Seu nome indígena é Tuya.
+4|Por que as estrelas nascem cerca de 4 minutos mais cedo a cada dia?|O dia sideral é cerca de 4 minutos mais curto que o dia solar|Porque o Sol acelera|Por causa da Lua|Por causa do fuso horário|Em um mês, isso dá cerca de 2 horas.
+4|O que é o "Triângulo de Verão", famoso no Hemisfério Norte?|Asterismo formado por Vega, Deneb e Altair|Três planetas alinhados|Três Marias|Constelação oficial|No Brasil, é bem visível no inverno.
+4|Quais são as duas estrelas principais da constelação de Gêmeos?|Castor e Pólux|Rigel e Betelgeuse|Sírius e Prócion|Vega e Altair|Na mitologia, eram irmãos gêmeos.
+4|O que é a "eclíptica"?|O caminho aparente do Sol no céu ao longo do ano, pelo qual passam as constelações do zodíaco|O equador celeste|A Via Láctea|A órbita da Lua|Os planetas também ficam perto dela.
+5|Qual estrela de Órion teve uma queda incomum de brilho entre 2019 e 2020, chamada "Grande Escurecimento"?|Betelgeuse|Rigel|Bellatrix|Mintaka|A causa principal foi uma nuvem de poeira expelida pela estrela.
+5|Por que se diz que as estrelas de uma constelação não estão "juntas" de verdade?|Estão a distâncias muito diferentes, apenas alinhadas na nossa visão|Porque se movem rápido|Porque são de galáxias diferentes|Porque não existem mais|Por exemplo, as estrelas de Órion ficam de centenas a quase mil anos-luz.
+5|Qual é a distância aproximada da Terra até Sírius?|8,6 anos-luz|4,2 anos-luz|100 anos-luz|1.000 anos-luz|Ela é brilhante por ser próxima e luminosa.
+5|O que é a "precessão" no contexto das constelações?|Mudança lenta da posição do polo celeste, que altera a "estrela polar" ao longo de milênios|O nascer diário das estrelas|O brilho das estrelas|O movimento da Lua|Em cerca de 12 mil anos, Vega será a estrela polar do norte.
+5|Qual estrela fraca marca aproximadamente o Polo Sul celeste?|Sigma do Oitante|Acrux|Canopus|Achernar|É pouco brilhante, por isso usamos o Cruzeiro do Sul para achar o polo.
+5|Qual estrela brilhante marca o fim do rio Erídano, a constelação do rio celeste?|Achernar|Fomalhaut|Canopus|Sírius|Seu nome vem do árabe e significa "fim do rio".
+5|Qual é o nome da constelação austral criada em homenagem a um instrumento de navegação, perto do Polo Sul celeste?|Oitante|Bússola apenas|Relógio|Sextante|Também existe a constelação da Bússola (Pyxis).
+5|Qual catálogo de objetos do céu, como nebulosas e aglomerados, foi criado no século XVIII para evitar confusões com cometas?|Catálogo Messier|Catálogo de Ptolomeu|Almagesto|Catálogo Hipparcos|Inclui 110 objetos, como M42, a Nebulosa de Órion.
+5|Qual é a nebulosa visível a olho nu abaixo das Três Marias?|Nebulosa de Órion (M42)|Nebulosa do Caranguejo|Nebulosa da Águia|Nebulosa do Anel|É um berçário de estrelas a cerca de 1.300 anos-luz.
+5|Qual é o nome da principal estrela da constelação de Leão, perto da eclíptica?|Régulo|Arcturo|Espiga|Altair|Significa "pequeno rei".

@@ -1,0 +1,51 @@
+#TEMA Robôs que exploram Marte
+1|Como se chama o robô (jipe) da Nasa que pousou em Marte em 2021?|Perseverance|Curiosity|Sojourner|Spirit|Pousou na cratera Jezero.
+1|Qual robô da Nasa explora Marte desde 2012?|Curiosity|Perseverance|Opportunity|Viking 1|Pousou na cratera Gale.
+1|Qual foi o primeiro helicóptero a voar em outro planeta?|Ingenuity|Dragonfly|Curiosity|Phoenix|Voou em Marte pela primeira vez em abril de 2021.
+1|Por que os robôs de Marte procuram sinais de água?|Porque a água é essencial para a vida como conhecemos|Para encher tanques|Para gerar eletricidade|Porque Marte é coberto de oceanos|Indícios mostram que Marte teve rios e lagos.
+1|Como os robôs de Marte se comunicam com a Terra?|Por ondas de rádio, muitas vezes via satélites em órbita de Marte|Por cabos|Por sinais de luz|Por correio|Os orbitadores funcionam como retransmissores.
+1|Qual foi o primeiro jipe-robô a andar em Marte, em 1997?|Sojourner|Spirit|Curiosity|Zhurong|Fazia parte da missão Mars Pathfinder.
+1|Quais eram os robôs gêmeos que pousaram em Marte em 2004?|Spirit e Opportunity|Curiosity e Perseverance|Viking 1 e 2|Sojourner e Zhurong|Ambos superaram muito a duração prevista.
+1|Qual país, além dos EUA, conseguiu operar um jipe em Marte, em 2021?|China|Rússia|Índia|Japão|O jipe chinês se chama Zhurong.
+1|Qual é a cor do céu de Marte durante o dia, na maior parte do tempo?|Tom amarelado ou caramelo|Azul intenso|Verde|Preto|A poeira fina muda a cor da luz.
+1|Quanto tempo um sinal de rádio leva entre a Terra e Marte?|Entre cerca de 4 e 24 minutos|1 segundo|Cerca de 1 hora|Cerca de 1 dia|Depende da distância entre os planetas.
+2|Por que os robôs de Marte não podem ser dirigidos "ao vivo" como um carrinho de controle remoto?|Por causa do atraso nas comunicações|Porque são automáticos demais|Porque não têm rodas|Porque não há sinal em Marte|Eles recebem comandos e executam parte das tarefas sozinhos.
+2|Qual fonte de energia move o Curiosity e o Perseverance?|Gerador nuclear de radioisótopos (plutônio-238)|Painéis solares|Baterias recarregadas da Terra|Gasolina|Painéis solares sofriam com a poeira.
+2|O Spirit e o Opportunity usavam qual fonte de energia?|Painéis solares|Energia nuclear|Combustível líquido|Vento|A poeira acumulada nos painéis era um desafio.
+2|A missão do Opportunity foi planejada para 90 sóis. Quanto tempo ele realmente funcionou?|Cerca de 14 anos|90 dias|2 anos|6 meses|Parou após uma grande tempestade de poeira em 2018.
+2|Quantos voos o helicóptero Ingenuity fez, ao todo?|72|5|10|200|Estava planejado para apenas 5 voos de teste.
+2|Qual é a principal missão do Perseverance?|Buscar sinais de vida antiga e coletar amostras de rochas|Construir casas|Medir o vento apenas|Plantar árvores|Os tubos de amostras devem um dia vir à Terra.
+2|O que o instrumento MOXIE, a bordo do Perseverance, demonstrou?|Produção de oxigênio a partir do gás carbônico de Marte|Extração de petróleo|Produção de água potável|Geração de energia nuclear|Pode ajudar futuras missões tripuladas.
+2|Qual foi a primeira missão americana a pousar com sucesso em Marte, em 1976?|Viking 1|Mariner 4|Sojourner|Pathfinder|Buscou sinais de vida no solo marciano.
+2|Qual sonda da Nasa pousou em 2018 para estudar o interior de Marte com um sismômetro?|InSight|Phoenix|Curiosity|Maven|Registrou mais de 1.300 "martemotos".
+2|O que a sonda Phoenix encontrou perto do polo norte de Marte, em 2008?|Gelo de água sob o solo|Petróleo|Bactérias vivas|Ouro|Raspou o solo e viu o gelo sublimar.
+3|O Perseverance levou o primeiro microfone a funcionar em Marte. O que ele permitiu?|Gravar os sons de Marte, como o vento e o helicóptero|Falar com marcianos|Ouvir rádio|Ligar para a Terra|O som se propaga de forma diferente na atmosfera rarefeita.
+3|Como o Curiosity pousou em Marte, em 2012?|Baixado por cabos a partir de um "guindaste aéreo" com foguetes|Dentro de airbags que quicavam|De paraquedas direto no chão|Pousando como avião|O mesmo sistema foi usado pelo Perseverance.
+3|Como o Spirit e o Opportunity chegaram ao solo de Marte?|Envoltos em airbags que quicaram na superfície|Com guindaste aéreo|Com asas|Pendurados num balão|A Pathfinder também usou airbags em 1997.
+3|O que significa a expressão "sete minutos de terror"?|O tempo da entrada, descida e pouso em Marte, sem controle em tempo real|O tempo de viagem até Marte|Uma tempestade marciana|O tempo de vida de um robô|O pouso termina antes de o sinal chegar à Terra.
+3|O que aconteceu com o Spirit em 2009?|Ficou atolado em areia fofa e depois parou de se comunicar|Foi atingido por um meteoro|Voltou à Terra|Caiu num vulcão|A missão foi encerrada oficialmente em 2011.
+3|Qual país árabe tem uma sonda (Hope) em órbita de Marte desde 2021?|Emirados Árabes Unidos|Arábia Saudita|Egito|Catar|Estuda a atmosfera e o clima marcianos.
+3|Qual país asiático colocou uma sonda em órbita de Marte na primeira tentativa, em 2014?|Índia|China|Japão|Coreia do Sul|A missão Mangalyaan custou menos que muitos filmes de Hollywood.
+3|Qual gás, detectado pelo Curiosity em variações misteriosas, interessa aos cientistas por poder ter origem biológica?|Metano|Oxigênio puro|Hélio|Neônio|Também pode ter origem geológica.
+3|Qual país conseguiu o primeiro pouso suave em Marte, em 1971, embora a sonda tenha transmitido só por segundos?|União Soviética (Mars 3)|Estados Unidos|China|Índia|Uma tempestade de poeira pode ter danificado a sonda.
+3|Por que se escolheu a cratera Jezero para o Perseverance?|Foi um antigo lago com um delta de rio, bom para preservar sinais de vida|Por ser a mais quente|Por ter gelo na superfície|Por ser plana e sem rochas|Deltas acumulam sedimentos finos.
+4|Quem deu o nome "Perseverance" ao jipe da Nasa?|Um estudante americano, num concurso escolar|O presidente dos EUA|Um astronauta|Um cientista europeu|Alexander Mather tinha 13 anos.
+4|Qual é a massa aproximada do Perseverance?|Cerca de 1 tonelada|Cerca de 10 kg|Cerca de 10 toneladas|Cerca de 100 kg|É do tamanho de um carro pequeno.
+4|Qual é o nome do robô europeu planejado para perfurar o solo de Marte em busca de vida?|Rosalind Franklin|Beagle 2|Huygens|Philae|O lançamento está previsto para 2028.
+4|O que a missão Mars Sample Return pretende fazer?|Trazer à Terra as amostras coletadas pelo Perseverance|Levar pessoas a Marte|Construir uma base|Lançar outro helicóptero|O plano passou por revisões por causa do custo.
+4|Qual é a pressão atmosférica média em Marte, comparada à da Terra?|Menos de 1%|Cerca de 50%|Igual|O dobro|Por isso a água líquida não dura muito na superfície.
+4|Qual objeto histórico o helicóptero Ingenuity levou a bordo, em homenagem ao primeiro voo motorizado dos EUA?|Um pedaço do tecido da asa do avião dos irmãos Wright|Uma pena de águia|Uma moeda|Uma bandeira|O tecido veio do Flyer de 1903.
+4|Qual robô fez uma famosa "selfie" com o braço, unindo várias fotos?|Curiosity|Sojourner|Viking 2|Phoenix|As fotos foram combinadas para esconder o braço.
+4|Qual tempestade encerrou a missão do Opportunity, em 2018?|Uma tempestade de poeira que cobriu o planeta inteiro|Uma nevasca|Um terremoto|Um furacão de gelo|A poeira bloqueou a luz para os painéis solares.
+4|O que é o "sol" em Marte?|O dia marciano, de cerca de 24 h 39 min|O nome do Sol visto de Marte|A temperatura máxima|Uma estação do ano|As missões contam o tempo em sóis.
+4|Qual é a temperatura média aproximada em Marte?|Cerca de −60 °C|Cerca de 20 °C|Cerca de −200 °C|Cerca de 100 °C|Pode variar muito entre o dia e a noite.
+5|Quem deu o nome ao helicóptero Ingenuity?|Uma estudante americana, Vaneeza Rupani, num concurso|Um engenheiro da Nasa|Um astronauta|O presidente dos EUA|O nome significa "engenhosidade".
+5|Qual instrumento do Curiosity usa um laser para vaporizar rochas e analisar sua composição à distância?|ChemCam|MOXIE|SHERLOC|SEIS|O laser atinge alvos a até 7 m.
+5|Qual instrumento do InSight detectou os "martemotos"?|SEIS (sismômetro)|ChemCam|MOXIE|HiRISE|Ajudou a medir o núcleo de Marte.
+5|Qual câmera da sonda orbital MRO tira fotos de alta resolução de Marte, a ponto de ver jipes na superfície?|HiRISE|Mastcam-Z|ChemCam|MARDI|Fotografou até o paraquedas do Perseverance.
+5|Qual foi a sonda europeia que falhou ao pousar em Marte em 2003 e só foi encontrada por fotos em 2015?|Beagle 2|Schiaparelli|Mars Express|Philae|Abriu parcialmente seus painéis.
+5|O "Mount Sharp" (Aeolis Mons), escalado pelo Curiosity, fica no centro de qual cratera?|Gale|Jezero|Gusev|Endeavour|Suas camadas registram a história do clima de Marte.
+5|O Perseverance carregou um mosaico de sinais secretos no paraquedas. O que estava codificado nele?|A frase "Dare Mighty Things" e coordenadas do JPL|O nome de todos os engenheiros|Uma mensagem para marcianos|Uma música|Foi decifrado por internautas poucas horas após o pouso.
+5|Como se chama a rocha com "manchas de leopardo" encontrada pelo Perseverance em 2024, considerada uma possível bioassinatura?|Cheyava Falls|Bendegó|Barnacle Bill|Ligeia|Os cientistas destacam que não é uma prova de vida.
+5|A missão chinesa Tianwen-1, que levou o Zhurong, foi inédita por quê?|Colocou em Marte orbitador, módulo de pouso e jipe numa única missão|Trouxe amostras|Levou astronautas|Pousou em Fobos|Foi a primeira missão interplanetária independente da China.
+5|O que o instrumento SHERLOC, do Perseverance, procura?|Compostos orgânicos e minerais usando espectroscopia|Água subterrânea por radar|Oxigênio do ar|Tremores|O nome é uma homenagem a Sherlock Holmes; sua câmera de apoio chama-se WATSON.

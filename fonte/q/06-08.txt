@@ -1,0 +1,51 @@
+#TEMA Auroras, chuvas de meteoros e outros fenômenos do céu
+1|O que causa as auroras polares?|Partículas do Sol que interagem com o campo magnético e a atmosfera da Terra|Reflexo do gelo|Raios de tempestade|Luz da Lua|São mais comuns perto dos polos.
+1|Como se chama a aurora vista perto do Polo Norte?|Aurora boreal|Aurora austral|Aurora solar|Aurora lunar|Perto do Polo Sul, é a aurora austral.
+1|Qual é a cor mais comum das auroras?|Verde|Azul-escuro|Laranja|Branca|É produzida pelo oxigênio a cerca de 100 a 250 km de altura.
+1|O que é uma "estrela cadente"?|Um meteoro, rastro de luz de uma partícula queimando na atmosfera|Uma estrela que caiu|Um avião|Um satélite|Não tem nada a ver com estrelas.
+1|O que é uma chuva de meteoros?|Período em que muitos meteoros aparecem vindos de uma mesma região do céu|Chuva de pedras no chão|Chuva com granizo|Queda de satélites|Ocorre quando a Terra atravessa restos deixados por cometas.
+1|Qual chuva de meteoros famosa acontece em agosto?|Perseidas|Geminídeas|Leônidas|Quadrântidas|Seu auge costuma ser por volta de 12 de agosto.
+1|O que é o arco-íris?|Separação da luz do Sol em cores pelas gotas de chuva|Reflexo de uma aurora|Luz de satélites|Um tipo de nuvem|Para vê-lo, o Sol precisa estar atrás de você.
+1|O que atrapalha a observação de estrelas nas cidades?|Poluição luminosa|O vento|O frio|O barulho|A luz artificial ilumina o céu.
+1|Como reconhecer a Estação Espacial Internacional no céu?|Um ponto muito brilhante que cruza o céu em poucos minutos, sem piscar|Uma estrela parada|Um ponto que pisca em vermelho e verde|Um rastro de fumaça|É vista perto do amanhecer e do anoitecer.
+1|O que é a Via Láctea vista no céu escuro?|Uma faixa esbranquiçada formada pela luz de bilhões de estrelas da nossa galáxia|Uma nuvem de chuva|Fumaça de queimadas|A cauda de um cometa|Só é bem vista longe das luzes das cidades.
+2|O que determina a frequência das auroras ao longo dos anos?|O ciclo de atividade do Sol, de cerca de 11 anos|As estações do ano apenas|As fases da Lua|O clima da Terra|No máximo solar, as auroras são mais frequentes.
+2|Qual gás produz as cores azuladas e arroxeadas das auroras?|Nitrogênio|Oxigênio|Hélio|Hidrogênio|O vermelho vem do oxigênio em grandes altitudes.
+2|O que é o "radiante" de uma chuva de meteoros?|Ponto do céu de onde os meteoros parecem sair|O meteoro mais brilhante|O cometa de origem|A hora de pico|A chuva recebe o nome da constelação do radiante.
+2|Qual chuva de meteoros de dezembro está entre as mais intensas do ano?|Geminídeas|Perseidas|Líridas|Oriônidas|Sua origem é o asteroide 3200 Faetonte.
+2|Qual cometa dá origem às chuvas Eta Aquáridas e Oriônidas?|Halley|Swift-Tuttle|Tempel-Tuttle|Hale-Bopp|A Terra cruza a trilha do Halley duas vezes por ano.
+2|Qual chuva de meteoros é boa para observar do Hemisfério Sul em maio?|Eta Aquáridas|Perseidas|Quadrântidas|Úrsidas|O radiante fica mais alto no céu austral.
+2|O que é um bólido?|Um meteoro muito brilhante, às vezes com explosão|Uma estrela gigante|Um planeta|Um satélite artificial|Pode ser mais brilhante que a Lua cheia.
+2|O que são os halos ao redor do Sol ou da Lua?|Anéis de luz causados por cristais de gelo em nuvens altas|Reflexos dos oceanos|Auroras|Poeira de vulcões|O mais comum tem raio de 22°.
+2|O que é o parélio ("cão de sol")?|Manchas brilhantes ao lado do Sol, causadas por cristais de gelo|Um segundo Sol real|Um planeta|Uma explosão solar|Aparecem a cerca de 22° do Sol.
+2|Por que o céu fica avermelhado no pôr do sol?|A luz atravessa mais atmosfera e o azul é mais espalhado, sobrando o vermelho|O Sol muda de cor|Por causa da poluição apenas|Porque o Sol esfria|É o espalhamento de Rayleigh.
+3|Qual foi a grande tempestade solar de 1859 que causou auroras vistas perto dos trópicos?|Evento Carrington|Evento Tunguska|Evento Halley|Evento Maunder|Também provocou falhas nos telégrafos.
+3|Em maio de 2024, uma tempestade geomagnética de nível máximo (G5) foi a primeira desde:|2003|1859|1989|2020|Auroras foram vistas em latitudes muito baixas.
+3|Qual índice mede a atividade geomagnética e ajuda a prever auroras?|Índice Kp|Índice UV|Índice Richter|Índice Beaufort|Vai de 0 a 9.
+3|Qual cometa é a origem da chuva Perseidas?|Swift-Tuttle|Halley|Encke|NEOWISE|Ele passa perto do Sol a cada cerca de 133 anos.
+3|Qual chuva de meteoros produziu uma "tempestade" histórica em 1833, com milhares de meteoros por hora?|Leônidas|Perseidas|Geminídeas|Draconídeas|Ocorre em novembro.
+3|O que significa a taxa ZHR de uma chuva de meteoros?|Número de meteoros por hora em condições ideais, com radiante no zênite|A velocidade dos meteoros|O tamanho dos meteoros|A temperatura do céu|Na prática, vemos menos que a ZHR.
+3|O que é o "raio verde"?|Um breve clarão verde no topo do Sol no instante em que ele se põe ou nasce|Uma aurora|Um laser|Um meteoro verde|É mais visível no mar, com horizonte limpo.
+3|O que é a luz zodiacal?|Brilho fraco em forma de cone, causado pela luz do Sol refletida em poeira do Sistema Solar|A luz de constelações|Uma aurora|Poluição luminosa|É vista no oeste após o crepúsculo ou no leste antes do amanhecer.
+3|O que são as nuvens noctilucentes?|Nuvens muito altas, na mesosfera, que brilham após o pôr do sol|Nuvens de chuva|Fumaça de foguete|Nuvens de poeira do Saara|Ficam a cerca de 80 km de altura.
+3|O que é o "cinturão de Vênus"?|Faixa rosada no céu do lado oposto ao Sol, logo após o pôr do sol|Os anéis de Vênus|Uma aurora|Uma chuva de meteoros|Abaixo dela aparece a sombra azulada da própria Terra.
+4|Por que no arco-íris duplo as cores do arco externo aparecem invertidas?|A luz sofre duas reflexões dentro das gotas|Por causa da poluição|Porque são dois sóis|Por ilusão|Entre os dois arcos, o céu fica mais escuro (faixa de Alexandre).
+4|O que é o fenômeno STEVE, identificado com ajuda de fotógrafos amadores?|Uma faixa luminosa violeta no céu, diferente das auroras comuns|Um cometa|Um satélite|Uma nuvem noctilucente|O nome surgiu de forma bem-humorada nas redes e depois virou sigla.
+4|O que são os "sprites" vermelhos?|Descargas luminosas acima de tempestades, na alta atmosfera|Meteoros vermelhos|Auroras de Marte|Reflexos de vulcões|Duram milésimos de segundo.
+4|O que é o "airglow" (luminescência atmosférica)?|Brilho fraco e constante da alta atmosfera, mesmo sem auroras|Reflexo da cidade|Luz da Lua|Brilho de satélites|Pode ser verde, vermelho ou amarelado em fotos de longa exposição.
+4|Que outro planeta tem auroras intensas, alimentadas também por sua lua vulcânica Io?|Júpiter|Mercúrio|Vênus|Marte apenas|O Hubble e o James Webb fotografaram essas auroras.
+4|O que são os "trens" de pontos luminosos em fila no céu, vistos com frequência desde 2019?|Satélites Starlink recém-lançados|Meteoros|OVNIs|Estrelas cadentes|Preocupam astrônomos por interferirem nas observações.
+4|Qual chuva de meteoros, de janeiro, tem nome de uma constelação que não existe mais?|Quadrântidas|Geminídeas|Leônidas|Oriônidas|Vem da antiga constelação Quadrans Muralis.
+4|O que é a "Gegenschein" (contraluz)?|Brilho tênue no ponto do céu oposto ao Sol, causado por poeira interplanetária|Uma aurora|Um eclipse|Um cometa|É ainda mais fraca que a luz zodiacal.
+4|Qual escala classifica a escuridão do céu para observação astronômica?|Escala de Bortle|Escala Kp|Escala Beaufort|Escala Mohs|Vai de 1 (céu excelente) a 9 (centro de cidade).
+4|A que velocidade os meteoros entram na atmosfera terrestre?|Entre cerca de 11 e 72 km por segundo|Cerca de 100 km/h|Cerca de 1 km/s|Velocidade da luz|Por isso o ar ao redor fica incandescente.
+5|Qual comprimento de onda corresponde à linha verde típica das auroras?|557,7 nanômetros|400 nanômetros|700 nanômetros|1 milímetro|É uma emissão do oxigênio atômico.
+5|Em que altitude os meteoros costumam se tornar visíveis?|Cerca de 80 a 120 km|Cerca de 10 km|Cerca de 1.000 km|Cerca de 1 km|A maioria se desintegra antes de 70 km.
+5|O que é o "oval auroral"?|Faixa em forma de anel ao redor de cada polo magnético onde as auroras são mais frequentes|O formato das auroras|Uma nuvem|A órbita de um satélite|Cresce em direção ao Equador nas tempestades fortes.
+5|O que é uma ejeção de massa coronal?|Enorme nuvem de plasma lançada pelo Sol, que pode causar tempestades geomagnéticas|Um tipo de cometa|Uma mancha solar|Um eclipse|Leva de um a três dias para chegar à Terra.
+5|Qual fenômeno brilhante pode acontecer quando painéis de antigos satélites refletem o Sol?|"Flares" de satélites, como os antigos clarões dos Iridium|Auroras|Eclipses|Halos|Os satélites Iridium de primeira geração foram desativados.
+5|O que é a "Anomalia do Atlântico Sul"?|Região sobre a América do Sul e o Atlântico onde o campo magnético terrestre é mais fraco|Uma aurora no Brasil|Uma chuva de meteoros|Uma corrente marinha|Satélites sofrem mais falhas ao passarem por ela.
+5|Por que a Lua cheia atrapalha a observação de chuvas de meteoros?|Seu brilho ofusca os meteoros mais fracos|Ela desvia os meteoros|Ela muda o radiante|Não atrapalha|O ideal é observar em noites sem Lua.
+5|Qual é a origem dos "meteoros esporádicos"?|Partículas que não pertencem a nenhuma chuva de meteoros conhecida|Satélites|Restos de foguetes|Estrelas|Aparecem em qualquer noite, poucos por hora.
+5|Em que horário da noite costuma-se ver mais meteoros?|Depois da meia-noite, até o amanhecer|Logo após o pôr do sol|Ao meio-dia|Sempre igual|De madrugada, a Terra "avança de frente" contra as partículas.
+5|Qual é o nome do fenômeno que faz as estrelas "piscarem"?|Cintilação, causada pela turbulência da atmosfera|Rotação das estrelas|Eclipses|Pulsação estelar|Os planetas cintilam menos, por mostrarem um pequeno disco.

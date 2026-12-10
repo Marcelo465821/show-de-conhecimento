@@ -1,0 +1,51 @@
+#TEMA Missões Apollo e a exploração da Lua
+1|Qual missão levou os primeiros seres humanos à superfície da Lua?|Apollo 11|Apollo 13|Gemini 4|Vostok 1|O pouso aconteceu em 20 de julho de 1969.
+1|Quem foi o primeiro ser humano a pisar na Lua?|Neil Armstrong|Buzz Aldrin|Yuri Gagarin|Michael Collins|Aldrin desceu cerca de 20 minutos depois.
+1|Qual país realizou as missões Apollo?|Estados Unidos|União Soviética|China|Reino Unido|O programa era da Nasa.
+1|Quem foi o primeiro ser humano a ir ao espaço, em 1961?|Yuri Gagarin|Neil Armstrong|Alan Shepard|Valentina Tereshkova|Era um cosmonauta soviético.
+1|Qual foi o segundo homem a pisar na Lua?|Buzz Aldrin|Michael Collins|Neil Armstrong|John Glenn|Ele também estava na Apollo 11.
+1|Por que as pegadas dos astronautas continuam intactas na Lua?|Não há vento nem chuva para apagá-las|Elas foram cimentadas|Há guardas na Lua|O solo é magnético|Podem durar milhões de anos.
+1|Qual missão Apollo sofreu uma explosão a caminho da Lua, mas trouxe a tripulação de volta em segurança?|Apollo 13|Apollo 11|Apollo 17|Apollo 8|Ocorreu em abril de 1970.
+1|Quantas pessoas caminharam na Lua durante o programa Apollo?|12|2|6|24|Em seis pousos bem-sucedidos.
+1|Qual foi a última missão Apollo a pousar na Lua?|Apollo 17|Apollo 20|Apollo 13|Apollo 15|Aconteceu em dezembro de 1972.
+1|Qual era o nome do foguete gigante usado nas missões Apollo?|Saturn V|Atlas|Soyuz|Falcon 9|Continua entre os mais potentes já lançados.
+2|Qual astronauta da Apollo 11 permaneceu em órbita da Lua enquanto os outros pousavam?|Michael Collins|Buzz Aldrin|Neil Armstrong|Jim Lovell|Pilotava o módulo de comando Columbia.
+2|Como se chamava o módulo lunar da Apollo 11?|Eagle (Águia)|Columbia|Falcon|Apollo|O módulo de comando era o Columbia.
+2|Em qual região da Lua a Apollo 11 pousou?|Mar da Tranquilidade|Mar da Serenidade|Oceano das Tempestades|Polo Sul lunar|Os "mares" são planícies de lava solidificada.
+2|Qual presidente americano lançou o desafio de levar o homem à Lua até o fim da década de 1960?|John F. Kennedy|Richard Nixon|Dwight Eisenhower|Lyndon Johnson|O discurso mais famoso foi em 1962, na Universidade Rice.
+2|Qual missão foi a primeira a levar astronautas em órbita da Lua, em dezembro de 1968?|Apollo 8|Apollo 11|Apollo 1|Apollo 10|Tirou a famosa foto "Nascer da Terra" (Earthrise).
+2|Qual tragédia ocorreu com a Apollo 1, em 1967?|Um incêndio na cápsula durante um teste matou os três astronautas|Explodiu na Lua|Perdeu-se no espaço|Caiu no mar|O acidente levou a grandes mudanças de segurança.
+2|Qual veículo os astronautas usaram para percorrer a Lua nas últimas missões Apollo?|Jipe lunar (Lunar Roving Vehicle)|Bicicleta|Moto espacial|Helicóptero|Foi usado nas Apollo 15, 16 e 17.
+2|Qual foi a primeira mulher a ir ao espaço, em 1963?|Valentina Tereshkova|Sally Ride|Mae Jemison|Eileen Collins|Era soviética e voou na Vostok 6.
+2|Qual programa da Nasa pretende levar novamente astronautas à Lua, incluindo a primeira mulher?|Artemis|Apollo 2.0|Gemini|Skylab|O nome é o da irmã gêmea de Apolo na mitologia.
+2|Qual foi a primeira sonda a pousar suavemente na Lua, em 1966?|Luna 9 (URSS)|Surveyor 1|Apollo 11|Ranger 7|Enviou as primeiras fotos tiradas da superfície.
+3|Quantos quilos de rochas e solo lunar as missões Apollo trouxeram, aproximadamente?|382 kg|10 kg|1.000 kg|50 kg|As amostras ainda são estudadas hoje.
+3|Qual astronauta jogou golfe na Lua, durante a Apollo 14?|Alan Shepard|Neil Armstrong|Pete Conrad|Gene Cernan|Shepard também foi o primeiro americano no espaço.
+3|Quem foi o último homem a caminhar na Lua?|Gene Cernan|Harrison Schmitt|Neil Armstrong|John Young|Deixou a superfície em 14 de dezembro de 1972.
+3|Qual foi o único cientista (geólogo) a caminhar na Lua?|Harrison Schmitt|Buzz Aldrin|Alan Bean|Charlie Duke|Participou da Apollo 17.
+3|A Apollo 12 pousou perto de uma sonda americana anterior. Qual?|Surveyor 3|Luna 9|Ranger 7|Lunar Orbiter 1|Os astronautas trouxeram peças da sonda para estudo.
+3|Qual frase famosa foi dita pela tripulação da Apollo 13 ao relatar a pane?|"Houston, temos um problema"|"A Águia pousou"|"Um pequeno passo para o homem"|"Estamos indo para casa"|A frase original foi "Houston, we've had a problem".
+3|O que significou a frase "A Águia pousou" (The Eagle has landed)?|O anúncio do pouso do módulo lunar da Apollo 11|O lançamento do foguete|A volta à Terra|O nome de um avião|Foi dita por Neil Armstrong.
+3|Qual foi o primeiro objeto feito pelo homem a atingir a Lua, em 1959?|Luna 2 (URSS)|Apollo 8|Sputnik 1|Explorer 1|Foi um impacto, não um pouso suave.
+3|Qual país foi o quarto a pousar na Lua, e o primeiro perto do polo sul lunar, em 2023?|Índia|Japão|Israel|Coreia do Sul|A missão foi a Chandrayaan-3.
+3|Quanto tempo durou, aproximadamente, a viagem da Terra até a Lua nas missões Apollo?|Cerca de 3 dias|Cerca de 3 horas|Cerca de 3 semanas|Cerca de 3 meses|A missão Apollo 11 inteira durou cerca de 8 dias.
+4|Quantos pousos tripulados na Lua o programa Apollo realizou?|6|7|3|12|Apollo 11, 12, 14, 15, 16 e 17.
+4|Qual missão Artemis, sem tripulação, foi lançada em novembro de 2022?|Artemis I|Artemis II|Artemis III|Artemis 0|A cápsula Orion contornou a Lua e voltou à Terra.
+4|Qual é o nome do foguete do programa Artemis?|SLS (Space Launch System)|Saturn V|Falcon Heavy|Ariane 6|É um dos foguetes mais potentes já construídos.
+4|Qual empresa realizou, em 2024, o primeiro pouso lunar de uma missão privada, com o módulo Odysseus?|Intuitive Machines|SpaceX|Blue Origin|Boeing|O módulo tombou ao pousar, mas funcionou por alguns dias.
+4|O que significava a sigla LEM nas missões Apollo?|Módulo de Excursão Lunar|Lançador Espacial Moderno|Laboratório de Exploração Marciana|Linha de Energia Móvel|Era o módulo que pousava na superfície.
+4|Por que o céu aparece preto nas fotos tiradas na Lua, mesmo de dia?|Não há atmosfera para espalhar a luz do Sol|Porque era sempre noite|Por defeito das câmeras|Por causa da sombra da Terra|Também por isso as estrelas quase não aparecem nas fotos com exposição curta.
+4|A missão soviética Luna 16, de 1970, foi a primeira a:|Trazer amostras da Lua por uma sonda robótica|Levar um cosmonauta à Lua|Fotografar Marte|Pousar em Vênus|Trouxe cerca de 100 gramas de solo lunar.
+4|O Lunokhod 1, de 1970, foi o primeiro:|Veículo robótico (jipe) a explorar outro corpo celeste|Astronauta soviético na Lua|Satélite artificial|Telescópio espacial|Era controlado a partir da Terra.
+4|Qual é o nome da nave da Apollo 11 que trouxe os astronautas de volta à Terra?|Columbia|Eagle|Orion|Soyuz|O módulo de comando caiu no Oceano Pacífico.
+4|Qual foi a maior distância da Terra já alcançada por seres humanos, num recorde que vem da missão Apollo 13?|Cerca de 400 mil km|Cerca de 40 mil km|Cerca de 1 milhão de km|Cerca de 150 milhões de km|A trajetória de emergência passou pelo lado oculto da Lua.
+5|Qual era o nome do primeiro astronauta a pilotar o jipe lunar, na Apollo 15?|David Scott|James Irwin|Neil Armstrong|John Young|Irwin também estava a bordo.
+5|O que a Apollo 15 deixou na Lua em homenagem aos astronautas e cosmonautas mortos?|A pequena estátua "Astronauta Caído"|Uma placa de ouro gigante|Um telescópio|Um monumento de pedra|A pequena escultura de alumínio é do artista Paul Van Hoeydonck.
+5|Qual astronauta da Apollo 16 deixou uma foto de família na superfície lunar?|Charlie Duke|Alan Bean|Pete Conrad|Edgar Mitchell|A foto continua lá até hoje.
+5|Por que a Apollo 13 não conseguiu pousar na Lua?|Explosão de um tanque de oxigênio no módulo de serviço|Falha no foguete na decolagem|Doença de um astronauta|Tempestade solar|A tripulação usou o módulo lunar como "bote salva-vidas".
+5|Qual empresa americana fez, em março de 2025, o primeiro pouso lunar privado totalmente bem-sucedido, com o módulo Blue Ghost?|Firefly Aerospace|Intuitive Machines|Astrobotic|ispace|O módulo operou durante todo o dia lunar previsto.
+5|Qual era a idade de Neil Armstrong quando pisou na Lua?|38 anos|25 anos|50 anos|45 anos|Ele nasceu em 1930.
+5|Qual missão Apollo testou o módulo lunar a cerca de 15 km da superfície, sem pousar, em maio de 1969?|Apollo 10|Apollo 9|Apollo 8|Apollo 7|Foi o "ensaio geral" do pouso.
+5|Quantos astronautas viajaram até a Lua (em órbita ou na superfície) no programa Apollo?|24|12|36|9|Três deles foram duas vezes.
+5|Qual é o nome do principal instrumento sísmico deixado pelas missões Apollo para detectar "terremotos lunares"?|Sismômetros do ALSEP|Retrorrefletor|Câmera Hasselblad|Detector de vento solar|Mostraram que a Lua ainda tem tremores.
+5|O código "Tranquility Base" (Base da Tranquilidade) foi usado para:|Identificar o local de pouso da Apollo 11 nas comunicações|O nome do foguete|A cápsula de retorno|O centro de controle|Armstrong anunciou o pouso a partir dali.

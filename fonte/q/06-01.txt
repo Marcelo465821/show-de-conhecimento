@@ -1,0 +1,51 @@
+#TEMA Planetas do Sistema Solar e suas características
+1|Quais planetas do Sistema Solar não têm nenhuma lua?|Mercúrio e Vênus|Marte e Júpiter|Terra e Marte|Urano e Netuno|Todos os outros planetas têm ao menos uma lua.
+1|Quantas luas tem o planeta Marte?|2|1|0|16|São Fobos e Deimos.
+1|Qual é o único planeta conhecido com água líquida estável na superfície?|Terra|Marte|Vênus|Netuno|Marte tem gelo e, no passado, teve rios e lagos.
+1|Qual planeta é o mais brilhante no céu noturno, depois da Lua?|Vênus|Júpiter|Marte|Saturno|Suas nuvens refletem muito a luz do Sol.
+1|Como são chamados os quatro planetas mais próximos do Sol?|Rochosos (telúricos)|Gasosos|Gelados|Anões|Mercúrio, Vênus, Terra e Marte.
+1|Júpiter e Saturno são chamados de:|Gigantes gasosos|Planetas rochosos|Planetas-anões|Gigantes de gelo|São formados principalmente de hidrogênio e hélio.
+1|Urano e Netuno são classificados como:|Gigantes de gelo|Gigantes gasosos iguais a Júpiter|Planetas rochosos|Planetas-anões|Têm mais água, amônia e metano que Júpiter e Saturno.
+1|Qual planeta tem cor azulada por causa do metano em sua atmosfera?|Netuno|Marte|Mercúrio|Júpiter|Urano também é azul-esverdeado pelo mesmo motivo.
+1|Qual planeta é conhecido por suas tempestades enormes e faixas coloridas de nuvens?|Júpiter|Mercúrio|Vênus|Marte|As faixas são correntes de nuvens em direções opostas.
+1|Qual planeta-anão foi o nono planeta até 2006?|Plutão|Ceres|Éris|Haumea|Foi reclassificado pela União Astronômica Internacional.
+2|Qual é o maior vulcão conhecido do Sistema Solar?|Monte Olimpo, em Marte|Mauna Kea, na Terra|Monte Fuji|Maxwell Montes, em Vênus|Tem cerca de 22 km de altura, mais que o dobro do Everest.
+2|Qual planeta tem o dia mais curto, girando em torno de si em cerca de 10 horas?|Júpiter|Terra|Mercúrio|Netuno|Sua rotação rápida achata os polos.
+2|Quanto tempo Mercúrio leva para dar uma volta ao redor do Sol?|Cerca de 88 dias|365 dias|12 anos|30 dias|É o ano mais curto do Sistema Solar.
+2|Quanto dura, aproximadamente, o ano de Marte?|687 dias terrestres|365 dias|200 dias|12 anos|É quase o dobro do ano terrestre.
+2|Qual planeta seria capaz de "flutuar" numa banheira gigante, por ter densidade menor que a da água?|Saturno|Júpiter|Netuno|Terra|Sua densidade média é de cerca de 0,69 g/cm³.
+2|Qual é o planeta mais denso do Sistema Solar?|Terra|Júpiter|Mercúrio|Saturno|Seu núcleo de ferro e níquel contribui para isso.
+2|Qual é a gravidade em Marte, comparada à da Terra?|Cerca de 38%|Cerca de 90%|O dobro|Cerca de 5%|Uma pessoa de 80 kg "pesaria" como 30 kg lá.
+2|Qual planeta tem temperaturas que variam de cerca de −180 °C à noite a mais de 400 °C de dia?|Mercúrio|Vênus|Marte|Terra|Quase sem atmosfera, ele não retém calor.
+2|Qual é o principal gás da atmosfera de Vênus?|Gás carbônico|Oxigênio|Nitrogênio|Hidrogênio|Há também nuvens de ácido sulfúrico.
+2|Como se chama o gigantesco sistema de cânions de Marte?|Valles Marineris|Olympus Mons|Grand Canyon marciano|Hellas Planitia|Tem cerca de 4.000 km de comprimento.
+3|Quem descobriu Urano, em 1781?|William Herschel|Galileu Galilei|Johannes Kepler|Isaac Newton|Foi o primeiro planeta descoberto com telescópio.
+3|Netuno foi descoberto em 1846 graças a:|Cálculos matemáticos que previram sua posição|Um acaso com binóculos|Uma sonda espacial|Uma lenda antiga|Urbain Le Verrier fez os cálculos; Johann Galle o observou.
+3|Qual planeta tem os ventos mais rápidos do Sistema Solar, passando de 2.000 km/h?|Netuno|Júpiter|Terra|Mercúrio|É também o planeta mais distante do Sol.
+3|Qual sonda é a única a ter visitado Urano e Netuno?|Voyager 2|Voyager 1|Cassini|New Horizons|Passou por Urano em 1986 e por Netuno em 1989.
+3|A pressão atmosférica na superfície de Vênus é cerca de quantas vezes a da Terra?|92 vezes|2 vezes|Igual|1.000 vezes|Equivale a estar a quase 1 km de profundidade no mar.
+3|Que formato tem a estranha corrente de nuvens no polo norte de Saturno?|Hexágono|Círculo perfeito|Triângulo|Espiral dupla|Cada lado é maior que o diâmetro da Terra.
+3|Qual planeta tem o campo magnético mais forte do Sistema Solar?|Júpiter|Terra|Saturno|Netuno|Ele gera intensos cinturões de radiação.
+3|Qual sonda encerrou sua missão em 2017 mergulhando de propósito na atmosfera de Saturno?|Cassini|Juno|Galileo|Pioneer 11|O "Grande Final" evitou contaminar luas que podem ter vida.
+3|Qual sonda da Nasa orbita Júpiter desde 2016?|Juno|Cassini|Magellan|Dawn|Estuda o interior e o campo magnético do planeta.
+3|Qual objeto do cinturão de asteroides é classificado como planeta-anão?|Ceres|Vesta|Pallas|Éris|Foi visitado pela sonda Dawn.
+4|A descoberta de qual objeto, maior que Plutão em massa, levou à criação da categoria "planeta-anão"?|Éris|Ceres|Sedna|Makemake|Foi descoberto em 2005.
+4|Qual planeta tem a atmosfera mais fria do Sistema Solar, chegando a cerca de −224 °C?|Urano|Netuno|Plutão|Saturno|Mesmo mais perto do Sol que Netuno, emite pouco calor interno.
+4|As fases de Vênus, observadas por Galileu, foram uma prova a favor de qual modelo?|Heliocêntrico|Geocêntrico|Do universo estático|Da Terra plana|Só faziam sentido se Vênus girasse ao redor do Sol.
+4|Quais são os três critérios da UAI (2006) para um corpo ser planeta?|Orbitar o Sol, ser quase esférico e ter "limpado" sua órbita|Ter lua, ter atmosfera e ser rochoso|Ser maior que a Lua, ter anéis e água|Ter campo magnético, rotação e órbita circular|Plutão não cumpre o terceiro critério.
+4|Quanto tempo dura um dia solar em Marte, chamado "sol"?|Cerca de 24 h 39 min|Cerca de 10 h|Cerca de 88 dias|Exatamente 24 h|É bem parecido com o dia terrestre.
+4|Qual sonda da Nasa mapeou Vênus por radar nos anos 1990, atravessando as nuvens?|Magellan|Venera 7|Mariner 10|Akatsuki|Mapeou 98% da superfície.
+4|Qual país conseguiu os primeiros pousos de sondas na superfície de Vênus?|União Soviética|Estados Unidos|Japão|China|As sondas Venera sobreviveram poucos minutos ao calor e à pressão.
+4|A sonda BepiColombo, a caminho de Mercúrio, é uma parceria entre:|Agência Espacial Europeia e Japão|Nasa e Rússia|China e Índia|Brasil e Argentina|A chegada a Mercúrio estava prevista para o fim de 2026.
+4|Qual é a temperatura média aproximada da superfície de Vênus?|Cerca de 465 °C|Cerca de 25 °C|Cerca de −50 °C|Cerca de 100 °C|Quente o bastante para derreter chumbo.
+4|Os anéis de Urano foram descobertos em qual ano?|1977|1610|1989|2006|Foram detectados ao observar uma estrela passando por trás do planeta.
+5|Qual planeta é o mais próximo, em média, de todos os outros planetas, ao longo do tempo?|Mercúrio|Vênus|Terra|Marte|Por ficar sempre perto do Sol, nunca se afasta muito de nenhum planeta.
+5|Saturno ultrapassou Júpiter em número de luas conhecidas após anúncios de 2023 e 2025. Quantas luas Saturno tem, aproximadamente?|Mais de 270|Cerca de 80|Cerca de 30|Cerca de 1.000|Em 2025 foram anunciadas 128 novas luas de Saturno.
+5|Por que Mercúrio, sendo o mais próximo do Sol, não é o planeta mais quente?|Não tem atmosfera densa para reter o calor|Porque gira rápido demais|Porque é coberto de gelo|Porque fica na sombra de Vênus|O efeito estufa extremo deixa Vênus mais quente.
+5|O que é a "zona habitável" de uma estrela?|Região em que um planeta pode ter água líquida na superfície|A área onde ficam os asteroides|A região dentro do Sol|O local onde há oxigênio no espaço|A Terra fica dentro da zona habitável do Sol.
+5|Qual é o período de rotação de Vênus em torno de si?|Cerca de 243 dias terrestres|Cerca de 24 horas|Cerca de 10 horas|Cerca de 58 dias|Mercúrio gira em cerca de 59 dias.
+5|Quantas vezes o diâmetro de Júpiter é maior que o da Terra, aproximadamente?|11 vezes|3 vezes|50 vezes|100 vezes|O Sol, por sua vez, tem cerca de 109 vezes o diâmetro da Terra.
+5|Qual corpo do Sistema Solar tem a maior parte da massa total do sistema?|O Sol, com mais de 99,8%|Júpiter|Saturno|O cinturão de Kuiper|Júpiter tem mais massa que todos os outros planetas somados.
+5|Qual planeta tem uma inclinação axial muito parecida com a da Terra, gerando estações?|Marte|Vênus|Júpiter|Mercúrio|O eixo marciano está inclinado cerca de 25°.
+5|Qual é o nome da enorme bacia de impacto no hemisfério sul de Marte?|Hellas Planitia|Valles Marineris|Tharsis|Gale|Tem mais de 2.000 km de diâmetro.
+5|Os "planetas-anões" reconhecidos pela UAI incluem Plutão, Éris, Ceres, Makemake e:|Haumea|Titã|Vesta|Caronte|Haumea tem forma alongada e gira muito rápido.
