@@ -1,0 +1,51 @@
+#TEMA Espécies raras e seus habitats
+1|O panda-gigante vive naturalmente em qual país?|China|Japão|Índia|Tailândia|Vive em florestas de bambu nas montanhas.
+1|Em qual país vive o kakapo, um papagaio noturno que não voa?|Nova Zelândia|Austrália|Brasil|Madagascar|Restam pouco mais de 200 indivíduos.
+1|O axolote, salamandra que mantém as brânquias na fase adulta, vive naturalmente em:|Lagos e canais de Xochimilco, no México|Rios da Amazônia|Lagos da Suíça|Rios do Japão|Corre grande risco de extinção na natureza.
+1|O gorila-da-montanha vive em qual região?|Montanhas Virunga e florestas próximas, na África Central|Himalaia|Andes|Alpes|É encontrado em Ruanda, Uganda e RD Congo.
+1|Qual é o maior primata das Américas, ameaçado e típico da Mata Atlântica?|Muriqui|Bugio|Macaco-prego|Sagui|É conhecido por ser pacífico.
+1|Qual ave extinta, da ilha Maurício, se tornou símbolo da extinção causada pelo homem?|Dodô|Pinguim|Avestruz|Kiwi|Desapareceu no fim do século XVII.
+1|Qual organismo internacional publica a Lista Vermelha de espécies ameaçadas?|IUCN (União Internacional para a Conservação da Natureza)|ONU|Unesco|OMS|Classifica as espécies em categorias de risco.
+1|O orangotango vive em quais ilhas?|Bornéu e Sumatra|Java e Bali|Filipinas e Japão|Madagascar e Sri Lanka|Sofre com o desmatamento para plantações de palma.
+1|Qual é o maior lagarto ameaçado que vive em algumas ilhas da Indonésia?|Dragão-de-komodo|Iguana-marinha|Teiú|Monitor-do-nilo|Está protegido em um parque nacional.
+1|O peixe-boi-marinho, ameaçado no Brasil, vive principalmente em qual região?|Litoral do Nordeste|Litoral do Sul|Rios do Pantanal|Lagoas do Cerrado|Há centros de reabilitação em Pernambuco e Alagoas.
+2|Qual mamífero marinho do Golfo da Califórnia é o mais ameaçado do mundo, com cerca de dez indivíduos?|Vaquita|Baleia-azul|Peixe-boi|Golfinho-rotador|Morre preso em redes de pesca ilegal.
+2|Quantas fêmeas restam do rinoceronte-branco-do-norte?|2|200|0|50|O último macho morreu em 2018; cientistas tentam técnicas de reprodução assistida.
+2|Qual felino ameaçado vive no extremo oriente da Rússia e no nordeste da China?|Leopardo-de-amur|Leopardo-das-neves|Tigre-de-bengala|Lince-ibérico|Sua população tem se recuperado lentamente.
+2|Qual peixe, considerado "fóssil vivo", foi redescoberto em 1938 na África do Sul?|Celacanto|Piranha|Pirarucu|Tubarão-baleia|Pensava-se que estava extinto havia milhões de anos.
+2|Qual ave foi descoberta em 1996 na Chapada do Araripe, no Ceará, e é uma das mais ameaçadas do Brasil?|Soldadinho-do-araripe|Ararinha-azul|Tuiuiú|Tucano-toco|Tem coloração branca, preta e um topete vermelho.
+2|Qual primata foi descoberto em 1990 no litoral do Paraná?|Mico-leão-de-cara-preta|Mico-leão-dourado|Muriqui-do-norte|Sagui-de-tufos-brancos|Vive em áreas de restinga e floresta da região do Lagamar.
+2|Qual golfinho é considerado o mais ameaçado do Atlântico Sul Ocidental?|Toninha (franciscana)|Boto-cinza|Golfinho-rotador|Golfinho-nariz-de-garrafa|Morre com frequência em redes de pesca.
+2|Qual pato brasileiro é um dos mais raros das Américas, vivendo em rios limpos do Cerrado?|Pato-mergulhão|Pato-do-mato|Marreca-pé-vermelho|Irerê|Há populações na Serra da Canastra e no Jalapão.
+2|O que significa a categoria "Criticamente em Perigo" da IUCN?|Risco extremamente alto de extinção na natureza|Espécie extinta|Espécie sem risco|Espécie domesticada|É a categoria mais grave antes de "Extinta na natureza".
+2|Qual acordo internacional, de 1973, controla o comércio de espécies ameaçadas?|CITES|Protocolo de Kyoto|Acordo de Paris|Convenção de Ramsar|O Brasil é signatário.
+3|O okapi, parente da girafa com listras nas pernas, vive em qual país?|República Democrática do Congo|Quênia|Etiópia|Namíbia|Só foi conhecido pela ciência ocidental em 1901.
+3|O saola, chamado de "unicórnio asiático", foi descoberto em qual ano?|1992|1850|1950|2015|Vive nas montanhas entre o Vietnã e o Laos e quase nunca é visto.
+3|Qual arara ameaçada vive no Raso da Catarina, na Bahia?|Arara-azul-de-lear|Arara-vermelha|Arara-canindé|Ararinha-azul|Alimenta-se principalmente de coquinhos da palmeira licuri.
+3|Qual era o nome da última tartaruga-gigante da ilha Pinta, em Galápagos, morta em 2012?|George Solitário|Jonathan|Harriet|Tu'i Malila|Sua morte significou a extinção da subespécie.
+3|Qual é o mamífero mais traficado do mundo, por suas escamas e carne?|Pangolim|Rinoceronte|Elefante|Tigre|Todas as espécies estão protegidas pela CITES.
+3|O tilacino ("tigre-da-tasmânia") é considerado extinto desde quando?|1936|1800|1990|2010|O último indivíduo conhecido morreu num zoológico.
+3|Em que ano morreu Martha, a última pomba-passageira, ave que já foi das mais numerosas do mundo?|1914|1850|1950|1990|A caça em massa a extinguiu.
+3|O lince-ibérico, que já foi o felino mais ameaçado do mundo, vive em quais países?|Espanha e Portugal|Rússia e China|Canadá e EUA|Índia e Nepal|Em 2024, passou de "Em Perigo" para "Vulnerável".
+3|Qual condor norte-americano chegou a ter só 22 indivíduos e foi recuperado com reprodução em cativeiro?|Condor-da-califórnia|Condor-dos-andes|Urubu-rei|Águia-careca|Hoje há centenas de aves.
+3|Qual réptil "fóssil vivo" da Nova Zelândia não é um lagarto, mas o último representante de um grupo antigo?|Tuatara|Iguana|Camaleão|Gecko|Seu grupo viveu ao lado dos dinossauros.
+4|Em que ano o panda-gigante passou de "Em Perigo" para "Vulnerável" na Lista Vermelha?|2016|1990|2005|2023|A mudança refletiu o aumento da população e das áreas protegidas.
+4|Qual órgão brasileiro publica o Livro Vermelho da Fauna Brasileira Ameaçada de Extinção?|ICMBio|Ibama apenas|Embrapa|IBGE|A lista nacional é atualizada periodicamente pelo Ministério do Meio Ambiente.
+4|Qual ave-símbolo da Mata Atlântica, chamada "harpia", é a maior águia das Américas?|Gavião-real|Carcará|Gavião-carijó|Urubu-rei|Suas garras são maiores que as de um urso-pardo.
+4|Qual espécie de orangotango foi descrita em 2017 e é o grande primata mais ameaçado?|Orangotango-de-tapanuli|Orangotango-de-bornéu|Orangotango-de-sumatra|Bonobo|Restam menos de 800 indivíduos.
+4|O pinguim-africano vive em quais países?|África do Sul e Namíbia|Antártida e Chile|Argentina e Brasil|Austrália e Nova Zelândia|Em 2024 foi classificado como "Criticamente em Perigo".
+4|Qual tartaruga marinha gigante desova no litoral do Espírito Santo, na região de Regência?|Tartaruga-de-couro|Tartaruga-verde|Tartaruga-oliva|Tartaruga-cabeçuda|É a maior tartaruga do mundo.
+4|Qual veado brasileiro de grande porte vive em áreas alagadas e é ameaçado pela perda de habitat?|Cervo-do-pantanal|Veado-catingueiro|Veado-mateiro|Veado-campeiro|É o maior cervídeo da América do Sul.
+4|O íbis-de-crista (íbis-japonês) chegou a quase desaparecer. Onde sobreviveram os últimos indivíduos selvagens, em 1981?|China|Japão|Coreia|Rússia|Programas de reprodução o reintroduziram no Japão.
+4|O que é uma espécie endêmica?|Espécie que só existe naturalmente em uma região específica|Espécie em extinção|Espécie trazida de fora|Espécie doméstica|Ilhas costumam ter muitas espécies endêmicas.
+4|O que significa a sigla "EW" na Lista Vermelha da IUCN?|Extinta na natureza, sobrevivendo só em cativeiro|Em perigo de inverno|Espécie selvagem|Espécie de água|A ararinha-azul já esteve nessa categoria.
+5|Quantos indivíduos de muriqui-do-norte restam aproximadamente na natureza?|Menos de 1.000|Cerca de 50 mil|Cerca de 10 mil|Cerca de 100 mil|Vivem em fragmentos de Mata Atlântica de MG e ES.
+5|O mico-leão-dourado se recuperou graças a reintroduções e corredores florestais em qual estado?|Rio de Janeiro|Bahia|Espírito Santo|Paraná|Em 2003, passou de "Criticamente em Perigo" para "Em Perigo".
+5|Qual técnica de "resgate genético" foi usada em 2021 para clonar o furão-de-patas-negras?|Clonagem a partir de células congeladas de um indivíduo morto em 1988|Fertilização com outra espécie|Mutação induzida|Captura de selvagens|A fêmea clonada recebeu o nome de Elizabeth Ann.
+5|Qual sapo dourado da Costa Rica desapareceu no fim dos anos 1980, tornando-se símbolo da crise dos anfíbios?|Sapo-dourado (Incilius periglenes)|Rã-touro|Sapo-cururu|Rã-de-vidro|O fungo quitrídio e o clima estão entre as causas suspeitas.
+5|Qual doença causada por fungo dizimou populações de anfíbios no mundo, inclusive no Brasil?|Quitridiomicose|Raiva|Febre amarela|Gripe aviária|É causada pelo fungo Batrachochytrium dendrobatidis.
+5|Qual ave brasileira foi considerada "extinta na natureza" e voltou a ser solta na Caatinga a partir de 2022?|Ararinha-azul|Arara-azul-grande|Soldadinho-do-araripe|Jacutinga|As solturas ocorreram em Curaçá, na Bahia.
+5|O que é uma "espécie guarda-chuva" na conservação?|Espécie cuja proteção acaba protegendo muitas outras do mesmo habitat|Espécie que vive em árvores|Espécie que protege da chuva|Espécie de cogumelo|Grandes predadores como a onça-pintada são exemplos.
+5|O "efeito Allee" ajuda a explicar por que populações muito pequenas:|Podem declinar ainda mais por dificuldade de encontrar parceiros e se defender|Crescem mais rápido|Ficam imunes a doenças|Migram para outros continentes|É um desafio para espécies raras.
+5|Qual é o nome do projeto de banco genético que guarda células congeladas de espécies ameaçadas?|"Zoológico congelado" (Frozen Zoo)|Arca de Noé espacial|Banco de Sementes|Museu de Cera|O mais famoso fica em San Diego, nos EUA.
+5|O que é o "efeito gargalo" (bottleneck) em populações ameaçadas?|Perda de variabilidade genética após uma queda drástica no número de indivíduos|Aumento de mutações benéficas|Migração em massa|Ganho de peso|Os guepardos atuais têm pouca diversidade genética por isso.

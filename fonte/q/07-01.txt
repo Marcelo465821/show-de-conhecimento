@@ -1,0 +1,51 @@
+#TEMA Recordes animais de velocidade, tamanho e longevidade
+1|Qual é o animal terrestre mais rápido do mundo?|Guepardo|Leão|Cavalo|Avestruz|Pode passar de 100 km/h em arrancadas curtas.
+1|Qual é o maior animal que já existiu na Terra?|Baleia-azul|Tiranossauro|Elefante-africano|Tubarão-baleia|Pode passar de 30 m de comprimento.
+1|Qual é o animal mais alto do mundo?|Girafa|Elefante|Avestruz|Camelo|Pode chegar a cerca de 5,5 m de altura.
+1|Qual é a maior ave do mundo?|Avestruz|Ema|Albatroz|Condor|Também bota o maior ovo entre as aves vivas.
+1|Qual é o maior peixe do mundo?|Tubarão-baleia|Tubarão-branco|Baleia-azul|Peixe-lua|A baleia-azul é um mamífero, não um peixe.
+1|Qual é o maior roedor do mundo?|Capivara|Castor|Rato-gigante|Paca|Pode pesar mais de 60 kg.
+1|Qual é a ave mais rápida do mundo em mergulho?|Falcão-peregrino|Águia-real|Beija-flor|Andorinha|Ultrapassa 300 km/h ao mergulhar sobre a presa.
+1|Qual é o maior animal terrestre atual?|Elefante-africano-da-savana|Hipopótamo|Rinoceronte-branco|Girafa|Pode pesar mais de 6 toneladas.
+1|Qual mamífero é famoso por ser extremamente lento?|Bicho-preguiça|Coala|Tatu|Tamanduá|Seu metabolismo é muito baixo.
+1|Qual é a menor ave do mundo?|Beija-flor-abelha|Pardal|Cambacica|Tico-tico|Vive em Cuba e mede cerca de 5 a 6 cm.
+2|Qual é o maior felino do mundo?|Tigre|Leão|Onça-pintada|Leopardo|O tigre-siberiano é a maior subespécie.
+2|Qual é o maior primata do mundo?|Gorila|Chimpanzé|Orangotango|Muriqui|Machos adultos podem passar de 180 kg.
+2|Qual ave tem a maior envergadura de asas do mundo?|Albatroz-errante|Condor-dos-andes|Águia-harpia|Pelicano|Pode passar de 3 m de ponta a ponta.
+2|Qual réptil vivo é o maior do mundo?|Crocodilo-de-água-salgada|Sucuri|Dragão-de-komodo|Tartaruga-de-couro|Machos podem passar de 6 m.
+2|Qual é a cobra mais pesada do mundo?|Sucuri-verde|Píton-reticulada|Naja-real|Jiboia|A píton-reticulada é a mais comprida.
+2|Qual animal tem a mordida mais forte já medida?|Crocodilo-de-água-salgada|Leão|Tubarão-branco|Hiena|A força foi medida em estudos de campo.
+2|Quanto tempo dura a gestação de uma elefanta?|Cerca de 22 meses|9 meses|3 meses|5 anos|É a mais longa entre os mamíferos terrestres.
+2|Quantas vértebras tem o pescoço de uma girafa?|7|30|15|2|O mesmo número do pescoço humano, mas muito maiores.
+2|Qual inseto é considerado um dos voadores mais rápidos?|Libélula|Borboleta|Mosca-doméstica|Abelha|Também é uma caçadora muito eficiente.
+2|Qual é o maior mamífero terrestre da América do Sul?|Anta|Onça-pintada|Capivara|Queixada|Pode passar de 250 kg.
+3|Qual vertebrado tem a maior longevidade conhecida, estimada em séculos?|Tubarão-da-groenlândia|Tartaruga-de-galápagos|Elefante|Baleia-azul|Estudos estimam idades de 270 a quase 400 anos.
+3|Qual mamífero é considerado o mais longevo, podendo passar de 200 anos?|Baleia-da-groenlândia|Elefante-asiático|Ser humano|Orca|Arpões antigos foram encontrados em baleias vivas.
+3|Qual animal terrestre vivo mais velho conhecido é uma tartaruga que vive na ilha de Santa Helena?|Jonathan|George Solitário|Harriet|Tu'i Malila|Ele nasceu por volta de 1832.
+3|Qual água-viva é chamada de "imortal" por conseguir rejuvenescer?|Turritopsis dohrnii|Caravela-portuguesa|Vespa-do-mar|Água-viva-juba-de-leão|Ela pode voltar ao estágio de pólipo.
+3|Qual animal tem os maiores olhos do reino animal?|Lula-colossal|Baleia-azul|Avestruz|Coruja|Cada olho pode ter cerca de 27 cm.
+3|Qual animal emite os sons mais altos do reino animal?|Cachalote|Leão|Bugio|Elefante|Seus cliques podem passar de 230 decibéis na água.
+3|Qual é o maior invertebrado conhecido?|Lula-colossal|Polvo-gigante|Caranguejo-aranha-japonês|Água-viva-juba-de-leão|Pode pesar cerca de meia tonelada.
+3|Qual é o menor mamífero do mundo em massa?|Musaranho-etrusco|Morcego-abelha|Camundongo|Sagui-pigmeu|Pesa cerca de 2 gramas.
+3|Quantas batidas por minuto pode chegar o coração de um beija-flor em atividade?|Mais de 1.000|Cerca de 60|Cerca de 200|Cerca de 20|Em repouso noturno, entra em torpor e o ritmo cai muito.
+3|Qual animal salta, em relação ao próprio tamanho, uma das maiores distâncias?|Pulga|Canguru|Gafanhoto|Sapo|Pode saltar cerca de 100 vezes o próprio comprimento.
+4|Quanto pode pesar o coração de uma baleia-azul?|Cerca de 180 kg|Cerca de 1 kg|Cerca de 2 toneladas|Cerca de 20 kg|É do tamanho aproximado de um carro pequeno.
+4|Qual antílope norte-americano é um dos mais rápidos e mantém alta velocidade por longas distâncias?|Antilocapra (pronghorn)|Gnu|Impala|Alce|Supera o guepardo em resistência.
+4|Que molusco teve a idade de 507 anos estimada pelos anéis de sua concha?|O quahog-oceânico "Ming"|A ostra-gigante|O caramujo-africano|O náutilo|Foi coletado na Islândia em 2006.
+4|Qual é a cobra mais comprida do mundo?|Píton-reticulada|Sucuri-verde|Naja-real|Jiboia|Pode passar de 7 m de comprimento.
+4|Qual ave pode correr a cerca de 70 km/h?|Avestruz|Ema|Seriema|Pinguim-imperador|Suas pernas fortes compensam a incapacidade de voar.
+4|Quanto pode pesar a língua de uma baleia-azul?|Cerca de 2,7 toneladas|Cerca de 10 kg|Cerca de 100 kg|Cerca de 20 toneladas|Pesa tanto quanto um elefante.
+4|Qual peixe é frequentemente citado como um dos mais rápidos do oceano?|Agulhão-vela|Tubarão-baleia|Peixe-palhaço|Bacalhau|As estimativas mais altas de velocidade são debatidas.
+4|O sapinho brasileiro Brachycephalus pulex é famoso por quê?|É um dos menores vertebrados conhecidos, com cerca de 7 mm|É o maior sapo do mundo|É venenoso como uma cobra|Vive no deserto|Vive na Mata Atlântica da Bahia.
+4|Qual animal tem o maior cérebro do reino animal?|Cachalote|Elefante|Baleia-azul|Golfinho|Pode pesar cerca de 8 kg.
+4|Qual é o maior lagarto do mundo?|Dragão-de-komodo|Iguana-verde|Teiú|Monitor-do-nilo|Pode passar de 3 m e 70 kg.
+5|Qual foi a maior velocidade registrada de um falcão-peregrino em mergulho?|Cerca de 389 km/h|Cerca de 150 km/h|Cerca de 500 km/h|Cerca de 250 km/h|É o animal mais rápido do planeta.
+5|Qual técnica permitiu estimar a idade do tubarão-da-groenlândia?|Datação por radiocarbono do cristalino dos olhos|Contagem de dentes|Anéis nas vértebras|Tamanho das barbatanas|O cristalino se forma antes do nascimento.
+5|Qual é o peso aproximado do ovo de avestruz?|Cerca de 1,4 kg|Cerca de 100 g|Cerca de 5 kg|Cerca de 300 g|Equivale a cerca de 24 ovos de galinha.
+5|Qual é a profundidade recorde de mergulho registrada para um mamífero, alcançada pela baleia-bicuda-de-cuvier?|Cerca de 3.000 m|Cerca de 300 m|Cerca de 10.000 m|Cerca de 1.000 m|Ela também ficou mais de 3 horas submersa.
+5|Qual é a maior distância percorrida por uma ave em voo sem escalas, segundo registros com rastreadores?|Mais de 13.000 km, por um fuselo (maçarico-de-bico-virado)|Cerca de 2.000 km|Cerca de 50.000 km|Cerca de 500 km|Ele voou do Alasca até a Tasmânia em 2022.
+5|O que é a "regra de Bergmann" em zoologia?|Animais de uma mesma linhagem tendem a ser maiores em climas mais frios|Animais menores vivem mais|Aves voam mais rápido no frio|Peixes crescem sem parar|Corpos maiores perdem menos calor proporcionalmente.
+5|Qual é o recorde de longevidade documentado de uma ave, a albatroz Wisdom?|Mais de 70 anos, ainda botando ovos|20 anos|150 anos|10 anos|Ela vive no Atol Midway, no Pacífico.
+5|Qual é a envergadura do maior animal voador conhecido, o pterossauro Quetzalcoatlus?|Cerca de 10 a 11 m|Cerca de 3 m|Cerca de 25 m|Cerca de 1 m|Viveu no fim do Cretáceo.
+5|Qual animal é considerado o maior predador da Terra?|Cachalote|Tubarão-branco|Urso-polar|Orca|Caça lulas gigantes em grandes profundidades.
+5|Qual é o recorde aproximado de velocidade do guepardo medido cientificamente?|Cerca de 93 a 104 km/h|Cerca de 200 km/h|Cerca de 60 km/h|Cerca de 150 km/h|Ele acelera de 0 a 100 km/h em poucos segundos.

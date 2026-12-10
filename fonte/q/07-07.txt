@@ -1,0 +1,51 @@
+#TEMA Animais de cada bioma brasileiro
+1|Qual ave, de canto forte e pernas longas, é típica do Cerrado e corre pelo campo caçando cobras e insetos?|Seriema|Tucano|Gralha-azul|Pinguim|Seu canto pode ser ouvido a mais de 1 km.
+1|Qual ave do Pampa gaúcho é famosa por defender o ninho com gritos e voos rasantes?|Quero-quero|Arara|Tucano|Sabiá-una|É muito comum também em gramados urbanos.
+1|Qual é a ave-símbolo oficial do Brasil, comum em quintais de várias regiões?|Sabiá-laranjeira|Arara-azul|Tucano|Bem-te-vi|Foi oficializada por decreto em 2002.
+1|Qual mamífero aquático vive nos rios e lagos da Amazônia e se alimenta de plantas aquáticas?|Peixe-boi-da-amazônia|Boto-cinza|Lontra-marinha|Foca|É o único peixe-boi exclusivamente de água doce.
+1|Qual ave típica da Caatinga dá nome a uma canção famosa de Luiz Gonzaga?|Asa-branca|Carcará|Tuiuiú|Seriema|É uma pomba que migra conforme as secas.
+1|Qual peixe amazônico é famoso por dentes afiados e por atacar em cardumes?|Piranha|Pirarucu|Tambaqui|Lambari|Muitas espécies, porém, comem também frutas e sementes.
+1|Qual animal é o maior jacaré do Brasil, encontrado na Amazônia?|Jacaré-açu|Jacaré-do-pantanal|Jacaré-de-papo-amarelo|Jacaré-coroa|Pode passar de 5 m.
+1|Qual macaco da Mata Atlântica e de outros biomas é famoso pelo "ronco" alto ao amanhecer?|Bugio|Sagui|Macaco-prego|Mico-leão|O som pode ser ouvido a quilômetros.
+1|Qual ave grande e que não voa vive nos campos do Cerrado e do Pampa?|Ema|Avestruz|Pinguim|Emu|É a maior ave do Brasil.
+1|Qual mamífero de focinho comprido e "armadura" é comum em todos os biomas e cava tocas?|Tatu|Tamanduá|Capivara|Gambá|Há várias espécies no Brasil.
+2|Qual peixe amazônico consegue gerar descargas elétricas de centenas de volts?|Poraquê (peixe-elétrico)|Piranha|Tucunaré|Pirarucu|Uma espécie descrita em 2019 chega a 860 volts.
+2|Qual mamífero, chamado "onça-d'água", vive em grupos nos rios da Amazônia e do Pantanal?|Ariranha|Lontra|Capivara|Boto|É a maior lontra do mundo.
+2|Qual macaco de rosto vermelho vive em áreas alagadas da Amazônia, como a Reserva Mamirauá?|Uacari-branco|Muriqui|Bugio-ruivo|Mico-leão|O rosto vermelho indica boa saúde.
+2|Qual pequeno macaco ameaçado só existe na região de Manaus e arredores?|Sauim-de-coleira|Sagui-comum|Macaco-aranha|Uacari|A expansão urbana é sua principal ameaça.
+2|Qual roedor de pedras é típico da Caatinga?|Mocó|Capivara|Paca|Cutia|Vive em afloramentos rochosos e é ativo ao amanhecer e ao entardecer.
+2|Qual ave de rapina, chamada de "gavião-de-anta", é muito comum na Caatinga e em outros biomas?|Carcará|Gavião-real|Coruja-buraqueira|Urubu|Come desde insetos até pequenos animais e carniça.
+2|Qual canídeo selvagem de pernas curtas vive em grupos no Cerrado e na Amazônia?|Cachorro-vinagre|Lobo-guará|Raposa-do-campo|Graxaim|É raro e pouco visto.
+2|Qual é o maior tatu do mundo, que vive no Cerrado, no Pantanal e na Amazônia?|Tatu-canastra|Tatu-galinha|Tatu-bola|Tatu-peba|Pode pesar mais de 30 kg.
+2|Qual ave colorida da Mata Atlântica tem sete cores e é muito procurada por observadores de aves?|Saíra-sete-cores|Tucano-toco|Sabiá-laranjeira|Pica-pau|Vive em bandos mistos nas copas.
+2|Qual primata da Mata Atlântica da Bahia tem pelagem preta e juba dourada?|Mico-leão-de-cara-dourada|Mico-leão-dourado|Muriqui|Bugio|Vive no sul da Bahia.
+3|Qual réptil grande e de língua bifurcada é comum no Cerrado e na Mata Atlântica?|Teiú|Iguana-marinha|Dragão-de-komodo|Camaleão|Come ovos, frutas e pequenos animais.
+3|Qual tartaruga de água doce da Amazônia desova em grandes praias fluviais durante a seca?|Tartaruga-da-amazônia|Tartaruga-de-couro|Jabuti-piranga|Cágado-de-barbicha|Projetos comunitários protegem os ninhos.
+3|Qual veado vive nos campos abertos do Cerrado e do Pampa, sendo hoje ameaçado?|Veado-campeiro|Cervo-do-pantanal|Veado-mateiro|Rena|Os machos têm um cheiro forte.
+3|Qual felino de pequeno porte e pelagem amarelada com listras vive nos campos do Pampa e do Cerrado?|Gato-palheiro|Jaguatirica|Onça-parda|Gato-maracajá|É pouco conhecido e ameaçado.
+3|Qual ave da Mata Atlântica, de penas pretas e branco no bico, foi quase extinta pela caça e voltou a ser vista em áreas protegidas?|Jacutinga|Galinha-d'angola|Urubu|Pato|É importante dispersora de sementes de palmito-juçara.
+3|Qual serpente aquática, gigante e amarelada, é típica do Pantanal?|Sucuri-amarela|Jararaca|Cascavel|Coral|É menor que a sucuri-verde da Amazônia.
+3|Qual preguiça ameaçada, com uma faixa de pelos escuros no pescoço, vive só em trechos da Mata Atlântica?|Preguiça-de-coleira|Preguiça-comum|Preguiça-real|Preguiça-de-dois-dedos|Ocorre na Bahia, no Espírito Santo, no Rio de Janeiro e em Sergipe.
+3|Qual ave do Cerrado tem penas azuis e amarelas e vive em casais em buritizais?|Arara-canindé|Arara-vermelha|Papagaio-verdadeiro|Periquito-rei|Faz ninhos em troncos ocos de palmeiras mortas.
+3|Qual peixe grande do Pantanal e do Rio Paraguai é chamado de "rei do rio" e é muito buscado na pesca esportiva?|Dourado|Pacu|Piranha|Lambari|Também é um importante peixe migrador.
+3|Qual papagaio ameaçado vive no litoral do Paraná e de São Paulo e já foi capturado para o tráfico?|Papagaio-de-cara-roxa|Papagaio-verdadeiro|Papagaio-galego|Maracanã|Vive em ilhas e florestas do Lagamar.
+4|Qual golfinho é famoso por seus saltos em espiral em Fernando de Noronha?|Golfinho-rotador|Boto-cor-de-rosa|Orca|Toninha|Centenas se reúnem diariamente na Baía dos Golfinhos.
+4|Qual ave do Pampa é famosa pelo ninho de barro em forma de forno?|João-de-barro|Quero-quero|Pica-pau|Sabiá|É comum em quase todo o Brasil, não apenas no Pampa.
+4|Qual zorrilho (cangambá) vive no Pampa e no Cerrado e se defende com um jato malcheiroso?|Zorrilho|Gambá|Lontra|Furão|O gambá brasileiro (saruê), apesar do nome, é um marsupial e não solta jato.
+4|Qual mamífero amazônico, de nariz comprido, é o maior herbívoro terrestre do Brasil e importante dispersor de sementes?|Anta|Capivara|Queixada|Cutia|É chamada de "jardineira da floresta".
+4|Qual é o nome do porco-do-mato que anda em bandos de centenas de indivíduos na Amazônia e no Pantanal?|Queixada|Cateto|Javali|Porco-doméstico|O bando faz barulho batendo os dentes.
+4|Qual ave da Caatinga, de cabeça vermelha, é chamada popularmente de galo-de-campina?|Cardeal-do-nordeste|Pintassilgo|Canário-da-terra|Curió|É muito visada pelo tráfico de aves.
+4|Qual primata do Cerrado e da Caatinga é famoso por usar pedras como ferramentas para quebrar cocos?|Macaco-prego|Bugio|Sagui|Muriqui|O uso de ferramentas foi documentado na Serra da Capivara.
+4|Qual ave de rapina noturna vive em tocas no chão de campos e áreas abertas?|Coruja-buraqueira|Suindara|Corujão-orelhudo|Murucututu|É ativa também durante o dia.
+4|Qual anfíbio da Amazônia é usado em rituais indígenas por sua secreção, o "kambô"?|Perereca-kambô (Phyllomedusa bicolor)|Sapo-cururu|Rã-touro|Sapo-ponta-de-flecha|O uso medicinal não tem comprovação científica e pode trazer riscos.
+4|Qual ave do Pantanal e do Cerrado, de bico enorme e colorido, é símbolo de muitas campanhas ambientais?|Tucano-toco|Pica-pau|Carcará|Gralha-azul|O bico é leve, formado por queratina e ossos ocos.
+5|Qual peixe de couro gigante da Amazônia faz uma das maiores migrações de água doce do mundo?|Dourada (Brachyplatystoma rousseauxii)|Pirarucu|Tucunaré|Pacu|Nasce perto dos Andes e cresce no estuário.
+5|Qual pequeno primata de Mata Atlântica do Sudeste tem tufos brancos nas orelhas e se adaptou até a cidades?|Sagui-de-tufos-brancos|Sagui-da-serra-escuro|Mico-leão-preto|Sauim|Introduzido fora de sua área original, compete com espécies nativas.
+5|Qual roedor do Pampa e do Cerrado vive em colônias de tocas e é parente das capivaras?|Preá|Ratão-do-banhado|Esquilo|Coelho|Ancestrais de preás deram origem aos porquinhos-da-índia domésticos.
+5|Qual ave da Mata Atlântica, parente das cotingas, tem um papo vermelho que o macho infla para emitir sons graves?|Pavó|Araponga|Tangará|Galo-da-serra|Vive em florestas úmidas de altitude.
+5|Qual ave da Mata Atlântica emite um som metálico muito alto, como o de uma bigorna?|Araponga (ferreiro)|Sabiá|Tico-tico|Bem-te-vi|O chamado pode ser ouvido a grande distância.
+5|Qual peixe amazônico pode ultrapassar 2 m e precisa subir à superfície para respirar ar?|Pirarucu|Tambaqui|Piranha|Tucunaré|Respira ar a cada 10 a 20 minutos.
+5|Qual mamífero voador brasileiro é o maior morcego do país, com até cerca de 1 m de envergadura?|Morcego-espectral (Vampyrum spectrum)|Morcego-vampiro|Morcego-frugívoro comum|Morcego-pescador|É carnívoro e caça aves e outros morcegos.
+5|Qual peixe da Amazônia é capaz de saltar para fora da água para capturar insetos e pequenas aves em galhos?|Aruanã|Pirarucu|Tambaqui|Piranha|É chamado de "macaco-d'água".
+5|Qual peixe da Amazônia tem dentes parecidos com os humanos e se alimenta de frutos e sementes?|Tambaqui (e pacu)|Piranha-preta|Tucunaré|Candiru|Ajuda a dispersar sementes nas florestas alagadas.
+5|Qual canídeo do Pampa gaúcho é conhecido popularmente como graxaim?|Graxaim-do-campo|Lobo-guará|Cachorro-vinagre|Coiote|Também é chamado de raposa-do-campo.

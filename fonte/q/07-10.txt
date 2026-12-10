@@ -1,0 +1,51 @@
+#TEMA Pegadas, ninhos e outros rastros da vida selvagem
+1|Qual ave brasileira constrói um ninho de barro em forma de forno?|João-de-barro|Beija-flor|Pica-pau|Tucano|O casal trabalha junto na construção.
+1|Qual animal constrói barragens com troncos nos rios da América do Norte e da Europa?|Castor|Lontra|Capivara|Urso|As barragens formam lagos onde ele faz sua toca.
+1|Qual é a principal diferença entre a pegada de um gato e a de um cachorro?|A do gato normalmente não mostra marcas de unhas|A do gato é sempre maior|A do cachorro tem três dedos|Não há diferença|Os felinos recolhem as garras ao andar.
+1|Quantos dedos aparecem na pegada típica de uma onça?|4, mais a almofada principal|2|6|8|O quinto dedo da pata dianteira fica mais acima e não marca o chão.
+1|O que são os cupinzeiros?|Ninhos construídos pelos cupins com terra, saliva e fezes|Formigueiros abandonados|Tocas de tatu|Ninhos de cobra|No Cerrado, podem ter vários metros de altura.
+1|O que as aranhas constroem para capturar presas?|Teias de seda|Ninhos de barro|Túneis de folhas|Armadilhas de pedra|A seda da aranha é muito resistente.
+1|O que é uma toca?|Abrigo cavado no solo ou em troncos por animais|Um tipo de ninho de ave|Um rastro de cobra|Uma pegada|Tatus, corujas-buraqueiras e raposas usam tocas.
+1|O que as cobras deixam ao trocar de pele?|A pele velha inteira, como uma "meia" transparente|Escamas soltas|Sangue|Nada|A troca se chama ecdise.
+1|Por que o pica-pau bate o bico nas árvores?|Para buscar insetos, fazer ninhos e se comunicar|Para afiar o bico|Por raiva|Para derrubar a árvore|Seu crânio absorve os impactos.
+1|O que os pesquisadores usam para registrar animais selvagens sem perturbá-los?|Armadilhas fotográficas (câmeras com sensor de movimento)|Redes gigantes|Cães de caça|Fogos de artifício|Elas fotografam animais raros à noite.
+2|O que são as egagrópilas encontradas embaixo de árvores onde corujas dormem?|Bolinhas regurgitadas com ossos e pelos das presas|Fezes de morcego|Ovos de coruja|Ninhos abandonados|Revelam o que a coruja comeu.
+2|Como os pesquisadores conservam uma pegada encontrada no barro?|Fazendo um molde com gesso|Pintando com tinta|Cobrindo com folhas|Fotografando sem escala|Ao lado, coloca-se uma régua ou objeto de referência.
+2|Quantos dedos tem a pegada da pata traseira de uma anta?|3|4|5|2|Nas patas dianteiras, ela tem 4 dedos.
+2|Como é a pegada de um veado?|Duas metades em forma de coração, por ter casco dividido|Redonda com quatro dedos|Com cinco dedos e unhas|Com três dedos finos|É típica dos animais de casco fendido.
+2|Qual ave brasileira, da família dos japus e xexéus, faz ninhos em forma de bolsa pendurados nas árvores?|Japu|João-de-barro|Quero-quero|Beija-flor|As colônias podem ter dezenas de ninhos.
+2|O que os castores fazem para derrubar árvores?|Roem o tronco com os dentes|Empurram com o corpo|Usam pedras|Cavam as raízes|Seus dentes da frente crescem a vida toda.
+2|O que é o eDNA (DNA ambiental)?|DNA deixado por animais na água, no solo ou no ar, usado para detectar espécies|DNA de laboratório|DNA de plantas apenas|DNA de fósseis|Uma amostra de água pode revelar quais peixes vivem num rio.
+2|Por que as fezes de animais selvagens interessam aos cientistas?|Revelam a dieta, a saúde e até o DNA do animal|Servem só como adubo|Não interessam|Para medir a temperatura|Cães treinados ajudam a encontrar fezes de espécies raras.
+2|O que as marcas de garras em troncos de árvores podem indicar?|A presença de felinos ou outros animais que marcam território ou afiam as unhas|Chuva forte|Raios|Pragas de insetos|Onças e pumas fazem isso.
+2|O que é um formigueiro de saúva?|Ninho subterrâneo com muitas câmaras, onde as formigas cultivam fungos|Monte de areia sem uso|Toca de tatu|Ninho de cupim|Pode ter milhões de formigas.
+3|Qual cidade da Paraíba é famosa por pegadas fósseis de dinossauros, no "Vale dos Dinossauros"?|Sousa|Campina Grande|João Pessoa|Patos|É um dos sítios mais importantes do Brasil.
+3|Como se chama o estudo dos rastros fósseis, como pegadas e tocas?|Icnologia|Paleobotânica|Ornitologia|Entomologia|Os rastros mostram o comportamento de animais extintos.
+3|O que são coprólitos?|Fezes fossilizadas|Ovos fossilizados|Dentes de tubarão|Pegadas de aves|Ajudam a descobrir o que comiam animais antigos.
+3|Qual ave australiana decora o "caramanchão" com objetos coloridos para atrair fêmeas?|Ave-de-caramanchão (bowerbird)|Emu|Cacatua|Kiwi|Alguns preferem objetos azuis.
+3|Qual animal brasileiro é considerado "engenheiro do ecossistema" porque suas tocas grandes servem de abrigo a dezenas de outras espécies?|Tatu-canastra|Capivara|Anta|Queixada|Uma única toca pode ter vários metros de túnel.
+3|Qual inseto constrói ninhos de barro em forma de pote ou tubo em paredes e telhados?|Vespa-oleira|Abelha-europeia|Formiga-de-fogo|Cupim|Leva lagartas paralisadas para alimentar as larvas.
+3|Por que os cupinzeiros africanos são estudados por arquitetos?|Seu sistema de túneis mantém a temperatura e a ventilação estáveis|Porque são feitos de concreto|Porque brilham|Porque flutuam|Inspiraram prédios com ventilação natural.
+3|O que indica um tronco com pequenos buracos enfileirados em linha?|Ação de pica-paus, como o pica-pau-de-banda-branca ou os que tiram seiva|Tiros|Raios|Formigas-cortadeiras|Alguns pica-paus fazem fileiras para tirar seiva.
+3|Como se reconhece o rastro de uma tartaruga-marinha na praia?|Duas linhas de marcas de nadadeiras com um sulco no meio, indo e voltando do mar|Pegadas de cinco dedos|Pequenos buracos isolados|Linhas retas sem marcas|O ninho fica no fim do rastro de subida.
+3|O que pode indicar uma área de solo revirado e fuçado na mata?|A passagem de porcos-do-mato ou javalis procurando raízes e bichos|Um terremoto|Formigas|Chuva|O javali é uma espécie invasora no Brasil.
+4|Restos de pinhões roídos espalhados sob uma araucária costumam indicar a presença de quais animais?|Cutias, serelepes e gralhas|Onças|Cobras|Tatus-canastra|Cada animal deixa marcas próprias nas cascas.
+4|Quantos dedos marca a pegada dianteira de uma capivara?|4|3|5|2|Na pata traseira, marcam 3 dedos.
+4|Qual povo do deserto do Kalahari é conhecido pela extraordinária habilidade de rastrear animais?|San (bosquímanos)|Masai|Zulu|Tuaregue|Seus conhecimentos ajudam cientistas e guardas-parque.
+4|O que um "carreiro" na mata indica?|Trilha usada com frequência por animais|Caminho de formigas apenas|Leito de rio seco|Marca de tratores|Animais tendem a usar sempre os mesmos caminhos.
+4|Qual ave faz ninhos flutuantes de plantas aquáticas em lagos?|Mergulhão (Podicipedidae)|Pica-pau|João-de-barro|Coruja|O ninho fica ancorado na vegetação.
+4|Qual sinal deixado por lesmas e caracóis é fácil de ver nas manhãs?|Rastro brilhante de muco seco|Pegadas pequenas|Buracos no chão|Penas|O muco ajuda o animal a deslizar.
+4|Por que a medida do comprimento e da largura de uma pegada é importante?|Ajuda a identificar a espécie e estimar o tamanho do animal|Mostra a idade exata|Revela a cor do animal|Não tem importância|Também se observa a distância entre passadas.
+4|O que é um "dormitório" de aves?|Local onde muitas aves se reúnem para passar a noite|Um ninho individual|Uma gaiola|Uma toca no chão|Fezes acumuladas sob as árvores podem revelar o local.
+4|Qual primata constrói "ninhos" de galhos e folhas para dormir todas as noites?|Chimpanzé (e outros grandes primatas)|Mico-leão|Bugio|Sagui|Costumam fazer um novo a cada noite.
+4|Qual roedor do Sul do Brasil deixa como rastro montinhos de terra fofa ao cavar túneis rasos?|Tuco-tuco|Capivara|Preá|Cutia|Vive em campos e dunas do litoral gaúcho.
+5|Quantos anos aproximadamente têm as pegadas de dinossauros de Sousa (PB)?|Cerca de 130 milhões de anos|Cerca de 10 mil anos|Cerca de 1 bilhão de anos|Cerca de 2 milhões de anos|Datam do Cretáceo Inferior.
+5|Qual técnica permite identificar o indivíduo de uma onça pelas fotos de armadilhas fotográficas?|O padrão único de rosetas de cada lado do corpo|A cor dos olhos|O tamanho da cauda|O som do rugido|Funciona como uma impressão digital.
+5|O que é a "trilha de cheiro" usada por cães farejadores na conservação?|Odores deixados pelo animal, como fezes e pelos, que o cão segue|Marcas de tinta|Sons gravados|Luzes|Cães treinados localizam fezes de espécies raras a quilômetros.
+5|Como os ninhos de beija-flor costumam ser feitos?|Com fibras vegetais, musgo e teias de aranha, que deixam o ninho elástico|Com barro|Com pedras|Com penas de outras aves apenas|O ninho cresce junto com os filhotes.
+5|O que é uma "pegada direta" (direct register) em felinos e canídeos?|Quando a pata traseira pisa exatamente onde pisou a dianteira|Pegada de um animal parado|Pegada sem dedos|Pegada de filhote|É comum em animais que andam de forma econômica.
+5|Por que o ninho do joão-de-barro tem uma parede interna?|Forma um corredor que protege a câmara dos ovos de predadores e do vento|Para guardar comida|Para receber visitas|Para escoar a chuva|Ninhos abandonados são usados por outras aves.
+5|O que revela a análise de isótopos estáveis em penas e pelos encontrados na natureza?|A dieta e a região de origem do animal|A idade exata|O sexo apenas|A cor original|É usada para estudar migrações.
+5|O que as "latrinas" de lontras e ariranhas indicam?|Locais fixos de marcação de território com fezes|Ninhos|Locais de nascimento|Áreas de caça|São muito usadas em censos dessas espécies.
+5|Como se chama o rastro deixado por cobras na areia, em ondas laterais?|Locomoção serpentina (ou ondulação lateral)|Pegada dupla|Trilha reta|Rastro de cauda|Algumas cobras do deserto se movem de lado, em "sidewinding".
+5|O que pode indicar uma pilha de pequenas conchas quebradas perto de uma pedra no rio ou no mar?|Um "local de alimentação" de lontras ou aves que quebram conchas|Uma praia artificial|Um ninho de tartaruga|Uma toca de cobra|Lontras-marinhas usam pedras como ferramentas.

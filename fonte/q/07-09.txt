@@ -1,0 +1,51 @@
+#TEMA Como abelhas, golfinhos e outros animais se comunicam
+1|Como as abelhas informam às outras onde há flores?|Por meio de uma dança|Cantando|Com luzes|Escrevendo na colmeia|A dança indica direção e distância.
+1|Como as formigas marcam o caminho até a comida?|Deixam trilhas de feromônio|Fazem desenhos na terra|Usam sons|Seguem o Sol apenas|As outras seguem o cheiro.
+1|Os golfinhos se comunicam principalmente por:|Assobios e cliques|Gestos com as nadadeiras|Mudança de cor|Cheiros|Também usam a postura e o toque.
+1|O que é a ecolocalização?|Emitir sons e ouvir os ecos para localizar objetos|Enxergar no escuro|Sentir o calor|Ouvir o vento|Morcegos e golfinhos usam essa técnica.
+1|Qual animal é famoso pelos "cantos" longos e complexos no oceano?|Baleia-jubarte|Tubarão|Polvo|Peixe-boi|Somente os machos cantam.
+1|Por que os lobos uivam?|Para se comunicar com o grupo e marcar território|Porque veem a Lua cheia|Por dor|Para caçar peixes|A ligação com a Lua é um mito.
+1|Como os cães marcam território?|Com urina e cheiros|Latindo à noite|Cavando buracos|Mudando de cor|O olfato dos cães é muito apurado.
+1|O que os vaga-lumes "dizem" com suas piscadas?|Sinais para atrair parceiros da mesma espécie|Avisos de chuva|Pedidos de comida|Nada|Cada espécie tem um código próprio.
+1|Qual ave sul-americana é famosa por imitar a voz humana?|Papagaio|Tucano|Gavião|Seriema|Ele aprende sons do ambiente.
+1|Os grilos "cantam" esfregando:|As asas uma na outra|As patas no chão|As antenas|A cabeça|É a chamada estridulação.
+2|Quem decifrou a "dança das abelhas" e ganhou o Nobel de Medicina em 1973?|Karl von Frisch|Charles Darwin|Konrad Lorenz sozinho|Louis Pasteur|Dividiu o prêmio com Konrad Lorenz e Nikolaas Tinbergen.
+2|Na "dança do requebrado" das abelhas, o que indica o ângulo do trecho reto da dança?|A direção da fonte de alimento em relação ao Sol|A quantidade de mel|O tipo de flor|A hora do dia|A duração do requebrado indica a distância.
+2|O que são os "assobios-assinatura" dos golfinhos?|Assobios individuais que funcionam como nomes|Cantos de acasalamento|Sons de alerta de tubarões|Ruídos de barcos|Eles chamam uns aos outros por esses sons.
+2|Como os elefantes se comunicam a quilômetros de distância?|Por sons graves (infrassons) que também se propagam pelo solo|Por gritos agudos|Por luzes|Por fumaça|Podem "ouvir" vibrações pelas patas.
+2|Os macacos-vervet da África têm alarmes diferentes para:|Leopardos, águias e cobras|Chuva e sol|Comida e água|Dia e noite|Cada alarme provoca uma reação diferente do grupo.
+2|Como as cigarras produzem seu som alto?|Vibrando membranas especiais no abdômen (tímbalos)|Esfregando as asas|Batendo as patas|Com a boca|Só os machos cantam.
+2|Qual é a função do canto das aves?|Atrair parceiros e defender território|Somente acordar as pessoas|Pedir chuva|Aquecer o corpo|Os filhotes aprendem o canto ouvindo os adultos.
+2|As aves de uma mesma espécie podem ter "sotaques" diferentes em regiões diferentes?|Sim, há dialetos regionais|Não, cantam sempre igual|Só os papagaios|Só em cativeiro|O tico-tico é um exemplo estudado.
+2|O que é o feromônio?|Substância química liberada para comunicar algo a outros da mesma espécie|Um tipo de vitamina|Um som|Uma cor|É usado em atração sexual, alarme e trilhas.
+2|Como os gatos domésticos usam o miado?|Principalmente para se comunicar com humanos|Para falar com outros gatos o tempo todo|Para caçar|Para assustar cães|Gatos adultos raramente miam entre si.
+3|Por que o bugio uiva (ronca) ao amanhecer?|Para marcar território e informar a posição do grupo a outros grupos|Por fome|Por medo da luz|Para chamar a chuva|Um osso especial na garganta amplifica o som.
+3|Qual papagaio-cinzento ficou famoso por aprender centenas de palavras e conceitos, em estudos com Irene Pepperberg?|Alex|Polly|Louro José|Kiko|Identificava cores, formas e quantidades.
+3|Qual chimpanzé foi o primeiro a aprender sinais da língua de sinais americana, nos anos 1960?|Washoe|Koko|Cheeta|Bonzo|Koko era uma gorila que também aprendeu sinais.
+3|Como os peixes-elétricos da Amazônia se comunicam?|Por meio de descargas elétricas fracas com padrões próprios|Por cantos|Por cores|Por bolhas|Também usam a eletricidade para "enxergar" no escuro.
+3|Qual é a função das cores vibrantes do pavão macho?|Atrair as fêmeas|Se camuflar|Assustar a chuva|Regular a temperatura|É um exemplo de seleção sexual.
+3|Como as girafas, consideradas silenciosas, podem se comunicar à noite?|Com zumbidos de baixa frequência|Com rugidos|Com assobios altos|Não se comunicam|A descoberta foi feita ao analisar gravações noturnas.
+3|Os cachalotes se comunicam por sequências de cliques chamadas:|Codas|Assobios|Cantos|Uivos|Grupos diferentes têm "dialetos" de codas.
+3|Qual projeto científico usa inteligência artificial para tentar entender a comunicação dos cachalotes?|Projeto CETI|Projeto Tamar|Projeto SETI clássico|Projeto Genoma|Reúne biólogos, linguistas e cientistas da computação.
+3|A frequência do canto dos grilos pode ser usada para estimar:|A temperatura do ar|A hora exata|A chegada da chuva|A altitude|É a chamada "lei de Dolbear".
+3|Como as abelhas avisam a colônia sobre um ataque?|Liberando um feromônio de alarme que lembra o cheiro de banana|Batendo as asas mais forte|Mudando de cor|Fazendo silêncio|O cheiro atrai outras abelhas para a defesa.
+4|O que é a "dança circular" das abelhas?|Indica que há alimento perto da colmeia, sem dar a direção exata|Indica perigo|Anuncia a nova rainha|É uma brincadeira|A dança do requebrado é usada para distâncias maiores.
+4|Um estudo de 2024 sugeriu que elefantes africanos fazem o quê?|Usam chamados individuais semelhantes a nomes para se dirigir uns aos outros|Imitam motores de carro apenas|Falam palavras humanas|Usam sinais de fumaça|Os elefantes reagiam mais aos chamados dirigidos a eles.
+4|Quantos gestos diferentes os chimpanzés selvagens usam para se comunicar, segundo pesquisas?|Cerca de 60 a 70|Apenas 2|Mais de 5.000|Nenhum|Os bonobos compartilham boa parte desse "vocabulário".
+4|Por que o canto das baleias-jubarte muda com o tempo?|Os machos copiam variações e novas "músicas" se espalham entre populações|Por causa da idade apenas|Por causa da poluição apenas|Não muda|Novas versões podem cruzar oceanos em poucos anos.
+4|Qual sentido os golfinhos usam para "ver" o interior de outros animais, como a gravidez de uma fêmea?|Ecolocalização|Olfato|Paladar|Visão de raios X|Os sons atravessam os tecidos de forma parecida com um ultrassom.
+4|O que os cães-da-pradaria fazem em seus alarmes, segundo pesquisas de Con Slobodchikoff?|Descrevem o tipo, o tamanho e até a cor do predador|Somente gritam|Batem as patas|Ficam em silêncio|Pesquisadores falam em uma espécie de "linguagem".
+4|Como as abelhas sem ferrão do Brasil, como a jataí, recrutam outras operárias?|Com marcas de cheiro, sons e voos de guia até a fonte de alimento|Com a dança do requebrado igual à da abelha europeia|Com luzes|Não recrutam|As estratégias variam entre as espécies.
+4|O que significa quando um gato "pisca devagar" para uma pessoa?|Um sinal de confiança e relaxamento|Ameaça|Sono profundo|Doença nos olhos|Estudos mostram que eles respondem a piscadas lentas humanas.
+4|Por que os sons graves das baleias-azuis viajam tão longe no oceano?|Sons de baixa frequência perdem pouca energia na água|Porque são muito altos sempre|Porque a água é doce|Porque usam correntes de ar|Podem percorrer centenas de quilômetros.
+4|Qual comportamento das formigas permite resolver problemas sem nenhum "líder"?|Inteligência coletiva, por regras simples e trocas químicas|Ordens da rainha|Votação|Hierarquia militar|Inspira algoritmos de computação.
+5|O que é o "canal SOFAR" no oceano, usado por baleias?|Camada de água onde o som viaja distâncias enormes com pouca perda|Uma corrente marinha|Uma fossa|Um tipo de recife|Fica em geral a cerca de 1.000 m de profundidade.
+5|Os saguis se comunicam respeitando a "vez" de falar. O que isso sugere?|Uma forma de alternância de turnos parecida com a conversa humana|Que são surdos|Que não se comunicam|Que imitam outros macacos|Filhotes aprendem com o retorno dos pais.
+5|Qual ave australiana imita com perfeição sons de outras aves, câmeras e até motosserras?|Ave-lira|Cacatua|Kookaburra|Emu|Os machos usam as imitações para cortejar.
+5|O que é o "efeito Lombard" observado em aves de cidade?|Aumentar o volume do canto em ambientes barulhentos|Cantar só de dia|Mudar de espécie|Ficar em silêncio|Algumas aves urbanas também cantam em tons mais agudos.
+5|Como as formigas-cortadeiras avisam as companheiras de que estão soterradas?|Produzindo sons por estridulação|Liberando luz|Mudando de cor|Batendo a cabeça|Os sons atravessam o solo.
+5|O que os polvos e as sépias usam para se comunicar visualmente?|Padrões de cor e textura da pele|Sons altos|Assobios|Danças com tentáculos apenas|Algumas lulas mostram mensagens diferentes em cada lado do corpo.
+5|A comunicação química entre plantas, quando atacadas por insetos, ocorre por meio de:|Compostos voláteis liberados no ar|Sons|Raízes que se tocam apenas|Luz|Plantas vizinhas podem reforçar suas defesas.
+5|Qual mamífero marinho tem um "dialeto" de chamados diferente para cada grupo familiar, passado de mãe para filhote?|Orca|Peixe-boi|Lontra-marinha|Foca-leopardo|Pesquisadores identificam grupos pelos chamados.
+5|O que é "comunicação sísmica" em animais?|Transmissão de sinais por vibrações no solo ou em plantas|Comunicação por terremotos|Uso de ondas de rádio|Comunicação por luz|Elefantes, aranhas e cigarrinhas usam vibrações.
+5|Qual é o nome do estudo científico dos sons produzidos pelos animais?|Bioacústica|Etologia visual|Ornitologia apenas|Fonética|Usa gravadores e análises de espectrogramas.

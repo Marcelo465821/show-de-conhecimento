@@ -1,0 +1,51 @@
+#TEMA Hábitos curiosos de sono e alimentação
+1|Qual animal australiano dorme cerca de 18 a 22 horas por dia?|Coala|Canguru|Ornitorrinco|Emu|As folhas de eucalipto dão pouca energia.
+1|Qual é o principal alimento do panda-gigante?|Bambu|Peixe|Frutas|Mel|Representa cerca de 99% da dieta.
+1|Como os morcegos costumam dormir?|De cabeça para baixo, pendurados|Deitados de costas|Em pé|Dentro da água|Isso facilita a decolagem.
+1|Os cavalos conseguem dormir em pé?|Sim, graças a um sistema de "travamento" das pernas|Não, nunca|Só os potros|Só no inverno|Para o sono profundo, porém, eles se deitam.
+1|Como os golfinhos dormem sem se afogar?|Com metade do cérebro de cada vez|Não dormem nunca|Dormindo no fundo do mar|Saindo da água|Assim continuam respirando e atentos.
+1|Por que os flamingos são cor-de-rosa?|Pelos pigmentos (carotenoides) dos alimentos que comem|Por causa do sol|Já nascem cor-de-rosa|Por causa do frio|Os filhotes nascem acinzentados.
+1|O que significa hibernar?|Passar o inverno num estado de sono profundo, com metabolismo muito reduzido|Mudar de casa|Trocar de pelo|Comer muito no verão|Ursos, marmotas e morcegos são exemplos.
+1|Quantas horas por dia um leão pode dormir ou descansar?|Até cerca de 20 horas|2 horas|8 horas|Não dorme|Caça principalmente ao entardecer e à noite.
+1|As cobras mastigam a comida?|Não; engolem as presas inteiras|Sim, com dentes fortes|Só as pequenas|Só as venenosas|A mandíbula se abre muito por ter ligações flexíveis.
+1|Qual animal de pescoço comprido dorme muito pouco, em cochilos curtos?|Girafa|Elefante|Avestruz|Camelo|Pode dormir de 30 minutos a 2 horas por dia, em pedaços.
+2|Como as lontras-marinhas evitam se separar ao dormir na água?|Dão as mãos ou se enrolam em algas|Dormem no fundo do mar|Dormem em ninhos|Não dormem|Grupos de lontras flutuando juntas são chamados de "jangadas".
+2|O que o tamanduá-bandeira come?|Formigas e cupins|Frutas|Peixes|Folhas|Sua língua pode passar de 60 cm.
+2|Por que a cutia é importante para a castanheira (castanha-do-pará)?|Enterra as sementes para comer depois e esquece algumas, que germinam|Come as folhas|Poliniza as flores|Protege a árvore de fogo|É uma das poucas capazes de abrir o ouriço da castanha.
+2|Qual ave da Mata Atlântica e da Araucária enterra pinhões e ajuda a espalhar a araucária?|Gralha-azul|Sabiá|Beija-flor|Tucano|É ave-símbolo do Paraná.
+2|Qual animal se alimenta de sangue e tem uma substância na saliva que impede a coagulação?|Morcego-vampiro|Mosquito apenas|Sanguessuga apenas|Carrapato apenas|O morcego faz um pequeno corte e lambe o sangue.
+2|O que é ruminação?|Voltar o alimento do estômago à boca para mastigar de novo|Comer à noite|Guardar comida na bochecha|Comer pedras|Bois, cabras e girafas são ruminantes.
+2|Quantos compartimentos tem o estômago de uma vaca?|4|1|2|7|Rúmen, retículo, omaso e abomaso.
+2|Por que os coelhos comem algumas das próprias fezes?|Para reaproveitar nutrientes que não foram absorvidos na primeira digestão|Por fome extrema|Por doença|Por brincadeira|Essas fezes moles são chamadas de cecotrofos.
+2|O que é a estivação?|Período de dormência durante o calor ou a seca|Sono no inverno|Migração de verão|Troca de pele|Alguns caracóis e peixes pulmonados fazem isso.
+2|Os beija-flores economizam energia à noite entrando em:|Torpor, um estado de metabolismo muito reduzido|Hibernação de meses|Migração|Sono de 20 horas|Sua temperatura corporal cai bastante.
+3|Qual ave marinha consegue dormir em pleno voo, como mostrou um estudo de 2016?|Fragata|Pinguim|Pelicano|Gaivota-doméstica|Ela dorme com um hemisfério do cérebro de cada vez, em sessões curtas.
+3|Qual ave pode passar cerca de 10 meses seguidos no ar, sem pousar?|Andorinhão-preto (andorinhão-comum)|Galinha|Avestruz|Pombo|Come, bebe e até dorme voando.
+3|Em que posição os cachalotes dormem?|Na vertical, parados perto da superfície|Deitados no fundo|De barriga para cima|Na praia|Fazem sonecas curtas de poucos minutos.
+3|Quanto os elefantes africanos selvagens dormem por dia, segundo estudo de 2017?|Cerca de 2 horas|Cerca de 12 horas|Cerca de 20 horas|Não dormem|É um dos mamíferos que menos dormem.
+3|Como a estrela-do-mar come mariscos?|Coloca o estômago para fora do corpo e digere a presa dentro da concha|Mastiga a concha|Engole o marisco inteiro|Suga com a boca|Ela também força as conchas com os braços.
+3|Qual peixe de recife dorme dentro de um "casulo" de muco produzido por ele mesmo?|Peixe-papagaio|Peixe-palhaço|Cavalo-marinho|Tubarão|O casulo pode proteger contra parasitas.
+3|O que as formigas-cortadeiras fazem com as folhas que carregam?|Usam para cultivar um fungo que lhes serve de alimento|Comem as folhas|Constroem casas|Fazem ninhos para pássaros|É uma "agricultura" com milhões de anos.
+3|O que tem de especial o suco digestivo dos urubus?|É extremamente ácido e elimina bactérias perigosas da carne podre|É doce|É neutro|Não existe|Isso permite que comam carcaças sem adoecer.
+3|Quanto krill uma baleia-azul pode comer por dia?|Várias toneladas|Cerca de 1 kg|Cerca de 50 kg|Nada; ela come plantas|Estudos estimam até cerca de 16 toneladas em dias de alimentação intensa.
+3|Por que o hipopótamo sai da água à noite?|Para pastar em terra|Para caçar peixes|Para dormir|Para fugir dos crocodilos|Pode comer dezenas de quilos de capim numa noite.
+4|O que permite ao panda-gigante segurar bambu, mesmo sendo um urso?|Um "falso polegar", osso do punho alongado|Dedos longos como os humanos|Uma cauda preênsil|Língua comprida|Mesmo assim, seu sistema digestivo é de carnívoro.
+4|O que é um animal crepuscular?|Ativo principalmente ao amanhecer e ao entardecer|Ativo só ao meio-dia|Que dorme o tempo todo|Que só come frutas|Muitos veados e capivaras têm esse hábito.
+4|Os crocodilos podem passar quanto tempo sem comer?|Meses|Dois dias|Uma semana no máximo|Nunca ficam sem comer|Seu metabolismo é lento.
+4|Por que muitas aves engolem pedrinhas?|Para ajudar a triturar o alimento na moela|Para ficar mais pesadas|Por engano|Para limpar os dentes|As aves não têm dentes.
+4|O que é o sono REM, observado em mamíferos e aves?|Fase do sono com movimentos rápidos dos olhos, associada aos sonhos em humanos|Sono sem sonhos|Hibernação|Torpor|Polvos e cefalópodes também mostram fases parecidas.
+4|Quanto um gato doméstico costuma dormir por dia?|Cerca de 12 a 16 horas|2 horas|20 a 22 horas|4 horas|Muito desse tempo é de cochilos leves.
+4|O que guardam os camelos em suas corcovas?|Gordura, que serve de reserva de energia|Água|Leite|Ar|A água fica distribuída pelo corpo e pelo sangue.
+4|Como as aranhas se alimentam?|Injetam sucos digestivos na presa e sugam o conteúdo liquefeito|Mastigam como insetos|Engolem a presa inteira|Comem só plantas|A digestão começa fora do corpo.
+4|Qual primata noturno de Madagascar usa um dedo longo para tirar larvas de dentro de troncos?|Aiê-aiê|Lêmure-de-cauda-anelada|Sagui|Társio|Ele bate na madeira e ouve as larvas.
+4|Os morcegos frugívoros são importantes para as florestas porque:|Espalham sementes e polinizam flores|Comem todas as frutas|Matam insetos de árvores|Fazem ninhos nas árvores|Ajudam a regenerar áreas desmatadas.
+5|O que é o sono "uni-hemisférico"?|Sono em que um lado do cérebro dorme enquanto o outro fica alerta|Sono só durante o dia|Sono sem sonhos|Hibernação parcial|Ocorre em golfinhos, focas e várias aves.
+5|Qual esquilo do Ártico consegue baixar a temperatura corporal abaixo de 0 °C durante a hibernação?|Esquilo-terrestre-do-ártico|Esquilo-vermelho|Esquilo-voador|Serelepe|Chegou a cerca de −2,9 °C sem congelar.
+5|Por que os pandas passam até 14 horas por dia comendo?|O bambu tem pouco valor nutritivo e eles digerem só uma pequena parte|Porque são lentos para mastigar|Por diversão|Porque comem também carne|Comem de 12 a 38 kg de bambu por dia.
+5|Como se chama a substância anticoagulante da saliva do morcego-vampiro, estudada para remédios?|Draculina|Heparina|Vampirina|Coagulase|O nome é uma homenagem ao Drácula.
+5|Qual peixe da África pode ficar anos enterrado na lama seca, respirando ar, até a volta das chuvas?|Peixe-pulmonado|Piranha|Tilápia|Bagre|O Brasil também tem uma espécie, a pirambóia.
+5|Qual é a "dieta" do coala que poucos outros animais suportam?|Folhas de eucalipto, tóxicas para a maioria dos animais|Formigas|Peixes|Frutas cítricas|Bactérias do intestino ajudam a desintoxicar.
+5|Por que alguns tubarões precisam nadar o tempo todo?|Dependem do movimento para fazer a água passar pelas brânquias|Porque não dormem|Para não afundar sempre|Para se esquentar|Outras espécies conseguem bombear água parados.
+5|O que é a "trofalaxia" em formigas e abelhas?|Troca de alimento líquido de boca a boca entre os indivíduos da colônia|Uma doença|Um tipo de ninho|A dança das abelhas|Também espalha informações químicas.
+5|Os pinguins-imperadores machos jejuam por quanto tempo durante a incubação?|Cerca de 2 a 4 meses|2 dias|1 semana|1 ano|Perdem grande parte do peso no inverno antártico.
+5|Qual ave sul-americana é a única que se alimenta principalmente de folhas e as fermenta num papo grande, cheirando mal?|Cigana (jacu-cigano)|Tucano|Arara|Gavião|É chamada em inglês de "pássaro-fedorento".

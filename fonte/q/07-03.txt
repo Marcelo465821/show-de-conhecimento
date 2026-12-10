@@ -1,0 +1,51 @@
+#TEMA Camuflagem e mimetismo na natureza
+1|Qual réptil é famoso por mudar de cor?|Camaleão|Jacaré|Tartaruga|Cobra-coral|A cor também muda com a temperatura e o humor.
+1|O que é camuflagem?|Capacidade de se confundir com o ambiente para não ser visto|Capacidade de voar|Produção de veneno|Troca de pele|Ajuda tanto presas quanto predadores.
+1|Qual inseto parece um graveto?|Bicho-pau|Joaninha|Abelha|Formiga|Alguns ficam parados e balançam como galhos ao vento.
+1|Qual inseto imita uma folha, com nervuras e até "mordidas"?|Bicho-folha|Mosquito|Cupim|Pulga|Vive em florestas tropicais da Ásia e da Oceania.
+1|Por que a pelagem da lebre-ártica fica branca no inverno?|Para se camuflar na neve|Por causa da idade|Por doença|Para esquentar o corpo|No verão, ela fica acastanhada.
+1|Qual ave brasileira se disfarça de galho quebrado, parada no alto de troncos?|Urutau (mãe-da-lua)|Tucano|Arara|Sabiá|Fica imóvel de dia e caça insetos à noite.
+1|As cores fortes de alguns sapos venenosos servem para:|Avisar aos predadores que são perigosos|Atrair presas|Se esconder|Esquentar o corpo|É a chamada coloração de advertência.
+1|Qual animal marinho muda de cor e de textura da pele em instantes?|Polvo|Tubarão|Baleia|Golfinho|Usa células chamadas cromatóforos.
+1|Como se chama a cobra inofensiva que imita as cores da cobra-coral venenosa?|Falsa-coral|Jararaca|Cascavel|Jiboia|É um exemplo de mimetismo.
+1|O peixe linguado, que vive no fundo do mar, se camufla:|Imitando a cor e o padrão da areia|Ficando transparente|Soltando tinta|Inflando o corpo|Seus dois olhos ficam do mesmo lado da cabeça.
+2|O que é o mimetismo batesiano?|Espécie inofensiva que imita outra perigosa|Duas espécies venenosas parecidas|Camuflagem na areia|Mudança de cor com a temperatura|Leva o nome de Henry Walter Bates.
+2|O que é o mimetismo mülleriano?|Espécies perigosas ou de mau gosto que se parecem, reforçando o aviso aos predadores|Inofensivo imitando perigoso|Predador imitando presa|Planta imitando animal|Leva o nome de Fritz Müller.
+2|Por que o pelo do bicho-preguiça pode parecer esverdeado?|Algas crescem em seus pelos|Ele pinta o corpo|Come muitas folhas|Por doença|Isso ajuda na camuflagem entre as folhas.
+2|O que é a "contrassombra" de animais como tubarões e pinguins?|Dorso escuro e ventre claro, que confunde quem olha de cima ou de baixo|Uma sombra falsa|Uma mancha nos olhos|Um tipo de escama|Visto de cima, o dorso some no escuro; de baixo, o ventre some na claridade.
+2|O que são os "olhos falsos" (ocelos) nas asas de algumas borboletas?|Manchas que parecem olhos para assustar ou confundir predadores|Olhos de verdade|Feridas|Escamas soltas|A borboleta-coruja é um exemplo famoso.
+2|Qual lagarta brasileira imita a cabeça de uma cobra quando se sente ameaçada?|Lagarta-cobra (de mariposa-esfinge)|Lagarta-de-fogo|Bicho-da-seda|Taturana|Ela infla a parte da frente do corpo.
+2|A mosca-das-flores, de listras amarelas e pretas, imita:|Abelhas e vespas|Formigas|Joaninhas|Besouros|Não tem ferrão, mas engana predadores.
+2|O que é mimetismo agressivo?|Quando um predador imita algo inofensivo ou atraente para enganar a presa|Quando a presa ataca|Quando dois predadores se enfrentam|Quando um animal muda de cor por raiva|O peixe-diabo (tamboril) usa uma isca luminosa.
+2|Qual peixe do mar é extremamente venenoso e quase invisível por parecer uma pedra?|Peixe-pedra|Peixe-palhaço|Atum|Sardinha|Pisá-lo pode causar dor intensa e risco à vida.
+2|A ave noturna bacurau se camufla:|No chão, entre folhas secas, com plumagem marrom manchada|No alto das árvores, com cores vivas|Na água|Em tocas|Durante o dia, fica imóvel no solo.
+3|Qual mariposa inglesa ficou famosa por escurecer durante a Revolução Industrial?|Biston betularia (mariposa-salpicada)|Bicho-da-seda|Mariposa-atlas|Borboleta-monarca|A fuligem escurecia os troncos, e as formas escuras se escondiam melhor.
+3|Qual polvo da Indonésia imita peixes venenosos, cobras-do-mar e outros animais?|Polvo-mímico|Polvo-gigante|Polvo-de-anéis-azuis|Argonauta|Ele muda a forma do corpo e o modo de nadar.
+3|Qual louva-a-deus do Sudeste Asiático imita uma flor para atrair insetos?|Louva-a-deus-orquídea|Louva-a-deus-comum|Louva-a-deus-folha-morta|Louva-a-deus-fantasma|É cor-de-rosa e branco, como pétalas.
+3|As orquídeas do gênero Ophrys atraem abelhas machos porque:|A flor imita a forma e o cheiro de uma abelha fêmea|Produzem muito néctar|Têm cor vermelha|Soltam calor|O macho tenta acasalar e leva o pólen.
+3|O cuco engana outras aves colocando:|Ovos parecidos com os dela no ninho de outra espécie|Ovos falsos de pedra|Penas no ninho|Comida envenenada|O filhote é criado pelos "pais adotivos".
+3|Qual cobra brasileira, fina e verde, se confunde com cipós e galhos?|Cobra-cipó|Jararaca|Cascavel|Sucuri|É ágil e vive nas árvores.
+3|O que são as "pedras vivas" (Lithops)?|Plantas do deserto que parecem pedras|Rochas com fósseis|Corais|Cogumelos|Assim evitam ser comidas por animais.
+3|Para que servem as listras das zebras, segundo estudos recentes?|Principalmente para afastar moscas e mutucas|Para atrair leões|Para esquentar o corpo|Não têm função|Outras hipóteses envolvem confundir predadores e regular a temperatura.
+3|O que é a coloração disruptiva?|Manchas e listras que quebram o contorno do corpo, dificultando sua percepção|Cor única e uniforme|Cor brilhante de aviso|Corpo transparente|Onças e leopardos são exemplos.
+3|Por que o urso-polar é difícil de ver na neve?|Seus pelos translúcidos refletem a luz e parecem brancos|Ele é transparente|Ele se esconde na água sempre|Ele pinta o corpo|Sob os pelos, a pele é preta.
+4|Que células permitem que lulas e sépias mudem de cor rapidamente?|Cromatóforos, controlados por músculos e nervos|Glóbulos vermelhos|Neurônios apenas|Escamas|Iridóforos também produzem brilhos metálicos.
+4|O naturalista Fritz Müller, que descreveu o mimetismo mülleriano, viveu e pesquisou em qual estado brasileiro?|Santa Catarina|Bahia|Amazonas|Minas Gerais|Morava em Blumenau.
+4|Henry Walter Bates descreveu o mimetismo após estudar borboletas em qual região?|Amazônia|Pantanal|Cerrado|Pampa|Passou 11 anos na Amazônia, publicando suas ideias em 1862.
+4|A borboleta-monarca tem sabor ruim para aves por acumular toxinas de qual planta?|Asclépia (oficial-de-sala)|Eucalipto|Pinheiro|Bananeira|A borboleta-vice-rei se parece com ela.
+4|O que é a autotomia, usada por lagartixas?|Soltar a cauda para escapar de predadores|Mudar de cor|Fingir de morta|Inflar o corpo|A cauda solta continua se mexendo, distraindo o predador.
+4|Qual animal "finge de morto" como estratégia de defesa, inclusive com cheiro ruim?|Gambá (saruê)|Leão|Águia|Cavalo|A tanatose é uma reação involuntária.
+4|O cavalo-marinho-pigmeu é quase invisível porque:|Imita a cor e a textura dos corais onde vive|É transparente|Vive em cavernas|Só sai à noite|Mede cerca de 2 cm.
+4|Por que muitos animais de águas abertas no oceano são transparentes?|Não há onde se esconder, e a transparência os torna quase invisíveis|Porque não têm sangue|Por falta de comida|Por causa do frio|Muitas águas-vivas e larvas são assim.
+4|Qual vaga-lume fêmea imita o sinal luminoso de outra espécie para atrair e comer os machos?|Photuris, a "femme fatale" dos vaga-lumes|Lampyris|Photinus|Pyrophorus|É um caso clássico de mimetismo agressivo.
+4|Por que o laranja do tigre funciona como camuflagem?|Suas presas, como os cervos, não distinguem bem o laranja do verde|Porque a floresta é laranja|Porque o tigre caça de dia|Não funciona|Muitos mamíferos têm visão com poucas cores.
+5|Qual é a diferença entre camuflagem e mimetismo?|Na camuflagem o animal se confunde com o ambiente; no mimetismo, ele imita outro organismo|São sinônimos|Camuflagem só existe em plantas|Mimetismo só existe em insetos|As duas estratégias podem aparecer juntas.
+5|Qual peixe-diabo do fundo do mar usa uma espécie de vara com ponta luminosa para atrair presas?|Tamboril (peixe-pescador)|Peixe-lanterna|Peixe-voador|Peixe-boi|A luz é produzida por bactérias.
+5|Qual borboleta do gênero Heliconius é estudada no Brasil como exemplo de mimetismo mülleriano?|Várias espécies de Heliconius com padrões de cor semelhantes|Borboleta-monarca|Borboleta-azul-morpho|Borboleta-folha|Diferentes espécies compartilham o mesmo padrão de alerta.
+5|Qual mecanismo permite a algumas sépias criar padrões de "nuvens" passando pelo corpo?|Contração rítmica dos cromatóforos|Bioluminescência|Troca de pele|Mudança de temperatura|O padrão é chamado de "nuvem passageira".
+5|O que é a "homocromia" em zoologia?|Semelhança de cor entre o animal e o ambiente|Mudança de sexo|Cor de advertência|Duas cores no corpo|Diferente da homotipia, que é a semelhança de forma.
+5|Qual ave brasileira finge estar com a asa quebrada para afastar predadores do ninho?|Quero-quero|Tucano|Bem-te-vi|Beija-flor|Também ataca em voos rasantes para defender os filhotes.
+5|Qual peixe imita o "peixe-limpador" para se aproximar de outros peixes e arrancar pedaços de suas nadadeiras?|Falso-limpador (blênio-dente-de-sabre)|Peixe-palhaço|Peixe-cirurgião|Baiacu|É um caso de mimetismo agressivo nos recifes.
+5|Por que as aranhas da família das saltadoras imitam formigas?|Para evitar predadores que não gostam de formigas ou para se aproximar delas|Para voar|Para fazer teias maiores|Para nadar|Algumas até "fingem" ter antenas com as patas da frente.
+5|O que é o "mimetismo vaviloviano"?|Ervas daninhas que evoluem para se parecer com plantas cultivadas e escapar da capina|Plantas que imitam animais|Animais que imitam plantas|Fungos que imitam flores|A aveia e o centeio começaram como "ervas" que imitavam o trigo.
+5|Que propriedade permite ao polvo se camuflar mesmo sendo, provavelmente, daltônico?|Possíveis sensores de luz na pele e o uso de padrões e texturas|Visão de cores perfeita|Ajuda de outros polvos|Sorte|O tema ainda é pesquisado.
