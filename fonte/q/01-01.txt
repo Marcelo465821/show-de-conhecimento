@@ -1,0 +1,52 @@
+#AREA Língua Portuguesa e Literatura
+#TEMA Ortografia e acentuação
+1|Qual destas palavras está escrita corretamente?|Exceção|Excessão|Exeção|Esceção|Escreve-se "exceção", com xc e ç, como em "excepcional".
+1|Qual é a forma correta?|Paralisar|Paralizar|Parallisar|Paralisár|"Paralisar" vem de "paralisia", que já tem s; por isso se escreve com s.
+1|Assinale a grafia correta:|Analisar|Analizar|Annalisar|Análizar|"Analisar" vem de "análise", palavra com s.
+1|Qual palavra está correta?|Privilégio|Previlégio|Privilejio|Previlejio|Escreve-se "privilégio", com "pri" no início e g.
+1|Qual é a grafia correta?|Beneficente|Beneficiente|Beneficênte|Benefiscente|O correto é "beneficente", sem o i antes do "ente".
+1|Assinale a palavra escrita corretamente:|Cabeleireiro|Cabelereiro|Cabeleleiro|Cabeleiro|"Cabeleireiro" deriva de "cabeleira" + o sufixo "-eiro".
+1|Qual é a forma correta?|Mortadela|Mortandela|Mortadella|Mortandella|Em português, escreve-se "mortadela", com um só l e sem n.
+1|Qual destas palavras está escrita corretamente?|Bandeja|Bandeija|Bandêja|Bandejja|A forma correta é "bandeja", sem i.
+1|Assinale a grafia correta:|Mendigo|Mendingo|Mindigo|Mendíngo|Escreve-se "mendigo", sem n antes do g.
+1|Qual é a forma correta?|Estupro|Estrupo|Estrupro|Estuprô|O correto é "estupro"; "estrupo" é um erro comum de pronúncia.
+2|Após o Acordo Ortográfico de 2009, como se escreve o nome da viagem pelos ares?|Voo|Vôo|Vóo|Vooh|O acordo eliminou o acento circunflexo de palavras terminadas em "oo", como "voo" e "enjoo".
+2|Pelo Acordo Ortográfico vigente, qual forma está correta?|Ideia|Idéia|Idêia|Ideía|Ditongos abertos "ei" e "oi" em palavras paroxítonas perderam o acento: "ideia", "assembleia", "jiboia".
+2|Qual palavra está acentuada corretamente segundo o Acordo de 2009?|Heroico|Heróico|Herôico|Heroíco|"Heroico" é paroxítona com ditongo aberto "oi" e, por isso, deixou de ser acentuada.
+2|Como fica o plural de "ele lê" no presente?|Eles leem|Eles lêem|Eles lêm|Eles leêm|O acordo eliminou o acento das formas verbais com "ee", como "leem", "creem" e "veem".
+2|Qual é a grafia correta, após o Acordo Ortográfico?|Linguiça|Lingüiça|Linguíça|Lingüíça|O trema foi abolido em palavras portuguesas; fica só em nomes estrangeiros, como "Müller".
+2|Qual palavra mantém o acento, mesmo após o Acordo?|Herói|Ideia|Joia|Assembleia|O acento continua nos ditongos abertos de palavras oxítonas, como "herói", "papéis" e "chapéu".
+2|Por que "café" leva acento agudo?|É oxítona terminada em "e"|É paroxítona terminada em "e"|É proparoxítona|Tem ditongo aberto|Oxítonas terminadas em a, e, o (seguidas ou não de s), em e ens são acentuadas.
+2|Por que "lâmpada" é acentuada?|Todas as proparoxítonas são acentuadas|É oxítona terminada em "a"|Tem hiato|É monossílabo tônico|Toda palavra proparoxítona (tônica na antepenúltima sílaba) recebe acento.
+2|Qual das palavras abaixo é proparoxítona?|Médico|Saúde|Caju|Lápis|Em "mé-di-co" a sílaba tônica é a antepenúltima; por isso é proparoxítona.
+2|Qual destas palavras é paroxítona terminada em "x" e por isso leva acento?|Tórax|Xerox|Durex|Relax|Paroxítonas terminadas em x são acentuadas: "tórax", "ônix", "fênix".
+3|Qual é a diferença entre "mal" e "mau"?|"Mal" opõe-se a "bem"; "mau" opõe-se a "bom"|São sinônimos perfeitos|"Mau" é advérbio; "mal" é adjetivo|"Mal" só é usado no plural|Dica prática: troque por "bem" ou "bom". "Ele é mau" (bom); "Ele dormiu mal" (bem).
+3|Complete: "Não sei ____ ele faltou."|por que|porque|porquê|por quê|Em perguntas diretas ou indiretas, usa-se "por que" separado, com sentido de "por qual motivo".
+3|Complete: "Faltou ____ estava doente."|porque|por que|porquê|por quê|"Porque" junto é conjunção explicativa ou causal, equivalente a "pois".
+3|Complete: "Ninguém entendeu o ____ da decisão."|porquê|porque|por que|por quê|"Porquê" junto e com acento é substantivo; vem acompanhado de artigo ("o porquê").
+3|Complete: "Você saiu cedo por ____?"|quê|que|qué|quem|No fim de frase, "que" é tônico e recebe acento: "por quê?".
+3|Qual frase usa corretamente "a fim de"?|Estudou a fim de passar no concurso|Ele está afim de viajar|Estudou afim de passar|Somos parentes a fim|"A fim de" indica finalidade; "afim" (junto) significa semelhante ou parente por afinidade.
+3|"Sessão", "seção" e "cessão" significam, respectivamente:|Período de uma reunião ou espetáculo; divisão ou departamento; ato de ceder|Divisão; reunião; ato de ceder|Ato de ceder; divisão; reunião|Todas significam departamento|São homófonas: soam igual, mas têm sentidos e grafias diferentes.
+3|Qual frase está correta quanto ao uso de "há" e "a"?|Moro aqui há dez anos|Moro aqui a dez anos|Daqui há dez minutos ele chega|Há partir de amanhã|"Há" (verbo haver) indica tempo passado; "a" indica tempo futuro ou distância: "daqui a dez minutos".
+3|Qual é a forma correta?|Ele interveio na discussão|Ele interviu na discussão|Ele interviram na discussão|Ele intervinhou na discussão|"Intervir" conjuga-se como "vir": ele veio, ele interveio.
+3|Qual destas frases está correta?|Faz dez anos que não o vejo|Fazem dez anos que não o vejo|Fizeram dez anos que não o vejo|Farão dez anos que não o vejo|O verbo fazer, indicando tempo decorrido, é impessoal e fica sempre no singular.
+4|Qual alternativa apresenta apenas palavras escritas corretamente?|Ascensão, exceção, pretensão|Acensão, excessão, pretenção|Ascenção, exceção, pretensão|Ascensão, excessão, pretenção|O correto é "ascensão" (sc + s), "exceção" (xc + ç) e "pretensão" (s).
+4|Pelo Acordo de 2009, como ficam "pára" (verbo) e "pára-quedas"?|Para e paraquedas|Pára e pára-quedas|Para e para-quedas|Pára e paraquedas|O acento diferencial de "pára" caiu, e "paraquedas" passou a ser escrito junto.
+4|Qual acento diferencial continua obrigatório após o Acordo?|Pôde (passado) e pode (presente)|Pêlo e pelo|Pólo e polo|Pára e para|Permanecem "pôde/pode" e "pôr/por"; caíram "pêlo", "pólo" e "pára".
+4|Como se escreve corretamente, após o Acordo?|Autoescola, micro-ondas e anti-inflamatório|Auto-escola, microondas e antiinflamatório|Autoescola, microondas e antinflamatório|Auto escola, micro ondas e anti inflamatório|Usa-se hífen quando o prefixo termina com a mesma vogal que inicia o segundo elemento; nos demais casos, junta-se.
+4|Qual forma está correta?|Contrarregra|Contra-regra|Contraregra|Contra regra|Quando o prefixo termina em vogal e o segundo elemento começa com r ou s, a consoante é dobrada: "contrarregra", "antissocial".
+4|Por que "saída" tem acento?|O i tônico forma hiato com a vogal anterior|É proparoxítona|É oxítona|O acento indica som aberto|O i e o u tônicos de hiato, sozinhos na sílaba ou com s, recebem acento: sa-í-da, ba-ú.
+4|Qual palavra perdeu o acento com o Acordo, por ter i tônico após ditongo em paroxítona?|Feiura|Saúde|Baú|País|Em paroxítonas, o i ou u tônico depois de ditongo deixou de ser acentuado: "feiura", "baiuca".
+4|"Tem" e "têm" diferem porque:|"Tem" é singular e "têm" é plural|"Têm" é passado|São formas de verbos diferentes|"Tem" é forma antiga|O acento circunflexo marca o plural dos verbos ter e vir e seus derivados: ele tem, eles têm.
+4|Qual é a grafia correta?|Excesso|Exceço|Ecesso|Escesso|Escreve-se "excesso", com xc e ss.
+4|Qual destas palavras se escreve com "ç"?|Exceção|Ascensão|Expansão|Compreensão|Palavras derivadas de verbos terminados em "-ceder" ou ligadas a "exceto" usam ç; as demais citadas usam s.
+5|Qual frase está correta quanto ao uso do hífen?|Ele é um ex-presidente bem-humorado|Ele é um ex presidente bemhumorado|Ele é um expresidente bem humorado|Ele é um ex-presidente bemhumorado|O prefixo "ex" (anterioridade) sempre leva hífen; "bem" antes de palavra iniciada por h também.
+5|Qual frase emprega corretamente "onde" e "aonde"?|Aonde você vai? Onde você mora?|Onde você vai? Aonde você mora?|Aonde você mora?|Onde você vai com tanta pressa?|"Aonde" é usado com verbos que indicam movimento (ir a); "onde" indica lugar fixo.
+5|Assinale a alternativa em que todas as palavras deveriam ser acentuadas:|Juri, taxi, onibus|Ruim, juiz, raiz|Item, hifens, polen|Gratuito, rubrica, recorde|"Júri", "táxi" e "ônibus" são acentuadas; "item" e "hifens" não levam acento, e "gratuito", "rubrica" e "recorde" também não.
+5|Qual é a pronúncia correta de "rubrica", conforme a norma culta?|Ru-BRI-ca, paroxítona|RU-bri-ca, proparoxítona|Ru-bri-CA, oxítona|Pode ser qualquer uma|"Rubrica" é paroxítona e não tem acento; a forma "rúbrica" é considerada erro de prosódia.
+5|Qual palavra é corretamente pronunciada como paroxítona, sem acento gráfico?|Gratuito|Gratuíto|Gra-tu-í-to|Gratuíta|Em "gratuito", o "ui" é ditongo e a tônica é "tui"; por isso não há acento.
+5|Qual alternativa está correta quanto ao uso do hífen com o prefixo "co"?|Coautor, coerdeiro e cooperar|Co-autor, co-herdeiro e co-operar|Co-autor, coerdeiro e cooperar|Coautor, co-herdeiro e co-operar|Com o Acordo, "co" junta-se ao segundo elemento, que perde o h: "coerdeiro"; mesmo com o, escreve-se "cooperar".
+5|Qual forma está de acordo com a norma?|Hidroelétrica ou hidrelétrica|Hidro-elétrica|Hidro elétrica|Hidroeléctrica|O VOLP registra "hidroelétrica" e "hidrelétrica"; o hífen não é usado.
+5|Como se escreve o plural de "pão-de-ló" após o Acordo?|Pães de ló|Pães-de-ló|Pão-de-lós|Pães de lós|Com o Acordo, locuções sem nome de espécie botânica ou zoológica perderam o hífen: "pão de ló", plural "pães de ló".
+5|Qual destas palavras manteve o hífen após o Acordo, por designar espécie zoológica ou botânica?|Bem-te-vi|Pé de moleque|Dia a dia|Fim de semana|Nomes de espécies, como "bem-te-vi" e "erva-doce", mantêm o hífen.
+5|Qual frase está totalmente correta?|Os fiscais veem e revisam os documentos que contêm erros|Os fiscais vêem e revizam os documentos que contém erros|Os fiscais veem e revizam os documentos que contêm erros|Os fiscais vêem e revisam os documentos que contem erros|"Veem" não tem acento, "revisar" tem s, e "contêm" (plural) leva circunflexo.

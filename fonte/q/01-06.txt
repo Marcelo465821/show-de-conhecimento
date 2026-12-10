@@ -1,0 +1,51 @@
+#TEMA Figuras de linguagem em músicas e poemas
+1|Em "Seus olhos são duas estrelas", qual figura de linguagem aparece?|Metáfora|Comparação|Hipérbole|Ironia|A metáfora identifica uma coisa com outra sem usar "como": olhos = estrelas.
+1|Em "Ela é forte como um touro", qual figura aparece?|Comparação|Metáfora|Eufemismo|Antítese|A comparação (símile) usa um conectivo, como "como" ou "feito".
+1|Em "Chorei rios de lágrimas", qual figura aparece?|Hipérbole|Ironia|Eufemismo|Metonímia|A hipérbole é o exagero intencional para dar ênfase.
+1|Em "O vento sussurrava segredos", qual figura aparece?|Personificação|Comparação|Antítese|Pleonasmo|Atribuir ações humanas a seres inanimados é personificação (prosopopeia).
+1|Qual figura imita sons, como em "O relógio fazia tique-taque"?|Onomatopeia|Metáfora|Ironia|Eufemismo|Onomatopeias reproduzem sons: tique-taque, miau, bum.
+1|Em "Ele foi desta para melhor", qual figura suaviza a ideia de morte?|Eufemismo|Hipérbole|Ironia|Antítese|O eufemismo atenua uma ideia desagradável.
+1|Em "Que belo trabalho! Você quebrou tudo!", qual figura aparece?|Ironia|Comparação|Metáfora|Pleonasmo|A ironia diz o contrário do que se pensa.
+1|Em "Subir para cima", qual figura (ou vício) aparece?|Pleonasmo|Antítese|Metáfora|Eufemismo|O pleonasmo repete uma ideia já contida na palavra.
+1|Em "Amor e ódio caminham juntos", qual figura aparece?|Antítese|Hipérbole|Onomatopeia|Ironia|A antítese aproxima palavras de sentidos opostos.
+1|Em "Bebi um copo de água", qual figura aparece?|Metonímia: o recipiente no lugar do conteúdo|Metáfora|Hipérbole|Ironia|Bebe-se a água, não o copo; troca-se o continente pelo conteúdo.
+2|No verso "Minha terra tem palmeiras, / Onde canta o Sabiá" (Gonçalves Dias), qual sentimento predomina?|Saudade da pátria|Raiva|Medo|Indiferença|A "Canção do Exílio" (1843) exalta a terra natal vista de longe.
+2|Em "Li Machado de Assis nas férias", qual figura aparece?|Metonímia: o autor no lugar da obra|Metáfora|Ironia|Hipérbole|Lê-se a obra, não a pessoa; é metonímia.
+2|Em "Vozes veladas, veludosas vozes" (Cruz e Sousa), qual recurso sonoro predomina?|Aliteração do som de "v"|Onomatopeia|Rima interna obrigatória|Antítese|A aliteração repete sons consonantais para criar musicalidade.
+2|Qual figura repete sons de vogais, como em "A lua nua flutua na rua escura"?|Assonância|Aliteração|Paronomásia|Elipse|A assonância repete sons vocálicos; aqui, o "u".
+2|Em "Na sala, apenas quatro ou cinco convidados", qual palavra fica subentendida?|Havia (o verbo)|Sala|Convidados|Apenas|A elipse omite um termo facilmente identificado pelo contexto.
+2|Em canções, a repetição de uma palavra no início de vários versos é chamada de:|Anáfora|Antítese|Eufemismo|Metonímia|A anáfora cria ritmo e ênfase pela repetição no início das frases ou versos.
+2|Em "Amor é fogo que arde sem se ver" (Camões), qual figura aparece?|Metáfora|Comparação|Onomatopeia|Eufemismo|O amor é identificado diretamente com o fogo.
+2|No mesmo soneto, "É ferida que dói e não se sente" apresenta:|Paradoxo|Pleonasmo|Onomatopeia|Comparação|O paradoxo une ideias contraditórias numa mesma afirmação.
+2|Em "O Brasil chorou a perda do ídolo", qual figura aparece?|Metonímia: o país no lugar do povo|Antítese|Pleonasmo|Onomatopeia|O nome do lugar substitui as pessoas que nele vivem.
+2|Em "A noite chegou devagar, vestida de estrelas", qual figura aparece?|Personificação|Ironia|Antítese|Pleonasmo|A noite recebe ações e características humanas.
+3|Qual é a diferença entre metáfora e comparação?|A comparação usa conectivo ("como"); a metáfora identifica diretamente|Não há diferença|A metáfora sempre usa "como"|A comparação só aparece em prosa|"Seus olhos são como estrelas" é comparação; "Seus olhos são estrelas" é metáfora.
+3|Em "Ora (direis) ouvir estrelas!" (Olavo Bilac), o poeta usa:|Diálogo imaginário com o leitor, antecipando sua reação|Uma onomatopeia|Um eufemismo|Um pleonasmo|O verbo "direis" simula a fala de um interlocutor cético.
+3|Em "Ouvir estrelas", unir audição a algo que se vê é um exemplo de:|Sinestesia|Pleonasmo|Elipse|Onomatopeia|A sinestesia mistura sensações de sentidos diferentes.
+3|Em "Um grito áspero cortou o silêncio", qual figura aparece em "grito áspero"?|Sinestesia (som + tato)|Antítese|Eufemismo|Pleonasmo|"Áspero" é sensação tátil aplicada a um som.
+3|Em "Stamos em pleno mar..." (Castro Alves, "O Navio Negreiro"), a supressão do "e" inicial de "Estamos" é:|Aférese, licença poética para o ritmo|Erro de digitação|Onomatopeia|Metáfora|Poetas ajustam palavras para encaixá-las na métrica.
+3|Qual figura consiste em pedir ou chamar alguém com emoção, como em "Senhor Deus dos desgraçados!"?|Apóstrofe|Hipérbole|Elipse|Antítese|A apóstrofe é a invocação enfática de um ser, real ou imaginário.
+3|Em canções de protesto, metáforas são frequentes porque:|Permitem criticar de forma indireta, driblando a censura|São obrigatórias por lei|Facilitam a rima|Diminuem o tamanho da letra|Na ditadura brasileira, compositores usaram linguagem figurada para escapar da censura.
+3|Em "Era um homem de ferro", a expressão significa:|Um homem muito forte ou resistente|Um robô|Um ferreiro|Um homem doente|"De ferro" é metáfora de força e resistência.
+3|Na frase "Ela tem um coração de ouro", qual figura aparece?|Metáfora|Comparação|Onomatopeia|Pleonasmo|"Coração de ouro" identifica bondade com algo precioso.
+3|Em "Moro num país tropical", a palavra "tropical" indica uma característica:|Literal (denotativa), sem figura|Metafórica|Irônica|Hiperbólica|Nem toda palavra num poema é figurada; aqui o sentido é literal.
+4|Qual figura troca a ordem natural da frase, como em "Do mar, as ondas vinham bater"?|Hipérbato (inversão)|Anáfora|Assonância|Ironia|A inversão sintática é comum na poesia, para ênfase ou métrica.
+4|Em "Sorriso que é choro, festa que é luto", o poeta usa:|Antítese e paradoxo|Onomatopeia|Eufemismo|Metonímia|Ideias opostas são postas lado a lado e até identificadas.
+4|Qual figura é a repetição de uma conjunção, como em "E corre, e salta, e grita, e ri"?|Polissíndeto|Assíndeto|Anáfora|Elipse|O polissíndeto repete conjunções para dar ritmo e acumulação.
+4|Em "Vim, vi, venci", a ausência de conjunções caracteriza:|Assíndeto|Polissíndeto|Pleonasmo|Antítese|O assíndeto omite conectivos, dando rapidez à frase.
+4|Em "O rio é uma serpente de prata", que imagem o poeta cria?|Metáfora visual da forma sinuosa e do brilho do rio|Comparação explícita|Ironia sobre o rio|Hipérbole de tamanho|A metáfora associa forma (serpente) e brilho (prata).
+4|Na expressão "a flor da idade", o sentido é:|A juventude|Um jardim|A velhice|Uma doença|A metáfora associa a fase mais bela da planta à juventude humana.
+4|Qual figura troca a parte pelo todo, como em "Não há teto para os sem-teto"?|Sinédoque (tipo de metonímia)|Metáfora|Antítese|Ironia|"Teto" representa a casa inteira.
+4|Em "Cada um com seu cada qual", a repetição de palavras com sentidos parecidos produz:|Efeito expressivo e sonoro|Erro gramatical grave|Eufemismo|Onomatopeia|O jogo de palavras reforça a ideia de individualidade.
+4|No poema "Versos Íntimos", de Augusto dos Anjos, predomina um tom:|Pessimista e amargo|Alegre e festivo|Romântico idealizado|Infantil|Augusto dos Anjos é conhecido por temas sombrios e vocabulário científico.
+4|Qual figura joga com palavras de som parecido e sentidos diferentes, como "Quem casa quer casa"?|Paronomásia|Eufemismo|Elipse|Sinestesia|A paronomásia aproxima palavras parecidas no som para efeito expressivo.
+5|Em "Tudo vale a pena se a alma não é pequena" (Fernando Pessoa, "Mar Português", 1934), "alma pequena" significa:|Falta de grandeza de espírito e de ambição|Uma pessoa baixa|Uma criança|Uma alma doente|É metáfora: o esforço vale a pena quando há grandeza de propósito.
+5|Qual figura retoma, no fim de um verso, a palavra que iniciou o verso seguinte, encadeando-os?|Anadiplose|Anáfora|Epístrofe|Hipérbato|Na anadiplose, a última palavra de um verso inicia o próximo.
+5|Qual figura repete palavras no FIM de frases ou versos consecutivos?|Epístrofe|Anáfora|Assíndeto|Elipse|A epístrofe é o inverso da anáfora.
+5|Em "Os sinos dobram, dobram, dobram...", a repetição produz:|Efeito de lentidão e luto, imitando o som dos sinos|Humor|Ironia|Eufemismo|A repetição sonora reforça o clima do texto.
+5|Na "Canção do Exílio", os advérbios "cá" e "lá" opõem:|O exílio e a pátria|Céu e inferno|Passado e futuro|Rico e pobre|O poeta contrasta o lugar onde está com a terra de que sente falta.
+5|O termo "intertextualidade" em músicas e poemas significa:|Diálogo de um texto com outro já existente|Erro de citação|Tradução literal|Texto sem título|Paródias e paráfrases da "Canção do Exílio" são exemplos famosos de intertextualidade.
+5|Uma paródia difere de uma paráfrase porque:|Subverte o original, geralmente com humor ou crítica|Repete o original com as mesmas palavras|Traduz o original|É sempre mais longa|A paráfrase mantém o sentido; a paródia o inverte ou critica.
+5|Em "Morrer de rir", qual figura está presente?|Hipérbole|Eufemismo|Antítese|Metonímia|Ninguém morre de fato; é exagero para expressar muito riso.
+5|Em "A cidade inteira saiu às ruas", o termo "cidade" representa:|Os moradores, por metonímia|O conjunto de prédios|Um mapa|Uma metáfora de festa|É metonímia: o lugar pelos habitantes.
+5|Na expressão "falar com os botões", qual sentido figurado aparece?|Falar sozinho, refletir consigo mesmo|Costurar|Usar o celular|Falar alto|É uma expressão idiomática de sentido figurado.

@@ -1,0 +1,51 @@
+#TEMA Probabilidade em jogos e sorteios
+1|Ao lançar uma moeda, qual a probabilidade de dar cara?|1/2|1/3|1/4|1|São 2 resultados possíveis e igualmente prováveis.
+1|Ao lançar um dado comum de 6 faces, qual a probabilidade de sair 4?|1/6|1/4|4/6|1/2|Um resultado favorável em 6 possíveis.
+1|Quantas faces tem um dado comum?|6|4|8|12|Faces numeradas de 1 a 6.
+1|Numa urna com 3 bolas vermelhas e 7 azuis, qual cor é mais provável sair?|Azul|Vermelha|Igual chance|Nenhuma|7 de 10 são azuis.
+1|Um evento impossível tem probabilidade:|0|1|0,5|100|Ex.: tirar 7 num dado comum.
+1|Um evento certo tem probabilidade:|1 (100%)|0|0,5|10|Ex.: tirar um número menor que 7 num dado comum.
+1|Num baralho comum de 52 cartas, quantos naipes há?|4|2|13|6|Copas, ouros, espadas e paus.
+1|Ao lançar um dado, qual a probabilidade de sair número par?|1/2|1/3|1/6|2/3|Pares: 2, 4, 6 → 3 de 6.
+1|Numa rifa de 100 números, você comprou 5. Qual sua chance de ganhar?|5%|1%|50%|20%|5/100.
+1|Se a previsão diz 80% de chance de chuva, a chance de não chover é:|20%|80%|0%|50%|100% − 80%.
+2|Ao lançar dois dados, qual soma é a mais provável?|7|12|6|2|Há 6 combinações para somar 7, mais que para qualquer outra soma.
+2|Num baralho de 52 cartas, qual a probabilidade de tirar um ás?|1/13|1/52|1/4|4/13|4 ases em 52 cartas.
+2|Qual a probabilidade de tirar uma carta de copas num baralho de 52?|1/4|1/13|1/2|13/4|13 cartas de copas em 52.
+2|Lançando uma moeda duas vezes, qual a probabilidade de sair cara nas duas?|1/4|1/2|1/3|2/4|1/2 × 1/2.
+2|Lançando dois dados, quantos resultados possíveis existem?|36|12|6|21|6 × 6 = 36 pares ordenados.
+2|Uma moeda deu cara 5 vezes seguidas. Qual a chance de dar cara na próxima?|1/2|Menos de 1/2|Mais de 1/2|1/32|Os lançamentos são independentes; a moeda não tem "memória".
+2|Numa caixa há 2 bolas pretas e 3 brancas. Qual a probabilidade de tirar preta?|2/5|2/3|1/2|3/5|2 favoráveis em 5.
+2|A crença de que, depois de muitas caras, "agora vai dar coroa" é chamada de:|Falácia do apostador|Lei dos grandes números|Paradoxo de Monty Hall|Probabilidade condicional|Eventos independentes não se "compensam" no curto prazo.
+2|Num jogo de par ou ímpar entre duas pessoas, qual a chance de dar par?|1/2|1/3|2/3|1/4|Somas pares e ímpares são igualmente prováveis.
+2|Num dado, qual a probabilidade de sair um número maior que 4?|1/3|1/2|2/3|1/6|5 e 6 → 2 de 6.
+3|Lançando dois dados, qual a probabilidade de a soma ser 7?|1/6|1/12|7/36|1/36|6 combinações em 36.
+3|Lançando dois dados, qual a probabilidade de sair 12?|1/36|1/12|1/6|2/36|Só (6, 6).
+3|Lançando uma moeda 3 vezes, qual a probabilidade de sair pelo menos uma cara?|7/8|1/2|3/8|1/8|1 − P(nenhuma cara) = 1 − 1/8.
+3|Numa urna com 5 bolas numeradas, tiram-se 2 sem reposição. Quantos pares diferentes podem sair?|10|20|25|5|C(5, 2) = 10.
+3|Qual a probabilidade de tirar duas cartas de copas seguidas, sem reposição, num baralho de 52?|1/17|1/16|1/4|13/52|13/52 × 12/51 = 1/17.
+3|Numa turma, 60% gostam de futebol. Escolhendo 2 alunos ao acaso (turma grande), qual a chance de ambos gostarem?|36%|60%|120%|30%|0,6 × 0,6 = 0,36.
+3|Quantos anagramas tem a palavra "AMOR"?|24|12|16|4|4! = 24.
+3|Num sorteio com 10 participantes, de quantas formas podem sair 1º e 2º lugares?|90|45|20|100|10 × 9 = 90 (a ordem importa).
+3|A "lei dos grandes números" diz que:|Com muitas repetições, a frequência observada se aproxima da probabilidade teórica|Eventos raros nunca acontecem|Depois de perder muito, você vai ganhar|Grandes números dão mais sorte|Com muitos lançamentos, a proporção de caras tende a 50%.
+3|Numa roleta europeia com 37 casas (0 a 36), qual a chance de cair no vermelho (18 casas)?|18/37 (pouco menos de 50%)|1/2|18/36|1/37|O zero dá vantagem à banca.
+4|A Mega-Sena sorteia 6 de 60 números. Quantas combinações possíveis existem?|50.063.860|60.000.000|36.045.979|5.006.386|C(60, 6) = 50.063.860.
+4|Com um jogo simples de 6 números na Mega-Sena, a chance de acertar a sena é de:|1 em 50.063.860|1 em 60|1 em 6 milhões|1 em 600 mil|Um único jogo cobre uma das 50.063.860 combinações.
+4|Num grupo de 23 pessoas, a chance de duas fazerem aniversário no mesmo dia é de cerca de:|50%|6%|23%|1%|É o "paradoxo do aniversário": a chance passa de 50% com 23 pessoas.
+4|Lançando um dado duas vezes, qual a probabilidade de sair pelo menos um 6?|11/36|1/3|1/6|2/6|1 − (5/6)² = 1 − 25/36.
+4|Numa família com 3 filhos, qual a probabilidade de serem 2 meninas e 1 menino (considerando 50% cada)?|3/8|1/8|1/2|1/3|Há 3 ordens possíveis entre 8: MMF, MFM, FMM.
+4|O valor esperado de uma aposta de R$ 1 que paga R$ 5 com chance de 1/10 é:|Prejuízo médio de R$ 0,50|Lucro médio de R$ 4|Lucro médio de R$ 0,50|Zero|Ganho esperado: 0,1 × 5 = 0,50; custo 1 → −0,50.
+4|De quantas formas 5 pessoas podem se sentar em 5 cadeiras em fila?|120|25|60|5|5! = 120.
+4|Uma senha de 4 dígitos (0 a 9, com repetição) tem quantas possibilidades?|10.000|5.040|9.999|40|10⁴ = 10.000.
+4|Probabilidade condicional: P(A dado B) significa:|A probabilidade de A, sabendo que B ocorreu|A probabilidade de A ou B|A probabilidade de A e B ao mesmo tempo|A probabilidade de B sem A|Ex.: a chance de chover sabendo que está nublado.
+4|Num jogo de bingo com 75 bolas, quantas bolas restam depois de 30 sorteadas?|45|30|75|105|75 − 30 = 45.
+5|No problema de Monty Hall (3 portas, 1 prêmio), depois que o apresentador abre uma porta vazia, trocar de porta:|Aumenta a chance de ganhar para 2/3|Mantém 1/2|Diminui a chance|Não faz diferença|A porta inicial tem 1/3; a outra porta fechada concentra os 2/3 restantes.
+5|Um teste detecta uma doença rara (1 em 1.000) com 99% de acerto. Se você testou positivo, a chance real de ter a doença é:|Cerca de 9%|99%|50%|1%|Há muito mais falsos positivos que doentes; é o teorema de Bayes.
+5|Na Mega-Sena, apostar sempre nos mesmos números aumenta as chances com o tempo?|Não, cada sorteio é independente|Sim, sempre|Só depois de 10 anos|Só com números baixos|A probabilidade é a mesma em todos os sorteios.
+5|Quantas mãos diferentes de 5 cartas existem num baralho de 52?|2.598.960|311.875.200|52.000|1.326|C(52, 5) = 2.598.960.
+5|Um jogo cobra R$ 10 e paga R$ 100 com chance de 1/12. Em média, a cada jogo, o jogador:|Perde cerca de R$ 1,67|Ganha R$ 90|Empata|Ganha R$ 1,67|100/12 ≈ 8,33; 8,33 − 10 ≈ −1,67.
+5|Qual a probabilidade de, em 4 lançamentos de moeda, sair exatamente 2 caras?|3/8|1/2|1/4|1/16|C(4, 2) ÷ 16 = 6/16.
+5|Em um sorteio de amigo secreto com 3 pessoas, qual a chance de ninguém tirar o próprio nome?|1/3|1/2|2/3|1/6|Das 6 permutações, apenas 2 não deixam ninguém com o próprio nome.
+5|Por que cassinos lucram no longo prazo?|Os jogos têm valor esperado negativo para o apostador|Os jogadores são sempre azarados|As máquinas são sempre fraudadas|Pura sorte|A pequena vantagem matemática da casa se acumula com muitas apostas.
+5|Lançando um dado 600 vezes, quantas vezes se espera sair o número 3?|Cerca de 100|Exatamente 100|Cerca de 300|Cerca de 60|O esperado é 600 × 1/6 = 100, com alguma variação.
+5|Quantos anagramas tem a palavra "ARARA"?|10|120|20|60|5! ÷ (3! × 2!) = 120 ÷ 12 = 10.

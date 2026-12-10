@@ -1,0 +1,51 @@
+#TEMA Gêneros textuais e suas finalidades
+1|Qual gênero textual ensina a preparar um prato?|Receita|Notícia|Poema|Crônica|A receita tem lista de ingredientes e modo de preparo; é um texto instrucional.
+1|Qual gênero informa fatos recentes ao público?|Notícia|Fábula|Receita|Carta pessoal|A notícia relata acontecimentos de interesse público de forma objetiva.
+1|Qual gênero narrativo curto termina com uma moral?|Fábula|Bula|Manual|Editorial|Fábulas, como as de Esopo, usam animais e terminam com um ensinamento.
+1|Para que serve uma bula de remédio?|Informar o uso, a dosagem e os riscos do medicamento|Vender o remédio|Contar uma história|Expressar sentimentos|A bula é um texto informativo e instrucional.
+1|Qual gênero é escrito em versos e explora o ritmo e a sonoridade?|Poema|Notícia|Ata|Receita|O poema se organiza em versos e estrofes.
+1|Qual gênero busca convencer o consumidor a comprar um produto?|Anúncio publicitário|Biografia|Fábula|Ata|O anúncio usa persuasão para promover produtos ou ideias.
+1|Qual gênero conta a vida de uma pessoa, escrita por outra?|Biografia|Autobiografia|Diário|Receita|Na biografia, o autor narra a vida de outra pessoa.
+1|Qual gênero registra o dia a dia de quem escreve, de forma íntima?|Diário|Notícia|Manual|Edital|O diário é pessoal, datado e em primeira pessoa.
+1|Qual gênero orienta o uso de um aparelho eletrônico?|Manual de instruções|Conto|Crônica|Poema|O manual explica funcionamento e cuidados.
+1|Qual gênero é uma narrativa curta, com poucos personagens e um único conflito?|Conto|Romance|Dicionário|Ata|O conto é breve e concentrado em um conflito central.
+2|Qual é a principal diferença entre notícia e reportagem?|A reportagem aprofunda o tema com mais pesquisa e fontes|A notícia é sempre mais longa|A reportagem não tem fatos|A notícia é sempre opinativa|A reportagem investiga, contextualiza e ouve mais fontes.
+2|Qual gênero comenta fatos do cotidiano de forma leve e pessoal, muitas vezes com humor?|Crônica|Bula|Edital|Requerimento|A crônica nasce no jornal e trata do dia a dia com olhar pessoal.
+2|O editorial de um jornal tem como finalidade:|Expressar a opinião do próprio jornal|Contar uma lenda|Anunciar um produto|Narrar a vida de alguém|O editorial é um texto opinativo e não assinado individualmente.
+2|O que caracteriza uma carta de leitor?|Opinião ou comentário de um leitor sobre algo publicado|Notícia oficial do governo|Receita culinária|Contrato de aluguel|É o espaço do leitor para concordar, criticar ou sugerir.
+2|Qual gênero formaliza o registro do que foi discutido e decidido em uma reunião?|Ata|Crônica|Fábula|Diário|A ata é um documento oficial e cronológico da reunião.
+2|Qual gênero traz perguntas e respostas entre um jornalista e um entrevistado?|Entrevista|Resenha|Conto|Charge|A entrevista apresenta a fala do entrevistado, geralmente com pouca interferência.
+2|Para que serve uma resenha crítica?|Descrever e avaliar uma obra (livro, filme, peça)|Ensinar uma receita|Registrar uma reunião|Contar uma piada|A resenha resume e emite juízo de valor sobre a obra.
+2|O que é um currículo?|Documento que apresenta formação e experiência profissional|Um tipo de poema|Um relato de viagem|Uma notícia de jornal|O currículo é usado em processos de seleção.
+2|Qual gênero usa desenho e humor para criticar fatos políticos ou sociais da atualidade?|Charge|Receita|Bula|Ata|A charge é crítica, ligada a fatos do momento.
+2|A lenda e o mito se caracterizam por:|Narrativas tradicionais transmitidas oralmente, com elementos fantásticos|Textos científicos|Documentos jurídicos|Manuais técnicos|Lendas e mitos explicam fenômenos e costumes de forma simbólica.
+3|Qual é a diferença entre charge e cartum?|A charge critica um fato específico da época; o cartum trata de temas atemporais|Não há diferença|O cartum é sempre político|A charge nunca tem desenho|O cartum é mais universal e duradouro.
+3|Em qual tipo textual predominam verbos no imperativo?|Injuntivo (instrucional)|Narrativo|Descritivo|Expositivo|Receitas e manuais usam ordens: "misture", "ligue", "aperte".
+3|Qual tipo textual predomina em um artigo de opinião?|Dissertativo-argumentativo|Narrativo|Descritivo|Injuntivo|O artigo de opinião defende uma tese com argumentos.
+3|Qual é a diferença entre "tipo textual" e "gênero textual"?|Tipos são poucos modos de organização (narrar, descrever...); gêneros são formas concretas de uso (notícia, receita...)|São sinônimos|Gêneros são sempre literários|Tipos só existem na escola|Um gênero pode combinar vários tipos textuais.
+3|Um requerimento é usado para:|Fazer um pedido formal a uma autoridade ou instituição|Contar uma história|Expressar emoções|Divulgar uma festa|O requerimento tem estrutura formal e objetiva.
+3|O texto "A Revolução Industrial começou na Inglaterra no século XVIII..." é predominantemente:|Expositivo|Narrativo ficcional|Injuntivo|Poético|Textos expositivos apresentam informações e explicam conceitos.
+3|Qual gênero é escrito para ser encenado, com falas e rubricas?|Texto teatral (dramático)|Crônica|Notícia|Carta|As rubricas indicam ações, cenário e emoções dos atores.
+3|O que é um infográfico?|Combinação de texto, imagens e dados para explicar um tema visualmente|Um tipo de poema|Uma carta formal|Um conto ilustrado|O infográfico facilita a compreensão de informações complexas.
+3|Qual gênero digital é curto, publicado em redes sociais, e pode viralizar?|Post|Ata|Ofício|Tese|Posts usam linguagem rápida, imagens e hashtags.
+3|Qual elemento é típico de uma notícia?|Título, linha fina e lide|Moral da história|Rima e métrica|Lista de ingredientes|A estrutura da notícia organiza as informações da mais importante para a menos importante.
+4|O texto que apresenta normas e direitos de um grupo, dividido em artigos e parágrafos, é:|Estatuto ou regimento|Crônica|Poema|Diário|Textos normativos usam linguagem formal e estrutura de artigos.
+4|O "lide" e a estrutura de "pirâmide invertida" pertencem a qual gênero?|Notícia|Conto|Soneto|Receita|A pirâmide invertida coloca as informações mais importantes primeiro.
+4|Qual gênero acadêmico resume as ideias principais de um texto sem opinião do autor do resumo?|Resumo|Resenha|Artigo de opinião|Crônica|O resumo condensa o conteúdo; a resenha acrescenta avaliação.
+4|Um soneto tem a seguinte estrutura:|14 versos, em dois quartetos e dois tercetos|10 versos livres|3 estrofes de 5 versos|Uma única estrofe de 20 versos|O soneto é uma forma fixa da poesia, muito usada por Camões e Bilac.
+4|Qual gênero é um poema curto de origem japonesa, com três versos?|Haicai|Soneto|Cordel|Epopeia|O haicai capta um instante, geralmente ligado à natureza.
+4|A literatura de cordel é típica de qual região do Brasil?|Nordeste|Sul|Centro-Oeste|Norte|Folhetos pendurados em cordões eram vendidos em feiras nordestinas.
+4|O que caracteriza um texto científico de divulgação?|Explicar ciência em linguagem acessível ao público geral|Usar apenas fórmulas|Ser escrito em versos|Ser sempre ficcional|Revistas e sites de divulgação "traduzem" a ciência para leigos.
+4|Qual gênero oficial é usado na comunicação entre órgãos públicos?|Ofício|Fábula|Crônica|Charge|O ofício segue o padrão da redação oficial.
+4|Em um texto narrativo, quais são os elementos essenciais?|Narrador, personagens, enredo, tempo e espaço|Tese, argumentos e conclusão|Ingredientes e modo de preparo|Título e assinatura apenas|Esses elementos estruturam qualquer narrativa.
+4|Um meme na internet é considerado um gênero porque:|Tem forma reconhecível e uma função social (humor, crítica) compartilhada|É sempre um texto oficial|Não tem autor nem leitor|É escrito em versos|Gêneros surgem conforme as práticas sociais, inclusive digitais.
+5|O narrador que participa da história e conta os fatos em primeira pessoa é chamado de:|Narrador-personagem|Narrador observador|Narrador onisciente|Narrador neutro|Em "Dom Casmurro", Bentinho narra a própria história.
+5|O narrador que conhece pensamentos e sentimentos de todos os personagens é:|Onisciente|Personagem|Observador|Testemunha|O narrador onisciente "sabe tudo" sobre os personagens.
+5|O discurso indireto livre se caracteriza por:|Misturar a voz do narrador com o pensamento do personagem, sem marcações|Usar sempre travessão|Usar aspas e dois-pontos|Ser exclusivo de notícias|É muito usado por Clarice Lispector e Graciliano Ramos.
+5|Qual é a principal finalidade de um texto dissertativo-argumentativo, como a redação do ENEM?|Defender um ponto de vista com argumentos e propor solução|Narrar uma história ficcional|Ensinar uma receita|Descrever uma paisagem|A redação do ENEM exige tese, argumentação e proposta de intervenção.
+5|Qual gênero da esfera jurídica apresenta pedido inicial ao juiz?|Petição inicial|Laudo|Ata|Crônica|A petição inicial dá início ao processo judicial.
+5|Um texto que mistura narração e reflexão sobre um fato cotidiano, publicado em jornal, assinado e com tom pessoal, é:|Crônica|Notícia|Editorial|Verbete|A crônica combina relato e reflexão, com marca pessoal do autor.
+5|O verbete é o gênero típico de:|Dicionários e enciclopédias|Jornais esportivos|Cartas pessoais|Peças de teatro|O verbete define e explica uma palavra ou tema.
+5|Qual é a finalidade de um laudo técnico?|Registrar a análise de um especialista e suas conclusões|Divulgar uma promoção|Contar uma lenda|Expressar emoções do autor|Laudos são usados em perícias, engenharia, medicina e segurança do trabalho.
+5|Em textos publicitários, qual função da linguagem predomina?|Conativa (apelativa)|Metalinguística|Fática|Referencial pura|A função conativa busca influenciar o receptor ("Compre já!").
+5|Um texto que explica o próprio código, como um dicionário definindo palavras, usa a função:|Metalinguística|Emotiva|Fática|Poética|A metalinguagem é a linguagem falando sobre a própria linguagem.

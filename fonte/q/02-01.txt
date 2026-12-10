@@ -1,0 +1,51 @@
+#TEMA Operações básicas em situações do cotidiano
+1|Você compra um pão de R$ 2,50 e paga com uma nota de R$ 10. Quanto recebe de troco?|R$ 7,50|R$ 8,50|R$ 7,00|R$ 6,50|10 − 2,50 = 7,50.
+1|Uma caixa tem 12 ovos. Quantos ovos há em 3 caixas?|36|24|32|42|12 × 3 = 36.
+1|Quatro amigos dividem igualmente uma conta de R$ 80. Quanto cada um paga?|R$ 20|R$ 25|R$ 16|R$ 40|80 ÷ 4 = 20.
+1|Você tinha R$ 50, gastou R$ 18 e depois ganhou R$ 10. Com quanto ficou?|R$ 42|R$ 22|R$ 58|R$ 32|50 − 18 + 10 = 42.
+1|Um ônibus sai às 8h e a viagem dura 2h30. A que horas chega?|10h30|10h|11h30|9h30|8h + 2h30 = 10h30.
+1|Quantos minutos há em 3 horas?|180|120|300|150|3 × 60 = 180 minutos.
+1|Um pacote de arroz custa R$ 6. Quanto custam 5 pacotes?|R$ 30|R$ 25|R$ 35|R$ 11|6 × 5 = 30.
+1|Uma pessoa caminha 2 km por dia. Quantos km caminha em uma semana?|14 km|12 km|10 km|7 km|2 × 7 = 14 km.
+1|Quantos dias tem um ano não bissexto?|365|366|360|364|O ano bissexto, a cada 4 anos (com exceções), tem 366 dias.
+1|Uma pizza foi cortada em 8 pedaços e 3 foram comidos. Quantos sobraram?|5|4|6|3|8 − 3 = 5.
+2|Um produto custa R$ 45 e você compra 3 unidades. Pagando com R$ 200, quanto recebe de troco?|R$ 65|R$ 55|R$ 75|R$ 155|3 × 45 = 135; 200 − 135 = 65.
+2|Um carro faz 12 km por litro. Quantos litros gasta para rodar 180 km?|15 litros|12 litros|18 litros|20 litros|180 ÷ 12 = 15.
+2|Um salário de R$ 2.400 é pago em 4 semanas iguais. Quanto equivale a cada semana?|R$ 600|R$ 400|R$ 800|R$ 480|2.400 ÷ 4 = 600.
+2|Uma conta de luz foi de R$ 180 em janeiro e R$ 150 em fevereiro. Qual a economia?|R$ 30|R$ 20|R$ 330|R$ 50|180 − 150 = 30.
+2|Você precisa de 750 g de farinha e tem um pacote de 1 kg. Quanto sobra?|250 g|350 g|150 g|500 g|1 kg = 1.000 g; 1.000 − 750 = 250 g.
+2|Um aluguel de R$ 1.200 é dividido entre 3 pessoas. Quanto cada uma paga?|R$ 400|R$ 300|R$ 600|R$ 360|1.200 ÷ 3 = 400.
+2|Comprei 2 camisetas de R$ 39,90. Quanto paguei?|R$ 79,80|R$ 78,90|R$ 79,90|R$ 80,80|39,90 × 2 = 79,80.
+2|Uma festa terá 25 convidados e cada um come 4 salgados. Quantos salgados são necessários?|100|80|120|29|25 × 4 = 100.
+2|Um trabalhador ganha R$ 15 por hora e trabalha 8 horas por dia. Quanto ganha em um dia?|R$ 120|R$ 115|R$ 130|R$ 23|15 × 8 = 120.
+2|Um filme começou às 19h40 e terminou às 21h25. Quanto tempo durou?|1h45|1h35|2h15|1h25|De 19h40 a 21h40 seriam 2h; menos 15 minutos = 1h45.
+3|Um mercado vende 3 iogurtes por R$ 7,50 ou 1 por R$ 2,80. Quanto se economiza comprando 6 na promoção, em vez de avulsos?|R$ 1,80|R$ 0,90|R$ 2,80|R$ 1,50|Promoção: 2 × 7,50 = 15. Avulsos: 6 × 2,80 = 16,80. Economia: 1,80.
+3|Uma torneira pinga e desperdiça 46 litros por dia. Quanto desperdiça em 30 dias?|1.380 litros|1.280 litros|1.480 litros|138 litros|46 × 30 = 1.380 litros.
+3|Uma família gasta R$ 35 por dia com alimentação. Quanto gasta em um mês de 30 dias?|R$ 1.050|R$ 1.005|R$ 950|R$ 1.150|35 × 30 = 1.050.
+3|Um celular custa R$ 1.800 à vista ou 12 parcelas de R$ 165. Quanto se paga a mais no parcelado?|R$ 180|R$ 120|R$ 165|R$ 200|12 × 165 = 1.980; 1.980 − 1.800 = 180.
+3|Uma viagem de 420 km foi feita em 6 horas. Qual foi a velocidade média?|70 km/h|60 km/h|80 km/h|65 km/h|420 ÷ 6 = 70 km/h.
+3|Para pintar uma parede, são necessários 2 litros de tinta por 10 m². Quantos litros para 45 m²?|9 litros|8 litros|10 litros|4,5 litros|45 ÷ 10 = 4,5; 4,5 × 2 = 9 litros.
+3|Uma pessoa dorme das 23h às 6h30. Quantas horas dorme?|7h30|6h30|8h30|7h|De 23h a 6h são 7h; mais 30 min = 7h30.
+3|Um ingresso custa R$ 32 (inteira). A meia-entrada custa metade. Quanto pagam 2 inteiras e 3 meias?|R$ 112|R$ 128|R$ 96|R$ 160|2 × 32 + 3 × 16 = 64 + 48 = 112.
+3|Uma impressora imprime 25 páginas por minuto. Quanto tempo leva para imprimir 400 páginas?|16 minutos|14 minutos|20 minutos|18 minutos|400 ÷ 25 = 16.
+3|Você junta R$ 150 por mês. Em quantos meses junta R$ 2.100?|14 meses|12 meses|15 meses|21 meses|2.100 ÷ 150 = 14.
+4|Um táxi cobra R$ 5,50 de bandeirada e R$ 3 por km. Uma corrida de 12 km custa:|R$ 41,50|R$ 36,00|R$ 42,00|R$ 39,50|5,50 + 12 × 3 = 5,50 + 36 = 41,50.
+4|Uma academia cobra R$ 99 por mês ou R$ 1.020 no plano anual. Quanto se economiza no anual?|R$ 168|R$ 120|R$ 99|R$ 188|12 × 99 = 1.188; 1.188 − 1.020 = 168.
+4|Um carro consome 1 litro a cada 11 km. Com gasolina a R$ 6, quanto custa uma viagem de 330 km?|R$ 180|R$ 198|R$ 165|R$ 220|330 ÷ 11 = 30 litros; 30 × 6 = 180.
+4|Uma pessoa recebe R$ 3.000 e gasta R$ 900 com aluguel, R$ 750 com mercado e R$ 480 com contas. Quanto sobra?|R$ 870|R$ 970|R$ 770|R$ 1.170|900 + 750 + 480 = 2.130; 3.000 − 2.130 = 870.
+4|Um trabalhador faz 10 horas extras pagas a R$ 22,50 cada. Quanto recebe de extras?|R$ 225|R$ 202,50|R$ 250|R$ 22,50|10 × 22,50 = 225.
+4|Uma receita para 4 pessoas usa 300 g de carne. Quanto é preciso para 10 pessoas?|750 g|600 g|900 g|1.200 g|300 ÷ 4 = 75 g por pessoa; 75 × 10 = 750 g.
+4|Uma empresa tem 3 turnos de 8 horas. Quantas horas por semana funciona, de segunda a sábado?|144 horas|120 horas|168 horas|48 horas|24 horas por dia × 6 dias = 144.
+4|Um elevador suporta 600 kg. Quantas pessoas de 75 kg podem subir juntas, no máximo?|8|7|9|6|600 ÷ 75 = 8.
+4|Uma caixa d'água de 1.000 litros perde 40 litros por hora. Em quantas horas fica com 200 litros?|20 horas|25 horas|15 horas|5 horas|Precisa perder 800 litros; 800 ÷ 40 = 20 horas.
+4|Comprei 3 kg de laranja a R$ 4,20 o kg e 2 kg de maçã a R$ 8,90 o kg. Qual o total?|R$ 30,40|R$ 26,10|R$ 31,40|R$ 29,40|3 × 4,20 = 12,60; 2 × 8,90 = 17,80; total 30,40.
+5|Duas torneiras enchem um tanque: uma sozinha em 6 horas, a outra em 3 horas. Juntas, em quanto tempo enchem?|2 horas|4,5 horas|3 horas|1,5 hora|Por hora: 1/6 + 1/3 = 1/2 do tanque; logo, 2 horas.
+5|Um relógio atrasa 3 minutos por dia. Acertado ao meio-dia de segunda, quanto estará atrasado ao meio-dia do domingo seguinte?|18 minutos|21 minutos|15 minutos|24 minutos|De segunda a domingo ao meio-dia são 6 dias; 6 × 3 = 18 minutos.
+5|Um caminhão faz entregas a cada 45 minutos, começando às 7h15. Qual é o horário da 6ª entrega?|11h|10h15|11h45|10h30|Entre a 1ª e a 6ª há 5 intervalos: 5 × 45 = 225 min = 3h45; 7h15 + 3h45 = 11h.
+5|Uma gráfica cobra R$ 0,15 por cópia até 100 cópias e R$ 0,10 por cópia que passar de 100. Quanto custam 250 cópias?|R$ 30|R$ 25|R$ 37,50|R$ 35|100 × 0,15 = 15; 150 × 0,10 = 15; total 30.
+5|Em uma corrida, Ana chegou antes de Bia e depois de Carla. Dani chegou depois de Bia. Quem chegou em 2º lugar?|Ana|Bia|Carla|Dani|A ordem é Carla, Ana, Bia, Dani.
+5|Uma lâmpada de 10 W fica acesa 6 horas por dia durante 30 dias. Quantos kWh consome?|1,8 kWh|18 kWh|0,6 kWh|180 kWh|10 W × 6 h × 30 = 1.800 Wh = 1,8 kWh.
+5|Se 5 máquinas produzem 5 peças em 5 minutos, quantas peças 100 máquinas produzem em 100 minutos?|2.000|100|500|10.000|Cada máquina faz 1 peça em 5 minutos; em 100 minutos, 20 peças. 100 × 20 = 2.000.
+5|Um trem sai às 22h50 e a viagem dura 9h25. A que horas chega?|8h15 do dia seguinte|7h15 do dia seguinte|8h25 do dia seguinte|9h15 do dia seguinte|22h50 + 9h = 7h50; + 25 min = 8h15.
+5|Você tem notas de R$ 5 e R$ 10, num total de 12 notas e R$ 85. Quantas notas de R$ 10 há?|5|7|6|4|Se x são de 10: 10x + 5(12 − x) = 85 → 5x = 25 → x = 5.
+5|Um pai tem 40 anos e o filho tem 10. Daqui a quantos anos o pai terá o dobro da idade do filho?|20 anos|10 anos|15 anos|30 anos|40 + x = 2(10 + x) → x = 20. Pai com 60, filho com 30.

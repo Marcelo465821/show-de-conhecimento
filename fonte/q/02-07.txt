@@ -1,0 +1,51 @@
+#TEMA Leitura de gráficos e tabelas
+1|Que tipo de gráfico é mais indicado para mostrar a evolução da temperatura ao longo dos dias?|Gráfico de linhas|Gráfico de pizza|Tabela de preços|Mapa|Linhas mostram bem a variação ao longo do tempo.
+1|Que tipo de gráfico mostra partes de um todo, como fatias?|Gráfico de setores (pizza)|Gráfico de linhas|Histograma|Gráfico de dispersão|Cada fatia representa uma porcentagem do total.
+1|Num gráfico de barras, a barra mais alta indica:|O maior valor|O menor valor|A média|O total|A altura da barra é proporcional ao valor.
+1|Tabela: Seg 10, Ter 15, Qua 8 vendas. Em que dia houve mais vendas?|Terça|Segunda|Quarta|Empate|15 é o maior valor.
+1|Tabela: Seg 10, Ter 15, Qua 8 vendas. Qual o total?|33|30|25|23|10 + 15 + 8 = 33.
+1|Num gráfico de pizza, a soma de todas as fatias é:|100%|50%|360%|Depende|Um gráfico de setores representa o todo, ou seja, 100%.
+1|Em um gráfico, o eixo horizontal costuma ser chamado de:|Eixo x (abscissas)|Eixo y (ordenadas)|Legenda|Título|O eixo vertical é o eixo y.
+1|Para que serve a legenda de um gráfico?|Explicar o que cada cor ou símbolo representa|Dar o título|Mostrar a fonte|Indicar a data|A legenda decifra as cores e símbolos do gráfico.
+1|Num gráfico de linha que sobe da esquerda para a direita, os valores estão:|Aumentando|Diminuindo|Estáveis|Zerados|A inclinação para cima indica crescimento.
+1|Tabela de notas: Ana 7, Beto 9, Caio 6. Quem teve a menor nota?|Caio|Ana|Beto|Empate|6 é o menor valor.
+2|Notas: 6, 8, 10. Qual é a média aritmética?|8|7|24|9|(6 + 8 + 10) ÷ 3 = 8.
+2|Gráfico de pizza: 25% das pessoas preferem azul, num grupo de 200. Quantas preferem azul?|50|25|75|100|0,25 × 200 = 50.
+2|Valores: 3, 7, 7, 2, 9. Qual é a moda?|7|3|9|5,6|Moda é o valor que mais se repete.
+2|Valores: 2, 5, 9. Qual é a mediana?|5|9|2|5,33|Mediana é o valor central dos dados ordenados.
+2|Num gráfico de pizza, uma fatia de 90° representa:|25%|90%|50%|10%|90° de 360° = 1/4 = 25%.
+2|Tabela: jan R$ 200, fev R$ 250, mar R$ 300. De quanto foi o aumento mensal?|R$ 50 por mês|R$ 100 por mês|R$ 25 por mês|R$ 75 por mês|Cresce 50 a cada mês.
+2|Um gráfico de colunas mostra vendas de 4 lojas. Para comparar as lojas, o mais importante é:|Comparar a altura das colunas na mesma escala|Olhar só as cores|Ler apenas o título|Contar as colunas|Colunas comparam valores por categoria.
+2|Qual é a amplitude dos dados 4, 9, 2, 15, 7?|13|15|11|7|Amplitude = maior − menor = 15 − 2.
+2|Num gráfico, a fonte dos dados serve para:|Indicar a origem e permitir verificar a informação|Decorar|Indicar a cor|Mostrar a média|Gráficos sem fonte merecem desconfiança.
+2|Temperatura: 8h 15 °C, 12h 25 °C, 18h 20 °C. Qual foi a variação entre 8h e 12h?|10 °C|5 °C|25 °C|20 °C|25 − 15 = 10.
+3|Valores: 4, 8, 6, 10. Qual é a mediana?|7|6|8|28|Com quantidade par, faz-se a média dos dois centrais: (6 + 8) ÷ 2.
+3|Salários: R$ 2.000, 2.000, 2.500, 3.000 e 50.000. Qual medida representa melhor o salário típico?|Mediana (R$ 2.500)|Média (R$ 11.900)|Maior valor|Soma|A média é distorcida por valores extremos; a mediana é mais robusta.
+3|Um gráfico mostra vendas de 100 para 110 num eixo que começa em 95. O que pode acontecer?|O aumento de 10% parecer muito maior do que é|Nada muda|O gráfico fica mais preciso|O aumento parecer menor|Eixos que não começam em zero exageram diferenças visuais.
+3|Numa tabela de dupla entrada, para achar um valor você deve:|Cruzar a linha com a coluna correspondente|Somar todas as linhas|Ler apenas o título|Olhar só a última coluna|É como localizar um ponto pelo cruzamento.
+3|Num gráfico de pizza, 40% gastam com moradia num orçamento de R$ 3.000. Quanto é?|R$ 1.200|R$ 1.000|R$ 400|R$ 1.800|0,4 × 3.000 = 1.200.
+3|A média de 5 provas é 7. Qual a soma das notas?|35|12|7|30|Média × quantidade = 7 × 5.
+3|Um gráfico de dispersão serve para:|Ver se há relação entre duas variáveis|Mostrar partes de um todo|Fazer uma lista de nomes|Desenhar mapas|Cada ponto representa um par de valores (x, y).
+3|Desempregados: 2020 = 14%, 2021 = 11%. A queda foi de:|3 pontos percentuais|3%|25%|11%|A diferença é de 3 pontos percentuais (queda relativa de cerca de 21%).
+3|Se a média de 4 números é 10 e acrescenta-se o número 20, qual a nova média?|12|15|10|14|Soma 40 + 20 = 60; 60 ÷ 5 = 12.
+3|Um histograma é parecido com um gráfico de barras, mas mostra:|Frequências em intervalos de valores contínuos|Partes de um todo|Mapas|Relações entre duas variáveis|Ex.: quantas pessoas têm altura entre 1,60 e 1,70 m.
+4|Duas variáveis aumentam juntas num gráfico. Isso prova que uma causa a outra?|Não, correlação não implica causalidade|Sim, sempre|Só se o gráfico for de barras|Só em dados de saúde|Ex.: vendas de sorvete e afogamentos sobem no verão, mas um não causa o outro.
+4|Qual medida indica o quanto os dados se espalham em torno da média?|Desvio padrão|Moda|Mediana|Soma|Quanto maior o desvio padrão, mais dispersos os dados.
+4|Uma pesquisa com 1.000 pessoas tem margem de erro de 3 pontos. Candidato com 40% pode estar entre:|37% e 43%|40% e 43%|39% e 41%|30% e 50%|40 ± 3.
+4|Num gráfico de linhas, um trecho horizontal indica:|Que o valor ficou estável|Que o valor caiu|Que o valor subiu muito|Erro no gráfico|Linha plana = sem variação.
+4|Tabela: produto A vendeu 120 de 400 unidades no total. Qual porcentagem do total?|30%|12%|40%|25%|120/400 = 0,3.
+4|A média de idade de 3 irmãos é 10 anos; dois têm 8 e 9. Qual a idade do terceiro?|13|10|11|12|Soma 30; 30 − 17 = 13.
+4|Para comparar a renda média entre estados de populações muito diferentes, é melhor usar:|Valores per capita (por habitante)|Valores totais|Só o maior estado|A soma dos estados|Dividir pelo número de habitantes torna a comparação justa.
+4|Num gráfico de barras empilhadas, cada barra mostra:|O total e as partes que o compõem|Apenas o maior valor|A média|Uma tendência ao longo do tempo apenas|Os segmentos empilhados somam o total.
+4|Valores: 1, 2, 2, 3, 100. Qual afirmação é correta?|A média (21,6) é muito maior que a mediana (2)|Média e mediana são iguais|A moda é 100|A mediana é 21,6|O valor extremo 100 puxa a média para cima.
+4|Num gráfico de pizza, uma fatia representa 15% de 360°. Quantos graus ela tem?|54°|15°|36°|45°|0,15 × 360 = 54.
+5|O que é o "paradoxo de Simpson" na leitura de dados?|Uma tendência que aparece em grupos separados e se inverte quando os grupos são combinados|Um erro de arredondamento|Um gráfico de pizza com mais de 100%|Um tipo de média ponderada|Ocorre quando há uma variável oculta que altera a comparação.
+5|Uma média ponderada de notas 6 (peso 1), 8 (peso 2) e 9 (peso 2) é:|8|7,67|7,5|8,5|(6 + 16 + 18) ÷ 5 = 40 ÷ 5 = 8.
+5|Um gráfico mostra que "crimes aumentaram 100%" de 2 para 4 casos. Qual é o problema da afirmação?|Usar porcentagem sobre números muito pequenos exagera a percepção|A conta está errada|100% não existe|Deveria ser 50%|Números absolutos pequenos tornam porcentagens enganosas.
+5|Em uma distribuição simétrica, como a curva normal, média, mediana e moda são:|Praticamente iguais|Muito diferentes|Sempre zero|Impossíveis de calcular|Na curva em forma de sino, as três coincidem no centro.
+5|Quartis dividem os dados ordenados em:|4 partes iguais|2 partes|10 partes|100 partes|O segundo quartil é a mediana.
+5|Num gráfico de escala logarítmica, cada marca no eixo costuma representar:|Multiplicação por um fator (ex.: 10, 100, 1.000)|Soma de 10 unidades|Uma porcentagem fixa|O tempo em horas|Escalas logarítmicas são úteis para crescimento exponencial.
+5|Um estudo observou que quem toma café vive mais. Qual cuidado é necessário?|Verificar fatores de confusão, como renda e hábitos|Concluir que café causa longevidade|Ignorar o tamanho da amostra|Considerar só os que vivem mais|Estudos observacionais não provam causa sem controlar outras variáveis.
+5|Qual é o desvio padrão dos valores 5, 5, 5, 5?|0|5|1|20|Não há variação: todos são iguais à média.
+5|Um índice de preços passou de 100 para 112 em um ano. A inflação acumulada foi de:|12%|112%|1,12%|88%|(112 − 100) ÷ 100 = 12%.
+5|Um gráfico de pizza com fatias de 40%, 35% e 30% tem qual problema?|A soma passa de 100%|Tem fatias demais|Deveria ser gráfico de linhas|Nenhum problema|40 + 35 + 30 = 105%: os dados estão inconsistentes ou permitem múltipla escolha.

@@ -1,0 +1,51 @@
+#TEMA Literatura brasileira, autores e obras
+1|Quem escreveu "Dom Casmurro"?|Machado de Assis|José de Alencar|Jorge Amado|Graciliano Ramos|Publicado em 1899, o romance é narrado por Bentinho.
+1|Quem escreveu "Iracema"?|José de Alencar|Machado de Assis|Castro Alves|Aluísio Azevedo|"Iracema" (1865) é um romance indianista do Romantismo.
+1|Qual escritor criou a personagem Emília, do Sítio do Picapau Amarelo?|Monteiro Lobato|Ziraldo|Ruth Rocha|Mauricio de Sousa|Emília é a boneca de pano falante criada por Monteiro Lobato.
+1|Qual autor escreveu "Capitães da Areia" e "Gabriela, Cravo e Canela"?|Jorge Amado|Érico Veríssimo|Rachel de Queiroz|Lima Barreto|Jorge Amado retratou a Bahia em muitos romances.
+1|Quem escreveu "Vidas Secas"?|Graciliano Ramos|Guimarães Rosa|José Lins do Rego|Euclides da Cunha|O romance (1938) retrata a família de Fabiano fugindo da seca.
+1|Qual poeta é conhecido como "Poeta dos Escravos"?|Castro Alves|Gonçalves Dias|Álvares de Azevedo|Olavo Bilac|Castro Alves escreveu "O Navio Negreiro" e "Vozes d'África".
+1|Qual escritor criou a "Turma da Mônica"?|Mauricio de Sousa|Ziraldo|Monteiro Lobato|Maurício Kubrusly|A Turma da Mônica surgiu em tirinhas de jornal a partir de 1959.
+1|Qual escritora escreveu "A Hora da Estrela"?|Clarice Lispector|Cecília Meireles|Rachel de Queiroz|Lygia Fagundes Telles|O romance (1977) conta a história de Macabéa, nordestina no Rio de Janeiro.
+1|Quem escreveu "O Menino Maluquinho"?|Ziraldo|Monteiro Lobato|Ruth Rocha|Pedro Bandeira|O livro de 1980 é um dos maiores sucessos da literatura infantil brasileira.
+1|Quem escreveu "Grande Sertão: Veredas"?|João Guimarães Rosa|Graciliano Ramos|Jorge Amado|Ariano Suassuna|O romance (1956) é narrado por Riobaldo e inova na linguagem.
+2|Quem fundou a Academia Brasileira de Letras e foi seu primeiro presidente?|Machado de Assis|Rui Barbosa|José de Alencar|Olavo Bilac|A ABL foi fundada em 1897, tendo Machado de Assis como primeiro presidente.
+2|Em "Dom Casmurro", qual é a grande dúvida da história?|Se Capitu traiu Bentinho|Quem matou o narrador|Onde está o tesouro|Se Bentinho é rico|O romance nunca confirma a traição; tudo é visto pelos olhos ciumentos do narrador.
+2|Qual obra de Ariano Suassuna tem como protagonistas João Grilo e Chicó?|O Auto da Compadecida|A Pedra do Reino|Morte e Vida Severina|O Pagador de Promessas|A peça (1955) mistura humor, cultura nordestina e religiosidade.
+2|Quem escreveu "Morte e Vida Severina"?|João Cabral de Melo Neto|Carlos Drummond de Andrade|Manuel Bandeira|Vinicius de Moraes|O auto de natal pernambucano acompanha a jornada do retirante Severino.
+2|Qual movimento literário marcou a Semana de Arte Moderna de 1922?|Modernismo|Romantismo|Parnasianismo|Arcadismo|A Semana, em São Paulo, rompeu com padrões tradicionais da arte.
+2|Quem escreveu "Macunaíma, o herói sem nenhum caráter"?|Mário de Andrade|Oswald de Andrade|Monteiro Lobato|Manuel Bandeira|A rapsódia de 1928 é um marco do Modernismo.
+2|"O Cortiço" é um romance de qual autor e movimento?|Aluísio Azevedo, Naturalismo|Machado de Assis, Romantismo|José de Alencar, Realismo|Graciliano Ramos, Modernismo|O romance de 1890 mostra o meio social determinando o comportamento.
+2|Quem escreveu "O Quinze", sobre a grande seca de 1915?|Rachel de Queiroz|Clarice Lispector|Cecília Meireles|Nísia Floresta|Rachel de Queiroz foi a primeira mulher eleita para a ABL, em 1977.
+2|Qual poeta escreveu o poema "No meio do caminho", sobre a pedra no caminho?|Carlos Drummond de Andrade|Manuel Bandeira|Vinicius de Moraes|Mário Quintana|O poema foi publicado em 1928 e causou polêmica pela repetição.
+2|Qual autor de "Memórias Póstumas de Brás Cubas" iniciou o Realismo no Brasil?|Machado de Assis|Aluísio Azevedo|Raul Pompeia|Lima Barreto|O romance de 1881 é narrado por um "defunto autor".
+3|Qual é a frase final de "Memórias Póstumas de Brás Cubas"?|"Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria."|"Vida, mas que vida!"|"E assim termina a história."|"Capitu, onde estás?"|A frase resume o pessimismo irônico do narrador.
+3|Quem escreveu "Triste Fim de Policarpo Quaresma"?|Lima Barreto|Machado de Assis|Euclides da Cunha|Graciliano Ramos|O romance (1915) satiriza o nacionalismo ingênuo e a política republicana.
+3|"Os Sertões", sobre a Guerra de Canudos, foi escrito por:|Euclides da Cunha|Graciliano Ramos|Jorge Amado|José Lins do Rego|Publicado em 1902, mistura ciência, história e literatura.
+3|Qual poeta escreveu "Vou-me embora pra Pasárgada"?|Manuel Bandeira|Carlos Drummond de Andrade|Mário Quintana|Ferreira Gullar|O poema imagina um lugar ideal de liberdade e prazer.
+3|Qual escritora é autora de "Quarto de Despejo: Diário de uma Favelada"?|Carolina Maria de Jesus|Conceição Evaristo|Clarice Lispector|Cora Coralina|O livro (1960) narra o cotidiano na favela do Canindé, em São Paulo.
+3|Qual movimento literário valorizava a natureza, a vida simples no campo e usava pseudônimos de pastores?|Arcadismo|Barroco|Romantismo|Simbolismo|Poetas como Tomás Antônio Gonzaga (Dirceu) integraram o Arcadismo.
+3|Gregório de Matos, apelidado de "Boca do Inferno", é o principal poeta de qual estilo?|Barroco|Romantismo|Parnasianismo|Modernismo|Ele satirizou a sociedade baiana do século XVII.
+3|Qual obra de José de Alencar retrata a relação entre o indígena Peri e Ceci?|O Guarani|Iracema|Ubirajara|Senhora|"O Guarani" (1857) é um marco do romance indianista.
+3|O Parnasianismo valorizava principalmente:|A perfeição formal, a métrica e a "arte pela arte"|A linguagem coloquial|Os temas sociais|A poesia sem rima|Olavo Bilac é o maior nome do Parnasianismo brasileiro.
+3|Qual poeta simbolista é conhecido como "Cisne Negro"?|Cruz e Sousa|Alphonsus de Guimaraens|Olavo Bilac|Augusto dos Anjos|Cruz e Sousa, filho de escravizados, publicou "Broquéis" em 1893.
+4|Qual escritora brasileira foi a primeira mulher a ganhar o Prêmio Camões?|Rachel de Queiroz|Clarice Lispector|Lygia Fagundes Telles|Cecília Meireles|Rachel de Queiroz recebeu o Prêmio Camões em 1993.
+4|Qual foi o primeiro brasileiro a receber o Prêmio Camões, em 1990?|João Cabral de Melo Neto|Jorge Amado|Carlos Drummond de Andrade|Ariano Suassuna|O prêmio foi criado em 1988; o português Miguel Torga venceu em 1989 e João Cabral em 1990.
+4|"A Moreninha", considerado o primeiro romance urbano de sucesso no Brasil, foi escrito por:|Joaquim Manuel de Macedo|José de Alencar|Manuel Antônio de Almeida|Machado de Assis|Publicado em 1844, marcou o início do romance romântico brasileiro.
+4|Qual obra de Manuel Antônio de Almeida tem como protagonista Leonardo, um "malandro"?|Memórias de um Sargento de Milícias|O Guarani|Senhora|Lucíola|O romance (1852–1853) foge ao padrão romântico ao retratar camadas populares.
+4|Qual é a primeira geração do Modernismo brasileiro, ligada à Semana de 1922, chamada de:|Fase heroica|Geração de 45|Fase regionalista|Concretismo|A fase heroica buscava romper com o passado e criar uma arte nacional.
+4|O "Manifesto Antropófago" (1928) propunha:|"Devorar" a cultura estrangeira e transformá-la em algo brasileiro|Rejeitar toda influência estrangeira|Imitar fielmente a Europa|Valorizar somente a cultura indígena|Escrito por Oswald de Andrade, inspirou-se no ritual antropofágico como metáfora cultural.
+4|Qual escritor gaúcho escreveu a trilogia "O Tempo e o Vento"?|Erico Verissimo|Mario Quintana|Moacyr Scliar|Luis Fernando Verissimo|A saga acompanha a formação do Rio Grande do Sul por cerca de 200 anos.
+4|Qual poeta escreveu o "Romanceiro da Inconfidência"?|Cecília Meireles|Carlos Drummond de Andrade|Vinicius de Moraes|Manuel Bandeira|Publicado em 1953, narra em versos a Inconfidência Mineira.
+4|Qual romance de Clarice Lispector começa com uma vírgula e termina com dois-pontos?|Uma Aprendizagem ou O Livro dos Prazeres|A Hora da Estrela|Perto do Coração Selvagem|A Paixão Segundo G.H.|O livro de 1969 sugere que a história já estava em andamento e continua depois.
+4|Qual poetisa goiana publicou o primeiro livro aos 75 anos?|Cora Coralina|Adélia Prado|Hilda Hilst|Cecília Meireles|Cora Coralina lançou "Poemas dos Becos de Goiás e Estórias Mais" em 1965.
+5|Qual romance de Machado de Assis tem como narrador o conselheiro Aires e encerra sua obra?|Memorial de Aires|Esaú e Jacó|Quincas Borba|Helena|"Memorial de Aires" (1908) foi o último romance publicado por Machado.
+5|A expressão "Ao vencedor, as batatas!" pertence a qual obra?|Quincas Borba|Dom Casmurro|O Alienista|Memórias Póstumas de Brás Cubas|Ela resume a filosofia satírica do "Humanitismo", criada por Quincas Borba.
+5|Em "O Alienista", de Machado de Assis, o médico Simão Bacamarte acaba:|Internando a si mesmo na Casa Verde|Sendo eleito prefeito|Fugindo para a Europa|Abandonando a medicina|A conclusão irônica questiona o limite entre razão e loucura.
+5|Qual autor modernista escreveu "Fogo Morto", parte do "ciclo da cana-de-açúcar"?|José Lins do Rego|Graciliano Ramos|Jorge Amado|Rachel de Queiroz|O romance (1943) mostra a decadência dos engenhos nordestinos.
+5|Qual obra de Graciliano Ramos é narrada por Paulo Honório, fazendeiro autoritário?|São Bernardo|Angústia|Caetés|Vidas Secas|"São Bernardo" (1934) mostra a reificação das relações humanas.
+5|"Sagarana" (1946), estreia de Guimarães Rosa, é um livro de:|Contos|Poemas|Peças de teatro|Crônicas|O livro reúne nove contos ambientados no sertão mineiro.
+5|Qual corrente da poesia brasileira dos anos 1950 explorou o espaço visual da página, com nomes como Haroldo e Augusto de Campos?|Concretismo|Parnasianismo|Simbolismo|Arcadismo|A poesia concreta valorizava a forma visual e sonora das palavras.
+5|Qual escritora mineira é autora de "Ponciá Vicêncio" e criou o conceito de "escrevivência"?|Conceição Evaristo|Carolina Maria de Jesus|Adélia Prado|Ana Maria Gonçalves|"Escrevivência" designa a escrita que nasce da vivência, especialmente de mulheres negras.
+5|"Um Defeito de Cor", romance histórico sobre uma africana escravizada no Brasil, foi escrito por:|Ana Maria Gonçalves|Conceição Evaristo|Djamila Ribeiro|Itamar Vieira Junior|O livro (2006) acompanha a trajetória de Kehinde ao longo do século XIX.
+5|Qual romance de Itamar Vieira Junior venceu os prêmios Jabuti e Oceanos, retratando trabalhadores rurais na Chapada Diamantina?|Torto Arado|Salvar o Fogo|Doramar ou a Odisseia|Um Defeito de Cor|"Torto Arado" (2019) narra a história das irmãs Bibiana e Belonísia.

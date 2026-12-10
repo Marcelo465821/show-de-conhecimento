@@ -1,0 +1,51 @@
+#TEMA Frações e números decimais
+1|Uma pizza foi dividida em 4 partes iguais. Cada parte representa qual fração?|1/4|1/2|1/3|4/1|Uma parte de quatro iguais é um quarto.
+1|Qual fração representa a metade?|1/2|1/3|2/3|1/4|Metade é 1/2 = 0,5.
+1|Quanto é 0,5 em fração?|1/2|1/5|5/1|1/4|0,5 = 5/10 = 1/2.
+1|Quanto é 1/4 em número decimal?|0,25|0,4|0,14|0,75|1 ÷ 4 = 0,25.
+1|Qual número é maior?|0,8|0,75|0,09|0,7|Compare décimos: 8 > 7.
+1|Quanto é 3/4 de 100?|75|25|34|60|100 ÷ 4 = 25; 25 × 3 = 75.
+1|Quanto é 1,5 + 2,3?|3,8|3,5|4,8|3,7|Some casa a casa: 1 + 2 = 3; 0,5 + 0,3 = 0,8.
+1|Meia dúzia de ovos corresponde a quantos ovos?|6|12|5|3|Dúzia = 12; metade = 6.
+1|Quanto é 10 − 2,5?|7,5|8,5|7|12,5|10 − 2,5 = 7,5.
+1|Qual fração representa 3 partes de um total de 5?|3/5|5/3|3/8|2/5|Numerador = partes tomadas; denominador = total de partes.
+2|Qual fração é equivalente a 2/4?|1/2|2/8|4/2|1/4|Dividindo numerador e denominador por 2: 2/4 = 1/2.
+2|Quanto é 1/2 + 1/4?|3/4|2/6|1/6|2/4|1/2 = 2/4; 2/4 + 1/4 = 3/4.
+2|Quanto é 0,1 × 0,1?|0,01|0,1|0,2|1|0,1 × 0,1 = 1/100 = 0,01.
+2|Quanto é 2/3 de 90?|60|30|45|120|90 ÷ 3 = 30; 30 × 2 = 60.
+2|Quanto é 4,2 × 10?|42|4,20|420|0,42|Multiplicar por 10 desloca a vírgula uma casa para a direita.
+2|Quanto é 7,5 ÷ 10?|0,75|75|7,05|0,075|Dividir por 10 desloca a vírgula uma casa para a esquerda.
+2|Qual é a forma simplificada de 15/20?|3/4|5/4|1/4|3/5|Dividindo por 5: 15/20 = 3/4.
+2|Ordene do menor para o maior: 0,3; 0,25; 0,4|0,25; 0,3; 0,4|0,3; 0,25; 0,4|0,4; 0,3; 0,25|0,25; 0,4; 0,3|Compare em centésimos: 25, 30 e 40.
+2|Uma garrafa de 2 litros foi dividida em copos de 0,25 litro. Quantos copos?|8|4|6|10|2 ÷ 0,25 = 8.
+2|Quanto é 3 − 1/2?|2,5|2|1,5|3,5|3 − 0,5 = 2,5.
+3|Quanto é 2/3 + 1/6?|5/6|3/9|1/2|3/6|2/3 = 4/6; 4/6 + 1/6 = 5/6.
+3|Quanto é 3/4 × 2/5?|3/10|5/9|6/9|1/2|Multiplicam-se os numeradores e os denominadores: 6/20 = 3/10.
+3|Quanto é 1/2 ÷ 1/4?|2|1/8|1/2|4|Dividir por uma fração é multiplicar pelo inverso: 1/2 × 4 = 2.
+3|Qual decimal corresponde a 3/8?|0,375|0,38|0,83|0,035|3 ÷ 8 = 0,375.
+3|Quanto é 0,2 × 0,3?|0,06|0,6|0,5|0,006|2 × 3 = 6, com duas casas decimais: 0,06.
+3|Em uma turma, 2/5 dos 30 alunos são meninos. Quantas são meninas?|18|12|15|20|Meninos: 2/5 × 30 = 12; meninas: 30 − 12 = 18.
+3|Qual fração é maior: 3/5 ou 5/8?|5/8|3/5|São iguais|Não é possível comparar|3/5 = 0,6; 5/8 = 0,625.
+3|Quanto é 1,25 + 0,375?|1,625|1,60|1,265|1,725|1,250 + 0,375 = 1,625.
+3|Quanto é 4,5 ÷ 0,5?|9|2,25|0,9|90|Dividir por 0,5 é o mesmo que multiplicar por 2.
+3|Qual fração geratriz corresponde a 0,333...?|1/3|3/10|33/100|3/9|0,333... = 1/3.
+4|Uma receita pede 3/4 de xícara de açúcar. Para fazer a receita 2 vezes e meia, quanto açúcar é preciso?|1 e 7/8 xícara|1 e 1/2 xícara|2 xícaras|2 e 1/4 xícaras|3/4 × 5/2 = 15/8 = 1 e 7/8.
+4|Quanto é 0,666... + 0,333...?|1|0,999 apenas, nunca 1|0,9|1,1|2/3 + 1/3 = 1; e 0,999... é igual a 1.
+4|Uma pessoa gastou 1/3 do salário com aluguel e 1/4 com mercado. Que fração sobrou?|5/12|7/12|1/2|2/7|1/3 + 1/4 = 7/12; sobra 5/12.
+4|Quanto é (0,5)²?|0,25|0,5|1|2,5|0,5 × 0,5 = 0,25.
+4|Qual é o resultado de 2,4 × 1,5?|3,6|3,9|2,9|36|24 × 15 = 360, com duas casas: 3,60.
+4|Um tanque está com 3/8 da capacidade. Faltam 250 litros para encher. Qual a capacidade?|400 litros|500 litros|650 litros|375 litros|Faltam 5/8 = 250 L → 1/8 = 50 L → total = 400 L.
+4|Qual é a fração geratriz de 0,272727...?|3/11|27/100|27/90|1/27|0,2727... = 27/99 = 3/11.
+4|Quanto é 1/2 de 1/2 de 80?|20|40|10|60|1/2 de 80 = 40; 1/2 de 40 = 20.
+4|Arredondando 3,14159 para duas casas decimais, obtém-se:|3,14|3,15|3,1|3,141|A terceira casa é 1 (menor que 5), então mantém-se 3,14.
+4|Em notação científica, 0,00045 é:|4,5 × 10⁻⁴|4,5 × 10⁴|45 × 10⁻³|0,45 × 10⁻²|Desloca-se a vírgula 4 casas para a direita, daí o expoente −4.
+5|Um corredor percorreu 2/5 de uma prova no 1º dia e 1/3 do restante no 2º dia. Que fração da prova ainda falta?|2/5|3/5|1/5|4/15|Restam 3/5; percorre 1/3 disso = 1/5; falta 3/5 − 1/5 = 2/5.
+5|Quanto é 1/(0,25)?|4|0,4|2,5|25|1 ÷ 0,25 = 4.
+5|Qual é maior: 7/9 ou 0,78?|0,78|7/9|São iguais|Depende do arredondamento|7/9 = 0,777...; portanto 0,78 é maior.
+5|Uma herança foi dividida: o filho mais velho recebeu 1/2, o do meio 1/3 e o caçula R$ 20.000. Qual o valor total?|R$ 120.000|R$ 100.000|R$ 60.000|R$ 80.000|1/2 + 1/3 = 5/6; o caçula recebeu 1/6 = 20.000 → total 120.000.
+5|Quanto é 0,1 + 0,2 em matemática exata?|0,3|0,30000000000000004|0,12|0,03|Matematicamente é 0,3; o valor estranho aparece só em alguns computadores por causa da representação binária.
+5|Um número multiplicado por 0,8 resultou em 64. Que número é esse?|80|51,2|72|60|x × 0,8 = 64 → x = 64 ÷ 0,8 = 80.
+5|Quanto é 2/3 dividido por 4?|1/6|8/3|1/12|3/8|2/3 × 1/4 = 2/12 = 1/6.
+5|Uma fração equivale a 0,6 e seu denominador é 25. Qual é o numerador?|15|6|12|18|0,6 = 3/5 = 15/25.
+5|Qual é o valor de 1 − 1/2 + 1/4 − 1/8?|5/8|3/8|1/2|7/8|8/8 − 4/8 + 2/8 − 1/8 = 5/8.
+5|Quanto vale 0,5% escrito em decimal?|0,005|0,05|0,5|5|0,5% = 0,5/100 = 0,005.

@@ -1,0 +1,51 @@
+#TEMA Sinônimos, antônimos e palavras de duplo sentido
+1|Qual é um sinônimo de "feliz"?|Contente|Triste|Cansado|Bravo|Sinônimos têm sentidos parecidos: feliz, contente, alegre.
+1|Qual é o antônimo de "alto"?|Baixo|Grande|Comprido|Elevado|Antônimos têm sentidos opostos: alto e baixo.
+1|Qual é um sinônimo de "rápido"?|Veloz|Lento|Pesado|Calmo|"Rápido" e "veloz" indicam alta velocidade.
+1|Qual é o antônimo de "cheio"?|Vazio|Lotado|Repleto|Pesado|O contrário de cheio é vazio.
+1|Qual é um sinônimo de "começar"?|Iniciar|Terminar|Parar|Desistir|"Começar" e "iniciar" significam dar início.
+1|Qual é o antônimo de "comprar"?|Vender|Pagar|Gastar|Adquirir|Vender é a ação oposta a comprar.
+1|Qual é um sinônimo de "bonito"?|Belo|Feio|Sujo|Comum|"Bonito" e "belo" têm sentido semelhante.
+1|Qual é o antônimo de "esquecer"?|Lembrar|Perder|Apagar|Ignorar|Lembrar é o oposto de esquecer.
+1|Qual é um sinônimo de "residência"?|Moradia|Escritório|Estrada|Viagem|Residência, moradia, casa e lar têm sentido próximo.
+1|Qual é o antônimo de "generoso"?|Avarento|Bondoso|Gentil|Caridoso|Avarento é quem não gosta de dar ou gastar; o oposto de generoso.
+2|Na frase "O banco estava cheio", qual é o problema de sentido?|"Banco" pode ser assento ou instituição financeira|"Cheio" está errado|Falta verbo|Não há sujeito|Palavras polissêmicas, como "banco", têm vários sentidos e podem gerar ambiguidade.
+2|Qual é o sentido de "manga" em "Sujei a manga da camisa"?|Parte da roupa que cobre o braço|Fruta|Mangueira de jardim|Tipo de quadrinho japonês|O contexto define o sentido: aqui, "manga" é parte da camisa.
+2|"Cela" (cômodo da prisão) e "sela" (assento do cavalo) são:|Homônimos homófonos: mesmo som, grafias e sentidos diferentes|Sinônimos|Antônimos|Parônimos|Homófonos soam igual, mas se escrevem de modos diferentes e têm significados distintos.
+2|"Comprimento" (medida) e "cumprimento" (saudação) são:|Parônimos: escrita e som parecidos, sentidos diferentes|Sinônimos|Antônimos|A mesma palavra|Parônimos são palavras parecidas que costumam ser confundidas.
+2|Qual frase usa "eminente" corretamente?|O eminente cientista recebeu um prêmio.|O perigo era eminente.|A chuva eminente alagou a rua.|A queda era eminente.|"Eminente" significa ilustre; "iminente" significa prestes a acontecer.
+2|Qual é o sentido de "ratificar"?|Confirmar|Corrigir|Anular|Esconder|"Ratificar" é confirmar; "retificar" é corrigir.
+2|Qual é um antônimo de "efêmero"?|Duradouro|Passageiro|Breve|Rápido|Efêmero é o que dura pouco; duradouro é o oposto.
+2|"Descriminar" e "discriminar" significam, respectivamente:|Deixar de ser crime; distinguir ou tratar com preconceito|Separar; acusar|São sinônimos|Ambos significam acusar|Descriminar é tirar o caráter criminoso; discriminar é diferenciar ou segregar.
+2|Qual palavra é sinônimo de "perspicaz"?|Sagaz|Ingênuo|Distraído|Lento|Perspicaz é quem percebe as coisas com facilidade, como alguém sagaz.
+2|Qual é o sentido de "pena" em "Ele cumpriu pena por cinco anos"?|Punição|Pena de ave|Pena de escrever|Dó, compaixão|"Pena" tem vários sentidos; no contexto, é punição judicial.
+3|Qual frase usa "tráfego" corretamente?|O tráfego de veículos está intenso.|Ele foi preso por tráfego de drogas.|O tráfego de armas é crime.|Tráfego e tráfico são iguais.|"Tráfego" é o trânsito; "tráfico" é comércio ilegal.
+3|O que significa "flagrante"?|Evidente, percebido no momento|Perfumado|Apagado|Falso|"Flagrante" é evidente; "fragrante" é perfumado.
+3|Qual alternativa traz um par de sinônimos?|Ávido e ansioso|Altruísta e egoísta|Prolixo e conciso|Exíguo e amplo|"Ávido" e "ansioso" indicam desejo intenso; os demais pares são antônimos.
+3|Qual é o antônimo de "prolixo"?|Conciso|Longo|Detalhado|Demorado|Prolixo é quem usa palavras demais; conciso diz muito com poucas palavras.
+3|Qual é o sentido de "ímpio"?|Que não tem fé ou desrespeita o sagrado|Que não está limpo|Que é um número ímpar|Que é inocente|"Ímpio" é quem não tem piedade religiosa; não confundir com "ímpar".
+3|A frase "Vi a moça com a luneta" é ambígua porque:|Não se sabe quem está com a luneta|A palavra "moça" tem dois sentidos|"Vi" está no tempo errado|Falta vírgula obrigatória|Esse tipo de ambiguidade é estrutural: depende da organização da frase, não de uma palavra.
+3|Em "O professor falou com o aluno em sua sala", qual é a ambiguidade?|A sala pode ser do professor ou do aluno|"Professor" tem dois sentidos|"Falou" tem dois sentidos|Não há ambiguidade|O possessivo "sua" pode se referir a mais de uma pessoa.
+3|Qual é o sentido de "inerte"?|Sem movimento ou ação|Muito ativo|Inteligente|Perigoso|Inerte é parado, sem reação.
+3|Qual é um sinônimo de "ubíquo"?|Onipresente|Raro|Antigo|Escondido|Ubíquo é aquilo que está em toda parte.
+3|"Delatar" e "dilatar" significam, respectivamente:|Denunciar; aumentar de tamanho|Adiar; denunciar|Aumentar; esconder|São sinônimos|São parônimos: soam parecido, mas têm sentidos bem diferentes.
+4|Na propaganda "Com este sapato você vai longe", qual recurso de duplo sentido aparece?|"Ir longe" sugere caminhar muito e também ter sucesso|Antônimo|Erro de concordância|Rima|Publicidade usa a polissemia para reforçar a mensagem.
+4|O título de notícia "Prefeito promete acabar com os pobres" é problemático porque:|Pode ser lido como eliminar as pessoas pobres, e não a pobreza|Tem erro de ortografia|É uma pergunta|Está no passado|A ambiguidade gera um sentido absurdo e ofensivo.
+4|Qual é o sentido de "incipiente"?|Que está começando|Que não tem sabor|Que é sábio|Que é antigo|"Incipiente" (iniciante) não se confunde com "insipiente" (ignorante).
+4|Qual é o sentido de "vultoso"?|Volumoso, de grande valor|Cheio de vultos ou sombras|Rápido|Barato|Uma "quantia vultosa" é grande; "vultuoso" refere-se a inchaço no rosto.
+4|Qual alternativa apresenta antônimos?|Inócuo e nocivo|Exaurir e esgotar|Sucinto e breve|Lúgubre e sombrio|Inócuo é o que não faz mal; nocivo é prejudicial.
+4|Qual é o sentido de "absolver"?|Declarar inocente|Absorver um líquido|Perdoar uma dívida bancária|Acusar|"Absolver" é inocentar; "absorver" é sorver, assimilar.
+4|Qual é o sentido de "dirimir" em "dirimir dúvidas"?|Esclarecer, resolver|Aumentar|Esconder|Criar|"Dirimir" significa eliminar, resolver uma dúvida ou conflito.
+4|Na piada "— Garçom, tem uma mosca na minha sopa! — Fale baixo, senão todos vão querer", o humor vem de:|Tratar a mosca como algo valioso, quebrando a expectativa|Um antônimo|Uma rima|Uma palavra estrangeira|O humor nasce da quebra de expectativa e do absurdo da resposta.
+4|Qual é o sentido de "ínterim"?|Intervalo de tempo entre dois fatos|Parte interna|Algo provisório|Interesse|"Nesse ínterim" significa "nesse meio-tempo".
+4|Qual é o sentido figurado de "Ela tem um coração de pedra"?|É insensível|Tem problema cardíaco|É muito forte|É escultora|"Coração de pedra" é expressão metafórica para frieza emocional.
+5|Qual frase usa "mandado" corretamente?|O juiz expediu um mandado de prisão.|O vereador cumpre o seu mandado.|O mandado do presidente é de quatro anos.|Ele terminou o mandado na prefeitura.|"Mandado" é ordem judicial; "mandato" é o período de exercício de um cargo eletivo.
+5|Qual é o sentido de "acender" e "ascender"?|Pôr fogo ou ligar; subir|São sinônimos|Subir; pôr fogo|Ambos significam subir|São homófonos de sentidos distintos: acender a luz, ascender na carreira.
+5|Qual alternativa NÃO apresenta par de sinônimos?|Pródigo e avarento|Lacônico e breve|Fugaz e passageiro|Ignóbil e vil|Pródigo (gastador) e avarento (sovina) são antônimos.
+5|Qual é o sentido de "sobrestar"?|Suspender, deixar de prosseguir|Ficar de pé sobre algo|Sobreviver|Superar|"Sobrestar o processo" é suspender seu andamento.
+5|Qual é o sentido de "infligir"?|Aplicar uma pena ou castigo|Desobedecer uma regra|Infectar|Inflar|"Infligir" é aplicar; "infringir" é violar, desobedecer.
+5|"Seção, sessão e cessão" e "conserto e concerto" são exemplos de:|Homônimos homófonos|Antônimos|Sinônimos|Neologismos|Têm a mesma pronúncia, mas grafias e significados diferentes.
+5|Qual é o antônimo de "lídimo"?|Falso|Legítimo|Autêntico|Puro|Lídimo significa legítimo, autêntico; o oposto é falso.
+5|Qual é o sentido de "estrear" e "estrelar"?|Usar ou apresentar pela primeira vez; ser a estrela de um filme ou peça|São sinônimos|Brilhar; usar pela primeira vez|Ambos significam fritar ovo|Um ator "estreia" um espetáculo; ele também pode "estrelar" um filme.
+5|Na frase "Pedro disse a Paulo que ele seria promovido", a ambiguidade está em:|O pronome "ele", que pode se referir a Pedro ou a Paulo|O verbo "disse"|A palavra "promovido"|Não há ambiguidade|Pronomes com mais de um referente possível geram ambiguidade.
+5|Qual é o sentido de "proscrito"?|Banido, expulso|Recomendado|Prescrito pelo médico|Escrito antes|"Proscrito" é quem foi banido; "prescrito" é o que foi receitado ou perdeu a validade legal.

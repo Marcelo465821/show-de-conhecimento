@@ -1,0 +1,51 @@
+#TEMA Unidades de medida e conversões
+1|Quantos centímetros há em 1 metro?|100|10|1.000|60|1 m = 100 cm.
+1|Quantos gramas há em 1 quilograma?|1.000|100|10|10.000|1 kg = 1.000 g.
+1|Quantos mililitros há em 1 litro?|1.000|100|10|500|1 L = 1.000 mL.
+1|Quantos metros há em 1 quilômetro?|1.000|100|10.000|500|1 km = 1.000 m.
+1|Quantos segundos há em 1 minuto?|60|100|30|120|1 min = 60 s.
+1|Meio quilo corresponde a quantos gramas?|500 g|50 g|250 g|5.000 g|1/2 × 1.000 = 500 g.
+1|Quantas horas tem um dia?|24|12|48|20|Um dia completo tem 24 horas.
+1|Qual unidade é mais adequada para medir a distância entre duas cidades?|Quilômetro|Milímetro|Centímetro|Grama|Grandes distâncias são medidas em km.
+1|Quantos meses tem um trimestre?|3|4|6|2|"Tri" = três.
+1|Uma garrafa de 2 litros tem quantos mL?|2.000 mL|200 mL|20 mL|20.000 mL|2 × 1.000.
+2|Quantos centímetros há em 2,5 metros?|250|25|2.500|205|2,5 × 100.
+2|Quantos minutos há em 1h45?|105|145|95|115|60 + 45 = 105.
+2|Quantos quilos há em 1 tonelada?|1.000|100|10.000|500|1 t = 1.000 kg.
+2|Quantos milímetros há em 1 centímetro?|10|100|1|1.000|1 cm = 10 mm.
+2|3.500 gramas equivalem a:|3,5 kg|35 kg|0,35 kg|350 kg|3.500 ÷ 1.000.
+2|750 mL equivalem a quantos litros?|0,75 L|7,5 L|75 L|0,075 L|750 ÷ 1.000.
+2|Quantos segundos há em 1 hora?|3.600|360|6.000|600|60 × 60.
+2|Uma década corresponde a:|10 anos|100 anos|1.000 anos|5 anos|Século = 100; milênio = 1.000.
+2|Quanto é 1,8 km em metros?|1.800 m|180 m|18.000 m|18 m|1,8 × 1.000.
+2|Qual é a temperatura de congelamento da água ao nível do mar, em Celsius?|0 °C|100 °C|32 °C|−10 °C|Em Fahrenheit, corresponde a 32 °F.
+3|Quantos centímetros quadrados há em 1 metro quadrado?|10.000|100|1.000|1.000.000|1 m² = 100 cm × 100 cm.
+3|1 polegada corresponde a aproximadamente:|2,54 cm|1 cm|5 cm|10 cm|Usada em telas e canos: 1" = 2,54 cm.
+3|1 milha terrestre corresponde a aproximadamente:|1,6 km|1 km|2,5 km|0,8 km|1 mi ≈ 1,609 km.
+3|Quanto é 30 °C em Fahrenheit?|86 °F|62 °F|54 °F|96 °F|F = C × 1,8 + 32 = 54 + 32 = 86.
+3|Quanto é 72 km/h em m/s?|20 m/s|72 m/s|7,2 m/s|26 m/s|Divide-se por 3,6: 72 ÷ 3,6 = 20.
+3|Um tanque de 2 m³ comporta quantos litros?|2.000 L|200 L|20.000 L|20 L|1 m³ = 1.000 L.
+3|1 libra (peso) equivale a aproximadamente:|0,45 kg|1 kg|2,2 kg|0,1 kg|1 lb ≈ 453,6 g; 1 kg ≈ 2,2 lb.
+3|Quantos dias tem um ano bissexto?|366|365|364|360|O dia extra é 29 de fevereiro.
+3|1 pé (unidade inglesa) corresponde a aproximadamente:|30,48 cm|12 cm|50 cm|1 m|1 pé = 12 polegadas = 30,48 cm.
+3|Um medicamento indica 5 mg por kg. Para 60 kg, quantos gramas no total?|0,3 g|3 g|30 g|300 g|5 × 60 = 300 mg = 0,3 g.
+4|Quanto é 100 °F em Celsius (aproximadamente)?|37,8 °C|50 °C|68 °C|32 °C|C = (F − 32) ÷ 1,8 = 68 ÷ 1,8 ≈ 37,8.
+4|Quantos litros há em 1 dm³?|1|10|100|0,1|1 dm³ = 1 L.
+4|1 nó (velocidade náutica) equivale a:|1 milha náutica por hora (≈ 1,852 km/h)|1 km/h|1 metro por segundo|10 km/h|É usado na navegação e na aviação.
+4|Quanto é 0,25 hora em minutos?|15 minutos|25 minutos|2,5 minutos|40 minutos|0,25 × 60 = 15.
+4|1 galão americano corresponde a aproximadamente:|3,79 L|1 L|5 L|10 L|O galão imperial (britânico) tem cerca de 4,55 L.
+4|Quantos megabytes há em 1 gigabyte (no sistema decimal)?|1.000|100|10|1.000.000|Na prática binária, usa-se 1.024 (gibibyte).
+4|A unidade de corrente elétrica no SI é:|Ampère|Volt|Watt|Ohm|Volt mede tensão; watt, potência; ohm, resistência.
+4|Quanto é 2 h 15 min em horas decimais?|2,25 h|2,15 h|2,5 h|2,75 h|15 min = 0,25 h.
+4|Qual prefixo do SI significa um milionésimo (10⁻⁶)?|Micro|Mili|Nano|Pico|Mili = 10⁻³; nano = 10⁻⁹; pico = 10⁻¹².
+4|Uma área de 5 hectares tem quantos m²?|50.000|5.000|500.000|500|1 ha = 10.000 m².
+5|Quanto é 0 K (zero absoluto) em Celsius?|−273,15 °C|0 °C|−100 °C|−459,67 °C|O valor em Fahrenheit é −459,67 °F.
+5|Um alqueire paulista equivale a:|24.200 m²|10.000 m²|48.400 m²|27.225 m²|O alqueire mineiro (goiano) tem 48.400 m²; o valor varia conforme a região.
+5|Quantos m³ há em 1.000.000 de litros?|1.000|100|10.000|1.000.000|1.000 L = 1 m³.
+5|1 ano-luz é uma unidade de:|Distância|Tempo|Velocidade|Brilho|É a distância percorrida pela luz em um ano (cerca de 9,46 trilhões de km).
+5|Quantos quilômetros por hora equivalem a 1 m/s?|3,6 km/h|1 km/h|36 km/h|0,36 km/h|1 m/s × 3.600 s/h ÷ 1.000 m/km.
+5|Um consumo de 150 kWh por mês, a R$ 0,90 o kWh, gera conta de:|R$ 135|R$ 150|R$ 90|R$ 166,67|150 × 0,90 = 135 (sem impostos e bandeiras).
+5|O que mede o decibel (dB)?|Intensidade sonora em escala logarítmica|Frequência do som|Temperatura|Pressão arterial|Um aumento de 10 dB corresponde a 10 vezes mais intensidade sonora.
+5|Uma área de 1 km² equivale a quantos hectares?|100|1.000|10|10.000|1 km² = 1.000.000 m² = 100 ha.
+5|1 caloria alimentar (Cal ou kcal) corresponde a:|1.000 calorias físicas|1 caloria física|100 calorias físicas|10 joules|Rótulos usam kcal; 1 kcal ≈ 4,18 kJ.
+5|A unidade "bar" é usada para medir:|Pressão|Massa|Volume|Energia|1 bar ≈ 1 atmosfera; é comum em pneus e calibradores.

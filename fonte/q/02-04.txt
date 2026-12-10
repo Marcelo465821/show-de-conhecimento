@@ -1,0 +1,51 @@
+#TEMA Razão, proporção e escalas
+1|Em uma sala há 10 meninos e 5 meninas. Qual é a razão de meninos para meninas?|2 para 1|1 para 2|10 para 15|5 para 15|10/5 = 2, ou seja, 2:1.
+1|Se 2 kg de arroz custam R$ 10, quanto custam 4 kg?|R$ 20|R$ 15|R$ 40|R$ 12|Dobrando a quantidade, dobra o preço.
+1|Uma receita usa 2 ovos para 1 bolo. Quantos ovos para 3 bolos?|6|5|4|9|2 × 3 = 6.
+1|Num mapa com escala 1:100, 1 cm representa:|100 cm (1 metro) no real|1 metro de mapa|100 metros|10 cm|A escala 1:100 indica que o real é 100 vezes maior.
+1|Se 3 cadernos custam R$ 15, quanto custa 1?|R$ 5|R$ 3|R$ 45|R$ 12|15 ÷ 3 = 5.
+1|A razão 6:3 é equivalente a:|2:1|1:2|3:6|6:1|Dividindo ambos por 3: 2:1.
+1|Um suco é preparado com 1 parte de concentrado para 4 de água. Para 2 partes de concentrado, quanta água?|8 partes|6 partes|4 partes|2 partes|Mantendo a proporção 1:4, 2 partes de concentrado pedem 8 de água.
+1|Se um carro anda 60 km em 1 hora, quanto anda em 3 horas, mantendo a velocidade?|180 km|120 km|63 km|200 km|60 × 3 = 180 km.
+1|Em uma turma com 30 alunos, 1 em cada 3 usa óculos. Quantos usam óculos?|10|3|15|20|30 ÷ 3 = 10.
+1|Se 5 pães custam R$ 4, quanto custam 10 pães?|R$ 8|R$ 9|R$ 10|R$ 20|Dobrou a quantidade, dobra o preço.
+2|Se 4 operários fazem um muro em 6 dias, quantos dias 8 operários levariam?|3 dias|12 dias|6 dias|4 dias|Grandezas inversamente proporcionais: dobrando os operários, cai pela metade o tempo.
+2|Numa maquete na escala 1:50, uma parede de 3 m mede quanto?|6 cm|15 cm|60 cm|1,5 cm|300 cm ÷ 50 = 6 cm.
+2|Num mapa 1:100.000, 5 cm correspondem a quantos km?|5 km|50 km|0,5 km|500 km|5 × 100.000 = 500.000 cm = 5 km.
+2|Divida R$ 600 entre duas pessoas na razão 1:2.|R$ 200 e R$ 400|R$ 300 e R$ 300|R$ 100 e R$ 500|R$ 250 e R$ 350|São 3 partes de R$ 200: uma recebe 1 parte, a outra 2.
+2|Um carro a 80 km/h leva 3 horas numa viagem. A 120 km/h, quanto levaria?|2 horas|4,5 horas|2,5 horas|1,5 hora|Distância: 240 km; 240 ÷ 120 = 2 horas.
+2|Uma foto de 10 cm × 15 cm é ampliada na mesma proporção para largura de 20 cm. Qual a nova altura?|30 cm|25 cm|20 cm|35 cm|Largura dobrou; a altura também dobra.
+2|A razão entre os lados de dois quadrados é 1:3. A razão entre as áreas é:|1:9|1:3|1:6|3:1|Áreas crescem com o quadrado da razão: 1² : 3².
+2|Para fazer concreto, a proporção é 1 de cimento : 2 de areia : 3 de brita. Com 4 sacos de cimento, quantos de brita?|12|8|6|9|1:3 → 4 × 3 = 12.
+2|Uma torneira enche 20 litros em 4 minutos. Quantos litros em 10 minutos?|50 litros|40 litros|80 litros|25 litros|5 litros por minuto × 10 = 50.
+2|Se a densidade populacional é 50 hab/km², quantos habitantes há em 200 km²?|10.000|4.000|2.500|250|50 × 200 = 10.000.
+3|Num mapa de escala 1:25.000, duas cidades estão a 8 cm. Qual a distância real?|2 km|20 km|200 m|0,8 km|8 × 25.000 = 200.000 cm = 2 km.
+3|Uma planta baixa na escala 1:200 mostra um cômodo de 2 cm × 2,5 cm. Qual a área real?|20 m²|10 m²|5 m²|40 m²|Real: 4 m × 5 m = 20 m².
+3|Três sócios investiram R$ 2.000, R$ 3.000 e R$ 5.000. O lucro de R$ 20.000 é dividido proporcionalmente. Quanto recebe o que investiu R$ 3.000?|R$ 6.000|R$ 3.000|R$ 4.000|R$ 10.000|Total 10.000; a parte dele é 3/10 de 20.000 = 6.000.
+3|Se 6 máquinas produzem 300 peças em 5 horas, quantas peças 4 máquinas produzem em 10 horas?|400|300|600|200|Cada máquina faz 10 peças/hora; 4 × 10 × 10 = 400.
+3|Uma ração indica 30 g por dia a cada 5 kg do animal. Quanto dar a um cão de 20 kg?|120 g|100 g|150 g|60 g|6 g por kg × 20 kg = 120 g por dia.
+3|A escala de um mapa é 1:500.000. Uma estrada de 25 km aparece com quantos centímetros?|5 cm|50 cm|2,5 cm|0,5 cm|25 km = 2.500.000 cm; ÷ 500.000 = 5 cm.
+3|A razão entre a idade de Ana e a de Bia é 3:4. Juntas têm 56 anos. Qual a idade de Bia?|32 anos|24 anos|28 anos|36 anos|7 partes = 56 → 1 parte = 8; Bia = 4 × 8 = 32.
+3|Se 15 trabalhadores constroem uma casa em 12 dias, quantos trabalhadores constroem em 9 dias?|20|18|11|25|15 × 12 = 180 dias-trabalhador; 180 ÷ 9 = 20.
+3|Num mapa, 3 cm equivalem a 600 m. Qual é a escala?|1:20.000|1:2.000|1:200|1:6.000|600 m = 60.000 cm; 60.000 ÷ 3 = 20.000.
+3|A proporção áurea, frequente em arte e arquitetura, é aproximadamente:|1,618|3,14|2,718|1,414|O número de ouro (φ) vale cerca de 1,618.
+4|Uma tela de TV tem proporção 16:9 e largura de 112 cm. Qual a altura?|63 cm|56 cm|72 cm|81 cm|112 ÷ 16 = 7; 7 × 9 = 63 cm.
+4|Uma maquete de prédio na escala 1:300 tem 20 cm de altura. Qual a altura real?|60 m|6 m|600 m|30 m|20 × 300 = 6.000 cm = 60 m.
+4|Se a razão entre os volumes de dois cubos é 8:1, a razão entre suas arestas é:|2:1|8:1|4:1|1:2|Volume cresce com o cubo: ∛8 = 2.
+4|Para 8 pessoas, uma receita usa 600 g de farinha. Quanto para 14 pessoas?|1.050 g|1.000 g|1.200 g|900 g|75 g por pessoa × 14 = 1.050 g.
+4|Dividir R$ 9.000 em partes inversamente proporcionais a 2 e 4. Quanto recebe quem corresponde ao 2?|R$ 6.000|R$ 3.000|R$ 4.500|R$ 5.000|Proporcional a 1/2 e 1/4 (ou 2 e 1): 3 partes de 3.000; recebe 2 partes.
+4|Um carro consome 8 L a cada 100 km. Quantos litros para 450 km?|36 L|32 L|45 L|40 L|8 × 4,5 = 36 L.
+4|Numa receita de pão, a razão farinha:água é 5:3. Com 900 mL de água, quanta farinha?|1.500 g|1.200 g|1.800 g|540 g|900 ÷ 3 = 300; 300 × 5 = 1.500.
+4|Um desenho foi reduzido de 30 cm para 12 cm. Qual o fator de redução?|0,4|0,25|2,5|0,6|12 ÷ 30 = 0,4.
+4|A razão de aspecto de uma foto 4:3 com 1.200 pixels de largura gera qual altura?|900 pixels|800 pixels|1.000 pixels|1.600 pixels|1.200 ÷ 4 × 3 = 900.
+4|Duas grandezas inversamente proporcionais: quando uma triplica, a outra:|Fica dividida por 3|Triplica|Fica igual|Dobra|O produto delas é constante.
+5|Se 3 pintores pintam 3 paredes em 3 horas, quantas paredes 6 pintores pintam em 6 horas?|12|6|9|18|Cada pintor faz 1 parede em 3 h; em 6 h, 2 paredes. 6 × 2 = 12.
+5|A escala de um mapa é 1:2.000.000. Num mapa, um país tem área de 50 cm². Qual a área real aproximada?|20.000 km²|1.000 km²|100.000 km²|2.000 km²|1 cm = 20 km → 1 cm² = 400 km²; 50 × 400 = 20.000 km².
+5|Um tanque é esvaziado por 2 ralos iguais em 6 horas. Abrindo mais 1 ralo igual, em quanto tempo?|4 horas|3 horas|9 horas|5 horas|Inversamente proporcional: 2 × 6 = 12 ralo-hora; 12 ÷ 3 = 4 h.
+5|Um terreno retangular tem lados na razão 2:5 e perímetro de 140 m. Qual sua área?|1.000 m²|1.400 m²|700 m²|2.000 m²|2x + 5x = 70 → x = 10; lados 20 e 50; área 1.000 m².
+5|Uma mistura tem álcool e água na razão 3:2. Em 10 L dessa mistura, quanta água se deve adicionar para a razão virar 1:1?|2 L|1 L|3 L|4 L|Há 6 L de álcool e 4 L de água; para 1:1 são 6 L de água, logo +2 L.
+5|Um mapa A tem escala 1:10.000 e um mapa B tem escala 1:100.000. Qual mostra mais detalhes?|O mapa A, de escala maior|O mapa B, de escala menor|Os dois mostram o mesmo|Depende do tamanho do papel|Quanto menor o denominador, maior a escala e mais detalhes aparecem.
+5|Em uma escala 1:50.000, qual é maior no mapa: um lago de 1 km² ou um de 0,5 km × 3 km?|O de 0,5 × 3 km (1,5 km²)|O de 1 km²|São iguais|Não dá para comparar|1,5 km² > 1 km²; a escala reduz ambos na mesma proporção.
+5|Se a razão entre duas velocidades é 3:2, a razão entre os tempos para percorrer a mesma distância é:|2:3|3:2|9:4|1:1|Tempo é inversamente proporcional à velocidade.
+5|Uma estátua real de 4 m tem uma miniatura de 8 cm. Uma pessoa de 1,80 m na mesma escala mediria:|3,6 cm|1,8 cm|36 cm|4,5 cm|Escala 1:50 (400 cm ÷ 8); 180 ÷ 50 = 3,6 cm.
+5|Ao ampliar uma foto em 50% nas duas dimensões, a área aumenta:|125%|50%|100%|150%|Fator 1,5 nas duas dimensões: 1,5² = 2,25 → aumento de 125%.

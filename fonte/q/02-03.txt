@@ -1,0 +1,51 @@
+#TEMA Porcentagens, descontos e aumentos
+1|Quanto é 50% de R$ 80?|R$ 40|R$ 50|R$ 30|R$ 16|50% é a metade: 80 ÷ 2 = 40.
+1|Quanto é 10% de R$ 250?|R$ 25|R$ 2,50|R$ 10|R$ 50|10% = dividir por 10.
+1|Quanto é 25% de 200?|50|25|40|75|25% é um quarto: 200 ÷ 4 = 50.
+1|O que significa 100% de algo?|O total|A metade|O dobro|Nada|100% corresponde ao valor inteiro.
+1|Um produto de R$ 100 está com 20% de desconto. Quanto custa?|R$ 80|R$ 120|R$ 20|R$ 90|Desconto de 20 reais; 100 − 20 = 80.
+1|Quanto é 1% de 500?|5|50|0,5|1|500 ÷ 100 = 5.
+1|Em uma turma de 40 alunos, 50% são mulheres. Quantas mulheres há?|20|10|25|40|Metade de 40 = 20.
+1|Um salário de R$ 1.000 teve aumento de 10%. Qual o novo salário?|R$ 1.100|R$ 1.010|R$ 1.200|R$ 1.000|10% de 1.000 = 100; 1.000 + 100 = 1.100.
+1|Qual fração representa 75%?|3/4|1/4|7/5|1/75|75% = 75/100 = 3/4.
+1|Quanto é 200% de 30?|60|30|90|15|200% é o dobro: 30 × 2 = 60.
+2|Um celular de R$ 1.500 está com 15% de desconto. Qual o preço final?|R$ 1.275|R$ 1.350|R$ 1.225|R$ 1.485|15% de 1.500 = 225; 1.500 − 225 = 1.275.
+2|Uma conta de R$ 120 terá 10% de taxa de serviço. Qual o total?|R$ 132|R$ 130|R$ 122|R$ 140|10% de 120 = 12; 120 + 12 = 132.
+2|De 80 candidatos, 20 foram aprovados. Qual a porcentagem de aprovação?|25%|20%|40%|60%|20/80 = 0,25 = 25%.
+2|Um produto passou de R$ 50 para R$ 60. De quanto foi o aumento percentual?|20%|10%|16,7%|60%|Aumento de 10 sobre 50 = 10/50 = 20%.
+2|Um produto caiu de R$ 60 para R$ 45. De quanto foi o desconto?|25%|15%|33%|20%|Queda de 15 sobre 60 = 25%.
+2|Quanto é 30% de 70?|21|30|7|28|0,3 × 70 = 21.
+2|Uma loja dá 5% de desconto no pix. Quanto se paga por uma compra de R$ 400?|R$ 380|R$ 395|R$ 360|R$ 420|5% de 400 = 20; 400 − 20 = 380.
+2|Em uma eleição, um candidato recebeu 600 de 1.500 votos. Qual o percentual?|40%|60%|25%|45%|600/1.500 = 0,4 = 40%.
+2|Um aluguel de R$ 1.000 foi reajustado em 4,5%. Qual o novo valor?|R$ 1.045|R$ 1.450|R$ 1.004,50|R$ 1.040|4,5% de 1.000 = 45.
+2|Quanto é 12,5% de 80?|10|12,5|8|16|12,5% = 1/8; 80 ÷ 8 = 10.
+3|Um produto sofreu aumento de 10% e depois desconto de 10%. Em relação ao preço inicial, ficou:|1% mais barato|Com o mesmo preço|1% mais caro|10% mais barato|1,10 × 0,90 = 0,99, ou seja, 1% abaixo do original.
+3|Um preço subiu 20% e depois mais 20%. Qual foi o aumento total?|44%|40%|42%|24%|1,2 × 1,2 = 1,44 → aumento de 44%.
+3|Uma camisa custa R$ 84 já com 30% de desconto. Qual era o preço original?|R$ 120|R$ 109,20|R$ 114|R$ 112|84 corresponde a 70% do original: 84 ÷ 0,7 = 120.
+3|Um vendedor ganha 3% de comissão. Quanto recebe por vendas de R$ 25.000?|R$ 750|R$ 75|R$ 7.500|R$ 300|0,03 × 25.000 = 750.
+3|"Leve 3, pague 2" equivale a que desconto sobre o total de 3 unidades?|Cerca de 33%|50%|25%|66%|Paga-se 2 de 3: o desconto é 1/3 ≈ 33,3%.
+3|A população de uma cidade passou de 200 mil para 230 mil. Qual foi o crescimento?|15%|30%|13%|23%|Aumento de 30 mil sobre 200 mil = 15%.
+3|Um investimento de R$ 2.000 rendeu R$ 160 em um ano. Qual foi o rendimento?|8%|16%|6%|12%|160/2.000 = 0,08 = 8%.
+3|Uma TV custa R$ 2.000 à vista ou 10 × R$ 230. Quanto o parcelado custa a mais, em porcentagem?|15%|10%|23%|30%|Total 2.300; 300/2.000 = 15%.
+3|Se 40% de um número é 32, qual é o número?|80|72|128|12,8|32 ÷ 0,4 = 80.
+3|Um preço caiu 50% e depois subiu 50%. Em relação ao início, o preço ficou:|25% menor|Igual ao inicial|50% menor|25% maior|0,5 × 1,5 = 0,75 → 25% abaixo do inicial.
+4|Para voltar ao preço original depois de um desconto de 20%, de quanto deve ser o aumento?|25%|20%|15%|30%|Se o preço foi a 0,8, é preciso multiplicar por 1,25 para voltar a 1.
+4|Um produto custa R$ 200 e tem dois descontos sucessivos de 10% e 20%. Qual o preço final?|R$ 144|R$ 140|R$ 160|R$ 150|200 × 0,9 = 180; 180 × 0,8 = 144.
+4|Um capital de R$ 1.000 aplicado a juros simples de 2% ao mês rende quanto em 6 meses?|R$ 120|R$ 126,16|R$ 100|R$ 112|Juros simples: 1.000 × 0,02 × 6 = 120.
+4|R$ 1.000 a juros compostos de 10% ao ano viram quanto em 2 anos?|R$ 1.210|R$ 1.200|R$ 1.100|R$ 1.221|1.000 × 1,1 × 1,1 = 1.210.
+4|Um salário passou de R$ 2.500 para R$ 2.650. Qual foi o reajuste?|6%|15%|5%|6,5%|150/2.500 = 0,06 = 6%.
+4|Se a inflação foi 5% e o salário aumentou 5%, o poder de compra:|Ficou praticamente igual|Aumentou 10%|Caiu 5%|Dobrou|Aumentos iguais à inflação mantêm o poder de compra.
+4|Uma loja aumentou os preços em 25% e depois anunciou "20% de desconto". No fim, o preço ficou:|Igual ao original|5% maior|5% menor|20% menor|1,25 × 0,80 = 1,00.
+4|Em uma pesquisa com 1.200 pessoas, 35% preferem café e 45% preferem chá. Quantas não preferem nenhum dos dois?|240|360|420|540|Sobram 20%: 0,2 × 1.200 = 240.
+4|Um carro de R$ 80.000 desvaloriza 10% ao ano. Quanto vale após 2 anos?|R$ 64.800|R$ 64.000|R$ 72.000|R$ 60.000|80.000 × 0,9 × 0,9 = 64.800.
+4|Quanto é 0,5% de R$ 20.000?|R$ 100|R$ 1.000|R$ 10|R$ 50|0,005 × 20.000 = 100.
+5|Um preço aumentou 60% e depois caiu 25%. A variação total foi de:|Aumento de 20%|Aumento de 35%|Aumento de 45%|Queda de 5%|1,6 × 0,75 = 1,2 → aumento de 20%.
+5|Uma dívida de R$ 1.000 no cartão, a juros de 10% ao mês compostos, vira quanto em 3 meses?|R$ 1.331|R$ 1.300|R$ 1.310|R$ 1.030|1.000 × 1,1³ = 1.331.
+5|A taxa de 1% ao mês composta equivale a aproximadamente quanto ao ano?|12,68%|12%|10%|13,5%|1,01¹² ≈ 1,1268.
+5|Num grupo, 60% são mulheres; 30% das mulheres e 20% dos homens usam óculos. Que porcentagem do grupo usa óculos?|26%|25%|50%|24%|0,6 × 0,3 + 0,4 × 0,2 = 0,18 + 0,08 = 0,26.
+5|Um produto teve 10% de desconto e o preço final foi R$ 99. Quanto foi o desconto em reais?|R$ 11|R$ 9,90|R$ 10|R$ 9|Original: 99 ÷ 0,9 = 110; desconto = 11.
+5|Uma taxa subiu de 10% para 12%. Esse aumento foi de:|2 pontos percentuais, ou 20% em termos relativos|2% em termos relativos|12 pontos percentuais|10%|Pontos percentuais medem a diferença absoluta; 2/10 = 20% de aumento relativo.
+5|Para dobrar um capital a juros compostos de 10% ao ano, são necessários aproximadamente:|7 anos|10 anos|5 anos|20 anos|Pela "regra do 72": 72 ÷ 10 ≈ 7 anos (1,1⁷ ≈ 1,95).
+5|Em um supermercado, o quilo do tomate subiu de R$ 5 para R$ 8. Qual o aumento percentual?|60%|37,5%|30%|160%|3/5 = 0,6 = 60%.
+5|Qual é maior: 30% de 70 ou 70% de 30?|São iguais|30% de 70|70% de 30|Depende|Ambos valem 21: a ordem da multiplicação não altera o resultado.
+5|Um investidor perdeu 50% num ano. Quanto precisa ganhar no ano seguinte para voltar ao valor inicial?|100%|50%|75%|150%|Se 100 virou 50, é preciso dobrar: ganho de 100%.

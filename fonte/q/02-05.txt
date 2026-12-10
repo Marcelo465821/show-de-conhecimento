@@ -1,0 +1,51 @@
+#TEMA Geometria, perímetro e área
+1|Quantos lados tem um triângulo?|3|4|5|6|"Tri" significa três.
+1|Qual é o perímetro de um quadrado de lado 5 cm?|20 cm|25 cm|10 cm|15 cm|Perímetro é a soma dos lados: 4 × 5 = 20 cm.
+1|Qual é a área de um retângulo de 4 m por 3 m?|12 m²|14 m²|7 m²|24 m²|Área do retângulo = base × altura.
+1|Quantos lados tem um hexágono?|6|5|8|7|"Hexa" significa seis; colmeias têm forma hexagonal.
+1|Um ângulo reto mede:|90°|180°|45°|360°|O ângulo reto é a quarta parte de uma volta completa.
+1|Quantos graus tem uma volta completa?|360°|180°|90°|100°|Uma circunferência tem 360 graus.
+1|Qual é a área de um quadrado de lado 6 cm?|36 cm²|24 cm²|12 cm²|30 cm²|Lado × lado = 36.
+1|Qual figura tem todos os pontos à mesma distância do centro?|Circunferência|Quadrado|Triângulo|Losango|Essa distância é o raio.
+1|Quantas faces tem um cubo?|6|4|8|12|Um dado tem 6 faces quadradas.
+1|O diâmetro de um círculo é o dobro do:|Raio|Perímetro|Ângulo|Lado|Diâmetro = 2 × raio.
+2|A soma dos ângulos internos de qualquer triângulo é:|180°|360°|90°|270°|Vale para todo triângulo no plano.
+2|Qual é a área de um triângulo de base 10 cm e altura 6 cm?|30 cm²|60 cm²|16 cm²|36 cm²|(base × altura) ÷ 2 = 30.
+2|Qual é o perímetro de um retângulo de 8 m por 5 m?|26 m|40 m|13 m|21 m|2 × (8 + 5) = 26.
+2|O comprimento de uma circunferência de raio 10 cm é aproximadamente (π ≈ 3,14):|62,8 cm|31,4 cm|314 cm|100 cm|C = 2πr = 2 × 3,14 × 10.
+2|A área de um círculo de raio 2 m é aproximadamente (π ≈ 3,14):|12,56 m²|6,28 m²|4 m²|25,12 m²|A = πr² = 3,14 × 4.
+2|Um triângulo com os três lados iguais é chamado:|Equilátero|Isósceles|Escaleno|Retângulo|Equilátero: lados iguais e ângulos de 60°.
+2|Quantas arestas tem um cubo?|12|8|6|10|4 em cima, 4 embaixo e 4 verticais.
+2|Quantos vértices tem um cubo?|8|6|12|4|São os "cantos" do cubo.
+2|Um piso de 5 m × 4 m será coberto com placas de 1 m². Quantas placas?|20|9|18|25|Área = 20 m².
+2|Um terreno quadrado tem 400 m² de área. Quanto mede cada lado?|20 m|100 m|40 m|200 m|√400 = 20.
+3|Num triângulo retângulo com catetos 3 e 4, quanto mede a hipotenusa?|5|7|6|12|Pitágoras: 3² + 4² = 25; √25 = 5.
+3|Qual é o volume de uma caixa de 2 m × 3 m × 4 m?|24 m³|9 m³|12 m³|26 m³|Volume = comprimento × largura × altura.
+3|Uma caixa d'água de 1 m³ comporta quantos litros?|1.000 litros|100 litros|10 litros|10.000 litros|1 m³ = 1.000 L.
+3|A soma dos ângulos internos de um quadrilátero é:|360°|180°|540°|270°|Um quadrilátero pode ser dividido em 2 triângulos: 2 × 180°.
+3|Qual é a área de um trapézio de bases 8 e 4 e altura 5?|30|60|40|24|A = (B + b) × h ÷ 2 = 12 × 5 ÷ 2 = 30.
+3|Quantos metros de cerca são necessários para cercar um terreno de 30 m por 20 m?|100 m|600 m|50 m|120 m|Perímetro = 2 × (30 + 20) = 100 m.
+3|Um ângulo de 120° é classificado como:|Obtuso|Agudo|Reto|Raso|Obtuso fica entre 90° e 180°.
+3|Qual polígono regular tem ângulos internos de 120°?|Hexágono|Pentágono|Octógono|Quadrado|Hexágono: 720° ÷ 6 = 120°.
+3|Um paralelogramo de base 12 cm e altura 5 cm tem área de:|60 cm²|30 cm²|34 cm²|17 cm²|Área = base × altura.
+3|Ao dobrar o lado de um quadrado, sua área:|Quadruplica|Dobra|Triplica|Fica igual|(2L)² = 4L².
+4|Qual é o volume de um cilindro de raio 1 m e altura 2 m (π ≈ 3,14)?|6,28 m³|3,14 m³|12,56 m³|2 m³|V = πr²h = 3,14 × 1 × 2.
+4|A diagonal de um quadrado de lado 1 mede:|√2 (≈ 1,41)|2|1|√3|Por Pitágoras: 1² + 1² = 2.
+4|Uma escada de 5 m está apoiada a 3 m da base de uma parede. A que altura ela toca a parede?|4 m|2 m|8 m|3,5 m|5² − 3² = 16; √16 = 4.
+4|Quantas diagonais tem um pentágono?|5|10|3|2|n(n − 3)/2 = 5 × 2 ÷ 2 = 5.
+4|Qual é a soma dos ângulos internos de um hexágono?|720°|540°|900°|360°|(n − 2) × 180° = 4 × 180°.
+4|Uma pizza de 40 cm de diâmetro tem quantas vezes a área de uma de 20 cm?|4 vezes|2 vezes|3 vezes|8 vezes|Raio dobra; área cresce com o quadrado.
+4|Um cômodo de 4 m × 3 m e pé-direito 2,5 m terá as 4 paredes pintadas (sem descontar portas). Qual a área?|35 m²|12 m²|30 m²|42 m²|Perímetro 14 m × 2,5 m = 35 m².
+4|Qual é a área total de um cubo de aresta 3 cm?|54 cm²|27 cm²|36 cm²|18 cm²|6 faces × 9 cm² = 54.
+4|Dois ângulos são complementares quando somam:|90°|180°|360°|45°|Suplementares somam 180°.
+4|Um terreno triangular tem lados 6, 8 e 10 m. Qual sua área?|24 m²|48 m²|40 m²|30 m²|É triângulo retângulo (6² + 8² = 10²): área = 6 × 8 ÷ 2.
+5|Qual é o volume de uma esfera de raio 3 cm (π ≈ 3,14)?|113,04 cm³|36 cm³|28,26 cm³|339,12 cm³|V = 4/3 πr³ = 4/3 × 3,14 × 27 = 113,04.
+5|Um cone tem o mesmo raio e altura de um cilindro. O volume do cone é:|1/3 do volume do cilindro|Igual|Metade|2/3|V cone = (1/3)πr²h.
+5|Quantos metros quadrados tem 1 hectare?|10.000 m²|1.000 m²|100 m²|100.000 m²|1 ha = 100 m × 100 m.
+5|Num triângulo equilátero de lado 2, a altura mede:|√3 (≈ 1,73)|1|2|√2|Por Pitágoras: 2² − 1² = 3.
+5|Quantas diagonais tem um polígono de 10 lados?|35|45|20|70|10 × 7 ÷ 2 = 35.
+5|Um quadrado e um círculo têm o mesmo perímetro. Qual tem maior área?|O círculo|O quadrado|Têm áreas iguais|Depende do tamanho|Entre figuras de mesmo perímetro, o círculo é a que tem maior área.
+5|Uma piscina de 10 m × 5 m × 1,5 m comporta quantos litros?|75.000 L|7.500 L|750.000 L|50.000 L|75 m³ × 1.000 = 75.000 L.
+5|Qual é a área de um hexágono regular de lado 2 (aproximadamente)?|10,39|12|6,93|8,66|Seis triângulos equiláteros de lado 2: 6 × √3 ≈ 10,39.
+5|Um ângulo inscrito numa circunferência mede a metade do:|Ângulo central que enxerga o mesmo arco|Raio|Diâmetro|Perímetro|É uma propriedade clássica da geometria plana.
+5|A relação de Euler para poliedros convexos é:|V − A + F = 2|V + A + F = 2|V − A − F = 0|V + F = A|Cubo: 8 − 12 + 6 = 2.

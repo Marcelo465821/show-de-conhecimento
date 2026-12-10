@@ -1,0 +1,51 @@
+#TEMA Classes gramaticais
+1|Qual classe gramatical nomeia seres, objetos, lugares e sentimentos?|Substantivo|Verbo|Advérbio|Preposição|Substantivos dão nome: casa, Maria, Brasil, alegria.
+1|Na frase "O menino correu", qual palavra é verbo?|Correu|O|Menino|Nenhuma|Verbos indicam ação, estado ou fenômeno; "correu" é ação.
+1|Qual classe gramatical caracteriza o substantivo?|Adjetivo|Advérbio|Conjunção|Interjeição|O adjetivo atribui qualidade ou característica: casa "grande".
+1|Em "A casa azul", a palavra "azul" é:|Adjetivo|Substantivo|Verbo|Artigo|"Azul" caracteriza o substantivo "casa".
+1|Quais são os artigos definidos?|O, a, os, as|Um, uma, uns, umas|Este, esse, aquele|Eu, tu, ele|Artigos definidos determinam o substantivo de modo preciso.
+1|Em "Ela chegou cedo", a palavra "ela" é:|Pronome|Substantivo|Adjetivo|Verbo|"Ela" substitui um nome; é pronome pessoal.
+1|Qual palavra é uma interjeição?|Ufa!|Mesa|Correr|Muito|Interjeições expressam emoções: ufa, ai, oba, nossa.
+1|Em "Dois amigos viajaram", a palavra "dois" é:|Numeral|Advérbio|Artigo|Pronome|Numerais indicam quantidade ou ordem.
+1|Em "Ele fala devagar", a palavra "devagar" é:|Advérbio|Adjetivo|Substantivo|Verbo|O advérbio modifica o verbo, indicando circunstância (aqui, modo).
+1|Qual palavra é uma conjunção?|Mas|Sobre|Bonito|Ontem|Conjunções ligam orações ou termos: mas, e, porque, embora.
+2|Em "Viajei de ônibus", a palavra "de" é:|Preposição|Conjunção|Artigo|Advérbio|Preposições ligam palavras estabelecendo relações: de, para, com, em.
+2|Qual é o substantivo coletivo de "lobos"?|Alcateia|Cardume|Enxame|Matilha|Alcateia é o coletivo de lobos; matilha é de cães.
+2|Qual é o coletivo de "peixes"?|Cardume|Rebanho|Bando|Constelação|Cardume reúne peixes nadando juntos.
+2|Em "O jantar estava ótimo", a palavra "jantar" é:|Substantivo|Verbo|Adjetivo|Advérbio|Precedida de artigo, "jantar" funciona como substantivo (derivação imprópria).
+2|Qual é o superlativo absoluto sintético de "feliz"?|Felicíssimo|Mais feliz|Muito feliz|Felizão|O sufixo -íssimo forma o superlativo absoluto sintético.
+2|Em "Aquele carro é meu", as palavras "aquele" e "meu" são:|Pronomes demonstrativo e possessivo|Artigos|Adjetivos|Advérbios|"Aquele" indica posição; "meu" indica posse.
+2|Qual palavra é advérbio de tempo?|Amanhã|Aqui|Muito|Talvez|"Amanhã" indica quando algo acontece.
+2|Em "Ela é mais alta que o irmão", temos um grau:|Comparativo de superioridade|Superlativo absoluto|Normal|Diminutivo|O comparativo relaciona dois seres: mais... que.
+2|Qual é o feminino de "ator"?|Atriz|Atora|Atôra|Atoriz|Alguns substantivos formam o feminino com terminação própria: ator/atriz, imperador/imperatriz.
+2|Em "Eles estudam juntos", o verbo está em que tempo?|Presente do indicativo|Pretérito perfeito|Futuro do presente|Imperativo|"Estudam" indica ação habitual no presente.
+3|Qual é o plural de "cidadão"?|Cidadãos|Cidadões|Cidadães|Cidadãs|"Cidadão" faz o plural em -ãos, como "irmão/irmãos".
+3|Qual é o plural de "pão"?|Pães|Pãos|Pões|Pãoes|"Pão" faz plural em -ães, como "cão/cães".
+3|Qual é o plural de "limão"?|Limões|Limãos|Limães|Limãoes|"Limão" faz plural em -ões, como "botão/botões".
+3|Em "Talvez ele venha", "talvez" é advérbio de:|Dúvida|Negação|Lugar|Tempo|"Talvez", "quiçá" e "provavelmente" expressam dúvida.
+3|Qual frase traz um pronome relativo?|O livro que li é ótimo.|Que dia lindo!|Que você quer?|Disse que vem.|"Que" retoma "livro" e introduz a oração; é pronome relativo.
+3|Em "Disse que viria", o "que" é:|Conjunção integrante|Pronome relativo|Advérbio|Interjeição|Introduz oração que completa o verbo "disse"; é conjunção integrante.
+3|Qual é o particípio de "pegar" aceito na norma culta?|Pegado (e, no uso corrente, pego)|Pegue|Pegando|Pegou|"Pegado" é a forma tradicional; "pego" é amplamente usado e já registrado em gramáticas modernas.
+3|Qual alternativa tem apenas verbos no infinitivo?|Cantar, vender, partir|Cantando, vendendo, partindo|Cantou, vendeu, partiu|Cantado, vendido, partido|O infinitivo termina em -ar, -er, -ir (ou -or, em "pôr").
+3|Em "Comprei uma blusa linda", qual é a classe de "uma"?|Artigo indefinido|Numeral|Pronome|Preposição|"Uma" indetermina o substantivo; o contexto indica artigo, não quantidade.
+3|Em "O andar de cima está vazio", "andar" é:|Substantivo|Verbo|Advérbio|Adjetivo|Com artigo, "andar" nomeia o pavimento; é substantivo.
+4|Qual frase contém uma locução adverbial?|Saiu às pressas.|Saiu rapidamente.|Saiu cedo.|Saiu.|"Às pressas" é um grupo de palavras com valor de advérbio de modo.
+4|Qual frase traz uma preposição combinada com artigo (contração)?|Fui ao mercado.|Fui a pé.|Fui com ela.|Fui para casa.|"Ao" é a combinação de "a" (preposição) + "o" (artigo).
+4|Em "Comprei bastantes livros", a palavra "bastantes" é:|Pronome indefinido (varia com o substantivo)|Advérbio invariável|Adjetivo|Substantivo|Quando acompanha substantivo, "bastante" é pronome indefinido e vai para o plural.
+4|Em "Eles estão bastante cansados", "bastante" é:|Advérbio, por isso não varia|Pronome, por isso varia|Adjetivo|Substantivo|Quando intensifica um adjetivo, "bastante" é advérbio e fica invariável.
+4|Qual é o modo verbal em "Se eu fosse rico, viajaria"?|Subjuntivo e futuro do pretérito|Indicativo e imperativo|Imperativo e infinitivo|Gerúndio e particípio|"Fosse" é subjuntivo (hipótese); "viajaria" é futuro do pretérito do indicativo.
+4|Qual é o imperativo afirmativo de "fazer" para "você"?|Faça|Faz|Fazes|Fizer|Para "você", usa-se a forma do subjuntivo: "faça".
+4|Em "Que horror!", "que" pertence a qual classe?|Advérbio de intensidade (ou interjeição, conforme a gramática)|Pronome relativo|Conjunção integrante|Preposição|Em frases exclamativas, "que" intensifica o substantivo.
+4|Qual é o superlativo absoluto sintético erudito de "amigo"?|Amicíssimo|Amiguíssimo|Amigoso|Amiguinho|A forma erudita é "amicíssimo"; "amiguíssimo" é a forma popular.
+4|Qual é o superlativo absoluto sintético de "fiel"?|Fidelíssimo|Fielíssimo|Fielzíssimo|Fieluíssimo|Muitos superlativos eruditos retomam a forma latina: fiel/fidelíssimo.
+4|Qual frase contém uma conjunção concessiva?|Embora chovesse, saímos.|Saímos porque chovia.|Saímos e chovia.|Saímos, logo chovia.|"Embora" expressa oposição que não impede o fato (concessão).
+5|Na frase "Ninguém viu nada", as palavras "ninguém" e "nada" são:|Pronomes indefinidos|Advérbios de negação|Substantivos|Conjunções|Indicam pessoa e coisa de modo vago e negativo.
+5|Qual frase usa corretamente "meio" como advérbio?|Ela ficou meio nervosa.|Ela ficou meia nervosa.|Comi meio laranja.|Ela comprou meio dúzia.|Como advérbio (um pouco), "meio" não varia; como numeral, concorda: "meia laranja".
+5|Em "Ele chegou, mas ninguém percebeu", "mas" é conjunção:|Coordenativa adversativa|Subordinativa causal|Coordenativa aditiva|Subordinativa temporal|"Mas" liga orações independentes indicando oposição.
+5|Qual é o particípio irregular de "imprimir" usado com o verbo "ser"?|Impresso|Imprimido|Imprimisto|Impremido|Com "ser" e "estar", usa-se o particípio irregular: "O livro foi impresso".
+5|Em "Ele se feriu", o pronome "se" é:|Reflexivo|Apassivador|Partícula expletiva|Conjunção|A ação recai sobre o próprio sujeito: ele feriu a si mesmo.
+5|Em "Vendem-se casas", o "se" é:|Partícula apassivadora|Pronome reflexivo|Conjunção condicional|Índice de indeterminação do sujeito|Equivale a "Casas são vendidas"; por isso o verbo concorda com "casas".
+5|Em "Precisa-se de funcionários", o "se" é:|Índice de indeterminação do sujeito|Partícula apassivadora|Pronome reflexivo|Conjunção|Com verbo que exige preposição, o "se" indetermina o sujeito e o verbo fica no singular.
+5|Qual frase emprega corretamente o pronome oblíquo, segundo a norma culta?|Entre mim e você não há segredos.|Entre eu e você não há segredos.|Isto é para mim fazer.|Ele deu o livro para eu.|Depois de preposição, usa-se pronome oblíquo tônico (mim), exceto quando ele é sujeito de um verbo no infinitivo.
+5|Na frase "O caro amigo comprou um carro caro", as duas ocorrências de "caro" são:|Adjetivos com sentidos diferentes (querido e de preço alto)|Uma é advérbio e a outra adjetivo|Ambas são substantivos|Ambas significam querido|A posição do adjetivo pode mudar seu sentido.
+5|Em "Ele estuda muito", "muito" é advérbio; em "Ele tem muito dinheiro", "muito" é:|Pronome indefinido|Advérbio|Adjetivo|Substantivo|Acompanhando substantivo, "muito" é pronome indefinido e varia: "muitos livros".
