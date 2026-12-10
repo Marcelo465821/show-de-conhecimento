@@ -1,0 +1,51 @@
+#TEMA Ecossistemas e cadeias alimentares
+1|Numa cadeia alimentar, quem são os produtores?|Plantas e algas, que fazem fotossíntese|Os carnívoros|Os fungos|Os herbívoros|Eles produzem o próprio alimento a partir da luz.
+1|Um animal que se alimenta apenas de plantas é chamado de:|Herbívoro|Carnívoro|Onívoro|Decompositor|Ex.: boi, capivara, girafa.
+1|Um animal que come plantas e animais é chamado de:|Onívoro|Herbívoro|Carnívoro|Produtor|O ser humano é onívoro.
+1|Qual é o papel dos decompositores, como fungos e bactérias?|Decompor matéria orgânica morta e devolver nutrientes ao solo|Produzir oxigênio|Caçar herbívoros|Polinizar flores|Sem eles, restos de seres vivos se acumulariam.
+1|Na cadeia "capim → gafanhoto → sapo → cobra", quem é o consumidor primário?|Gafanhoto|Capim|Sapo|Cobra|Consumidor primário é quem come o produtor.
+1|O conjunto de seres vivos e o ambiente físico onde vivem forma um:|Ecossistema|Órgão|Átomo|Clima|Inclui fatores bióticos (vivos) e abióticos (não vivos).
+1|Qual destes é um fator abiótico?|Luz solar|Árvore|Formiga|Bactéria|Abióticos: luz, água, temperatura, solo.
+1|Qual gás as plantas liberam na fotossíntese?|Oxigênio|Gás carbônico|Nitrogênio|Metano|Elas absorvem gás carbônico e liberam oxigênio.
+1|As abelhas ajudam as plantas por meio da:|Polinização|Decomposição|Fotossíntese|Predação|Levam pólen de uma flor a outra.
+1|Um animal que caça outro para se alimentar é um:|Predador|Parasita|Decompositor|Produtor|A presa é o animal caçado.
+2|O que é uma teia alimentar?|O conjunto de várias cadeias alimentares interligadas|Uma única cadeia linear|A rede de uma aranha|Um tipo de ecossistema aquático|Na natureza, os seres participam de várias cadeias.
+2|Na cadeia "alga → peixe pequeno → peixe grande → tubarão", o tubarão é:|Consumidor terciário|Produtor|Consumidor primário|Decompositor|É o quarto nível trófico.
+2|A relação entre carrapato e cachorro é um exemplo de:|Parasitismo|Mutualismo|Comensalismo|Competição|O parasita se beneficia e prejudica o hospedeiro.
+2|A relação entre abelhas e flores é um exemplo de:|Mutualismo|Parasitismo|Predação|Competição|Ambos se beneficiam.
+2|Ao passar de um nível trófico para outro, a energia disponível:|Diminui|Aumenta|Permanece igual|Dobra|Grande parte se perde como calor nas atividades vitais.
+2|O que é um habitat?|O lugar onde uma espécie vive|O alimento de uma espécie|Um tipo de clima|O papel da espécie no ecossistema|O papel (como vive, o que come) é o nicho ecológico.
+2|Os líquens são uma associação entre:|Fungos e algas (ou cianobactérias)|Musgos e samambaias|Bactérias e vírus|Insetos e plantas|São bons indicadores de qualidade do ar.
+2|O que acontece numa cadeia alimentar se os predadores de topo desaparecem?|As populações de suas presas podem crescer de forma descontrolada|Nada muda|Os produtores aumentam sempre|Os decompositores desaparecem|Isso pode desequilibrar todo o ecossistema.
+2|O conjunto de indivíduos da mesma espécie numa mesma área é uma:|População|Comunidade|Biosfera|Teia|A comunidade reúne populações de espécies diferentes.
+2|O conjunto de todos os ecossistemas da Terra é a:|Biosfera|Atmosfera|Litosfera|Hidrosfera|É a "camada de vida" do planeta.
+3|Os urubus, que se alimentam de carcaças, são chamados de:|Necrófagos|Herbívoros|Produtores|Parasitas|Eles ajudam a limpar o ambiente.
+3|Qual é a fonte primária de energia da maioria dos ecossistemas?|O Sol|O solo|A água|O vento|A energia solar entra pelas plantas e algas.
+3|A relação entre a rêmora e o tubarão, em que a rêmora se beneficia sem prejudicar o tubarão, é:|Comensalismo|Parasitismo|Mutualismo|Predação|A rêmora aproveita restos de alimento.
+3|O que é sucessão ecológica?|A mudança gradual de uma comunidade ao longo do tempo|A morte de uma espécie|A migração de aves|A cadeia alimentar|Ex.: uma rocha nua sendo colonizada por líquens, depois musgos, até virar floresta.
+3|O que é bioacumulação?|Acúmulo de substâncias tóxicas nos organismos, aumentando ao longo da cadeia alimentar|Aumento de oxigênio|Crescimento de plantas|Reprodução rápida|Ex.: mercúrio em peixes predadores.
+3|O plâncton, base de muitas cadeias marinhas, é formado por:|Pequenos organismos que flutuam na água|Grandes peixes|Corais|Algas gigantes fixas|Fitoplâncton (produtores) e zooplâncton (consumidores).
+3|As bactérias que vivem nas raízes de leguminosas, como o feijão, ajudam a:|Fixar o nitrogênio do ar no solo|Produzir oxigênio|Decompor folhas|Atrair abelhas|Isso fertiliza o solo naturalmente.
+3|O que são espécies invasoras (exóticas)?|Espécies introduzidas num ambiente onde não ocorriam, causando desequilíbrios|Espécies nativas raras|Espécies extintas|Espécies que migram por instinto|Ex.: o javali e o mexilhão-dourado no Brasil.
+3|A competição ocorre quando:|Seres disputam os mesmos recursos, como alimento e espaço|Um come o outro|Ambos se beneficiam|Um vive dentro do outro|Pode ser entre espécies iguais ou diferentes.
+3|Na pirâmide de energia, a base é formada pelos:|Produtores|Carnívoros|Decompositores|Consumidores terciários|A base sempre tem mais energia disponível.
+4|A "regra dos 10%" em ecologia diz que:|Cerca de 10% da energia de um nível trófico passa para o seguinte|10% dos animais são predadores|10% das plantas sobrevivem|O ecossistema cresce 10% ao ano|Por isso as cadeias raramente têm mais de 4 ou 5 níveis.
+4|O que é eutrofização?|Excesso de nutrientes na água, causando proliferação de algas e falta de oxigênio|Purificação natural da água|Congelamento de lagos|Seca de rios|Esgoto e fertilizantes são as principais causas.
+4|Por que a remoção dos lobos do Parque de Yellowstone causou problemas?|Os cervos aumentaram e destruíram a vegetação|Os ursos desapareceram|O parque secou|Os peixes se multiplicaram|A reintrodução dos lobos, em 1995, ajudou a recuperar o ecossistema.
+4|Espécies cuja presença é essencial para manter a estrutura de um ecossistema são chamadas de:|Espécies-chave|Espécies invasoras|Espécies domésticas|Espécies híbridas|O lobo em Yellowstone e a lontra-marinha são exemplos.
+4|O que é um bioma?|Grande área com clima, vegetação e fauna característicos|Um único ecossistema pequeno|Um tipo de solo|Uma espécie animal|Ex.: Amazônia, Cerrado, Caatinga.
+4|Os corais vivem em mutualismo com:|Algas microscópicas (zooxantelas)|Tubarões|Golfinhos|Fungos terrestres|O aquecimento da água expulsa as algas e causa o branqueamento.
+4|O que é a capacidade de suporte de um ambiente?|O tamanho máximo de população que o ambiente consegue sustentar|A quantidade de água da chuva|O número de espécies extintas|A temperatura máxima|Depende de recursos como alimento e espaço.
+4|O ciclo do carbono envolve principalmente:|Fotossíntese, respiração, decomposição e queima de combustíveis|Apenas a respiração|Somente vulcões|O ciclo da água|A queima de combustíveis fósseis libera carbono que estava armazenado.
+4|O amensalismo é uma relação em que:|Uma espécie prejudica outra sem ser afetada|Ambas se beneficiam|Uma vive dentro da outra|Uma come a outra|Ex.: fungos que liberam antibióticos e inibem bactérias.
+4|O que são serviços ecossistêmicos?|Benefícios que a natureza fornece, como água limpa, polinização e regulação do clima|Empresas de jardinagem|Parques pagos|Licenças ambientais|Muitos têm grande valor econômico.
+5|Os ecossistemas de fontes hidrotermais no fundo do mar obtêm energia principalmente de:|Quimiossíntese, a partir de compostos como o sulfeto de hidrogênio|Luz solar|Fotossíntese de algas|Restos que caem da superfície apenas|Bactérias quimiossintetizantes são os produtores.
+5|O que é a "cascata trófica"?|Efeitos em cadeia provocados pela mudança em um nível trófico|Uma queda d'água|A migração de peixes|A formação de rios|A presença de predadores afeta herbívoros, plantas e até o curso de rios.
+5|O ciclo do nitrogênio depende fundamentalmente de:|Bactérias fixadoras, nitrificantes e desnitrificantes|Apenas da chuva|Apenas dos animais|Somente da fotossíntese|O nitrogênio do ar só é aproveitado pela maioria dos seres depois de fixado.
+5|Na pirâmide de números de uma árvore com muitos insetos, ela pode ficar:|Invertida, com a base estreita (uma árvore) e o meio largo (muitos insetos)|Sempre em forma triangular normal|Com a base vazia|Sem formato definido|A pirâmide de energia, ao contrário, nunca se inverte.
+5|O que é um ecótono?|Uma zona de transição entre dois ecossistemas ou biomas|Uma espécie extinta|Um tipo de solo|Um ciclo químico|Costuma ter grande diversidade de espécies.
+5|A protocooperação difere do mutualismo porque:|É vantajosa, mas não obrigatória para a sobrevivência das espécies|Uma das espécies sai prejudicada|Nenhuma se beneficia|Só ocorre entre plantas|Ex.: o pássaro-palito e o crocodilo.
+5|O conceito de "nicho ecológico" inclui:|O papel da espécie: o que come, quando age, como interage|Apenas o endereço da espécie|Somente a cor da espécie|Só o número de indivíduos|Duas espécies com o mesmo nicho tendem a competir intensamente.
+5|O princípio da exclusão competitiva (de Gause) afirma que:|Duas espécies com exatamente o mesmo nicho não coexistem indefinidamente|Todas as espécies competem igualmente|Predadores sempre vencem|Espécies nativas sempre ganham|Uma delas acaba excluindo a outra ou mudando de nicho.
+5|A biomagnificação do DDT nos anos 1960 afetou principalmente:|Aves de rapina, cujas cascas de ovos ficaram finas|Plantas aquáticas|Insetos|Bactérias do solo|O livro "Primavera Silenciosa" (1962) denunciou o problema.
+5|O que é resiliência ecológica?|A capacidade de um ecossistema se recuperar após uma perturbação|A força de um predador|A rapidez de reprodução|A resistência das rochas|Ecossistemas mais diversos tendem a ser mais resilientes.

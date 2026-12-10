@@ -1,0 +1,51 @@
+#TEMA Estados físicos da matéria
+1|Quais são os três estados físicos mais comuns da matéria?|Sólido, líquido e gasoso|Quente, morno e frio|Duro, mole e leve|Metal, plástico e vidro|O plasma é considerado um quarto estado.
+1|Em qual estado a matéria tem forma e volume definidos?|Sólido|Líquido|Gasoso|Plasma|Ex.: uma pedra, um cubo de gelo.
+1|Em qual estado a matéria toma a forma do recipiente, mas tem volume definido?|Líquido|Sólido|Gasoso|Nenhum|Ex.: água num copo.
+1|Em qual estado a matéria ocupa todo o espaço disponível?|Gasoso|Sólido|Líquido|Cristalino|Os gases se expandem e se espalham.
+1|O gelo derretendo é um exemplo de:|Fusão|Solidificação|Condensação|Evaporação|Passagem do sólido para o líquido.
+1|A água fervendo e virando vapor é um exemplo de:|Vaporização (ebulição)|Fusão|Solidificação|Condensação|Passagem do líquido para o gasoso.
+1|A água no congelador virando gelo é um exemplo de:|Solidificação|Fusão|Sublimação|Vaporização|Passagem do líquido para o sólido.
+1|Ao nível do mar, a água ferve a que temperatura?|100 °C|0 °C|50 °C|212 °C|Em Fahrenheit, são 212 °F.
+1|O vapor que embaça um espelho no banho passou por:|Condensação|Fusão|Solidificação|Sublimação|O vapor quente encontra a superfície fria e vira líquido.
+1|Qual destes está no estado gasoso à temperatura ambiente?|Oxigênio do ar|Ferro|Água da torneira|Sal|Também o gás carbônico e o nitrogênio.
+2|O gelo seco é gás carbônico no estado sólido. Ao "evaporar" direto para gás, sofre:|Sublimação|Fusão|Condensação|Solidificação|Ele não passa pelo estado líquido em pressão ambiente.
+2|Por que as bolinhas de naftalina "somem" com o tempo?|Sofrem sublimação|Derretem|São comidas por insetos|Dissolvem no ar como líquido|Passam do sólido direto para o gasoso.
+2|Em grandes altitudes, como em La Paz, a água ferve:|Abaixo de 100 °C|Acima de 100 °C|Exatamente a 100 °C|Não ferve|A pressão do ar é menor, então a água ferve mais cedo (cerca de 87 °C).
+2|Na panela de pressão, a água ferve:|Acima de 100 °C|Abaixo de 100 °C|A 50 °C|Não ferve|A pressão maior eleva o ponto de ebulição, cozinhando mais rápido.
+2|Qual é a diferença entre evaporação e ebulição?|A evaporação ocorre lentamente na superfície; a ebulição ocorre em todo o líquido, com bolhas|Não há diferença|A ebulição é mais lenta|A evaporação só ocorre a 100 °C|Roupas secam por evaporação, sem ferver.
+2|No estado sólido, as partículas:|Estão muito próximas e vibram em posições fixas|Movem-se livremente|Estão muito afastadas|Não existem|Por isso o sólido tem forma definida.
+2|No estado gasoso, as partículas:|Estão muito afastadas e se movem rapidamente|Estão fixas|Estão coladas|Não se movem|Por isso os gases podem ser comprimidos.
+2|O derretimento é um processo que:|Absorve calor|Libera calor|Não envolve calor|Depende da cor|O gelo "rouba" calor do ambiente ao derreter.
+2|A temperatura da água durante a fusão do gelo, à pressão normal:|Fica constante em 0 °C até todo o gelo derreter|Sobe sem parar|Cai para −10 °C|Varia aleatoriamente|A energia é usada para mudar de estado, não para aquecer.
+2|O mercúrio é o único metal que, à temperatura ambiente, está no estado:|Líquido|Gasoso|Plasma|Sólido|Por isso era usado em termômetros antigos.
+3|O que é o plasma, considerado o quarto estado da matéria?|Gás ionizado, com partículas eletricamente carregadas|Água muito fria|Sangue|Um sólido mole|O Sol, os raios e as lâmpadas fluorescentes envolvem plasma.
+3|Por que se joga sal nas estradas com neve?|O sal abaixa o ponto de fusão do gelo|O sal esquenta a estrada|O sal absorve a neve|O sal deixa a estrada áspera|A água salgada congela abaixo de 0 °C.
+3|O que é ressublimação (ou deposição)?|Passagem direta do gasoso para o sólido|Passagem do sólido para o líquido|Passagem do líquido para o gasoso|Derretimento|Ex.: a formação de geada.
+3|A garrafa de refrigerante gelada "sua" do lado de fora porque:|O vapor do ar se condensa na superfície fria|O refrigerante vaza pelo vidro|O gelo derrete dentro|A garrafa transpira|A água vem do ar, não de dentro da garrafa.
+3|Por que suamos para regular a temperatura?|A evaporação do suor retira calor da pele|O suor esquenta o corpo|O suor congela|O suor atrai vento|Mudanças de estado absorvem energia.
+3|O que é ponto de fusão?|A temperatura em que uma substância passa do sólido para o líquido|A temperatura máxima de um líquido|O ponto de ebulição|O peso do sólido|Cada substância pura tem um ponto de fusão característico.
+3|O vidro comum, à temperatura ambiente, é geralmente classificado como:|Sólido amorfo|Líquido muito lento|Gás|Plasma|O mito de que vitrais escorrem com os séculos não se confirma.
+3|Uma mistura de água e sal ferve:|Um pouco acima de 100 °C|Exatamente a 100 °C|Bem abaixo de 100 °C|Não ferve|É a elevação do ponto de ebulição por solutos.
+3|Ao comprimir um gás num recipiente fechado, sua pressão:|Aumenta|Diminui|Fica igual|Zera|As partículas colidem mais com as paredes.
+3|Um balão cheio de ar, colocado no congelador, tende a:|Murchar um pouco, pois o gás se contrai no frio|Estourar|Ficar maior|Virar gelo|O volume de um gás diminui com a temperatura.
+4|No ponto triplo da água, coexistem:|Sólido, líquido e gasoso em equilíbrio|Apenas gelo|Apenas vapor|Água e sal|Ocorre a 0,01 °C e baixíssima pressão.
+4|Por que os lagos congelam primeiro na superfície?|A água mais fria (perto de 4 °C) e o gelo, menos densos, ficam por cima|O fundo é mais frio|O vento congela o fundo|A luz derrete a superfície|Isso permite a vida aquática no inverno.
+4|Qual lei relaciona pressão e volume de um gás a temperatura constante?|Lei de Boyle-Mariotte|Lei de Ohm|Lei de Newton|Lei de Hooke|P × V = constante.
+4|O nitrogênio líquido, usado em laboratórios, ferve a cerca de:|−196 °C|0 °C|−50 °C|100 °C|Por isso é usado para congelamento rápido.
+4|A temperatura de ebulição de uma substância pura, a pressão constante:|Permanece constante durante a mudança de estado|Sobe sem parar|Cai durante a ebulição|Depende da quantidade|É uma forma de identificar substâncias puras.
+4|O que é um fluido supercrítico?|Uma substância acima de temperatura e pressão críticas, sem distinção entre líquido e gás|Água gelada|Um sólido muito duro|Um gás comum|O CO₂ supercrítico é usado para descafeinar café.
+4|Por que o calor latente é importante no clima?|A evaporação e a condensação da água transportam muita energia na atmosfera|Não tem importância|Só importa no espaço|Só afeta rochas|Furacões são alimentados pelo calor liberado na condensação.
+4|O que é sobrefusão (super-resfriamento)?|Líquido que permanece líquido abaixo do ponto de solidificação|Gelo muito quente|Vapor sólido|Água fervendo a frio|Ao ser agitado, congela de repente.
+4|Um termômetro de álcool é usado em regiões muito frias porque:|O álcool congela a temperaturas bem mais baixas que o mercúrio|O álcool é mais barato|O álcool brilha|O mercúrio é mais leve|O mercúrio solidifica a cerca de −39 °C.
+4|O cristal líquido das telas LCD é um estado:|Intermediário, com propriedades de líquido e de sólido cristalino|Totalmente gasoso|Plasma|Sólido amorfo|Suas moléculas se orientam sob campo elétrico.
+5|O condensado de Bose-Einstein, obtido em 1995, ocorre:|Em temperaturas próximas ao zero absoluto|No centro do Sol|Na água fervente|Em vulcões|Os átomos passam a se comportar como uma única "onda".
+5|Qual é o calor latente de fusão aproximado do gelo?|80 cal/g (cerca de 334 J/g)|1 cal/g|540 cal/g|10 cal/g|540 cal/g é o calor latente de vaporização da água.
+5|A Lei de Charles relaciona, a pressão constante:|Volume e temperatura de um gás|Pressão e volume|Massa e peso|Força e aceleração|O volume é proporcional à temperatura absoluta.
+5|Qual é a temperatura de 0 K em Celsius?|−273,15 °C|0 °C|−100 °C|−373 °C|É o zero absoluto, a menor temperatura possível.
+5|Por que a patinação no gelo é facilitada?|Uma fina camada de água líquida na superfície reduz o atrito|O gelo é áspero|Os patins esquentam muito|O gelo é magnético|A explicação exata ainda é debatida; envolve pressão, atrito e propriedades da superfície.
+5|O que é a pressão de vapor de um líquido?|A pressão exercida pelo vapor em equilíbrio com o líquido|O peso do líquido|A força da tampa|A pressão do ar externo|Quando ela iguala a pressão externa, o líquido ferve.
+5|Qual é a equação dos gases ideais?|PV = nRT|E = mc²|F = ma|V = Ri|Relaciona pressão, volume, quantidade de matéria e temperatura.
+5|A densidade máxima da água líquida ocorre a cerca de:|4 °C|0 °C|100 °C|−4 °C|É uma propriedade anômala da água.
+5|O hélio, a pressão normal, permanece líquido mesmo perto do zero absoluto, e apresenta:|Superfluidez, escoando sem viscosidade|Brilho próprio|Magnetismo forte|Radioatividade|O hélio-4 superfluido sobe pelas paredes do recipiente.
+5|O que é entalpia de vaporização?|A energia necessária para vaporizar uma quantidade de líquido|A temperatura de ebulição|O volume do vapor|A densidade do gás|Para a água, é de cerca de 2.260 J/g.

@@ -1,0 +1,51 @@
+#TEMA Sistema Solar e movimentos da Terra
+1|Qual é a estrela central do Sistema Solar?|O Sol|A Lua|Sírius|A Estrela-d'Alva|Todos os planetas giram ao redor do Sol.
+1|Qual planeta é o mais próximo do Sol?|Mercúrio|Vênus|Terra|Marte|Também é o menor planeta do Sistema Solar.
+1|Qual é o maior planeta do Sistema Solar?|Júpiter|Saturno|Terra|Netuno|Caberiam mais de 1.300 Terras dentro dele.
+1|Qual planeta é famoso por seus anéis visíveis?|Saturno|Marte|Vênus|Mercúrio|Júpiter, Urano e Netuno também têm anéis, mas bem mais tênues.
+1|Qual planeta é conhecido como "planeta vermelho"?|Marte|Júpiter|Vênus|Netuno|A cor vem do óxido de ferro no solo.
+1|O movimento da Terra em torno do próprio eixo causa:|O dia e a noite|As estações do ano|Os eclipses|As marés apenas|É o movimento de rotação.
+1|O movimento da Terra ao redor do Sol chama-se:|Translação|Rotação|Precessão|Nutação|Dura cerca de 365 dias e 6 horas.
+1|Quanto tempo a Terra leva para dar uma volta em torno de si mesma?|Cerca de 24 horas|365 dias|30 dias|12 horas|Mais precisamente, cerca de 23 h 56 min em relação às estrelas.
+1|Qual é o único satélite natural da Terra?|A Lua|Fobos|Titã|Europa|Fobos é de Marte; Titã, de Saturno; Europa, de Júpiter.
+1|Quantos planetas tem o Sistema Solar?|8|9|7|10|Plutão foi reclassificado como planeta-anão em 2006.
+2|Por que existe o ano bissexto?|Para compensar as cerca de 6 horas a mais de cada translação|Porque a Lua atrasa|Por tradição religiosa apenas|Para ajustar o fuso horário|A cada 4 anos, fevereiro ganha o dia 29.
+2|A principal causa das estações do ano é:|A inclinação do eixo da Terra|A distância entre a Terra e o Sol|A rotação da Lua|A velocidade do vento|O eixo é inclinado cerca de 23,5°.
+2|Qual é o planeta mais quente do Sistema Solar?|Vênus|Mercúrio|Marte|Júpiter|Seu efeito estufa intenso eleva a temperatura a cerca de 460 °C.
+2|Quando é verão no Hemisfério Sul, no Hemisfério Norte é:|Inverno|Verão|Primavera|Outono|As estações são invertidas entre os hemisférios.
+2|O que é um eclipse solar?|A Lua passa entre o Sol e a Terra, bloqueando a luz solar|A Terra passa entre o Sol e a Lua|O Sol se apaga|A Lua fica vermelha|No eclipse lunar, a Terra fica entre o Sol e a Lua.
+2|As fases da Lua acontecem por causa:|Da posição relativa entre Sol, Terra e Lua, mudando a parte iluminada que vemos|Da sombra da Terra sobre a Lua todo mês|De nuvens|Da rotação do Sol|A sombra da Terra só causa eclipses.
+2|Qual é a ordem dos planetas a partir do Sol?|Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano, Netuno|Mercúrio, Terra, Vênus, Marte, Saturno, Júpiter, Netuno, Urano|Vênus, Mercúrio, Terra, Marte, Júpiter, Urano, Saturno, Netuno|Terra, Marte, Vênus, Mercúrio, Júpiter, Saturno, Urano, Netuno|Planetas rochosos ficam mais perto do Sol; os gasosos, mais longe.
+2|A luz do Sol leva aproximadamente quanto tempo para chegar à Terra?|8 minutos|8 segundos|8 horas|8 dias|A distância média é de cerca de 150 milhões de km.
+2|Qual é o nome do cinturão de rochas entre Marte e Júpiter?|Cinturão de asteroides|Cinturão de Kuiper|Nuvem de Oort|Anel de Saturno|O cinturão de Kuiper fica além de Netuno.
+2|A "Estrela-d'Alva", visível ao amanhecer, é na verdade:|O planeta Vênus|A estrela Sírius|O planeta Marte|A estrela Polar|Por ser muito brilhante, foi chamada de estrela.
+3|O que são os solstícios?|Datas em que um hemisfério tem o dia mais longo ou mais curto do ano|Datas em que dia e noite têm a mesma duração|Eclipses|Chuvas de meteoros|Equinócios são os dias de duração igual entre dia e noite.
+3|Em que época ocorre o solstício de verão no Hemisfério Sul?|Por volta de 21 de dezembro|21 de março|21 de junho|23 de setembro|Marca o dia mais longo do ano no Sul.
+3|Qual planeta gira "deitado", com o eixo quase paralelo ao plano da órbita?|Urano|Saturno|Netuno|Marte|Seu eixo é inclinado cerca de 98°.
+3|Qual planeta tem rotação retrógrada, girando ao contrário da maioria?|Vênus|Terra|Júpiter|Marte|Lá, o Sol nasce no oeste.
+3|Qual é a maior lua do Sistema Solar?|Ganimedes, de Júpiter|Titã, de Saturno|A Lua, da Terra|Tritão, de Netuno|É maior até que o planeta Mercúrio.
+3|Por que vemos sempre a mesma face da Lua?|A Lua gira em torno de si no mesmo tempo em que orbita a Terra|A Lua não gira|A Terra não gira|A outra face é escura|É a chamada rotação sincronizada.
+3|O que causa as marés nos oceanos?|Principalmente a atração gravitacional da Lua (e do Sol)|O vento|A rotação de Júpiter|Os terremotos|Marés mais fortes ocorrem na Lua cheia e na nova.
+3|Quanto tempo dura, aproximadamente, um ciclo completo das fases da Lua?|29,5 dias|7 dias|365 dias|15 dias|É o mês sinódico.
+3|Qual é o ponto da órbita terrestre mais próximo do Sol?|Periélio|Afélio|Apogeu|Equinócio|Curiosamente, ocorre no início de janeiro.
+3|O que é a Grande Mancha Vermelha de Júpiter?|Uma tempestade gigante que dura há séculos|Um vulcão|Um mar de lava|Uma cratera|É maior que a própria Terra.
+4|Quem propôs o modelo heliocêntrico moderno, com o Sol no centro, publicado em 1543?|Nicolau Copérnico|Ptolomeu|Aristóteles|Galileu Galilei|Antes prevalecia o modelo geocêntrico de Ptolomeu.
+4|Quem descobriu, em 1610, as quatro maiores luas de Júpiter?|Galileu Galilei|Isaac Newton|Johannes Kepler|Edmond Halley|Io, Europa, Ganimedes e Calisto são as luas galileanas.
+4|As leis de Kepler afirmam, entre outras coisas, que as órbitas dos planetas são:|Elipses, com o Sol em um dos focos|Círculos perfeitos|Quadradas|Espirais|Foram publicadas no início do século XVII.
+4|Qual planeta tem o dia mais longo que o próprio ano?|Vênus|Mercúrio|Marte|Netuno|Um dia sideral de Vênus dura cerca de 243 dias terrestres; o ano, cerca de 225.
+4|Por que o Brasil adotou e depois aboliu o horário de verão?|Foi criado para economizar energia, mas a economia diminuiu com a mudança nos hábitos de consumo|Por motivos religiosos|Para atrasar as estações|Por causa de eclipses|Foi extinto em 2019.
+4|Quantos fusos horários oficiais tem o Brasil continental e insular?|4|1|2|6|Incluindo o de Fernando de Noronha.
+4|Qual lua do Sistema Solar tem atmosfera densa e lagos de metano?|Titã, de Saturno|Europa, de Júpiter|Fobos, de Marte|A Lua|A sonda Huygens pousou em Titã em 2005.
+4|O que é a precessão dos equinócios?|O lento movimento do eixo da Terra, como um pião, num ciclo de cerca de 26 mil anos|A rotação diária|A órbita da Lua|O movimento das marés|Por isso a estrela polar muda ao longo de milênios.
+4|Qual sonda é o objeto humano mais distante da Terra?|Voyager 1|Apollo 11|Hubble|Curiosity|Lançada em 1977, já está no espaço interestelar.
+4|O que é uma unidade astronômica (UA)?|A distância média entre a Terra e o Sol|A distância até a Lua|Um ano-luz|O diâmetro da Terra|Equivale a cerca de 150 milhões de km.
+5|Qual é a velocidade média da Terra em sua órbita ao redor do Sol?|Cerca de 30 km por segundo|30 km por hora|300 km por segundo|3 km por segundo|Mais de 100 mil km/h.
+5|Qual é a idade estimada do Sistema Solar?|Cerca de 4,6 bilhões de anos|6 mil anos|13,8 bilhões de anos|460 milhões de anos|13,8 bilhões de anos é a idade estimada do Universo.
+5|O que é a heliopausa?|O limite onde o vento solar é contido pelo meio interestelar|A camada mais quente do Sol|Uma pausa na rotação solar|A órbita de Plutão|A Voyager 1 cruzou esse limite em 2012.
+5|Qual é a principal reação que gera energia no núcleo do Sol?|Fusão de hidrogênio em hélio|Fissão de urânio|Queima de carvão|Combustão de oxigênio|A temperatura no núcleo passa de 15 milhões de °C.
+5|Em que ano Plutão deixou de ser classificado como planeta pela União Astronômica Internacional?|2006|1930|1999|2015|1930 foi o ano de sua descoberta, por Clyde Tombaugh.
+5|O que são os pontos de Lagrange?|Posições onde um pequeno corpo pode se manter estável em relação a dois grandes corpos em órbita|Crateras da Lua|Manchas solares|Estrelas duplas|O telescópio James Webb fica no ponto L2 Sol-Terra.
+5|Qual é a inclinação aproximada do eixo de rotação da Terra?|23,4°|45°|0°|90°|Ela varia ligeiramente ao longo de milhares de anos.
+5|A sonda New Horizons, que fotografou Plutão em 2015, depois visitou qual objeto do Cinturão de Kuiper?|Arrokoth|Ceres|Vesta|Eris|O sobrevoo ocorreu em 1º de janeiro de 2019.
+5|O que é a "nuvem de Oort"?|Uma nuvem teórica de corpos gelados nos limites do Sistema Solar, origem de cometas de longo período|Uma nuvem de Júpiter|Um anel de Saturno|Uma nebulosa distante|Estima-se que se estenda a dezenas de milhares de UA.
+5|Qual é a duração aproximada do ano de Netuno?|Cerca de 165 anos terrestres|12 anos|84 anos|29 anos|Netuno completou sua primeira órbita desde a descoberta (1846) em 2011.

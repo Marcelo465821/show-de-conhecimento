@@ -1,0 +1,51 @@
+#TEMA Hábitos de higiene e prevenção de doenças
+1|Qual é uma das formas mais simples de prevenir doenças infecciosas?|Lavar as mãos com água e sabão|Usar perfume|Dormir de luvas|Tomar refrigerante|A lavagem correta remove germes das mãos.
+1|Por quanto tempo, no mínimo, a OMS recomenda esfregar as mãos ao lavá-las?|Cerca de 20 a 40 segundos|2 segundos|5 minutos|1 segundo|O tempo é necessário para remover a sujeira e os germes.
+1|Para que servem as vacinas?|Preparar o sistema imunológico contra doenças|Curar fraturas|Substituir a alimentação|Emagrecer|A vacina ensina o corpo a reconhecer o agente causador.
+1|Ao tossir ou espirrar, o recomendado é:|Cobrir a boca e o nariz com o antebraço ou um lenço|Tossir sobre as mãos e cumprimentar alguém|Não fazer nada|Tossir em direção às pessoas|Isso reduz a dispersão de gotículas.
+1|Qual inseto transmite a dengue?|Aedes aegypti|Barbeiro|Mosca doméstica|Pernilongo comum (Culex)|O mesmo mosquito transmite zika e chikungunya.
+1|Como evitar a proliferação do mosquito da dengue?|Eliminando água parada|Deixando pneus no quintal|Usando apenas perfume|Abrindo as janelas à noite|O mosquito deposita ovos em água parada.
+1|Quantas vezes por dia, no mínimo, recomenda-se escovar os dentes?|3 vezes, após as refeições (ou ao menos 2)|1 vez por semana|Só quando doer|Nunca|A escovação com creme dental com flúor previne cáries.
+1|O fio dental serve para:|Remover restos de comida entre os dentes|Clarear os dentes|Substituir a escova|Fortalecer o esmalte|A escova não alcança bem os espaços entre os dentes.
+1|Lavar frutas e verduras antes de comer ajuda a:|Reduzir sujeira e microrganismos|Aumentar as calorias|Tirar as vitaminas|Mudar o sabor|Para verduras, recomenda-se ainda deixar de molho em solução de hipoclorito.
+1|O que é uma doença contagiosa?|Uma doença que passa de uma pessoa para outra|Uma doença hereditária|Uma doença causada pela idade|Uma lesão por esforço|Ex.: gripe e sarampo.
+2|Qual doença é transmitida pela água contaminada e causa diarreia intensa?|Cólera|Malária|Dengue|Sarampo|O saneamento básico é a principal forma de prevenção.
+2|A doença de Chagas é transmitida principalmente pelo:|Barbeiro|Aedes aegypti|Caramujo|Rato|O protozoário vem nas fezes do inseto; há também transmissão por alimentos contaminados, como caldo de cana e açaí.
+2|A leptospirose está ligada principalmente a:|Contato com água ou lama contaminada pela urina de ratos|Picada de mosquito|Ar poluído|Picada de abelha|Enchentes aumentam o risco.
+2|O que significa "imunidade de rebanho"?|Proteção indireta quando grande parte da população está imunizada|Vacina para animais|Remédio para gado|Doença que só atinge rebanhos|Ela protege também quem não pode se vacinar.
+2|Qual é a melhor forma de proteger alimentos na geladeira?|Guardá-los em recipientes fechados|Deixá-los descobertos|Misturar crus e cozidos|Guardar carne crua acima dos alimentos prontos|Evita contaminação cruzada.
+2|A esquistossomose ("barriga-d'água") é contraída em:|Água doce contaminada com larvas, liberadas por caramujos|Água do mar|Carne de porco|Picada de mosquito|As larvas penetram pela pele.
+2|A higiene do sono inclui:|Manter horários regulares e evitar telas antes de dormir|Tomar café à noite|Dormir em horários diferentes todo dia|Usar o celular na cama até tarde|A luz das telas atrasa a liberação de melatonina.
+2|Qual doença é prevenida pela vacina tríplice viral?|Sarampo, caxumba e rubéola|Dengue, zika e febre amarela|Tétano, difteria e coqueluche|Gripe e covid|A tríplice bacteriana é a que cobre tétano, difteria e coqueluche.
+2|O tétano pode ser contraído por:|Ferimentos contaminados com esporos da bactéria|Picada de mosquito|Beijo|Comer doces|A vacina antitetânica precisa de reforço a cada 10 anos.
+2|A pediculose é a infestação por:|Piolhos|Pulgas|Carrapatos|Ácaros|É comum em crianças em idade escolar.
+3|A verminose por Ascaris (lombriga) é transmitida principalmente por:|Ingestão de ovos em água ou alimentos contaminados|Picada de inseto|Contato com a pele|Ar|Lavar as mãos e os alimentos previne.
+3|Por que não se deve usar antibiótico sem prescrição?|Pode causar resistência bacteriana e efeitos adversos|Porque é caro|Porque não funciona contra bactérias|Porque engorda|Antibióticos não tratam vírus, como os da gripe.
+3|Antibióticos são eficazes contra:|Bactérias|Vírus|Todos os germes|Fungos e vírus|Contra vírus, existem antivirais específicos.
+3|Qual vacina deve ser tomada todos os anos, pois o vírus muda com frequência?|Gripe (influenza)|Sarampo|Hepatite B|BCG|A composição é atualizada conforme os vírus em circulação.
+3|A BCG, aplicada em recém-nascidos, protege contra formas graves de:|Tuberculose|Poliomielite|Sarampo|Tétano|Deixa uma pequena cicatriz no braço.
+3|A poliomielite (paralisia infantil) é prevenida com:|Vacina (gotinha e injetável)|Antibiótico|Repelente|Lavagem nasal|O "Zé Gotinha" é o símbolo das campanhas no Brasil.
+3|A malária é transmitida por:|Mosquito Anopheles|Aedes aegypti|Barbeiro|Pulga|Na Amazônia, é uma das principais endemias.
+3|O que é contaminação cruzada na cozinha?|Transferência de microrganismos de um alimento cru para um pronto|Misturar temperos|Cozinhar demais|Congelar alimentos|Use tábuas e utensílios separados para carnes cruas.
+3|Qual temperatura de geladeira ajuda a conservar alimentos com segurança?|Até cerca de 5 °C|20 °C|15 °C|30 °C|Temperaturas baixas retardam o crescimento de bactérias.
+3|A febre amarela é transmitida por mosquitos e prevenida por:|Vacina|Antibiótico|Lavar as mãos|Uso de máscara|Recomenda-se a vacina para quem vive ou viaja para áreas de risco.
+4|Quem é considerado o pai da vacinação por ter desenvolvido a vacina contra a varíola, em 1796?|Edward Jenner|Louis Pasteur|Oswaldo Cruz|Alexander Fleming|A palavra "vacina" vem de "vacca", pela varíola bovina usada no experimento.
+4|Qual doença foi a primeira a ser declarada erradicada do mundo pela OMS, em 1980?|Varíola|Poliomielite|Sarampo|Tuberculose|A erradicação foi resultado de campanhas mundiais de vacinação.
+4|A hanseníase é causada por:|Uma bactéria (Mycobacterium leprae)|Um vírus|Um fungo|Um verme|Tem cura com tratamento gratuito pelo SUS.
+4|Por que o álcool 70% é mais eficaz que o 99% para desinfetar?|A água ajuda o álcool a penetrar e desnaturar as proteínas dos microrganismos|Porque é mais barato|Porque cheira menos|Não é mais eficaz|O álcool muito puro evapora rápido e age menos.
+4|Qual cientista brasileiro liderou o combate à febre amarela e à peste no Rio de Janeiro, no início do século XX?|Oswaldo Cruz|Carlos Chagas|Vital Brazil|Adolfo Lutz|Seu trabalho incluiu a polêmica vacinação obrigatória contra a varíola.
+4|Carlos Chagas é famoso por:|Descobrir o agente, o vetor e a doença de Chagas|Criar a vacina BCG|Inventar o soro antiofídico|Descobrir a penicilina|Feito raro, descreveu sozinho o ciclo completo da doença, em 1909.
+4|Qual cientista brasileiro desenvolveu soros contra veneno de cobras?|Vital Brazil|Oswaldo Cruz|Carlos Chagas|Emílio Ribas|Ele fundou o Instituto Butantan, em São Paulo.
+4|A penicilina, primeiro antibiótico amplamente usado, foi descoberta por:|Alexander Fleming, em 1928|Louis Pasteur|Robert Koch|Marie Curie|Ele notou um fungo matando bactérias numa placa esquecida.
+4|O que é uma zoonose?|Doença transmitida entre animais e seres humanos|Doença só de plantas|Doença genética|Doença causada pelo frio|Raiva e leptospirose são exemplos.
+4|A raiva, doença quase sempre fatal após os sintomas, é prevenida:|Com vacinação de cães e gatos e vacina pós-exposição em humanos|Com antibióticos|Com repelentes|Lavando as mãos|Em caso de mordida, lave o local e procure atendimento imediatamente.
+5|Louis Pasteur é conhecido, entre outros feitos, por:|Desenvolver a pasteurização e a vacina antirrábica|Descobrir a penicilina|Criar a primeira vacina contra a varíola|Descobrir o DNA|A pasteurização aquece o alimento para eliminar microrganismos.
+5|O que Robert Koch identificou em 1882?|O bacilo causador da tuberculose|O vírus da gripe|A penicilina|O DNA|O bacilo de Koch é o Mycobacterium tuberculosis.
+5|Ignaz Semmelweis, no século XIX, reduziu mortes em maternidades ao exigir:|Que os médicos lavassem as mãos|O uso de máscaras|Vacinação|O uso de antibióticos|Na época, a ideia foi rejeitada por muitos colegas.
+5|O que é período de incubação de uma doença?|O tempo entre a infecção e o aparecimento dos sintomas|O tempo de internação|O tempo de cura|O tempo de vacinação|Durante esse período, a pessoa pode já transmitir algumas doenças.
+5|O que são vacinas de RNA mensageiro?|Vacinas que levam instruções para as células produzirem uma proteína do vírus|Vacinas com vírus vivo|Antibióticos|Soros com anticorpos prontos|Foram amplamente usadas contra a covid-19.
+5|Qual é a diferença entre vacina e soro?|A vacina induz o corpo a produzir defesas; o soro já traz anticorpos prontos|São a mesma coisa|O soro previne e a vacina trata|A vacina só serve para animais|O soro dá proteção imediata, mas temporária.
+5|O que é uma pandemia?|Epidemia que se espalha por vários continentes|Doença restrita a uma cidade|Doença sem cura|Surto em um hospital|Endemia é a presença constante numa região.
+5|Por que o sarampo voltou a preocupar o Brasil a partir de 2018?|Queda da cobertura vacinal|O vírus ficou resistente à vacina|Não existe mais vacina|Mudanças no clima|O país perdeu o certificado de eliminação do sarampo em 2019.
+5|A vacina contra o HPV ajuda a prevenir principalmente:|Câncer do colo do útero e outros cânceres|Gripe|Diabetes|Dengue|O SUS oferece a vacina para meninas e meninos.
+5|O que é a "Revolta da Vacina" (1904)?|Revolta popular contra a vacinação obrigatória contra a varíola no Rio de Janeiro|Protesto pela falta de vacinas|Greve de médicos|Movimento pela vacina da gripe|A lei foi aplicada de forma autoritária, gerando conflitos.

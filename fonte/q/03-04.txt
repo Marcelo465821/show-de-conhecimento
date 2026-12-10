@@ -1,0 +1,51 @@
+#TEMA Células e organização dos seres vivos
+1|Qual é a menor unidade viva que forma os seres vivos?|Célula|Átomo|Órgão|Tecido|Todos os seres vivos são formados por células.
+1|Qual instrumento permitiu observar as células pela primeira vez?|Microscópio|Telescópio|Termômetro|Bússola|Robert Hooke observou células de cortiça em 1665.
+1|Seres formados por uma única célula são chamados de:|Unicelulares|Pluricelulares|Vertebrados|Herbívoros|Bactérias e muitos protozoários são unicelulares.
+1|Qual estrutura controla as atividades da célula e guarda o material genético nas células animais e vegetais?|Núcleo|Parede celular|Vacúolo|Membrana|O DNA fica protegido no núcleo.
+1|Qual estrutura envolve e protege a célula, controlando o que entra e sai?|Membrana plasmática|Núcleo|Cromossomo|Cloroplasto|Ela é seletivamente permeável.
+1|Os cloroplastos, responsáveis pela fotossíntese, estão presentes em:|Células vegetais|Células animais|Bactérias comuns|Fungos|Eles contêm clorofila, que dá a cor verde.
+1|Qual é a ordem correta de organização do corpo?|Célula, tecido, órgão, sistema, organismo|Órgão, célula, tecido, sistema|Sistema, órgão, célula, tecido|Tecido, célula, organismo, órgão|Células formam tecidos, que formam órgãos, e assim por diante.
+1|Os seres humanos são organismos:|Pluricelulares|Unicelulares|Sem células|Vegetais|Somos formados por trilhões de células.
+1|O que é o DNA?|A molécula que guarda as informações genéticas|Um tipo de vitamina|Uma célula do sangue|Um órgão|Ele está presente em todos os seres vivos.
+1|Qual estrutura existe na célula vegetal e não na animal, dando rigidez?|Parede celular|Membrana plasmática|Núcleo|Citoplasma|A parede de celulose sustenta as plantas.
+2|Qual organela é conhecida como a "usina de energia" da célula?|Mitocôndria|Ribossomo|Lisossomo|Complexo de Golgi|Ela produz ATP pela respiração celular.
+2|O que é o citoplasma?|O conteúdo gelatinoso entre a membrana e o núcleo|O núcleo da célula|A parede celular|Um tipo de célula|Nele ficam as organelas.
+2|Células sem núcleo organizado, como as bactérias, são chamadas de:|Procariontes|Eucariontes|Vegetais|Pluricelulares|Nos eucariontes, o DNA fica dentro de um núcleo.
+2|Qual organela produz proteínas?|Ribossomo|Mitocôndria|Vacúolo|Cloroplasto|Os ribossomos "leem" o RNA mensageiro.
+2|Fungos, como cogumelos e bolores, pertencem a qual reino?|Fungi|Plantae|Animalia|Monera|Fungos não fazem fotossíntese e absorvem nutrientes do ambiente.
+2|Qual é o nome do processo de divisão celular que forma duas células iguais?|Mitose|Meiose|Fotossíntese|Fermentação|A mitose permite crescimento e regeneração.
+2|Qual processo forma os gametas (óvulos e espermatozoides)?|Meiose|Mitose|Osmose|Difusão|A meiose reduz o número de cromossomos pela metade.
+2|Os vírus são considerados:|Acelulares, pois não têm células|Unicelulares|Pluricelulares|Plantas|Eles só se multiplicam dentro de células.
+2|Quem propôs o sistema de nomes científicos com duas palavras (gênero e espécie)?|Lineu|Darwin|Mendel|Pasteur|Ex.: Homo sapiens.
+2|Qual é o nome científico do ser humano?|Homo sapiens|Homo erectus|Canis familiaris|Pan troglodytes|Significa "homem sábio".
+3|Qual é a sequência da classificação biológica, do grupo mais amplo ao mais específico?|Reino, filo, classe, ordem, família, gênero, espécie|Espécie, gênero, família, reino|Filo, reino, ordem, classe|Classe, reino, gênero, filo|Um macete: "Rei Filipe Chegou Ontem Fazendo Grande Espetáculo".
+3|O que é osmose?|A passagem de água através de uma membrana, do meio menos concentrado para o mais concentrado|A divisão da célula|A produção de energia|A fotossíntese|Por isso a alface murcha com sal.
+3|Gregor Mendel é considerado o pai da:|Genética|Microbiologia|Evolução|Ecologia|Ele estudou a herança de características em ervilhas.
+3|Charles Darwin propôs a teoria da evolução por:|Seleção natural|Uso e desuso|Criação espontânea|Mutação dirigida|Publicou "A Origem das Espécies" em 1859.
+3|A estrutura em dupla hélice do DNA foi descrita em 1953 por:|Watson e Crick, com base em dados de Rosalind Franklin|Mendel e Darwin|Pasteur e Koch|Hooke e Lineu|A imagem de difração de Franklin foi decisiva.
+3|Quais são as quatro bases nitrogenadas do DNA?|Adenina, timina, citosina e guanina|Adenina, uracila, citosina e guanina|Alanina, timina, cálcio e glicose|Adenina, timina, cloro e guanina|No RNA, a timina é substituída pela uracila.
+3|Qual reino reúne seres como algas unicelulares e protozoários, na classificação clássica?|Protista (Protoctista)|Monera|Fungi|Animalia|Bactérias ficam no reino Monera nessa classificação.
+3|Os lisossomos têm a função de:|Digerir substâncias dentro da célula|Produzir energia|Fazer fotossíntese|Produzir proteínas|Contêm enzimas digestivas.
+3|O que são tecidos?|Grupos de células semelhantes que realizam a mesma função|Órgãos isolados|Moléculas de DNA|Sistemas completos|Ex.: tecido muscular, nervoso e epitelial.
+3|O que são células-tronco?|Células capazes de se transformar em diferentes tipos celulares|Células mortas|Células de plantas|Células do sangue apenas|São estudadas para tratar diversas doenças.
+4|Qual teoria afirma que mitocôndrias e cloroplastos se originaram de bactérias que passaram a viver dentro de outras células?|Teoria endossimbiótica|Geração espontânea|Lamarckismo|Criacionismo|Ambas têm DNA próprio, semelhante ao bacteriano.
+4|O experimento de Pasteur com frascos de "pescoço de cisne" refutou a ideia de:|Geração espontânea|Evolução|Fotossíntese|Seleção natural|Mostrou que a vida vem de vida preexistente.
+4|O RNA mensageiro tem a função de:|Levar a informação do DNA até os ribossomos|Produzir energia|Armazenar gordura|Formar a parede celular|É a base da síntese de proteínas.
+4|O que é um gene?|Um trecho de DNA com informação para uma característica ou proteína|Uma célula inteira|Um órgão|Um tipo de vírus|Os genes ficam nos cromossomos.
+4|O cruzamento de dois heterozigotos (Aa × Aa) gera qual proporção de fenótipos dominante:recessivo?|3:1|1:1|1:2:1 de fenótipos|4:0|Genótipos 1 AA : 2 Aa : 1 aa; fenótipos 3:1.
+4|Qual é a função do complexo de Golgi?|Modificar, empacotar e enviar substâncias|Produzir ATP|Guardar DNA|Fazer fotossíntese|Funciona como o "correio" da célula.
+4|O que são organismos transgênicos?|Seres que receberam genes de outra espécie|Clones naturais|Mutantes por radiação|Híbridos de cruzamento comum|Ex.: algumas variedades de soja e milho.
+4|A ovelha Dolly, de 1996, foi o primeiro mamífero:|Clonado a partir de uma célula adulta|Transgênico|Nascido de fertilização in vitro|A viver no espaço|O clone foi feito no Instituto Roslin, na Escócia.
+4|O que é a fermentação?|Produção de energia sem oxigênio, usada em pães, iogurtes e bebidas|Divisão celular|Produção de luz|Fotossíntese|As leveduras fermentam açúcares e liberam gás carbônico.
+4|Qual é o nome do pigmento verde das plantas?|Clorofila|Melanina|Hemoglobina|Caroteno|Ela absorve luz para a fotossíntese.
+5|O Projeto Genoma Humano, concluído em 2003, estimou que temos cerca de quantos genes codificantes de proteínas?|Cerca de 20 mil|Cerca de 2 milhões|Cerca de 500|Cerca de 200 mil|Muito menos do que se esperava antes do projeto.
+5|A técnica CRISPR-Cas9 é usada para:|Editar genes com precisão|Contar células|Fazer vacinas de vírus atenuado|Medir glicose|Rendeu o Nobel de Química de 2020 a Doudna e Charpentier.
+5|O que é apoptose?|A morte celular programada|A divisão celular|A fotossíntese|A fecundação|É essencial para o desenvolvimento e para evitar tumores.
+5|Os telômeros, nas pontas dos cromossomos, estão associados a:|Envelhecimento celular|Fotossíntese|Digestão|Produção de hormônios|Eles encurtam a cada divisão celular.
+5|O dogma central da biologia molecular descreve o fluxo:|DNA → RNA → proteína|Proteína → DNA → RNA|RNA → lipídio → DNA|Glicose → DNA → célula|Os retrovírus são uma exceção parcial, pois copiam RNA em DNA.
+5|Qual organela tem DNA próprio nas células animais, herdado geralmente só da mãe?|Mitocôndria|Ribossomo|Lisossomo|Retículo endoplasmático|O DNA mitocondrial é usado em estudos de ancestralidade.
+5|A teoria celular afirma que:|Todos os seres vivos são formados por células, e toda célula vem de outra célula|Só animais têm células|Células surgem do nada|Vírus são células|Foi formulada por Schleiden, Schwann e Virchow no século XIX.
+5|O que é um código genético "degenerado"?|Vários códons diferentes podem codificar o mesmo aminoácido|O código muda com a idade|O código só existe em plantas|Cada códon codifica vários aminoácidos|São 64 códons para 20 aminoácidos.
+5|Qual é a diferença básica entre células haploides e diploides?|Haploides têm um conjunto de cromossomos; diploides, dois|Haploides não têm núcleo|Diploides são só vegetais|Não há diferença|Os gametas humanos são haploides (23 cromossomos).
+5|O que é uma mutação?|Uma alteração na sequência do DNA|Um tipo de vacina|Uma organela|Uma célula nova|Pode ser neutra, prejudicial ou, raramente, vantajosa.

@@ -1,0 +1,51 @@
+#TEMA Ciclo da água e consumo consciente
+1|Como se chama a passagem da água líquida para vapor, por causa do calor do sol?|Evaporação|Condensação|Precipitação|Solidificação|Rios, mares e lagos perdem água por evaporação.
+1|Como se chama a queda de água das nuvens na forma de chuva, neve ou granizo?|Precipitação|Evaporação|Infiltração|Fusão|É a etapa em que a água volta à superfície.
+1|As nuvens se formam pela:|Condensação do vapor de água|Evaporação do gelo|Fusão da neve|Infiltração no solo|O vapor esfria e forma gotículas.
+1|Qual porcentagem aproximada da superfície da Terra é coberta por água?|Cerca de 70%|30%|50%|90%|Por isso a Terra é chamada de "planeta azul".
+1|A maior parte da água do planeta é:|Salgada|Doce|Congelada|Subterrânea|Cerca de 97% está nos oceanos.
+1|Qual atitude economiza água em casa?|Fechar a torneira ao escovar os dentes|Lavar a calçada com mangueira|Tomar banhos longos|Deixar torneiras pingando|Pequenas atitudes fazem grande diferença.
+1|As plantas liberam vapor de água pelas folhas num processo chamado:|Transpiração|Condensação|Precipitação|Fusão|Junto com a evaporação, forma a evapotranspiração.
+1|A água que penetra no solo e abastece lençóis subterrâneos passa pela:|Infiltração|Evaporação|Condensação|Solidificação|Solos impermeabilizados por asfalto infiltram menos.
+1|Para que serve a estação de tratamento de água (ETA)?|Tornar a água potável para consumo|Tratar esgoto industrial apenas|Gerar energia|Produzir gelo|A água passa por floculação, decantação, filtração e desinfecção.
+1|Comparado a um banho de 5 minutos, um de 15 minutos gasta:|Cerca de 3 vezes mais|A mesma quantidade|Metade|Dez vezes menos|O tempo de chuveiro é o principal fator do consumo.
+2|Qual porcentagem aproximada da água do planeta é doce?|Cerca de 3%|30%|50%|70%|E a maior parte dela está congelada nas geleiras.
+2|A maior parte da água doce líquida disponível está:|No subsolo (águas subterrâneas)|Nos rios|Nos lagos|Nas nuvens|Aquíferos guardam muito mais água que rios e lagos.
+2|Qual é o maior aquífero do Brasil em volume de água estimado?|Sistema Aquífero Grande Amazônia (Alter do Chão)|Aquífero Guarani|Aquífero Bauru|Aquífero Serra Geral|O Guarani é o mais conhecido e se estende por quatro países.
+2|Uma torneira pingando pode desperdiçar, por dia, cerca de:|46 litros|1 litro|500 litros|5 litros|Em um mês, passa de 1.300 litros.
+2|O que é água de reúso?|Água já utilizada que é tratada para usos não potáveis, como lavar pisos e regar plantas|Água mineral|Água da chuva para beber|Água do mar|Reduz a demanda por água tratada.
+2|O que significa "pegada hídrica"?|O volume total de água usado para produzir um bem ou serviço|A marca de água no chão|A quantidade de chuva por ano|O tamanho de um rio|Inclui a água "escondida" na produção de alimentos e roupas.
+2|Qual etapa do tratamento usa cloro?|Desinfecção|Decantação|Floculação|Captação|O cloro elimina microrganismos.
+2|O que acontece com a água da chuva em cidades muito asfaltadas?|Escoa rapidamente, aumentando o risco de enchentes|Infiltra totalmente no solo|Evapora imediatamente|Vira gelo|Áreas verdes e pisos permeáveis ajudam a reduzir enchentes.
+2|Captar água da chuva em cisternas é útil principalmente para:|Usos como regar plantas e limpar áreas externas|Beber sem tratamento|Encher piscinas com água potável|Cozinhar sem filtrar|Para beber, a água precisa de tratamento adequado.
+2|O flúor é adicionado à água tratada no Brasil para:|Prevenir cáries|Mudar o sabor|Matar bactérias|Deixar a água mais clara|A fluoretação é obrigatória por lei desde 1974.
+3|Qual atividade econômica consome mais água doce no Brasil e no mundo?|Agricultura irrigada|Uso doméstico|Indústria de papel|Lazer|A irrigação responde pela maior parcela das retiradas de água.
+3|A sublimação é a passagem direta:|Do sólido para o gasoso|Do líquido para o sólido|Do gasoso para o líquido|Do líquido para o gasoso|Ex.: gelo seco e parte da neve em regiões frias e secas.
+3|Quantos litros de água, em média, são necessários para produzir 1 kg de carne bovina (pegada hídrica)?|Cerca de 15.000 litros|10 litros|150 litros|1.000.000 litros|Inclui a água usada para produzir a ração e o pasto.
+3|O que é o orvalho?|Gotas formadas pela condensação do vapor de água em superfícies frias|Chuva fina|Gelo derretido|Neblina|Aparece principalmente em madrugadas frias e úmidas.
+3|A ONU reconheceu, em 2010, o acesso à água potável e ao saneamento como:|Um direito humano|Um serviço opcional|Um luxo|Uma responsabilidade privada|Ainda assim, bilhões de pessoas não têm acesso seguro.
+3|O que é uma bacia hidrográfica?|A área drenada por um rio principal e seus afluentes|Um reservatório artificial|Um tipo de praia|Um oceano|O Brasil tem 12 regiões hidrográficas.
+3|Qual é a principal causa de poluição dos rios urbanos brasileiros?|Esgoto doméstico sem tratamento|Peixes|Chuva|Vento|Ainda há muitos domicílios sem coleta ou tratamento de esgoto.
+3|O que é estresse hídrico?|Situação em que a demanda por água se aproxima ou supera a disponibilidade|Excesso de chuva|Água muito gelada|Falta de peixes|Afeta regiões como o semiárido e grandes metrópoles.
+3|Arejadores em torneiras economizam água porque:|Misturam ar ao jato, reduzindo a vazão|Esquentam a água|Filtram a água|Aumentam a pressão|O jato parece igual, mas usa menos água.
+3|A crise hídrica de 2014-2015 afetou fortemente o Sistema Cantareira, que abastece:|A Grande São Paulo|Brasília|Manaus|Porto Alegre|O reservatório chegou a usar o "volume morto".
+4|O que é o "volume morto" de um reservatório?|A água abaixo do nível das tubulações de captação, que exige bombeamento|A água poluída|A água evaporada|Água de reúso|Foi usado em São Paulo na crise hídrica.
+4|O Marco Legal do Saneamento (2020) estabeleceu como meta até 2033:|99% da população com água potável e 90% com coleta e tratamento de esgoto|100% de esgoto tratado até 2022|Fim da cobrança pela água|Privatizar todos os rios|É a Lei 14.026/2020.
+4|O que mede a DBO (Demanda Bioquímica de Oxigênio) na água?|A quantidade de matéria orgânica que consome oxigênio ao se decompor|A temperatura|A cor|O sabor|DBO alta indica poluição por esgoto.
+4|Por que o desmatamento pode reduzir as chuvas em outras regiões?|Menos árvores significam menos evapotranspiração e menos umidade no ar|Árvores atraem raios|Florestas esfriam o mar|Não há relação|A floresta "bombeia" água para a atmosfera.
+4|Qual é a diferença entre água potável e água mineral?|A potável é tratada para consumo; a mineral vem de fonte natural com composição própria|São a mesma coisa|A mineral é sempre tratada com cloro|A potável é sempre engarrafada|Ambas podem ser seguras para beber.
+4|O Aquífero Guarani se estende por quais países?|Brasil, Argentina, Paraguai e Uruguai|Brasil e Bolívia|Brasil, Chile e Peru|Somente o Brasil|É um dos maiores reservatórios subterrâneos transfronteiriços do mundo.
+4|O que é a "água virtual" no comércio internacional?|A água embutida nos produtos exportados e importados|Água vendida pela internet|Água de jogos|Água engarrafada|Um país que exporta soja "exporta" também muita água.
+4|Uma descarga com caixa acoplada de duplo acionamento economiza porque:|Permite usar menos água para resíduos líquidos|Aumenta a pressão|Reaproveita água do banho|Filtra a água|Os volumes típicos são de 3 e 6 litros.
+4|Qual fenômeno meteorológico do Pacífico costuma trazer seca ao Nordeste brasileiro?|El Niño|La Niña|Monções|Furacões|O El Niño aquece as águas do Pacífico equatorial.
+4|A salinidade média dos oceanos é de cerca de:|35 gramas de sal por litro|3 gramas por litro|350 gramas por litro|1 grama por litro|O Mar Morto passa de 300 g/L.
+5|A dessalinização em larga escala mais usada hoje é a:|Osmose reversa|Fervura simples|Congelamento|Adição de cal|Força-se a água através de membranas que retêm o sal.
+5|Por que o gelo flutua na água líquida?|O gelo é menos denso que a água líquida|O gelo é mais pesado|O gelo tem ar dentro sempre|A água é magnética|Ao congelar, as moléculas formam uma estrutura mais espaçada.
+5|Qual é o tempo médio de permanência de uma molécula de água na atmosfera?|Cerca de 9 a 10 dias|Mil anos|Um minuto|Um século|Nos oceanos, a permanência média chega a milhares de anos.
+5|O que é a "cunha salina" em estuários e aquíferos costeiros?|O avanço da água salgada sob a água doce|Um tipo de peixe|Uma rocha|Um vento do mar|O bombeamento excessivo pode salinizar poços.
+5|Qual é o nome do órgão federal que regula o uso dos recursos hídricos no Brasil?|ANA (Agência Nacional de Águas e Saneamento Básico)|Anvisa|ANP|Aneel|Foi criada em 2000.
+5|A cobrança pelo uso da água bruta em bacias hidrográficas é prevista pela:|Lei das Águas (Lei 9.433/1997)|Constituição de 1824|CLT|Lei de Licitações|A lei instituiu a Política Nacional de Recursos Hídricos.
+5|Um vazamento invisível na descarga pode ser detectado:|Colocando corante na caixa acoplada e observando se a cor aparece no vaso|Pela cor da água da torneira|Pelo cheiro|Não há como detectar|Se a cor aparecer sem dar descarga, há vazamento.
+5|O "ponto de orvalho" é:|A temperatura em que o ar fica saturado e o vapor começa a condensar|O horário em que cai a chuva|A temperatura de fervura|O ponto mais alto de uma nuvem|Quanto mais próximo da temperatura do ar, maior a umidade relativa.
+5|Os glaciares e calotas polares armazenam cerca de que parte da água doce do planeta?|Cerca de 69%|10%|30%|95%|Aquíferos guardam cerca de 30%; rios e lagos, bem menos de 1%.
+5|A transposição do Rio São Francisco visa principalmente:|Levar água ao semiárido do Nordeste setentrional|Gerar energia para o Sul|Aumentar a pesca no mar|Abastecer a Amazônia|Os eixos Norte e Leste levam água a PE, PB, RN e CE.

@@ -1,0 +1,51 @@
+#TEMA Fontes de energia renováveis e não renováveis
+1|Qual destas é uma fonte de energia renovável?|Solar|Petróleo|Carvão mineral|Gás natural|Renováveis se regeneram em escala humana de tempo.
+1|Qual destas é uma fonte não renovável?|Petróleo|Vento|Sol|Água dos rios|O petróleo levou milhões de anos para se formar.
+1|A energia eólica é gerada a partir do:|Vento|Sol|Calor da Terra|Movimento das marés|Turbinas eólicas transformam o vento em eletricidade.
+1|As usinas hidrelétricas usam a força da:|Água|Luz solar|Biomassa|Queima de carvão|A queda da água move as turbinas.
+1|Os painéis fotovoltaicos convertem:|Luz solar em eletricidade|Vento em calor|Água em gás|Calor da Terra em luz|O efeito fotovoltaico ocorre em células de silício.
+1|Qual é a principal fonte de energia elétrica do Brasil?|Hidrelétrica|Nuclear|Carvão|Petróleo|O país tem matriz elétrica predominantemente renovável.
+1|Os combustíveis fósseis vêm de:|Restos de seres vivos soterrados há milhões de anos|Rochas vulcânicas recentes|Água do mar|Energia solar direta|Petróleo, carvão e gás natural são fósseis.
+1|O etanol brasileiro é produzido principalmente a partir de:|Cana-de-açúcar|Petróleo|Carvão|Soja|O milho também vem ganhando espaço como matéria-prima.
+1|A queima de combustíveis fósseis libera principalmente qual gás de efeito estufa?|Gás carbônico (CO₂)|Oxigênio|Hélio|Nitrogênio|É a principal causa do aquecimento global atual.
+1|Qual é a maior usina hidrelétrica do Brasil em produção de energia acumulada?|Itaipu|Belo Monte|Tucuruí|Furnas|Itaipu é binacional, entre Brasil e Paraguai.
+2|A biomassa como fonte de energia inclui:|Bagaço de cana, lenha e resíduos orgânicos|Urânio|Petróleo|Carvão mineral|É renovável se houver reposição.
+2|A energia geotérmica vem:|Do calor do interior da Terra|Do vento|Da luz solar|Das ondas|Islândia e Nova Zelândia usam bastante essa fonte.
+2|O biodiesel é produzido principalmente a partir de:|Óleos vegetais (como soja) e gordura animal|Carvão|Petróleo bruto|Gás natural|No Brasil, ele é misturado obrigatoriamente ao diesel.
+2|Qual é o combustível das usinas nucleares brasileiras de Angra?|Urânio|Carvão|Gás natural|Plutônio exclusivamente|A fissão do urânio aquece água para mover turbinas.
+2|A energia nuclear é considerada:|Não renovável, mas de baixa emissão de carbono na geração|Renovável e sem resíduos|Fóssil|Igual à solar|Os resíduos radioativos exigem armazenamento seguro por longo tempo.
+2|Qual região do Brasil lidera a geração de energia eólica?|Nordeste|Sul|Norte|Centro-Oeste|Os ventos constantes favorecem os parques eólicos.
+2|O biogás é produzido pela:|Decomposição de matéria orgânica sem oxigênio|Queima de petróleo|Fissão nuclear|Evaporação da água|É composto principalmente por metano.
+2|O que é o pré-sal?|Reservas de petróleo e gás abaixo de uma espessa camada de sal no fundo do mar|Um tipo de energia solar|Uma usina eólica|Sal usado em baterias|Fica no litoral do Sudeste brasileiro.
+2|Qual é a principal desvantagem das fontes solar e eólica?|A intermitência, pois dependem do sol e do vento|Emitem muito CO₂|São não renováveis|Produzem resíduos radioativos|Baterias e outras fontes ajudam a compensar.
+2|O carro "flex" brasileiro pode rodar com:|Gasolina, etanol ou qualquer mistura dos dois|Apenas diesel|Apenas eletricidade|Apenas gás natural|Foi lançado no Brasil em 2003.
+3|Que percentual aproximado da matriz elétrica brasileira vem de fontes renováveis?|Mais de 80%|Cerca de 20%|Cerca de 50%|Menos de 10%|A média mundial é bem menor.
+3|Qual é a diferença entre matriz energética e matriz elétrica?|A energética inclui todas as formas de energia; a elétrica, só a geração de eletricidade|São a mesma coisa|A elétrica é maior|A energética só inclui petróleo|Na matriz energética, transportes e indústria pesam muito.
+3|A usina de Belo Monte fica em qual rio?|Xingu|Paraná|São Francisco|Tocantins|Fica no Pará e é uma das maiores do país.
+3|Qual país mais gera energia solar no mundo?|China|Brasil|Alemanha|Austrália|A China domina também a fabricação de painéis.
+3|O que é energia maremotriz?|Energia obtida pelo movimento das marés|Energia do vento marinho|Energia do sal|Energia do petróleo submarino|A usina de La Rance, na França, é pioneira.
+3|O que é hidrogênio verde?|Hidrogênio produzido por eletrólise da água com energia renovável|Hidrogênio extraído do petróleo|Hidrogênio colorido|Hidrogênio de algas|É visto como combustível do futuro para indústria e transporte.
+3|O Proálcool foi lançado no Brasil em 1975 em resposta a:|Crise do petróleo|Seca no Nordeste|Falta de cana|Pressão ambientalista|O preço do petróleo havia disparado em 1973.
+3|Um dos impactos ambientais de grandes hidrelétricas é:|Alagamento de grandes áreas e deslocamento de populações|Emissão de radiação|Poluição sonora intensa|Chuva ácida|Também altera a vida dos peixes e dos rios.
+3|O xisto betuminoso e o gás de folhelho (shale gas) são fontes:|Fósseis, não renováveis|Renováveis|Nucleares|Solares|O "fracking" é uma técnica controversa de extração.
+3|Qual combustível fóssil é considerado o mais poluente na geração de eletricidade?|Carvão mineral|Gás natural|Etanol|Biogás|Emite mais CO₂ por energia gerada.
+4|Qual foi o maior acidente nuclear da história, em 1986?|Chernobyl, na Ucrânia (então URSS)|Fukushima, no Japão|Three Mile Island, nos EUA|Goiânia, no Brasil|O acidente de Goiânia (1987) foi radiológico, com uma cápsula de césio-137.
+4|O acidente de Fukushima (2011) foi desencadeado por:|Terremoto seguido de tsunami|Erro de soldagem|Ataque militar|Furacão|A falta de energia derrubou o resfriamento dos reatores.
+4|Qual é a eficiência típica dos painéis solares comerciais atuais?|Cerca de 18% a 23%|90%|2%|50%|Painéis de laboratório já superaram esses valores.
+4|O que é o "fator de capacidade" de uma usina?|A razão entre a energia produzida e a máxima possível no período|O tamanho da usina|O número de turbinas|O preço da energia|Eólicas no Nordeste brasileiro têm fatores de capacidade altos.
+4|A energia eólica offshore é gerada:|No mar|Em montanhas|Em desertos|Dentro de cidades|No mar os ventos são mais constantes.
+4|Por que o gás natural é chamado de "combustível de transição"?|Emite menos CO₂ que carvão e petróleo, ajudando na troca para renováveis|É renovável|Não emite CO₂|É mais barato que todos|Ainda assim é fóssil e emite gases de efeito estufa.
+4|O que é cogeração de energia?|Produção simultânea de eletricidade e calor a partir de um mesmo combustível|Duas usinas no mesmo rio|Divisão de conta de luz|Energia de dois painéis|Usinas de cana usam o bagaço para isso.
+4|Qual é a principal fonte de energia primária do mundo hoje?|Petróleo|Solar|Nuclear|Eólica|Petróleo, carvão e gás ainda dominam a matriz mundial.
+4|Qual país tem a maior parcela de energia nuclear em sua matriz elétrica?|França|Brasil|Estados Unidos|Alemanha|Cerca de 65% a 70% da eletricidade francesa é nuclear.
+4|O que são usinas termossolares (heliotérmicas)?|Usinas que concentram a luz do sol com espelhos para gerar calor e vapor|Painéis em telhados|Usinas a carvão|Usinas eólicas aquecidas|Podem armazenar calor em sais fundidos.
+5|Qual é a vida média aproximada de um aerogerador eólico moderno?|20 a 25 anos|5 anos|100 anos|1 ano|Depois disso, pode passar por repotenciação.
+5|O que é a fusão nuclear, estudada como fonte do futuro?|União de núcleos leves, como os de hidrogênio, liberando energia|Divisão de núcleos pesados|Queima de urânio|Energia de pilhas|É o processo que alimenta o Sol; o projeto ITER, na França, a estuda.
+5|O que é a "curva do pato" (duck curve) no setor elétrico?|O padrão de demanda líquida que cai ao meio-dia com muita solar e sobe no fim da tarde|Um modelo de turbina|A rota de linhas de transmissão|O preço do petróleo|Ela desafia o equilíbrio entre oferta e demanda.
+5|As baterias de íon-lítio dependem de minerais como lítio, cobalto e níquel. Uma preocupação é:|Impactos sociais e ambientais da mineração|Emissão de radiação|Consumo de água do mar|Explosão nuclear|Reciclar baterias reduz essa pressão.
+5|Qual é a usina nuclear brasileira em construção há décadas?|Angra 3|Angra 1|Angra 2|Itaipu|As obras começaram nos anos 1980 e foram paralisadas várias vezes.
+5|O Sistema Interligado Nacional (SIN) é coordenado por qual órgão?|ONS (Operador Nacional do Sistema Elétrico)|Petrobras|ANP|Inmetro|O ONS decide o despacho das usinas.
+5|O que é o "Acordo de Paris" (2015)?|Compromisso internacional para limitar o aquecimento global, de preferência a 1,5 °C|Tratado sobre petróleo|Acordo de preços de energia|Tratado nuclear|As metas de cada país são as NDCs.
+5|O "ciclo combinado" em termelétricas a gás aumenta a eficiência porque:|Aproveita o calor dos gases de escape de uma turbina a gás para gerar vapor e acionar outra turbina|Usa dois combustíveis ao mesmo tempo|Funciona só à noite|Usa água do mar|A eficiência pode passar de 60%.
+5|O que é a "pegada de carbono"?|A quantidade total de gases de efeito estufa emitidos por uma pessoa, produto ou atividade|A marca de pneu na estrada|O peso do carvão|A área de florestas|É medida em toneladas de CO₂ equivalente.
+5|Qual fonte de energia, depois da hidrelétrica, se tornou a segunda maior em capacidade instalada no Brasil na década de 2020?|Solar (incluindo geração distribuída)|Nuclear|Carvão|Óleo diesel|Solar e eólica cresceram muito rapidamente.

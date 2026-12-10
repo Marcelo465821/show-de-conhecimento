@@ -1,0 +1,51 @@
+#TEMA Corpo humano e seus sistemas
+1|Qual órgão bombeia o sangue pelo corpo?|Coração|Pulmão|Fígado|Rim|O coração é um músculo que impulsiona o sangue pelos vasos.
+1|Qual órgão é responsável pela troca de gases (oxigênio e gás carbônico)?|Pulmão|Estômago|Coração|Baço|Nos alvéolos pulmonares, o oxigênio entra no sangue e o gás carbônico sai.
+1|Quantos ossos tem, aproximadamente, um adulto?|206|106|306|156|O recém-nascido tem mais ossos, que se fundem com o crescimento.
+1|Qual é o maior órgão do corpo humano?|Pele|Fígado|Intestino|Cérebro|A pele protege, regula a temperatura e participa dos sentidos.
+1|Qual órgão filtra o sangue e produz a urina?|Rim|Pâncreas|Bexiga|Coração|Os rins eliminam resíduos e controlam o equilíbrio de água e sais.
+1|O cérebro faz parte de qual sistema?|Nervoso|Digestório|Respiratório|Circulatório|O sistema nervoso coordena as funções do corpo.
+1|Onde começa a digestão dos alimentos?|Na boca|No estômago|No intestino grosso|No fígado|A mastigação e a saliva iniciam a digestão.
+1|Qual é o maior osso do corpo humano?|Fêmur|Tíbia|Úmero|Coluna vertebral|O fêmur fica na coxa.
+1|Os músculos e ossos formam qual sistema?|Locomotor|Endócrino|Urinário|Imunológico|Juntos, permitem sustentação e movimento.
+1|Qual sentido é ligado ao nariz?|Olfato|Paladar|Tato|Audição|O olfato também influencia muito o paladar.
+2|Qual componente do sangue transporta oxigênio?|Hemácias (glóbulos vermelhos)|Plaquetas|Leucócitos|Plasma apenas|A hemoglobina das hemácias se liga ao oxigênio.
+2|Qual é a função das plaquetas?|Ajudar na coagulação do sangue|Transportar oxigênio|Combater infecções|Produzir hormônios|Elas formam o "tampão" que estanca sangramentos.
+2|Os glóbulos brancos (leucócitos) servem para:|Defender o organismo contra infecções|Transportar oxigênio|Coagular o sangue|Digerir gorduras|São parte do sistema imunológico.
+2|Qual órgão produz a bile, que ajuda a digerir gorduras?|Fígado|Pâncreas|Estômago|Vesícula|A bile é produzida no fígado e armazenada na vesícula biliar.
+2|Qual glândula produz a insulina?|Pâncreas|Tireoide|Hipófise|Suprarrenal|A insulina controla a glicose no sangue.
+2|As artérias levam o sangue:|Do coração para o corpo|Do corpo para o coração|Só para os pulmões|Do fígado para os rins|As veias fazem o caminho de volta ao coração.
+2|Qual é o menor osso do corpo humano?|Estribo, no ouvido|Falange do dedo mínimo|Cóccix|Rótula|O estribo mede cerca de 3 mm.
+2|Onde ocorre a maior parte da absorção dos nutrientes?|No intestino delgado|No estômago|Na boca|No intestino grosso|As vilosidades aumentam a superfície de absorção.
+2|O diafragma é um músculo ligado a qual função?|Respiração|Digestão|Visão|Locomoção das pernas|Ao contrair, ele permite a entrada de ar nos pulmões.
+2|Qual sistema produz hormônios?|Endócrino|Digestório|Locomotor|Urinário|Glândulas endócrinas lançam hormônios no sangue.
+3|Quantas câmaras tem o coração humano?|4 (2 átrios e 2 ventrículos)|2|3|6|O lado direito bombeia para os pulmões; o esquerdo, para o corpo.
+3|Qual hormônio é liberado em situações de perigo ou estresse?|Adrenalina|Insulina|Melatonina|Ocitocina|Ela acelera o coração e prepara o corpo para "lutar ou fugir".
+3|Qual hormônio regula o ciclo do sono?|Melatonina|Adrenalina|Insulina|Testosterona|É produzida pela glândula pineal, principalmente no escuro.
+3|Os neurônios transmitem informações por meio de:|Impulsos elétricos e substâncias químicas (neurotransmissores)|Apenas sangue|Hormônios digestivos|Ossos|A comunicação entre neurônios ocorre nas sinapses.
+3|Qual parte do encéfalo coordena o equilíbrio e a coordenação motora?|Cerebelo|Bulbo|Hipotálamo|Córtex visual|O cerebelo ajusta a precisão dos movimentos.
+3|Qual é a função da tireoide?|Regular o metabolismo por meio de hormônios|Produzir bile|Filtrar o sangue|Produzir insulina|Os hormônios T3 e T4 controlam o ritmo do metabolismo.
+3|A circulação pulmonar leva o sangue:|Do coração aos pulmões e de volta ao coração|Do coração ao corpo todo|Dos rins ao fígado|Do cérebro aos pés|É a "pequena circulação".
+3|Qual tipo sanguíneo é considerado doador universal de hemácias?|O negativo|AB positivo|A positivo|B negativo|O O negativo não tem antígenos A, B nem Rh.
+3|Qual tipo sanguíneo é considerado receptor universal?|AB positivo|O negativo|A negativo|B positivo|Pode receber hemácias de todos os grupos.
+3|Os tendões ligam:|Músculos aos ossos|Ossos aos ossos|Nervos aos músculos|Pele aos músculos|Os ligamentos ligam ossos a ossos.
+4|Qual é a função dos alvéolos pulmonares?|Realizar as trocas gasosas com o sangue|Produzir muco|Filtrar poeira|Gerar sons|São pequenos sacos envoltos por capilares.
+4|Quantos pares de cromossomos tem uma célula humana comum?|23|46|22|24|São 46 cromossomos, organizados em 23 pares.
+4|O que faz o sistema linfático?|Drena líquidos dos tecidos e participa da defesa do corpo|Produz urina|Digere proteínas|Bombeia sangue|Os linfonodos ("ínguas") filtram a linfa.
+4|Qual é a função do nervo óptico?|Levar informações visuais do olho ao cérebro|Mover os olhos|Produzir lágrimas|Focar a luz|A imagem é "montada" no córtex visual.
+4|Qual estrutura do olho regula a entrada de luz?|Íris (pupila)|Retina|Córnea|Cristalino|A pupila se dilata no escuro e se contrai na claridade.
+4|Onde ficam as células sensíveis à luz, os cones e bastonetes?|Na retina|Na íris|Na córnea|No nervo óptico|Cones percebem cores; bastonetes, pouca luz.
+4|A cóclea, no ouvido interno, está ligada a:|Audição|Equilíbrio apenas|Olfato|Paladar|O sistema vestibular, ao lado, cuida do equilíbrio.
+4|Qual é a principal função do intestino grosso?|Absorver água e formar as fezes|Digerir proteínas|Produzir insulina|Absorver a maior parte dos nutrientes|Também abriga grande parte da microbiota intestinal.
+4|Em repouso, um adulto saudável tem frequência cardíaca típica de:|60 a 100 batimentos por minuto|20 a 40 bpm|120 a 160 bpm|200 bpm|Atletas podem ter frequências menores.
+4|O que são anticorpos?|Proteínas que reconhecem e ajudam a neutralizar invasores|Células de gordura|Tipos de vírus|Hormônios do crescimento|São produzidos pelos linfócitos B.
+5|Os néfrons são as unidades funcionais de qual órgão?|Rim|Fígado|Pulmão|Coração|Cada rim tem cerca de 1 milhão de néfrons.
+5|O nó sinoatrial é conhecido como:|O "marca-passo natural" do coração|Uma válvula cardíaca|Um tipo de artéria|Uma parte do cérebro|Ele gera os impulsos elétricos que ritmam os batimentos.
+5|Qual hormônio, produzido pela hipófise, estimula o crescimento?|Somatotrofina (GH)|Glucagon|Cortisol|Calcitonina|O GH atua principalmente na infância e adolescência.
+5|O sistema nervoso autônomo controla:|Funções involuntárias, como batimentos e digestão|Apenas movimentos voluntários|Somente a fala|A memória de longo prazo|Divide-se em simpático e parassimpático.
+5|Qual é a principal função do glucagon?|Elevar a glicose no sangue|Baixar a glicose no sangue|Digerir proteínas|Contrair músculos|Tem ação oposta à da insulina.
+5|A barreira hematoencefálica serve para:|Proteger o cérebro de substâncias presentes no sangue|Bombear sangue ao cérebro|Produzir líquor apenas|Isolar os ossos do crânio|Ela controla o que passa dos vasos para o tecido cerebral.
+5|O fator Rh no sangue refere-se à presença de:|Um antígeno na superfície das hemácias|Uma vitamina|Um tipo de plaqueta|Um hormônio|Rh positivo tem o antígeno; Rh negativo não.
+5|A memória de longo prazo depende muito de qual estrutura cerebral?|Hipocampo|Cerebelo|Bulbo|Hipófise|O hipocampo consolida novas memórias.
+5|Qual é a função da válvula mitral?|Impedir o refluxo de sangue do ventrículo esquerdo para o átrio esquerdo|Filtrar o sangue|Produzir hemácias|Levar sangue aos pulmões|É também chamada de válvula bicúspide.
+5|O que é a homeostase?|A capacidade do corpo de manter o equilíbrio interno|Uma doença do sangue|Um tipo de célula|O crescimento ósseo|Ex.: manter a temperatura em torno de 36,5 °C.

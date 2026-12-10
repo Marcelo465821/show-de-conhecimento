@@ -1,0 +1,51 @@
+#TEMA Alimentação e leitura de rótulos
+1|Qual nutriente é a principal fonte de energia rápida para o corpo?|Carboidrato|Fibra|Água|Vitamina C|Pães, arroz e massas são ricos em carboidratos.
+1|Qual alimento é rico em proteína?|Ovo|Alface|Maçã|Açúcar|Proteínas ajudam a formar e reparar tecidos.
+1|Qual vitamina é abundante em frutas cítricas, como laranja e limão?|Vitamina C|Vitamina D|Vitamina K|Vitamina B12|A vitamina C participa da imunidade e da formação de colágeno.
+1|Onde, no rótulo, aparece a data limite para consumo?|Validade|Lista de ingredientes|Tabela nutricional|Código de barras|Depois da validade, o fabricante não garante a qualidade e a segurança.
+1|O leite e seus derivados são boas fontes de qual mineral?|Cálcio|Ferro|Iodo|Sódio|O cálcio é essencial para ossos e dentes.
+1|As fibras alimentares ajudam principalmente:|No funcionamento do intestino|Na visão|No crescimento do cabelo|Na coagulação|Estão em frutas, verduras, legumes e grãos integrais.
+1|Qual destes é um alimento de origem vegetal rico em proteína?|Feijão|Batata|Arroz branco|Alface|O arroz com feijão forma uma combinação proteica completa.
+1|Qual é a unidade mais comum para indicar a energia dos alimentos?|Quilocaloria (kcal)|Litro|Metro|Grau Celsius|Também aparece em quilojoules (kJ).
+1|Qual destes alimentos é considerado ultraprocessado?|Refrigerante|Feijão cozido|Banana|Ovo cozido|Ultraprocessados são formulações industriais com muitos aditivos.
+1|Qual nutriente forma a maior parte do corpo humano?|Água|Gordura|Proteína|Açúcar|Cerca de 60% do corpo de um adulto é água.
+2|No rótulo, a lista de ingredientes aparece em que ordem?|Do ingrediente em maior quantidade para o de menor|Em ordem alfabética|Do mais barato para o mais caro|Sem ordem definida|Se o açúcar aparece primeiro, é o ingrediente principal.
+2|O que significa "%VD" na tabela nutricional?|Percentual do Valor Diário de referência|Validade do produto|Volume de doce|Vitaminas diárias|Indica quanto uma porção fornece em relação a uma dieta de referência de 2.000 kcal.
+2|O selo de lupa nos rótulos brasileiros alerta para alto teor de:|Açúcar adicionado, gordura saturada e sódio|Vitaminas e minerais|Fibras e proteínas|Água e sais minerais|A rotulagem frontal com lupa passou a valer a partir de 2022.
+2|A deficiência de ferro pode causar:|Anemia|Cárie|Escorbuto|Raquitismo|O ferro é parte da hemoglobina.
+2|Qual vitamina o corpo produz com a exposição ao sol?|Vitamina D|Vitamina A|Vitamina C|Vitamina E|A vitamina D ajuda a absorver o cálcio.
+2|O sódio, presente no sal, em excesso está associado a:|Pressão alta|Melhora da visão|Ossos mais fortes|Mais energia|Muitos industrializados têm sódio "escondido".
+2|O que indica a "porção" na tabela nutricional?|A quantidade de referência à qual os valores se referem|O peso total da embalagem|O número de pessoas que comem|A data de fabricação|Compare sempre a porção com o que você realmente consome.
+2|Qual vitamina é importante para a visão e está presente na cenoura (como betacaroteno)?|Vitamina A|Vitamina D|Vitamina B1|Vitamina K|A falta de vitamina A pode causar cegueira noturna.
+2|O Guia Alimentar para a População Brasileira recomenda basear a alimentação em:|Alimentos in natura e minimamente processados|Ultraprocessados|Suplementos|Apenas carnes|Arroz, feijão, frutas, verduras e legumes são a base.
+2|Qual é a principal diferença entre "diet" e "light"?|Diet tem restrição total de um nutriente; light tem redução de pelo menos 25%|São a mesma coisa|Light é sempre sem açúcar|Diet é sempre com menos calorias|Um produto diet pode ter mais calorias que o comum.
+3|O escorbuto, doença comum em marinheiros antigos, era causado pela falta de:|Vitamina C|Vitamina D|Ferro|Iodo|Frutas cítricas a bordo resolveram o problema.
+3|A adição de iodo ao sal de cozinha no Brasil visa prevenir:|Bócio e problemas na tireoide|Anemia|Cárie|Diabetes|O iodo é essencial para os hormônios da tireoide.
+3|O que é gordura trans?|Gordura produzida principalmente na hidrogenação industrial de óleos, prejudicial ao coração|Gordura das frutas|Um tipo de fibra|Gordura do azeite|A Anvisa restringiu fortemente seu uso industrial.
+3|Qual alimento é rico em ômega-3?|Sardinha|Açúcar refinado|Margarina comum|Refrigerante|Peixes de águas frias e a linhaça são boas fontes.
+3|O glúten é uma proteína presente em:|Trigo, centeio e cevada|Arroz e milho|Carnes|Leite|Pessoas com doença celíaca precisam evitá-lo.
+3|A lactose é:|O açúcar natural do leite|Uma proteína do trigo|Um conservante|Uma vitamina|Quem tem intolerância produz pouca lactase.
+3|No rótulo, "contém glúten" ou "não contém glúten" é uma informação:|Obrigatória por lei no Brasil|Opcional|Proibida|Só para importados|A Lei 10.674/2003 tornou obrigatória essa informação.
+3|O que são alimentos fortificados?|Alimentos com nutrientes adicionados, como ferro e ácido fólico nas farinhas|Alimentos crus|Alimentos sem açúcar|Alimentos orgânicos|No Brasil, farinhas de trigo e milho são fortificadas com ferro e ácido fólico.
+3|Qual informação deve constar no rótulo quando o produto contém alérgenos como amendoim e leite?|"Alérgicos: contém..."|Nenhuma|Apenas o código de barras|Só a validade|A Anvisa exige o destaque dos principais alergênicos.
+3|O ácido fólico é especialmente importante:|Antes e no início da gravidez|Somente para idosos|Apenas para atletas|Só para crianças|Ajuda a prevenir defeitos no tubo neural do bebê.
+4|Uma porção de 30 g tem 6 g de açúcar. Que percentual da porção é açúcar?|20%|6%|30%|50%|6 ÷ 30 = 0,2.
+4|Num pacote com 5 porções, cada uma com 120 kcal, o pacote inteiro tem:|600 kcal|120 kcal|125 kcal|500 kcal|5 × 120.
+4|Qual nutriente fornece mais energia por grama?|Gordura (9 kcal/g)|Carboidrato (4 kcal/g)|Proteína (4 kcal/g)|Fibra|A gordura tem mais que o dobro da energia por grama.
+4|Na lista de ingredientes, xarope de glicose, maltodextrina e dextrose são:|Tipos de açúcar|Conservantes|Proteínas|Fibras|O açúcar pode aparecer com vários nomes diferentes.
+4|O que indica a sigla "INS" seguida de número nos ingredientes?|Código internacional de aditivos alimentares|Índice nutricional de sal|Inspeção sanitária|Número de lote|Ex.: INS 330 é o ácido cítrico.
+4|O selo de produto orgânico no Brasil é concedido pelo sistema:|SisOrg, do Ministério da Agricultura|Inmetro|Procon|Anvisa apenas|O selo garante produção sem agrotóxicos sintéticos, conforme a lei.
+4|O índice glicêmico de um alimento indica:|A velocidade com que ele eleva a glicose no sangue|A quantidade de gordura|O teor de vitaminas|A validade|Alimentos integrais costumam ter índice menor.
+4|A Anvisa determina que o sódio do sal de cozinha corresponde a cerca de:|40% do peso do sal|10%|100%|5%|O sal é cloreto de sódio; cerca de 40% é sódio.
+4|"Sem adição de açúcar" significa que o produto:|Não recebeu açúcar adicionado, mas pode conter açúcares naturais|Não tem nenhum açúcar|Tem adoçante obrigatório|É diet|Sucos e lácteos têm açúcares próprios.
+4|A doença celíaca é:|Uma doença autoimune desencadeada pelo glúten|Uma alergia ao leite|Uma intolerância à frutose|Uma infecção|O tratamento é uma dieta sem glúten por toda a vida.
+5|Qual vitamina é encontrada naturalmente quase só em alimentos de origem animal?|Vitamina B12|Vitamina C|Vitamina K|Ácido fólico|Vegetarianos estritos geralmente precisam de suplementação, com orientação profissional.
+5|A classificação NOVA, usada no Guia Alimentar brasileiro, divide os alimentos pelo:|Grau de processamento|Número de calorias|Preço|País de origem|São quatro grupos, de in natura a ultraprocessados.
+5|O beribéri é causado pela deficiência de:|Vitamina B1 (tiamina)|Vitamina C|Vitamina D|Vitamina A|Foi comum onde se consumia arroz muito polido.
+5|O raquitismo, que causa deformidades ósseas em crianças, está ligado à falta de:|Vitamina D|Vitamina B12|Vitamina E|Vitamina K|A vitamina D é essencial para a mineralização dos ossos.
+5|Qual mineral é importante para a contração muscular e o equilíbrio de líquidos, presente na banana?|Potássio|Iodo|Flúor|Zinco|O potássio também ajuda a controlar a pressão.
+5|O que significa "Valor energético: 250 kcal = 1.046 kJ"?|A mesma energia expressa em duas unidades diferentes|Duas porções diferentes|Calorias de gordura e de açúcar|Erro de impressão|1 kcal ≈ 4,184 kJ.
+5|Gorduras saturadas são mais comuns em:|Carnes gordas, manteiga e óleo de coco|Azeite e abacate|Peixes|Frutas cítricas|O azeite é rico em gordura monoinsaturada.
+5|Os probióticos são:|Microrganismos vivos benéficos, como os de alguns iogurtes|Fibras que alimentam bactérias|Antibióticos naturais|Vitaminas sintéticas|Os prebióticos são as fibras que alimentam essas bactérias.
+5|A vitamina K é importante principalmente para:|A coagulação do sangue|A visão noturna|O sistema nervoso|A absorção de ferro|Vegetais verde-escuros são boas fontes.
+5|O que é "teor alcoólico de 5% vol." num rótulo de cerveja?|5% do volume da bebida é álcool|5 g de álcool por litro|5% de açúcar|5% de calorias|Em 350 mL, há cerca de 17,5 mL de álcool.

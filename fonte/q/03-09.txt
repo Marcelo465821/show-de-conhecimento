@@ -1,0 +1,51 @@
+#TEMA Eletricidade no cotidiano
+1|Qual é a unidade de medida da tensão elétrica?|Volt (V)|Ampère (A)|Watt (W)|Ohm (Ω)|Recebeu o nome em homenagem a Alessandro Volta.
+1|Qual é a unidade de medida da corrente elétrica?|Ampère (A)|Volt (V)|Watt (W)|Joule (J)|Homenagem a André-Marie Ampère.
+1|Qual é a unidade de medida da potência elétrica?|Watt (W)|Volt (V)|Ohm (Ω)|Ampère (A)|Uma lâmpada de 9 W consome menos que uma de 60 W.
+1|Quais são as tensões residenciais mais comuns no Brasil?|127 V e 220 V|12 V e 24 V|500 V e 1.000 V|50 V e 60 V|Varia conforme a região e a concessionária.
+1|Qual material é um bom condutor de eletricidade?|Cobre|Borracha|Madeira seca|Plástico|Por isso os fios elétricos são de cobre.
+1|Qual material é um bom isolante elétrico?|Borracha|Alumínio|Cobre|Ferro|Isolantes dificultam a passagem da corrente.
+1|Qual é a função do disjuntor no quadro de luz?|Desligar o circuito automaticamente em caso de sobrecarga ou curto-circuito|Aumentar a tensão|Economizar energia|Medir o consumo|Ele protege a instalação contra superaquecimento.
+1|O "choque elétrico" acontece quando:|A corrente elétrica passa pelo corpo|Uma lâmpada queima|O disjuntor desarma|A tomada está desligada|Mesmo correntes pequenas podem ser perigosas.
+1|Qual destes aparelhos domésticos costuma consumir mais energia?|Chuveiro elétrico|Carregador de celular|Rádio-relógio|Lâmpada de LED|O chuveiro tem potência de vários milhares de watts.
+1|Qual tipo de lâmpada é mais econômico?|LED|Incandescente|Halógena|Todas consomem igual|O LED converte mais energia em luz e menos em calor.
+2|A conta de luz é cobrada em qual unidade?|Quilowatt-hora (kWh)|Volt|Ampère|Watt por segundo|Mede a energia consumida ao longo do tempo.
+2|Um chuveiro de 5.000 W ligado por 1 hora consome:|5 kWh|500 kWh|0,5 kWh|50 kWh|5.000 W = 5 kW; 5 kW × 1 h = 5 kWh.
+2|Qual é o padrão brasileiro de plugues e tomadas (NBR 14136)?|Três pinos redondos, em formato hexagonal|Dois pinos chatos|Três pinos chatos|Pinos quadrados|Tornou-se obrigatório no comércio a partir de 2011.
+2|Para que serve o fio terra?|Desviar correntes de fuga para o solo, reduzindo o risco de choque|Aumentar a potência|Economizar energia|Ligar a lâmpada|É o pino central do plugue de três pinos.
+2|O que é um curto-circuito?|Ligação direta entre condutores, com corrente muito alta|Falta de energia|Uma lâmpada fraca|Um fio comprido|Pode causar aquecimento e incêndio.
+2|Por que não se deve usar "benjamins" e "Ts" para ligar vários aparelhos na mesma tomada?|Podem causar sobrecarga e aquecimento|Porque gastam menos energia|Porque mudam a tensão|Porque desligam o disjuntor sempre|A sobrecarga é uma causa comum de incêndios.
+2|O que é o Selo Procel?|Selo que indica equipamentos mais eficientes no consumo de energia|Selo de garantia|Selo de produto importado|Selo de segurança contra choque|A etiqueta do Inmetro classifica de A (mais eficiente) em diante.
+2|Qual cientista realizou o famoso experimento da pipa durante uma tempestade?|Benjamin Franklin|Thomas Edison|Nikola Tesla|Isaac Newton|Ele mostrou que o raio é um fenômeno elétrico e inventou o para-raios.
+2|O para-raios funciona:|Oferecendo um caminho seguro para a descarga até o solo|Atraindo chuva|Impedindo a formação de raios|Absorvendo trovões|No Brasil, segue a NBR 5419.
+2|A energia elétrica que chega às casas brasileiras é do tipo:|Corrente alternada, a 60 Hz|Corrente contínua|Corrente alternada a 50 Hz|Corrente pulsante de pilha|Pilhas e baterias fornecem corrente contínua.
+3|A Lei de Ohm é expressa por:|V = R × I|P = m × g|E = m × c²|F = m × a|Tensão é igual a resistência vezes corrente.
+3|A potência elétrica pode ser calculada por:|P = V × I|P = V ÷ I|P = R ÷ V|P = I ÷ R|Ex.: 127 V × 10 A = 1.270 W.
+3|O que é o DR (dispositivo diferencial-residual)?|Dispositivo que desliga o circuito ao detectar fuga de corrente, protegendo contra choques|Um tipo de lâmpada|Um medidor de consumo|Um transformador|A NBR 5410 exige DR em áreas molhadas, como banheiros.
+3|Qual norma brasileira trata das instalações elétricas de baixa tensão?|NBR 5410|NBR 9050|NBR 14725|NBR 6118|É a referência para projetos residenciais e comerciais.
+3|Qual Norma Regulamentadora trata da segurança em instalações e serviços em eletricidade?|NR-10|NR-12|NR-35|NR-6|Ela exige, por exemplo, treinamento e medidas de controle.
+3|Ligar um aparelho de 127 V numa tomada de 220 V geralmente:|Danifica o aparelho|Faz ele funcionar mais devagar|Economiza energia|Não muda nada|A tensão excessiva pode queimar componentes.
+3|Por que os pássaros pousam em fios de alta tensão sem levar choque?|Porque não há diferença de potencial entre suas patas|Porque suas penas são isolantes perfeitas|Porque os fios estão desligados|Porque são muito leves|O risco existe se tocarem dois fios ou fio e estrutura aterrada.
+3|O que é o "modo stand-by" de aparelhos eletrônicos?|Estado de espera em que o aparelho continua consumindo um pouco de energia|Aparelho desligado da tomada|Aparelho em potência máxima|Modo de economia que zera o consumo|Somado, o stand-by pesa na conta.
+3|Por que a bandeira tarifária vermelha encarece a conta de luz?|Indica custo maior de geração, como o uso de termelétricas|Indica falta de pagamento|É uma multa|Indica uso de energia solar|O sistema de bandeiras foi criado pela Aneel em 2015.
+3|O que é um eletroímã?|Um ímã produzido pela passagem de corrente elétrica numa bobina|Um ímã natural|Uma pilha|Uma lâmpada|É usado em campainhas, motores e guindastes de sucata.
+4|Quem é considerado o principal defensor da corrente alternada na "guerra das correntes"?|Nikola Tesla (com George Westinghouse)|Thomas Edison|Michael Faraday|James Watt|Edison defendia a corrente contínua.
+4|Qual cientista descobriu a indução eletromagnética, base dos geradores?|Michael Faraday|Alessandro Volta|André-Marie Ampère|Georg Ohm|A descoberta é de 1831.
+4|Quem inventou a pilha elétrica, em 1800?|Alessandro Volta|Benjamin Franklin|Luigi Galvani|Thomas Edison|A "pilha voltaica" empilhava discos de zinco e cobre.
+4|Por que a energia é transmitida em alta tensão por longas distâncias?|Para reduzir as perdas por aquecimento nos cabos|Para aumentar a corrente|Porque é mais seguro|Para mudar a frequência|Com tensão alta, a corrente é menor e as perdas caem.
+4|Qual equipamento eleva ou reduz a tensão em corrente alternada?|Transformador|Disjuntor|Resistor|Diodo|Funciona por indução eletromagnética.
+4|Qual é a resistência de um chuveiro de 220 V que consome 22 A?|10 Ω|4.840 Ω|0,1 Ω|242 Ω|R = V ÷ I = 220 ÷ 22.
+4|No chuveiro elétrico, a posição "inverno" (mais quente) usa:|Uma resistência menor, com maior corrente e potência|Uma resistência maior|A mesma resistência|Uma tensão maior|Com tensão fixa, P = V² ÷ R.
+4|O que mede o amperímetro?|Corrente elétrica|Tensão|Resistência|Potência|O voltímetro mede tensão; o ohmímetro, resistência.
+4|Como devem ser ligadas as lâmpadas de uma casa para que funcionem de forma independente?|Em paralelo|Em série|Em curto|Sem fio terra|Em série, se uma queima, todas apagam.
+4|Uma família consome 150 kWh por mês. Com tarifa de R$ 0,80 por kWh (sem impostos), a conta será de:|R$ 120,00|R$ 150,00|R$ 80,00|R$ 187,50|150 × 0,80 = 120.
+5|O que é o efeito Joule?|O aquecimento de um condutor pela passagem da corrente elétrica|A produção de luz por gases|A geração de eletricidade pela luz|A atração entre ímãs|É o princípio de chuveiros, ferros de passar e fusíveis.
+5|O que acontece com a resistência de um fio se seu comprimento dobrar (mesma espessura e material)?|Dobra|Cai pela metade|Fica igual|Quadruplica|A resistência é proporcional ao comprimento.
+5|Qual é a corrente aproximada que pode causar fibrilação ventricular no corpo humano (choque de 60 Hz)?|Algumas dezenas de miliampères|Mil ampères|1 microampère|Exatamente 1 ampère|Correntes acima de cerca de 30 mA já oferecem sério risco; por isso os DR de 30 mA.
+5|O que é a energia reativa, que aparece em contas de grandes consumidores?|Energia que circula entre a fonte e cargas indutivas ou capacitivas sem realizar trabalho útil|Energia de baterias|Energia solar|Energia desperdiçada por furto|Fator de potência baixo gera cobrança adicional.
+5|O que significa "fator de potência" igual a 1?|Toda a potência aparente é potência ativa (útil)|O aparelho está desligado|A potência é negativa|A tensão é de 1 V|A Aneel exige fator de potência mínimo de 0,92 para certas unidades.
+5|A NR-10 exige que os trabalhadores autorizados recebam, no mínimo, qual carga horária no curso básico de segurança?|40 horas|8 horas|16 horas|80 horas|O curso complementar (SEP) também tem 40 horas.
+5|Qual é a tensão considerada "extra-baixa tensão" pela NR-10 em corrente alternada?|Até 50 V|Até 220 V|Até 1.000 V|Até 12 V|Acima de 1.000 V em CA é alta tensão.
+5|O que é uma "zona controlada" segundo a NR-10?|Área em torno de parte energizada, acessível apenas a profissionais autorizados|Área sem energia|Qualquer área industrial|O quadro de distribuição residencial|Mais próximo fica a zona de risco, restrita com técnicas e ferramentas apropriadas.
+5|Qual é a frequência da rede elétrica no Paraguai, vizinho do Brasil?|50 Hz|60 Hz|100 Hz|25 Hz|Por isso Itaipu tem geradores de 50 Hz e de 60 Hz.
+5|O que é a geração distribuída de energia?|Geração feita perto do consumo, como painéis solares em telhados|Energia exportada|Rede de alta tensão|Energia de pilhas|Foi regulamentada pela Lei 14.300/2022 (Marco Legal da Geração Distribuída).

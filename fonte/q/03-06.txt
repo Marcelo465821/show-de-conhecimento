@@ -1,0 +1,51 @@
+#TEMA Biodiversidade dos biomas brasileiros
+1|Quantos biomas continentais o Brasil possui, segundo o IBGE?|6|4|8|10|Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal.
+1|Qual é o maior bioma brasileiro em extensão?|Amazônia|Cerrado|Mata Atlântica|Pantanal|Ocupa cerca de 49% do território nacional.
+1|Qual bioma é exclusivamente brasileiro?|Caatinga|Amazônia|Pantanal|Pampa|A Caatinga só existe no Brasil.
+1|Qual bioma é a maior planície alagável do mundo?|Pantanal|Pampa|Caatinga|Cerrado|Fica em MT e MS, estendendo-se a Bolívia e Paraguai.
+1|O Pampa, com campos e pastagens naturais, fica em qual estado brasileiro?|Rio Grande do Sul|Bahia|Amazonas|Goiás|Também ocorre no Uruguai e na Argentina.
+1|Qual animal é símbolo do Pantanal?|Tuiuiú|Mico-leão-dourado|Pinguim|Lobo-guará|O tuiuiú é uma grande ave branca de pescoço preto.
+1|O mico-leão-dourado é típico de qual bioma?|Mata Atlântica|Caatinga|Pampa|Pantanal|É símbolo da conservação da Mata Atlântica do Rio de Janeiro.
+1|A vegetação da Caatinga é adaptada principalmente a:|Pouca chuva e longos períodos de seca|Muito frio|Neve|Áreas alagadas o ano todo|Muitas plantas perdem as folhas na seca.
+1|O lobo-guará, de pernas longas e pelagem avermelhada, é típico de qual bioma?|Cerrado|Amazônia|Pampa|Mata Atlântica litorânea|Ele aparece na nota de 200 reais.
+1|Qual é o maior rio do Brasil em volume de água?|Amazonas|São Francisco|Paraná|Tietê|É também o maior rio do mundo em vazão.
+2|Qual bioma é conhecido como "berço das águas" do Brasil, por abrigar nascentes de grandes bacias?|Cerrado|Pampa|Caatinga|Pantanal|Nascem nele rios das bacias do São Francisco, Tocantins e Paraná.
+2|Quanto resta, aproximadamente, da cobertura original da Mata Atlântica?|Cerca de 12% a 24%, conforme o critério|Mais de 80%|50%|Nada|É um dos biomas mais ameaçados do mundo.
+2|O mandacaru e o xique-xique são cactos típicos de qual bioma?|Caatinga|Amazônia|Pampa|Mata Atlântica|Armazenam água em seus caules.
+2|As árvores do Cerrado costumam ter troncos tortuosos e casca grossa. Uma razão é:|Adaptação ao fogo e a solos pobres|Excesso de chuvas|Frio intenso|Ventos marítimos|A casca grossa protege contra queimadas naturais.
+2|O boto-cor-de-rosa vive em qual bioma?|Amazônia|Pampa|Caatinga|Cerrado|É um golfinho de água doce dos rios amazônicos.
+2|A araucária (pinheiro-do-paraná) é típica de qual região?|Sul do Brasil, em áreas de Mata Atlântica|Nordeste|Amazônia|Pantanal|O pinhão é sua semente.
+2|Qual animal brasileiro é o maior felino das Américas?|Onça-pintada|Jaguatirica|Puma|Gato-do-mato|Vive em vários biomas, especialmente Pantanal e Amazônia.
+2|O manguezal é um ecossistema que ocorre:|Na transição entre o mar e a terra, em regiões costeiras|No alto das montanhas|No interior do Cerrado|Nos desertos|É um berçário de peixes e crustáceos.
+2|Qual é a principal atividade que ameaça o Pampa?|Conversão em lavouras e silvicultura|Mineração de ouro|Construção de praias|Pesca em alto-mar|Os campos nativos vêm sendo substituídos.
+2|O Brasil é considerado um país "megadiverso" porque:|Abriga cerca de 15% a 20% de toda a biodiversidade do planeta|Tem o maior deserto|Tem mais vulcões|Tem só uma espécie de árvore|É o país com mais espécies conhecidas.
+3|Qual é o nome dado à vegetação da Amazônia que fica alagada durante as cheias?|Igapó (e várzea)|Caatinga|Restinga|Campo limpo|O igapó fica alagado quase o ano todo; a várzea, nas cheias.
+3|A palavra "Caatinga" vem do tupi e significa:|Mata branca|Mata grande|Terra seca|Rio largo|Na seca, a vegetação fica acinzentada.
+3|Qual árvore deu nome ao Brasil?|Pau-brasil|Ipê|Jequitibá|Castanheira|Sua madeira produzia tinta vermelha.
+3|O tamanduá-bandeira, ameaçado, é mais típico de qual bioma?|Cerrado|Pampa|Mata de Araucárias|Manguezal|Alimenta-se de formigas e cupins.
+3|A soja e a pecuária são as principais causas de desmatamento em qual bioma, além da Amazônia?|Cerrado|Pampa|Mata Atlântica|Caatinga|O Cerrado já perdeu cerca de metade da vegetação nativa.
+3|Os "rios voadores" são:|Correntes de umidade levadas da Amazônia para outras regiões pelo ar|Rios subterrâneos|Cachoeiras altas|Rios que mudam de curso|Eles ajudam a trazer chuva ao Centro-Sul.
+3|A arara-azul-grande é um símbolo da conservação de qual bioma?|Pantanal|Pampa|Mata Atlântica do Sul|Caatinga apenas|O Projeto Arara Azul ajudou a recuperar a espécie.
+3|A ararinha-azul, que voltou a ser reintroduzida na natureza, é nativa de:|Caatinga|Amazônia|Pampa|Mata Atlântica|Foi considerada extinta na natureza em 2000.
+3|O que é a restinga?|Vegetação sobre solos arenosos do litoral|Floresta de altitude|Campo do Pampa|Mata da Amazônia|Faz parte do domínio da Mata Atlântica.
+3|Qual é o principal fator que define o Pantanal?|O ciclo anual de cheias e secas|A neve|O solo vulcânico|A altitude elevada|As águas sobem e descem ao longo do ano.
+4|Qual porcentagem aproximada da Floresta Amazônica fica em território brasileiro?|Cerca de 60%|100%|30%|90%|O restante fica em mais oito países e um território ultramarino da França.
+4|O "arco do desmatamento" na Amazônia fica principalmente:|Nas bordas sul e leste da floresta|No centro da floresta|Na fronteira com a Venezuela|No litoral|Vai do Maranhão a Rondônia, passando por PA e MT.
+4|A Mata Atlântica abriga cerca de que proporção da população brasileira?|Cerca de 70%|10%|30%|5%|As maiores cidades do país estão nesse bioma.
+4|O peixe pirarucu, um dos maiores peixes de água doce do mundo, vive em:|Amazônia|Pampa|Rios da Caatinga|Lagoas do Sul|Pode passar de 2 metros de comprimento.
+4|Qual é o nome das áreas protegidas por lei em propriedades rurais, como margens de rios?|Áreas de Preservação Permanente (APP)|Reservas de mercado|Zonas francas|Áreas de lazer|Junto com a Reserva Legal, estão no Código Florestal.
+4|O Código Florestal exige, na Amazônia Legal, Reserva Legal de quantos por cento em áreas de floresta?|80%|20%|35%|50%|No Cerrado da Amazônia Legal, 35%; nas demais regiões, 20%.
+4|Qual é o nome da onça de pelagem toda preta?|Onça-pintada melânica (onça-preta)|Puma|Pantera-negra africana|Jaguatirica|É a mesma espécie da onça-pintada, com excesso de pigmento.
+4|O desmatamento da Mata Atlântica começou em larga escala com:|A exploração do pau-brasil e depois a cana-de-açúcar e o café|A mineração no século XX|A soja moderna|As usinas eólicas|O litoral foi a primeira área ocupada.
+4|Qual animal da Caatinga é famoso por se enrolar como uma bola?|Tatu-bola|Tamanduá|Preá|Mocó|Foi o mascote da Copa do Mundo de 2014, o Fuleco.
+4|A Floresta Amazônica é responsável por:|Grande armazenamento de carbono e regulação de chuvas|Produzir todo o oxigênio do planeta|Ser o maior deserto|Formar geleiras|A ideia de "pulmão do mundo" é imprecisa: ela consome boa parte do oxigênio que produz.
+5|Qual é a menor área entre os biomas continentais brasileiros?|Pantanal|Pampa|Caatinga|Mata Atlântica|O Pantanal ocupa cerca de 1,8% do território; o Pampa, cerca de 2,3%.
+5|O que caracteriza o "efeito de borda" em fragmentos florestais?|Mudanças de luz, temperatura e umidade nas bordas, que afetam as espécies|O crescimento da floresta|O aumento de chuvas no centro|A formação de rios|Fragmentos pequenos sofrem mais com esse efeito.
+5|Os corredores ecológicos servem para:|Conectar fragmentos de habitat e permitir o fluxo de espécies|Abrir estradas na floresta|Criar pastagens|Drenar pântanos|Reduzem o isolamento das populações.
+5|As "ilhas de Cerrado" e campos naturais no meio da Amazônia são exemplos de:|Enclaves de vegetação|Áreas desmatadas|Plantações|Lagos|São remanescentes de climas mais secos do passado.
+5|Em 2020, cerca de que parte do Pantanal foi atingida por incêndios?|Cerca de 30%|5%|80%|100%|Foi o pior ano de queimadas registrado no bioma.
+5|Qual é o nome dos sistemas agrícolas que combinam árvores, cultivos e às vezes animais, recuperando áreas degradadas?|Sistemas agroflorestais|Monoculturas|Pastagens degradadas|Silvicultura de eucalipto|Ajudam a conservar o solo e a biodiversidade.
+5|A planta "pequi" é típica do Cerrado e muito usada na culinária de qual estado?|Goiás|Santa Catarina|Amazonas|Pernambuco|O arroz com pequi é um prato tradicional goiano.
+5|A Mata dos Cocais, com babaçu e carnaúba, é uma faixa de transição entre:|Amazônia, Cerrado e Caatinga|Pampa e Mata Atlântica|Pantanal e Pampa|Mata Atlântica e Pantanal|Ocorre principalmente no Maranhão e no Piauí.
+5|Qual unidade de conservação brasileira é a mais antiga, criada em 1937?|Parque Nacional do Itatiaia|Parque Nacional do Iguaçu|Parque Nacional da Tijuca|Parque Nacional da Chapada dos Veadeiros|Fica na divisa entre RJ e MG.
+5|O que é a "savanização" da Amazônia?|A possível transformação de partes da floresta em vegetação mais aberta, devido ao desmatamento e ao clima|O plantio de capim na floresta|A criação de parques|O aumento de árvores|Cientistas alertam para um "ponto de não retorno".
