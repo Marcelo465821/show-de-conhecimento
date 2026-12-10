@@ -1,0 +1,51 @@
+#TEMA O que significam placas como Exit, No Entry e Wet Floor
+1|O que significa a placa "No Entry"?|Entrada proibida|Sem saída|Entrada livre|Entrada pelos fundos|Indica que não é permitido entrar.
+1|O que significa a placa "Wet Floor"?|Piso molhado|Piso em reforma|Piso escorregadio por óleo apenas|Proibido lavar|Alerta para risco de escorregões e quedas.
+1|O que significa a placa "Emergency Exit"?|Saída de emergência|Entrada de emergência|Sala de emergência|Telefone de emergência|Deve estar sempre desobstruída e sinalizada.
+1|O que significa a placa "Open"?|Aberto|Fechado|Proibido|Ocupado|"Closed" é fechado.
+1|O que significa a placa "Closed"?|Fechado|Aberto|Perto|Limpo|Pode aparecer como "Closed for maintenance".
+1|O que significa a placa "No Smoking"?|Proibido fumar|Área de fumantes|Sem fumaça de incêndio|Proibido acender fogo|"Smoking area" é a área de fumantes.
+1|O que significa a placa "Toilets" ou "Restrooms"?|Banheiros|Vestiários|Sala de descanso|Lavanderia|"Restroom" é mais usado nos EUA.
+1|O que significa a placa "Stop"?|Pare|Siga|Devagar|Estacione|Nos EUA, é octogonal e vermelha, como no Brasil.
+1|O que significa a placa "Danger"?|Perigo|Atenção leve|Cuidado com o cão|Área segura|Indica risco grave e imediato.
+1|O que significa a placa "Caution"?|Cuidado|Pare|Siga|Proibido|Indica um risco que pede atenção.
+2|O que significa a placa "Keep Out"?|Mantenha distância, não entre|Mantenha a porta aberta|Saia rápido|Fique aqui|Usada em áreas restritas.
+2|O que significa a placa "Authorized Personnel Only"?|Somente pessoal autorizado|Pessoal em treinamento|Entrada de visitantes|Área de autoatendimento|É comum em salas técnicas e áreas de risco.
+2|O que significa a placa "Out of Order"?|Fora de serviço, quebrado|Fora de ordem alfabética|Fila desorganizada|Proibida a entrada|Comum em elevadores e máquinas.
+2|O que significa a placa "Do Not Touch"?|Não toque|Toque aqui|Não pare|Não fotografe|Comum em museus e equipamentos.
+2|O que significa a placa "Mind the Gap", famosa no metrô de Londres?|Cuidado com o vão (entre o trem e a plataforma)|Cuidado com a cabeça|Atenção à mente|Mantenha a fila|O aviso é anunciado nos alto-falantes desde 1969.
+2|O que significa a placa "Fire Extinguisher"?|Extintor de incêndio|Saída de incêndio|Alarme de incêndio|Hidrante|"Fire alarm" é alarme de incêndio.
+2|O que significa a placa "Watch Your Step"?|Cuidado com o degrau|Olhe o relógio|Cuidado com as costas|Siga as instruções|Indica desnível no piso.
+2|O que significa a placa "Slippery When Wet"?|Escorregadio quando molhado|Molhado e seco|Proibido molhar|Piso seco|Comum em estradas e escadas.
+2|O que significa a placa "No Parking"?|Proibido estacionar|Estacionamento livre|Sem parque|Parada obrigatória|"Parking lot" (EUA) ou "car park" (Reino Unido) é estacionamento.
+2|O que significa a placa "Wear Safety Glasses"?|Use óculos de segurança|Óculos à venda|Proibido usar óculos|Lave os óculos|É uma placa de obrigação, geralmente azul.
+3|O que significa a placa "Hard Hat Area"?|Área de uso obrigatório de capacete|Área de chapéus à venda|Área com teto baixo|Área de cabeças duras|É comum em canteiros de obras.
+3|O que significa a placa "High Voltage"?|Alta tensão|Volume alto|Alta velocidade|Área de altura|Indica risco de choque elétrico.
+3|O que significa a placa "Hearing Protection Required"?|Uso obrigatório de protetor auricular|Proibido ouvir música|Área silenciosa|Aparelho auditivo à venda|Comum em áreas com ruído elevado.
+3|O que significa a placa "Flammable"?|Inflamável|Não inflamável|Apagado|Resistente ao fogo|Atenção: "inflammable" também significa inflamável, e não "não inflamável".
+3|O que significa a placa "Assembly Point"?|Ponto de encontro (em emergências)|Linha de montagem|Sala de reuniões|Área de assembleia sindical|É para onde as pessoas devem ir após evacuar o prédio.
+3|O que significa a placa "Push" numa porta de emergência com barra?|Empurre|Puxe|Gire|Deslize|Portas de saída de emergência devem abrir no sentido da fuga.
+3|O que significa a placa "Pedestrian Crossing"?|Faixa de pedestres|Proibido pedestres|Ponte de pedestres|Pedestres em obras|Indica onde atravessar a rua.
+3|O que significa a placa "Yield" (EUA) ou "Give Way" (Reino Unido)?|Dê a preferência|Pare obrigatoriamente|Siga em frente|Proibido virar|Equivale à placa "Dê a preferência" no Brasil.
+3|O que significa a placa "Do Not Enter"?|Não entre|Não saia|Não pare|Não estacione|É a versão americana de "No Entry".
+3|O que significa a placa "Fragile" numa caixa?|Frágil|Pesado|Inflamável|Molhado|"Handle with care" significa manuseie com cuidado.
+4|O que significa a placa "Confined Space - Permit Required"?|Espaço confinado, entrada só com permissão|Espaço pequeno à venda|Sala de reuniões reservada|Área de armazenamento livre|No Brasil, a NR-33 exige Permissão de Entrada e Trabalho (PET) para espaços confinados.
+4|O que significa a placa "Lockout/Tagout"?|Bloqueio e etiquetagem de energias perigosas|Porta trancada por fora|Saída de emergência travada|Sala de armários|Corresponde aos procedimentos de bloqueio previstos na NR-10 e na NR-12.
+4|O que significa a placa "Corrosive"?|Corrosivo|Explosivo|Tóxico|Radioativo|Indica produtos que destroem tecidos vivos e materiais, como ácidos fortes.
+4|O que significa a placa "Biohazard"?|Risco biológico|Material orgânico para adubo|Produto natural|Lixo comum|Usada em hospitais e laboratórios.
+4|O que significa a placa "Eyewash Station"?|Lava-olhos|Sala de oftalmologia|Proibido lavar o rosto|Bebedouro|É um equipamento de emergência para respingos de produtos químicos.
+4|O que significa a placa "Overhead Load"?|Carga suspensa|Excesso de carga no caminhão|Cabeça pesada|Teto baixo|Alerta para o risco de queda de materiais içados.
+4|O que significa a placa "Forklift Traffic"?|Tráfego de empilhadeiras|Elevador de carga|Trânsito de bicicletas|Proibido estacionar|Pedestres devem ter atenção redobrada.
+4|O que significa a placa "Safety Harness Must Be Worn"?|É obrigatório o uso de cinto de segurança (cinturão tipo paraquedista)|Proibido usar cinto|Cintos à venda|Arnês para cavalos|Relaciona-se ao trabalho em altura, regulado pela NR-35.
+4|O que significa a placa "Low Clearance"?|Altura livre reduzida|Promoção de liquidação|Pouca limpeza|Liberação demorada|Indica viadutos ou portões baixos para veículos.
+4|O que significa a placa "Keep Clear"?|Mantenha livre (não bloqueie)|Mantenha limpo apenas|Fique transparente|Siga em linha reta|É comum em frente a portões, hidrantes e quadros elétricos.
+5|O que significa a placa "Do Not Operate - Under Maintenance"?|Não operar: em manutenção|Opere com cuidado|Manutenção concluída|Operação manual|Costuma acompanhar o bloqueio e a etiquetagem do equipamento.
+5|O que significa a placa "Pinch Point"?|Ponto de esmagamento ou prensamento|Ponto de encontro|Ponto de beliscão leve|Ponto de coleta|Indica onde mãos e dedos podem ficar presos entre partes móveis.
+5|O que significa a placa "Fall Hazard"?|Risco de queda|Risco de outono|Risco de queda de energia|Área de descanso|"Fall" também significa outono no inglês americano.
+5|O que significa a placa "No Open Flames"?|Proibido chama aberta (fogo)|Chamas abertas ao público|Fogo permitido|Saída de gás|É comum em postos de combustível e áreas com inflamáveis.
+5|O que significa a placa "Respirator Required Beyond This Point"?|Uso obrigatório de respirador a partir deste ponto|Proibido respirar|Área com ar-condicionado|Pare para descansar|Relaciona-se à proteção respiratória contra poeiras, gases e vapores.
+5|O que significa a placa "Moving Machinery - Keep Hands Clear"?|Máquinas em movimento: mantenha as mãos afastadas|Máquinas paradas|Lave as mãos|Mãos à obra|Relaciona-se às proteções exigidas pela NR-12.
+5|O que significa a placa "Caution: Hot Surface"?|Cuidado: superfície quente|Cuidado: superfície escorregadia|Superfície fria|Área de cozinha|Alerta para risco de queimaduras.
+5|O que significa a placa "Watch for Falling Objects"?|Cuidado com objetos em queda|Observe os objetos perdidos|Achados e perdidos|Objetos à venda|Comum em obras, onde o capacete é obrigatório.
+5|O que significa a placa "Wrong Way" numa rodovia dos EUA?|Contramão (você está no sentido errado)|Caminho errado para a praia|Desvio|Saída à direita|Aparece para motoristas que entram na rampa no sentido contrário.
+5|O que significa a placa "Shoulder Closed" numa estrada?|Acostamento fechado|Ombro machucado|Pista fechada|Ponte interditada|"Shoulder" é ombro e também acostamento.

@@ -1,0 +1,51 @@
+#TEMA Verbos irregulares em frases no passado
+1|Qual é o passado de "go"?|went|goed|gone|goes|"Gone" é o particípio passado.
+1|Qual é o passado de "eat"?|ate|eated|eaten|eat|"I ate pizza last night".
+1|Qual é o passado de "see"?|saw|seed|seen|sawed|"I saw a movie yesterday".
+1|Qual é o passado de "have"?|had|haved|has|hadded|"We had a great time".
+1|Qual é o passado de "do"?|did|doed|done|dose|"Did" também é o auxiliar do passado.
+1|Qual é o passado de "come"?|came|comed|come|camed|"She came home late".
+1|Qual é o passado de "drink"?|drank|drinked|drunk|drinks|"Drunk" é o particípio e também significa bêbado.
+1|Qual é o passado de "buy"?|bought|buyed|brought|boughted|Cuidado: "brought" é o passado de "bring".
+1|Qual é o passado de "be" para "I"?|was|were|been|am|Com "you/we/they" usa-se "were".
+1|Qual é o passado de "make"?|made|maked|maden|makes|"I made a mistake".
+2|Qual é o passado de "write"?|wrote|writed|written|writ|"Written" é o particípio.
+2|Qual é o passado de "take"?|took|taked|taken|tooked|"He took the bus".
+2|Qual é o passado de "give"?|gave|gived|given|gaved|"She gave me a gift".
+2|Qual é o passado de "speak"?|spoke|speaked|spoken|spake|"Spoken" é o particípio.
+2|Qual é o passado de "drive"?|drove|drived|driven|droved|"He drove to work".
+2|Qual é o passado de "think"?|thought|thinked|thank|thoughted|"Thank" significa agradecer.
+2|Qual é o passado de "bring"?|brought|bringed|brang|bought|"She brought her lunch".
+2|Qual é o passado de "sleep"?|slept|sleeped|slep|sleept|"I slept well last night".
+2|Qual é o passado de "leave"?|left|leaved|leaft|lift|"The train left at 8".
+2|Qual é a negativa correta no passado?|I didn't go to work yesterday.|I didn't went to work yesterday.|I no went to work yesterday.|I wasn't go to work yesterday.|Depois de "didn't", o verbo volta à forma básica.
+3|Qual é o passado de "catch"?|caught|catched|cought|caughted|"I caught a cold".
+3|Qual é o passado de "teach"?|taught|teached|thought|tought|Não confundir com "thought", de "think".
+3|Qual é o passado de "fall"?|fell|falled|fallen|feel|"Feel" é sentir; seu passado é "felt".
+3|Qual é o passado de "feel"?|felt|feeled|fell|feelt|"I felt sick".
+3|Qual é o passado de "break"?|broke|breaked|broken|brake|"Brake" é freio.
+3|Qual é o passado de "choose"?|chose|choosed|chosen|choosen|"Chosen" é o particípio.
+3|Qual é o passado de "pay"?|paid|payed|pain|payd|"Pain" significa dor.
+3|Qual é a pergunta correta no passado?|Did you see the accident?|Did you saw the accident?|Do you saw the accident?|Saw you the accident?|Com "did", o verbo fica na forma básica.
+3|Qual é o passado de "put"?|put|putted|puted|pat|Alguns verbos têm a mesma forma no presente e no passado.
+3|Qual é o passado de "read" e como se pronuncia?|read, pronunciado "réd"|readed|red, escrito diferente|rode|A grafia é igual, mas a pronúncia muda.
+4|Qual frase está correta?|The worker fell from the ladder and broke his arm.|The worker falled from the ladder and breaked his arm.|The worker fall from the ladder and broke his arm.|The worker fell from the ladder and broken his arm.|Ambos os verbos são irregulares.
+4|Qual é o passado de "lead"?|led|leaded|lead|leed|"Lead" também é o metal chumbo, pronunciado "léd".
+4|Qual é o passado de "understand"?|understood|understanded|understand|understud|Segue o padrão de "stand/stood".
+4|Qual é o passado de "hold"?|held|holded|hold|helded|"We held a safety meeting".
+4|Qual é o passado de "forget"?|forgot|forgetted|forgotten|forgat|"Forgotten" é o particípio.
+4|Qual é o passado de "lose"?|lost|losed|loosed|lose|Não confundir com "loose", frouxo.
+4|Qual é o passado de "wear"?|wore|weared|worn|weared out|"He wore his safety helmet".
+4|Qual é o passado de "hurt"?|hurt|hurted|hurten|hort|"She hurt her back lifting a box".
+4|Qual é o passado de "cut"?|cut|cutted|cated|cuts|"He cut his finger".
+4|Qual frase está correta no passado?|We were at the meeting when the alarm went off.|We was at the meeting when the alarm go off.|We were at the meeting when the alarm goed off.|We are at the meeting when the alarm went off.|"Go off" significa disparar (alarme).
+5|Qual é o passado de "lie" no sentido de "deitar-se"?|lay|lied|laid|lain|"Lie" (mentir) tem passado regular: "lied".
+5|Qual é o passado de "lay" (colocar, pôr deitado)?|laid|layed|lay|lain|"The hen laid an egg".
+5|Qual é o passado de "seek" (procurar)?|sought|seeked|saught|sook|É usado em linguagem mais formal: "They sought medical help".
+5|Qual é o passado de "bear" (suportar)?|bore|beared|born|bear|O particípio é "borne"; "born" é usado para nascimento.
+5|Qual é o passado de "swear" (jurar)?|swore|sweared|sworn|swear|"He swore to tell the truth".
+5|Qual é o passado de "forbid" (proibir)?|forbade|forbidded|forbidden|forbad|"Forbidden" é o particípio.
+5|Qual é o passado de "arise" (surgir)?|arose|arised|arisen|arouse|"A problem arose during the inspection".
+5|Qual é o passado de "slide" (deslizar)?|slid|slided|slidden|slode|"He slid on the wet floor".
+5|Qual é o passado de "spit" (cuspir) no inglês americano e britânico comum?|spat (também "spit" nos EUA)|spitted|spot|spitten|É um verbo com variação regional.
+5|Qual é o passado de "dig" (cavar)?|dug|digged|dag|digged out|"They dug a trench for the pipes".

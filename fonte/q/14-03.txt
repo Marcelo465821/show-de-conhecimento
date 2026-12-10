@@ -1,0 +1,51 @@
+#TEMA Comidas e bebidas em cardápios
+1|O que significa "menu"?|Cardápio|Conta|Garçom|Mesa|Também designa o menu de um programa.
+1|Como se pede a conta num restaurante americano?|Can I have the check, please?|Can I have the count, please?|Can I have the money, please?|Can I have the account, please?|No Reino Unido diz-se "the bill".
+1|O que é "chicken" num cardápio?|Frango|Peixe|Carne bovina|Porco|"Beef" é carne bovina e "pork", carne de porco.
+1|O que é "beef"?|Carne bovina|Frango|Peixe|Feijão|"Steak" é bife.
+1|O que é "fish"?|Peixe|Frango|Cordeiro|Camarão|"Shrimp" é camarão.
+1|O que significa "water"?|Água|Vinho|Suco|Leite|"Sparkling water" é água com gás.
+1|O que significa "dessert"?|Sobremesa|Deserto|Entrada|Bebida|Cuidado: "desert" (com um "s") é deserto.
+1|O que é "bread"?|Pão|Bolo|Manteiga|Queijo|"Butter" é manteiga.
+1|Como se pede algo educadamente no restaurante?|I'd like a coffee, please.|I want coffee now.|Give me coffee.|Coffee me, please.|"I'd like" é a forma educada de "I want".
+1|O que é "orange juice"?|Suco de laranja|Laranjada com gás|Refrigerante|Chá de laranja|"Juice" é suco.
+2|O que significa "appetizer" (ou "starter") num cardápio?|Entrada|Prato principal|Sobremesa|Bebida|"Starter" é mais usado no Reino Unido.
+2|O que significa "main course"?|Prato principal|Entrada|Sobremesa|Acompanhamento|Em alguns cardápios dos EUA aparece como "entrée".
+2|O que é "side dish"?|Acompanhamento|Prato principal|Prato do dia|Prato frio|Exemplos: "fries", "salad", "rice".
+2|O que significa "fries" (ou "chips", no Reino Unido)?|Batatas fritas|Frituras de peixe|Ovos fritos|Pão frito|No Reino Unido, "crisps" são batatas chips de pacote.
+2|O que significa "rare" ao pedir um bife?|Mal passado|Bem passado|Ao ponto|Raro, difícil de achar|"Medium" é ao ponto e "well done", bem passado.
+2|O que significa "well done" ao pedir um bife?|Bem passado|Mal passado|Muito bem feito, parabéns|Ao ponto|A expressão também significa "muito bem!".
+2|O que significa "Still or sparkling?" perguntado pelo garçom?|Água sem gás ou com gás?|Quente ou frio?|Doce ou salgado?|Para viagem ou para comer aqui?|"Still water" é água sem gás.
+2|O que significa "for here or to go?"?|Para comer aqui ou para viagem?|Para você ou para ele?|Aqui ou ali?|Agora ou depois?|No Reino Unido: "eat in or take away?".
+2|O que é "pork" num cardápio?|Carne de porco|Carne de cordeiro|Carne de pato|Frango|"Bacon" e "ham" (presunto) também são derivados do porco.
+2|O que significa "tip"?|Gorjeta|Talher|Toalha|Cardápio|Nos EUA, a gorjeta costuma ser de 15% a 20%.
+3|O que é "seafood"?|Frutos do mar|Comida do mar morto|Sopa de peixe|Algas apenas|Inclui camarão, lula, mexilhões e outros.
+3|O que significa "gluten-free" num cardápio?|Sem glúten|Com glúten grátis|Com muito glúten|Sem açúcar|É importante para pessoas com doença celíaca.
+3|O que significa "sugar-free"?|Sem açúcar|Açúcar grátis|Com açúcar extra|Doce|Também se vê "no added sugar" (sem adição de açúcar).
+3|O que é "lamb"?|Cordeiro|Lâmpada|Lagosta|Pato|"Mutton" é carne de carneiro adulto.
+3|O que significa "Could I see the wine list?"|Posso ver a carta de vinhos?|Posso lavar os copos?|Posso escolher a mesa?|Posso pagar com cartão?|"Wine" é vinho.
+3|O que é "scrambled eggs"?|Ovos mexidos|Ovos cozidos|Ovos fritos|Ovos crus|"Boiled eggs" são cozidos e "fried eggs", fritos.
+3|O que é "tap water"?|Água da torneira|Água tônica|Água mineral cara|Água de coco|Em muitos países é oferecida gratuitamente nos restaurantes.
+3|O que significa "allergens" num cardápio?|Alérgenos, ingredientes que podem causar alergia|Ingredientes orgânicos|Temperos picantes|Bebidas alcoólicas|Na União Europeia e no Reino Unido os restaurantes devem informar os principais alérgenos.
+3|O que significa "spicy" num cardápio?|Picante, apimentado|Salgado|Azedo|Doce|"Mild" indica pouco picante.
+3|O que é "soft drink"?|Refrigerante|Bebida quente|Bebida alcoólica fraca|Bebida macia como pudim|Também se diz "soda" (EUA) ou "fizzy drink" (Reino Unido).
+4|O que significa "Can I get a refill?"|Posso pegar mais (encher de novo o copo)?|Posso pedir a conta?|Posso trocar de mesa?|Posso devolver o prato?|Em muitos restaurantes dos EUA o refil de refrigerante é gratuito.
+4|O que significa "service charge included" na conta?|Taxa de serviço incluída|Serviço grátis|Cobrança proibida|Gorjeta opcional por fora|Se já estiver incluída, não é necessário dar gorjeta extra.
+4|O que é "whole wheat bread" (ou "wholemeal", no Reino Unido)?|Pão integral|Pão branco|Pão doce|Pão de queijo|"Whole" significa inteiro.
+4|O que é "broth"?|Caldo|Bolo|Molho de tomate|Pão|Uma "chicken broth" é um caldo de galinha.
+4|O que significa "May contain traces of nuts"?|Pode conter traços de castanhas e nozes|Contém nozes grandes|Não contém nozes|Feito só de nozes|É um aviso para pessoas alérgicas.
+4|O que é "dairy" num rótulo ou cardápio?|Laticínios|Diário|Ovos|Carne|"Dairy-free" significa sem leite e derivados.
+4|O que significa "Today's special"?|Prato do dia|Promoção de amanhã|Prato especial para crianças|Sobremesa grátis|Também se diz "Chef's special".
+4|O que é "a slice of cake"?|Uma fatia de bolo|Um bolo inteiro|Um pedaço de pão|Um copo de suco|"Slice" significa fatia.
+4|Qual frase é adequada para reclamar educadamente de um prato frio?|Excuse me, my food is cold. Could you heat it up, please?|Hey, this is bad, take it.|Cold food! I want money.|My food is very hot, thanks.|"Excuse me" chama a atenção do garçom com educação.
+4|O que significa "I'm allergic to peanuts"?|Sou alérgico a amendoim|Adoro amendoim|Quero amendoim extra|Não conheço amendoim|"Peanut" é amendoim; "nut" designa nozes e castanhas em geral.
+5|O que significa "sunny side up" ao pedir ovos?|Ovo frito com a gema para cima, sem virar|Ovo mexido|Ovo cozido|Ovo virado e bem passado|"Over easy" é frito dos dois lados com a gema mole.
+5|O que é "BYOB" num restaurante?|"Bring your own bottle": traga sua própria bebida|Bebidas grátis|Proibido beber|Compre um e leve outro|Alguns locais cobram uma taxa de rolha ("corkage fee").
+5|O que é "zucchini" (EUA) ou "courgette" (Reino Unido)?|Abobrinha|Pepino|Berinjela|Cenoura|"Eggplant" (EUA) ou "aubergine" (Reino Unido) é berinjela.
+5|O que significa "à la carte" num cardápio em inglês?|Pratos escolhidos e pagos separadamente|Prato do dia com preço fixo|Comida para viagem|Rodízio|É uma expressão francesa usada em inglês.
+5|O que é "prix fixe" ou "set menu"?|Menu com preço fixo e pratos predefinidos|Cardápio infantil|Comida congelada|Lista de bebidas|Costuma incluir entrada, prato principal e sobremesa.
+5|O que significa "on the rocks" ao pedir uma bebida?|Com gelo|Sem gelo|Quente|Com limão|"Neat" ou "straight up" pode indicar sem gelo.
+5|O que é "a doggy bag"?|Embalagem para levar as sobras da refeição|Comida para cachorros|Sacola de compras|Lixo do restaurante|Hoje é comum pedir "a to-go box".
+5|O que é "cilantro" nos EUA (ou "coriander", no Reino Unido)?|Coentro|Salsinha|Cebolinha|Hortelã|"Parsley" é salsinha.
+5|O que significa "Would you like to start with some drinks?"|Gostariam de começar com algumas bebidas?|Vocês querem a conta?|Querem sobremesa?|Já escolheram o prato principal?|É uma das primeiras perguntas do garçom.
+5|O que é "poached egg"?|Ovo pochê, cozido em água quente sem a casca|Ovo frito|Ovo mexido|Ovo cru|"Poach" também significa caçar ilegalmente.

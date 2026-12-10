@@ -1,0 +1,51 @@
+#TEMA Como entender palavras desconhecidas pelas pistas de um texto curto
+1|"I was so thirsty that I drank three glasses of water." O que significa "thirsty"?|Com sede|Com fome|Com sono|Com frio|A pista é "drank three glasses of water".
+1|"She was starving, so she ate two sandwiches." O que significa "starving"?|Faminta|Cansada|Feliz|Doente|A pista é "ate two sandwiches".
+1|"It was freezing outside, so I wore a heavy coat." O que significa "freezing"?|Muito frio|Muito quente|Chuvoso|Ventando pouco|A pista é "heavy coat" (casaco pesado).
+1|"He laughed so hard at the joke that he cried." O que significa "laughed"?|Riu|Gritou|Dormiu|Correu|A pista é "joke" (piada).
+1|"The baby was asleep, so we spoke quietly." O que significa "quietly"?|Baixinho, em silêncio|Rapidamente|Em voz alta|Com raiva|A pista é que o bebê dormia.
+1|"I'm exhausted. I worked for 14 hours today." O que significa "exhausted"?|Exausto|Animado|Atrasado|Entediado|A pista é "worked for 14 hours".
+1|"The room was dark, so I turned on the light." O que significa "dark"?|Escuro|Limpo|Grande|Frio|A pista é "turned on the light".
+1|"The soup was too hot, so I waited for it to cool down." O que significa "cool down"?|Esfriar|Esquentar|Acabar|Engrossar|A pista é "too hot".
+1|"My grandmother is ninety, but she is very healthy." O que significa "healthy"?|Saudável|Doente|Rica|Triste|A palavra "but" indica contraste com a idade avançada.
+1|"Please be careful. The floor is slippery." O que significa "slippery"?|Escorregadio|Seco|Quebrado|Limpo|A pista é "be careful" e o contexto de piso.
+2|"The test was a piece of cake. Everybody got an A." O que significa "a piece of cake" aqui?|Muito fácil|Muito difícil|Um pedaço de bolo|Uma festa|A pista é que todos tiraram nota máxima.
+2|"He was furious when he saw his car was scratched." O que significa "furious"?|Furioso|Feliz|Surpreso|Calmo|A pista é o carro arranhado.
+2|"The store was crowded. There were hundreds of people inside." O que significa "crowded"?|Lotado|Vazio|Fechado|Limpo|A pista é "hundreds of people".
+2|"Unlike his brother, who is very shy, Tom loves talking to strangers." O que significa "shy"?|Tímido|Extrovertido|Alto|Esperto|"Unlike" indica oposição a quem gosta de falar com estranhos.
+2|"The movie was so boring that I fell asleep." O que significa "boring"?|Chato, entediante|Assustador|Engraçado|Emocionante|A pista é "fell asleep".
+2|"She whispered the secret into my ear." O que significa "whispered"?|Sussurrou|Gritou|Escreveu|Esqueceu|A pista é "into my ear" e "secret".
+2|"The old bridge was unsafe, so the city closed it." O que significa "unsafe"?|Inseguro, perigoso|Bonito|Novo|Pequeno|O prefixo "un-" indica negação de "safe".
+2|"After the long hike, my legs were sore." O que significa "sore"?|Doloridas|Fortes|Molhadas|Curtas|A pista é "long hike" (longa caminhada).
+2|"The kitchen was filthy: dirty dishes everywhere and food on the floor." O que significa "filthy"?|Imundo|Organizado|Moderno|Pequeno|Os dois-pontos introduzem a explicação.
+2|"I couldn't hear the teacher because the room was very noisy." O que significa "noisy"?|Barulhento|Silencioso|Quente|Escuro|A pista é "couldn't hear".
+3|"The worker was injured, so he went to the hospital." O que significa "injured"?|Ferido|Demitido|Promovido|Atrasado|A pista é "went to the hospital".
+3|"The instructions were vague, so nobody knew exactly what to do." O que significa "vague"?|Vagas, pouco claras|Detalhadas|Escritas|Longas|A pista é "nobody knew exactly".
+3|"Instead of buying a new phone, he decided to repair the old one." O que significa "repair"?|Consertar|Vender|Jogar fora|Pintar|"Instead of" indica uma alternativa a comprar um novo.
+3|"The CEO was reluctant to sign the contract; she wanted more time to think." O que significa "reluctant"?|Relutante, hesitante|Ansiosa|Feliz|Obrigada|A pista é "wanted more time".
+3|"The streets were deserted at 3 a.m.; not a single person was outside." O que significa "deserted"?|Desertas, vazias|Iluminadas|Molhadas|Perigosas|A explicação vem depois do ponto e vírgula.
+3|"He is extremely punctual. He has never been late in ten years." O que significa "punctual"?|Pontual|Pontudo|Atrasado|Organizado|A pista é "never been late".
+3|"The fire spread rapidly, and in minutes the whole building was burning." O que significa "rapidly"?|Rapidamente|Lentamente|Raramente|Parcialmente|A pista é "in minutes".
+3|"Hazardous materials, such as acids and solvents, must be stored safely." O que significa "hazardous"?|Perigosos|Baratos|Raros|Líquidos|"Such as" traz exemplos que ajudam a entender.
+3|"She is fluent in three languages: English, Spanish, and French." O que significa "fluent"?|Fluente|Iniciante|Tradutora|Professora|A pista é "three languages".
+3|"The ladder was unstable and wobbled every time he moved." O que significa "wobbled"?|Balançava|Quebrava|Subia|Brilhava|A pista é "unstable".
+4|"Despite the heavy rain, the match went ahead as planned." O que significa "despite"?|Apesar de|Por causa de|Depois de|Antes de|Indica contraste: o jogo aconteceu mesmo com chuva.
+4|"The machine is obsolete; nobody makes parts for it anymore." O que significa "obsolete"?|Obsoleta, ultrapassada|Nova|Cara|Perigosa|A pista é "nobody makes parts for it anymore".
+4|"The company decided to postpone the meeting until next week." O que significa "postpone"?|Adiar|Cancelar|Antecipar|Gravar|A pista é "until next week".
+4|"Wear gloves to avoid skin contact with the chemical, which is an irritant." O que significa "irritant"?|Irritante (substância que agride a pele)|Tóxico apenas se ingerido|Inofensivo|Inflamável|A pista é o uso de luvas e "skin contact".
+4|"The manager's explanation was so concise that it took only one minute." O que significa "concise"?|Concisa, breve|Confusa|Detalhada demais|Engraçada|A pista é "only one minute".
+4|"Ventilation is essential in confined spaces because toxic gases can accumulate." O que significa "accumulate"?|Acumular-se|Desaparecer|Esfriar|Explodir|A pista é "ventilation is essential".
+4|"He's very frugal: he never spends money on things he doesn't need." O que significa "frugal"?|Econômico, poupador|Generoso|Pobre|Esbanjador|Os dois-pontos introduzem a definição.
+4|"The noise was deafening; we had to shout to hear each other." O que significa "deafening"?|Ensurdecedor|Suave|Distante|Agradável|A pista é "had to shout".
+4|"Many employees were skeptical about the new system, but it worked perfectly." O que significa "skeptical"?|Céticos, desconfiados|Animados|Treinados|Contratados|O "but" mostra que a dúvida não se confirmou.
+4|"After the inspection, the auditor recommended several improvements." O que significa "improvements"?|Melhorias|Multas|Elogios|Demissões|O verbo "improve" significa melhorar.
+5|"The evidence was inconclusive, so the investigation continued." O que significa "inconclusive"?|Inconclusiva, insuficiente para concluir|Definitiva|Falsa|Secreta|O prefixo "in-" e a investigação continuar indicam falta de conclusão.
+5|"The new procedure will mitigate the risk of falls, though it cannot eliminate it completely." O que significa "mitigate"?|Atenuar, reduzir|Eliminar totalmente|Aumentar|Ignorar|"Though it cannot eliminate" mostra que se trata de redução.
+5|"His remarks were ambiguous; some people thought he agreed, others thought he disagreed." O que significa "ambiguous"?|Ambíguas, com mais de um sentido|Claras|Ofensivas|Longas|A pista é a interpretação dividida.
+5|"The symptoms were mild at first but became severe within hours." O que significa "mild"?|Leves, brandos|Graves|Raros|Contagiosos|O "but" contrapõe "mild" a "severe".
+5|"Compliance with the regulations is mandatory, not optional." O que significa "mandatory"?|Obrigatório|Opcional|Recomendado|Proibido|A oposição com "not optional" esclarece o sentido.
+5|"The workers were exposed to excessive noise, which eventually impaired their hearing." O que significa "impaired"?|Prejudicou, danificou|Melhorou|Protegeu|Testou|O contexto de exposição a ruído excessivo indica dano à audição.
+5|"The data was scarce, so the researchers could draw only tentative conclusions." O que significa "scarce"?|Escassos|Abundantes|Precisos|Antigos|Poucos dados permitem só conclusões provisórias.
+5|"The leak was negligible: only a few drops per hour." O que significa "negligible"?|Insignificante, desprezível|Negligente|Enorme|Perigoso|Falso cognato parcial: não significa "negligente".
+5|"The two reports were consistent with each other; neither contradicted the other." O que significa "consistent" aqui?|Coerentes, compatíveis|Consistentes no sentido de espessos|Repetidos|Contraditórios|A pista é "neither contradicted the other".
+5|"The witness's account was corroborated by video footage." O que significa "corroborated"?|Confirmado, comprovado|Contestado|Apagado|Exagerado|O vídeo serve de prova que confirma o relato.

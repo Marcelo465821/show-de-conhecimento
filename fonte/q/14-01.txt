@@ -1,0 +1,51 @@
+#TEMA Como se apresentar e fazer perguntas básicas
+1|Como se diz "Olá, meu nome é Ana" em inglês?|Hello, my name is Ana.|Hello, I name is Ana.|Hello, my name are Ana.|Hello, me name Ana.|"My name is" é a forma padrão de dizer o próprio nome.
+1|Qual é a pergunta usada para saber o nome de alguém?|What's your name?|Where's your name?|How's your name?|Who your name?|"What's" é a contração de "What is".
+1|Como se responde "Tudo bem, obrigado" a "How are you?"?|I'm fine, thank you.|I'm fine, please.|I fine, thanks you.|I'm thank, fine.|Também se ouve "I'm good, thanks".
+1|O que significa "Nice to meet you"?|Prazer em conhecê-lo(a)|Até logo|Bom dia|Com licença|É dito quando se conhece alguém pela primeira vez.
+1|Qual pergunta serve para saber de onde a pessoa é?|Where are you from?|What are you from?|When are you from?|Who are you from?|Resposta possível: "I'm from Brazil".
+1|Como se diz "Eu sou brasileiro" em inglês?|I'm Brazilian.|I'm brazilian man.|I Brazilian.|I'm from Brazilian.|Nacionalidades sempre começam com letra maiúscula em inglês.
+1|Qual é a tradução de "Good morning"?|Bom dia|Boa noite|Boa tarde|Bem-vindo|"Good afternoon" é boa tarde e "Good evening", boa noite ao chegar.
+1|Qual pergunta serve para saber a idade de alguém?|How old are you?|How many are you?|What old are you?|How years you have?|Em inglês, usa-se o verbo "to be" para a idade: "I am 30 years old".
+1|Como se diz "Tchau, até mais tarde" em inglês?|Bye, see you later!|Hello, see you!|Bye, look you after!|Good, see later!|"See you" é uma despedida informal muito comum.
+1|Qual é a forma correta de dizer "Eu tenho 25 anos"?|I'm 25 years old.|I have 25 years.|I have 25 years old.|I'm 25 years.|Erro comum de falantes de português é usar "have" para idade.
+2|Qual pergunta serve para saber a profissão de alguém?|What do you do?|What do you make?|How do you work?|What are you doing?|"What are you doing?" pergunta o que a pessoa está fazendo agora.
+2|Como se diz "Eu sou engenheiro" em inglês?|I'm an engineer.|I'm engineer.|I'm a engineer.|I engineer.|Antes de profissões no singular usa-se "a" ou "an"; "an" antes de som de vogal.
+2|Qual é a resposta adequada para "Thank you"?|You're welcome.|You're thanks.|Of nothing.|Welcome you.|"Of nothing" é tradução literal errada de "de nada".
+2|Como se pede para alguém repetir algo de forma educada?|Could you repeat that, please?|Repeat you that?|You can again?|Say more one time?|"Sorry?" ou "Pardon?" também são usados.
+2|Qual pergunta serve para saber onde a pessoa mora?|Where do you live?|Where you live?|Where are you live?|Where does you live?|Com "you", o auxiliar é "do".
+2|Como se diz "Desculpe, não entendo" em inglês?|Sorry, I don't understand.|Sorry, I no understand.|Sorry, I not understand.|Sorry, I doesn't understand.|A negação no presente usa "don't" ou "doesn't".
+2|Como se pergunta "Você fala português?"|Do you speak Portuguese?|You speak Portuguese?|Are you speak Portuguese?|Does you speak Portuguese?|A forma sem auxiliar é informal e só funciona pela entonação.
+2|Qual é a resposta curta correta para "Are you married?" se a pessoa não é casada?|No, I'm not.|No, I don't.|No, I amn't.|No, I isn't.|A resposta curta repete o verbo da pergunta.
+2|O que significa "How do you spell your name?"|Como se soletra o seu nome?|Como se pronuncia o seu nome?|Qual é o seu apelido?|Você gosta do seu nome?|É muito usado em hotéis e atendimentos por telefone.
+2|Como se apresenta outra pessoa: "Esta é minha esposa, Maria"?|This is my wife, Maria.|He is my wife, Maria.|These is my wife, Maria.|That are my wife, Maria.|"This is..." é a forma comum de apresentar alguém.
+3|Qual pergunta é mais educada para pedir algo?|Could you help me, please?|Help me!|You help me?|Give me help now.|"Could" deixa o pedido mais cortês.
+3|Qual é a diferença entre "How are you?" e "How old are you?"?|A primeira pergunta como a pessoa está; a segunda, a idade|São iguais|A primeira pergunta a idade; a segunda, o nome|Ambas perguntam a profissão|"Old" significa velho, idoso.
+3|O que se responde, em geral, a "What's up?" numa conversa informal?|Not much. / Nothing much.|I'm up.|Yes, I am.|My name is up.|É uma saudação informal, como "E aí?".
+3|Qual palavra interrogativa completa: "___ is your birthday?" ("Quando é seu aniversário?")|When|Where|Who|Why|"When" pergunta sobre tempo.
+3|Qual palavra interrogativa completa: "___ is your favorite singer?" ("Quem é seu cantor favorito?")|Who|What|Which|Whose|"Who" pergunta sobre pessoas.
+3|Qual é a pergunta correta para "Quantos irmãos você tem?"|How many brothers and sisters do you have?|How much brothers you have?|How many brothers you has?|What many brothers do you have?|"How many" é usado com substantivos contáveis.
+3|Qual é a forma correta da pergunta "Ela é professora?"|Is she a teacher?|Does she a teacher?|She is teacher?|Is she teacher?|Com o verbo "to be", invertem-se sujeito e verbo.
+3|Como se diz "Prazer em conhecê-lo também" respondendo a "Nice to meet you"?|Nice to meet you too.|Nice to meet you also me.|Me too nice.|Also you.|Também se responde "Likewise".
+3|O que significa "Where do you work?"|Onde você trabalha?|Quando você trabalha?|Por que você trabalha?|Com quem você trabalha?|Resposta possível: "I work at a hospital".
+3|Qual palavra completa: "Can I ___ you a question?" ("Posso lhe fazer uma pergunta?")|ask|make|do|say|Em inglês, perguntas são "asked", não "made".
+4|Qual é a pergunta correta para "Há quanto tempo você mora aqui?"|How long have you lived here?|How much time you live here?|How long do you live here since?|When long you live here?|Usa-se o present perfect para algo que começou no passado e continua.
+4|Qual é a forma correta de perguntar "O que ele faz?" (profissão)?|What does he do?|What do he do?|What does he does?|What he does?|Com "he/she/it", o auxiliar é "does" e o verbo fica no infinitivo.
+4|Qual é a pergunta indireta e mais formal para "Onde fica o banheiro?"|Could you tell me where the restroom is?|Could you tell me where is the restroom?|Tell me where restroom?|Where the restroom is?|Na pergunta indireta, o verbo vai depois do sujeito.
+4|Qual é a melhor tradução de "Pleased to meet you"?|Muito prazer em conhecê-lo(a)|Por favor, encontre-me|Fico feliz em comer com você|Prazer em revê-lo|É uma forma um pouco mais formal que "Nice to meet you".
+4|Qual "tag question" completa: "You're from Brazil, ___?"|aren't you|don't you|isn't it|are you|A tag usa o mesmo verbo, em forma negativa se a frase é afirmativa.
+4|Qual frase está correta para falar do estado civil?|I'm single.|I have single.|I'm alone married.|I do single.|"Single" é solteiro; "married", casado; "divorced", divorciado.
+4|O que significa "What do you do for a living?"|O que você faz para ganhar a vida?|Onde você vive?|Você gosta de viver aqui?|O que você faz no tempo livre?|É uma forma de perguntar a profissão.
+4|Qual é a resposta educada para "Do you mind if I sit here?" quando se permite?|No, not at all. Go ahead.|Yes, please sit.|Yes, I mind.|No, I mind.|"Mind" significa "se importar"; logo "No" significa permissão.
+4|Qual é a forma correta de dizer "Moro no Brasil há dez anos"?|I've lived in Brazil for ten years.|I live in Brazil since ten years.|I'm living in Brazil for ten years ago.|I lived in Brazil since ten years.|"For" indica duração; "since", o ponto de início.
+4|Qual saudação é adequada para um e-mail formal a alguém cujo nome você não sabe?|Dear Sir or Madam,|Hey guys,|Hi buddy,|Yo,|Em e-mails formais, "Dear" abre a mensagem.
+5|Qual é a pergunta correta para saber quem ligou?|Who called you?|Who did call you?|Who did you called?|Whom called you?|Quando "who" é o sujeito, não se usa o auxiliar "did".
+5|Qual é a diferença entre "Who did you call?" e "Who called you?"?|A primeira pergunta para quem você ligou; a segunda, quem ligou para você|São iguais|A primeira é presente; a segunda, futuro|A segunda está errada|A posição do "who" como sujeito ou objeto muda o sentido.
+5|Qual é a pergunta correta para "Com quem você mora?"|Who do you live with?|With who you live?|Who you live with?|Whom you live?|Em inglês, a preposição costuma ir para o fim da pergunta.
+5|Qual é o significado da expressão "Long time no see!"?|Quanto tempo não nos vemos!|Não consigo ver de longe|Faz pouco tempo|Até logo|É uma expressão informal de reencontro.
+5|Qual resposta é adequada a "How do you do?" numa apresentação formal britânica tradicional?|How do you do?|I do well, thanks.|I'm doing homework.|Yes, I do.|É uma saudação formal; responde-se com a mesma frase.
+5|Qual frase está correta para dizer o que alguém faz no momento?|She's working from home today.|She works from home today now.|She is work from home today.|She working from home today.|O present continuous usa "to be" + verbo com "-ing".
+5|Qual é a tradução de "What brings you here?"|O que traz você aqui?|O que você trouxe?|Quem trouxe você aqui?|Traga isso aqui|É uma pergunta comum para saber o motivo de uma visita.
+5|Qual "tag question" completa: "She doesn't speak English, ___?"|does she|doesn't she|is she|isn't she|Se a frase é negativa, a tag é afirmativa.
+5|Qual frase está correta em inglês formal?|May I introduce myself? I'm the new safety engineer.|Can I me introduce?|I introduce me myself.|Let me introducing myself.|"May I" é uma forma formal de pedir permissão.
+5|Qual é a forma correta de perguntar, de modo indireto, "Você sabe onde ela trabalha?"|Do you know where she works?|Do you know where does she work?|Do you know where she does work?|You know where she work?|Em perguntas indiretas não se usa o auxiliar "does" depois do "where".

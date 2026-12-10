@@ -1,0 +1,51 @@
+#TEMA Dias da semana, meses e como dizer as horas
+1|Como se diz "segunda-feira" em inglês?|Monday|Sunday|Tuesday|Friday|O nome vem de "Moon day", dia da Lua.
+1|Como se diz "domingo" em inglês?|Sunday|Saturday|Monday|Thursday|Vem de "Sun day", dia do Sol.
+1|Como se diz "sexta-feira" em inglês?|Friday|Thursday|Saturday|Wednesday|O nome é associado à deusa nórdica Frigg.
+1|Qual é o mês de "janeiro" em inglês?|January|June|July|Junuary|Os meses sempre começam com letra maiúscula em inglês.
+1|Qual é o mês de "dezembro" em inglês?|December|November|Decimber|September|Vem do latim "decem", dez, por ter sido o décimo mês do calendário romano antigo.
+1|O que significa "It's three o'clock"?|São três horas em ponto|São três e meia|São três e quinze|Faltam três minutos|"O'clock" é usado para horas exatas.
+1|Qual pergunta serve para saber as horas?|What time is it?|How time is it?|What hour it is?|Where is the time?|Também se pergunta "Do you have the time?".
+1|Como se diz "sábado" em inglês?|Saturday|Sunday|Thursday|Tuesday|O nome vem do deus romano Saturno.
+1|O que significa "weekend"?|Fim de semana|Dia útil|Semana que vem|Feriado|É formado por "week" (semana) e "end" (fim).
+1|Qual é o mês de "maio" em inglês?|May|March|Mary|Mai|"March" é março.
+2|O que significa "half past seven"?|Sete e meia|Seis e meia|Sete e quinze|Quinze para as sete|"Half past" significa "meia hora depois de".
+2|O que significa "a quarter to nine"?|Quinze para as nove (8h45)|Nove e quinze|Nove e meia|Oito e quinze|"To" indica quanto falta para a hora.
+2|O que significa "a quarter past ten"?|Dez e quinze|Quinze para as dez|Dez e meia|Onze e quinze|"Past" indica minutos depois da hora.
+2|Qual é o significado de "a.m."?|Antes do meio-dia|Depois do meio-dia|À meia-noite|Ao meio-dia em ponto|Vem do latim "ante meridiem".
+2|Qual preposição se usa com dias da semana: "___ Monday"?|on|in|at|to|"On" é usado com dias e datas.
+2|Qual preposição se usa com meses: "___ July"?|in|on|at|to|"In" é usado com meses, anos e estações.
+2|Qual preposição se usa com horas: "___ 8 o'clock"?|at|on|in|to|"At" é usado com horários.
+2|Como se diz "quarta-feira" em inglês?|Wednesday|Thursday|Tuesday|Wenesday|A pronúncia é "uénzdei"; o primeiro "d" é mudo.
+2|Qual é o mês de "agosto" em inglês?|August|Augustus|October|April|Homenageia o imperador Augusto.
+2|O que significa "tomorrow"?|Amanhã|Ontem|Hoje|Depois de amanhã|"Yesterday" é ontem e "today", hoje.
+3|Como se escreve "15:30" em inglês falado de forma comum?|Half past three (3:30 p.m.)|Fifteen past half|Half to three|Three and a half o'clock|Em inglês do dia a dia usa-se o relógio de 12 horas.
+3|O que significa "noon"?|Meio-dia|Meia-noite|Tarde|Manhã|"Midnight" é meia-noite.
+3|Como se diz "terça-feira" em inglês?|Tuesday|Thursday|Wednesday|Tusday|É associada a Tyr, deus nórdico da guerra.
+3|Como se diz "quinta-feira" em inglês?|Thursday|Tuesday|Thirsday|Friday|É associada a Thor, deus nórdico do trovão.
+3|Como se lê a data "July 4th" em inglês americano?|July fourth|July four|Four July|July the four|Datas usam números ordinais.
+3|Qual é o ordinal de "três" em inglês?|third|threeth|thirth|threed|Os primeiros ordinais são first, second, third.
+3|O que significa "the day after tomorrow"?|Depois de amanhã|Anteontem|Daqui a uma semana|Amanhã de manhã|"The day before yesterday" é anteontem.
+3|Como se diz "10h10" de forma comum em inglês?|Ten past ten|Ten to ten|Ten and ten past|Half past ten|"Past" indica minutos depois da hora cheia.
+3|Qual é a diferença entre "p.m." e "a.m."?|p.m. é depois do meio-dia; a.m. é antes|p.m. é de manhã; a.m. é de tarde|São iguais|p.m. é só para a meia-noite|"P.m." vem de "post meridiem".
+3|Como se diz "fevereiro" em inglês?|February|Febuary|Fevereiro|Februar|Muitos nativos pronunciam sem o primeiro "r".
+4|Como se escreve a data 05/03/2026 no padrão americano, se significa 5 de março?|03/05/2026|05/03/2026|2026/05/03|03/2026/05|Nos EUA o mês vem antes do dia; no Reino Unido, o dia vem primeiro.
+4|O que significa "fortnight", usado no inglês britânico?|Período de duas semanas|Quarenta noites|Fim de semana prolongado|Mês inteiro|Vem de "fourteen nights".
+4|Qual frase está correta?|The meeting is on Friday at 9 a.m.|The meeting is in Friday on 9 a.m.|The meeting is at Friday in 9 a.m.|The meeting is on Friday in 9 a.m.|"On" para o dia e "at" para a hora.
+4|Qual frase está correta para "Nasci em 1985"?|I was born in 1985.|I born in 1985.|I was born on 1985.|I am born in 1985.|"Born" vem com "was/were" e anos usam "in".
+4|Qual frase está correta para "Nasci em 12 de maio"?|I was born on May 12th.|I was born in May 12th.|I was born at May 12th.|I born on May 12th.|Datas completas usam "on".
+4|O que significa "It's twenty to six"?|São vinte para as seis (5h40)|São seis e vinte|São cinco e vinte|São vinte e seis|"To" indica o que falta para a hora seguinte.
+4|Como se lê o ano 2026 em inglês?|Twenty twenty-six (ou two thousand twenty-six)|Two zero two six|Twenty hundred six|Two thousands and twenty six|A forma "twenty twenty-six" é a mais comum na fala.
+4|Qual é o significado de "business days"?|Dias úteis|Feriados|Fins de semana|Dias de festa|Prazos como "5 business days" excluem sábados, domingos e feriados.
+4|O que significa a expressão "in an hour"?|Daqui a uma hora|Por uma hora|Há uma hora|A cada hora|"An hour ago" significa "há uma hora".
+4|Qual frase usa corretamente "every other day"?|I go to the gym every other day.|I go to the gym every others day.|I go to the gym other every day.|I go every day other to the gym.|Significa "dia sim, dia não".
+5|Como se diz "meia-noite e quinze" em inglês?|A quarter past midnight (12:15 a.m.)|A quarter to midnight|Midday and fifteen|Half past twelve p.m.|Nos EUA, 12:15 a.m. indica o início do dia.
+5|Por que "12 p.m." pode causar confusão?|Porque significa meio-dia, mas muitas pessoas confundem com meia-noite|Porque não existe|Porque é usado só no Reino Unido|Porque significa uma hora da tarde|Para evitar dúvida, usa-se "noon" ou "midnight".
+5|Qual é o horário indicado por "a quarter to midnight"?|23h45|0h15|12h45|0h45|Faltam quinze minutos para a meia-noite.
+5|Qual é a origem do nome "Wednesday"?|Woden (Odin), deus germânico|Saturno, deus romano|O Sol|A Lua|Era o "dia de Woden".
+5|Qual frase está correta para combinar um horário aproximado?|Let's meet at around seven.|Let's meet in around seven.|Let's meet on around seven.|Let's meet around at on seven.|"Around" significa "por volta de".
+5|O que significa "the 31st of December" no inglês britânico?|31 de dezembro|1º de dezembro|3 de dezembro|13 de dezembro|No Reino Unido é comum dizer "the" + ordinal + "of" + mês.
+5|Qual frase está correta para falar de prazo?|The report is due by Friday.|The report is due in Friday.|The report is due at Friday.|The report due Friday by.|"By" indica "até" uma data limite.
+5|Qual é a diferença entre "on time" e "in time"?|"On time" é pontual, no horário; "in time" é a tempo, antes que seja tarde|São iguais|"In time" é atrasado|"On time" é antecipado|"The train was on time" e "We arrived in time to catch it".
+5|O que significa "Leap year"?|Ano bissexto|Ano-novo|Ano fiscal|Ano letivo|Fevereiro tem 29 dias num "leap year".
+5|O que significa "daylight saving time"?|Horário de verão|Hora do almoço|Horário comercial|Fuso horário|É chamado de "summer time" no Reino Unido.

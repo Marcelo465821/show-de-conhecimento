@@ -1,0 +1,51 @@
+#TEMA Rotinas e hábitos com o simple present
+1|Qual frase está correta no simple present?|I wake up at 6 a.m. every day.|I wakes up at 6 a.m. every day.|I waking up at 6 a.m. every day.|I am wake up at 6 a.m. every day.|O simple present expressa hábitos e rotinas.
+1|Qual frase está correta?|She works in an office.|She work in an office.|She working in an office.|She works at an office yesterday.|Com "he/she/it", acrescenta-se "-s" ao verbo.
+1|Qual é a forma correta do verbo "go" com "he"?|He goes|He go|He gos|He going|Verbos terminados em "o" recebem "-es".
+1|Qual é a forma correta do verbo "have" com "she"?|She has|She haves|She have|She hass|"Have" é irregular na terceira pessoa.
+1|O que significa "I usually have breakfast at home"?|Eu geralmente tomo café da manhã em casa|Eu nunca tomo café em casa|Eu tomei café em casa ontem|Eu vou tomar café em casa|"Usually" significa geralmente.
+1|Qual advérbio significa "sempre"?|always|never|sometimes|rarely|Fica antes do verbo principal: "I always walk to work".
+1|Qual advérbio significa "nunca"?|never|always|often|usually|"I never drink coffee at night".
+1|Qual frase negativa está correta?|I don't like coffee.|I no like coffee.|I not like coffee.|I doesn't like coffee.|Com "I/you/we/they", usa-se "don't".
+1|Qual frase negativa está correta?|He doesn't eat meat.|He don't eat meat.|He doesn't eats meat.|He not eat meat.|Com "doesn't", o verbo volta à forma básica, sem "-s".
+1|O que significa "I go to bed at 11 p.m."?|Eu vou para a cama às 23h|Eu acordo às 23h|Eu arrumo a cama às 23h|Eu fui dormir às 23h|"Go to bed" é ir dormir.
+2|Qual é a pergunta correta no simple present?|Do you work on Saturdays?|Are you work on Saturdays?|Does you work on Saturdays?|You works on Saturdays?|Perguntas usam o auxiliar "do" ou "does".
+2|Qual é a pergunta correta?|Does she drive to work?|Do she drive to work?|Does she drives to work?|She does drive to work?|Com "does", o verbo fica sem "-s".
+2|Qual é a forma correta de "watch" com "he"?|He watches|He watchs|He watch|He watchies|Verbos terminados em "ch", "sh", "s", "x" recebem "-es".
+2|Qual é a forma correta de "study" com "she"?|She studies|She studys|She studyes|She study|Consoante + "y" vira "-ies".
+2|Qual é a forma correta de "play" com "he"?|He plays|He plaies|He playes|He play|Vogal + "y" recebe só "-s".
+2|O que significa "sometimes"?|Às vezes|Sempre|Nunca|Frequentemente|"I sometimes work from home".
+2|O que significa "often"?|Frequentemente|Raramente|Nunca|Uma vez|Também se pronuncia com o "t" mudo.
+2|Qual é a posição correta do advérbio de frequência?|She is always late.|She always is late.|Always she late is.|She is late always is.|Com o verbo "to be", o advérbio vem depois dele.
+2|O que significa "How often do you exercise?"|Com que frequência você se exercita?|Quanto tempo você se exercita?|Onde você se exercita?|Por que você se exercita?|Resposta possível: "Three times a week".
+2|O que significa "twice a week"?|Duas vezes por semana|Duas semanas|Uma vez por semana|A cada duas semanas|"Once" é uma vez e "twice", duas vezes.
+3|Qual frase descreve uma verdade geral no simple present?|Water boils at 100 °C at sea level.|Water is boiling at 100 °C always.|Water boiled at 100 °C.|Water will boiling at 100 °C.|O simple present também é usado para fatos científicos.
+3|Qual frase está correta?|My brother doesn't live with us.|My brother don't live with us.|My brother not lives with us.|My brother doesn't lives with us.|"My brother" equivale a "he".
+3|Qual frase está correta?|What time does the store open?|What time do the store open?|What time does the store opens?|What time the store opens?|"The store" equivale a "it".
+3|Qual é a resposta curta para "Does he speak English?" se ele fala?|Yes, he does.|Yes, he speaks.|Yes, he is.|Yes, he do.|A resposta curta repete o auxiliar.
+3|O que significa "I take the bus to work"?|Eu pego o ônibus para o trabalho|Eu levo o ônibus para consertar|Eu trabalho no ônibus|Eu perdi o ônibus|"Take" é usado para meios de transporte.
+3|Qual frase está correta para falar de horários fixos, como de trens?|The train leaves at 7:15.|The train is leave at 7:15.|The train leaving at 7:15.|The train leaved at 7:15.|O simple present também indica horários programados.
+3|Qual é a ordem correta dos advérbios do mais frequente ao menos frequente?|always, usually, often, sometimes, rarely, never|never, rarely, sometimes, often, usually, always|often, always, never, usually|sometimes, always, never, rarely|É uma escala útil para descrever rotinas.
+3|O que significa "I do the dishes after dinner"?|Eu lavo a louça depois do jantar|Eu faço pratos para o jantar|Eu compro pratos|Eu sirvo o jantar|"Do the dishes" é uma expressão fixa.
+3|Qual frase está correta?|They don't have lunch at the office.|They doesn't have lunch at the office.|They don't has lunch at the office.|They not have lunch at the office.|"They" usa "don't".
+3|O que significa "She rarely eats out"?|Ela raramente come fora|Ela come fora sempre|Ela come fora ao ar livre|Ela nunca come em casa|"Eat out" é comer fora de casa, em restaurantes.
+4|Qual frase usa corretamente o simple present?|The safety inspection takes place every Monday.|The safety inspection is take place every Monday.|The safety inspection taking place every Monday.|The safety inspection take place every Monday.|"Take place" significa acontecer, ocorrer.
+4|Qual é a diferença entre "I work" e "I'm working"?|"I work" indica hábito; "I'm working" indica ação em andamento agora|São iguais|"I work" é passado|"I'm working" é hábito|O present continuous descreve o momento atual.
+4|Qual verbo normalmente não se usa no present continuous por ser de estado?|know|walk|eat|write|Diz-se "I know", e não "I'm knowing".
+4|Qual frase está correta?|Who cooks dinner in your house?|Who does cook dinner in your house?|Who do cooks dinner in your house?|Who cook dinner in your house?|Quando "who" é o sujeito, não se usa "do/does".
+4|O que significa "I'm used to waking up early"?|Estou acostumado a acordar cedo|Eu costumava acordar cedo|Eu uso o despertador|Eu acordo cedo às vezes|"Used to" + verbo significa "costumava", que é diferente.
+4|Qual frase está correta?|He hardly ever watches TV.|He hardly ever watch TV.|He watches hardly ever TV.|Hardly he ever watches TV.|"Hardly ever" significa quase nunca.
+4|Qual frase está correta?|Does your company provide safety training?|Do your company provides safety training?|Does your company provides safety training?|Your company does provides safety training?|"Your company" equivale a "it".
+4|O que significa "I commute to work by train"?|Eu vou e volto do trabalho de trem|Eu trabalho num trem|Eu troquei de emprego|Eu me comunico pelo trem|"Commute" é o deslocamento diário casa-trabalho.
+4|Qual frase está correta para falar de rotina no fim de semana?|On Sundays, we visit my grandparents.|In Sundays, we visit my grandparents.|At Sundays, we visits my grandparents.|On Sundays, we visiting my grandparents.|O "s" em "Sundays" indica um hábito: "aos domingos".
+4|Qual pergunta está correta?|How long does it take you to get to work?|How long it takes you to get to work?|How long do it take you to get to work?|How long does it takes you to get to work?|"It takes" expressa o tempo que algo leva.
+5|Qual frase está correta?|Neither of my brothers smokes.|Neither of my brothers smoke not.|Neither of my brothers don't smoke.|Neither of my brothers do smokes.|Na norma formal, "neither of" concorda no singular.
+5|Qual frase está correta?|Everybody needs a break sometimes.|Everybody need a break sometimes.|Everybody are needing a break sometimes.|Everybody needing a break sometimes.|"Everybody" concorda com o verbo no singular.
+5|Qual frase está correta?|The news is good today.|The news are good today.|The news be good today.|The news is goods today.|"News" é incontável e concorda no singular.
+5|Qual frase está correta?|The police are investigating the accident.|The police is investigating the accident.|The police investigates are the accident.|The police investigating the accident.|"Police" é tratado como plural em inglês.
+5|O que significa "I tend to work late on Fridays"?|Costumo trabalhar até tarde às sextas|Eu atendo até tarde às sextas|Eu tento trabalhar às sextas|Eu odeio trabalhar às sextas|"Tend to" indica tendência ou hábito.
+5|Qual é a forma correta de "fix" com "she"?|She fixes|She fixs|She fixies|She fix|Verbos terminados em "x" recebem "-es".
+5|Qual frase está correta?|My job involves traveling a lot.|My job involves to travel a lot.|My job involve traveling a lot.|My job is involve travel a lot.|Depois de "involve", usa-se verbo com "-ing".
+5|Qual frase está correta para uma rotina no passado que não existe mais?|I used to smoke, but I quit.|I use to smoke, but I quit.|I'm used to smoke, but I quit.|I used smoke, but I quit.|"Used to" indica hábito passado.
+5|Qual frase está correta?|What does "PPE" stand for?|What do "PPE" stands for?|What does "PPE" stands for?|What "PPE" stand for?|"PPE" significa "Personal Protective Equipment" (EPI).
+5|Qual é o significado de "I can't help laughing when he tells jokes"?|Não consigo deixar de rir quando ele conta piadas|Não posso ajudá-lo a rir|Eu rio para ajudá-lo|Não gosto das piadas dele|"Can't help + -ing" significa não conseguir evitar.

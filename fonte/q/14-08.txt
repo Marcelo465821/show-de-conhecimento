@@ -1,0 +1,51 @@
+#TEMA Comparativos e superlativos em frases do cotidiano
+1|Qual é o comparativo de "big"?|bigger|more big|biger|biggest|Dobra-se a consoante final em palavras curtas como "big".
+1|Qual é o superlativo de "tall"?|the tallest|the most tall|the taller|the tallest than|Superlativos curtos recebem "-est".
+1|Qual frase está correta?|My car is faster than your car.|My car is more fast than your car.|My car is fastest than your car.|My car is faster that your car.|Comparativos usam "than".
+1|Qual é o comparativo de "good"?|better|gooder|more good|best|É irregular.
+1|Qual é o superlativo de "good"?|the best|the goodest|the better|the most good|"She is the best student".
+1|Qual é o comparativo de "bad"?|worse|badder|more bad|worst|É irregular.
+1|Qual é o superlativo de "bad"?|the worst|the baddest|the worse|the most bad|"It was the worst day of my life".
+1|Qual é o comparativo de "small"?|smaller|more small|smallest|smaler|"This room is smaller than that one".
+1|Qual é o comparativo de "old"?|older|more old|oldest|olders|"Elder" é usado em alguns contextos familiares.
+1|Qual frase está correta?|Brazil is bigger than Argentina.|Brazil is more big than Argentina.|Brazil is biggest than Argentina.|Brazil is big than Argentina.|O Brasil é o maior país da América do Sul.
+2|Qual é o comparativo de "expensive"?|more expensive|expensiver|expensivest|most expensive|Adjetivos longos usam "more".
+2|Qual é o superlativo de "beautiful"?|the most beautiful|the beautifulest|the more beautiful|the beautifuler|Adjetivos longos usam "the most".
+2|Qual é o comparativo de "easy"?|easier|easyer|more easy|easiest|Consoante + "y" vira "-ier".
+2|Qual é o comparativo de "hot"?|hotter|hoter|more hot|hottest|Dobra-se o "t".
+2|Qual frase está correta?|This is the most important rule.|This is the importantest rule.|This is the more important rule of all.|This is most important rule.|O superlativo leva "the".
+2|Qual é o comparativo de "far"?|farther (ou further)|farer|more far|farthest|"Further" também significa "adicional".
+2|Qual frase expressa igualdade corretamente?|She is as tall as her mother.|She is as tall than her mother.|She is so tall as her mother.|She is tall as as her mother.|"As ... as" indica igualdade.
+2|Qual frase está correta?|My job is not as hard as yours.|My job is not as hard than yours.|My job is not hard as yours.|My job is not as harder as yours.|"Not as ... as" indica inferioridade.
+2|Qual é o superlativo de "happy"?|the happiest|the happyest|the most happy apenas|the happier|"-y" vira "-iest".
+2|Qual frase está correta?|Today is colder than yesterday.|Today is more cold than yesterday.|Today is coldest than yesterday.|Today is colder that yesterday.|"Cold" é curto: recebe "-er".
+3|Qual frase está correta?|It's the tallest building in the city.|It's the tallest building of the city in.|It's the most tall building in the city.|It's tallest building in the city.|Com lugares, o superlativo costuma usar "in".
+3|Qual frase está correta?|The more you practice, the better you get.|More you practice, better you get.|The more you practice, the gooder you get.|The most you practice, the best you get.|Estrutura de proporção: "the + comparativo, the + comparativo".
+3|Qual frase está correta?|Prices are getting higher and higher.|Prices are getting more high and high.|Prices are getting highest and highest.|Prices are getting high and higher.|A repetição do comparativo indica aumento contínuo.
+3|Qual frase está correta?|This exercise is much easier than the last one.|This exercise is very easier than the last one.|This exercise is much more easy than the last one.|This exercise is much easiest than the last one.|"Much" intensifica o comparativo; "very" não.
+3|Qual frase está correta?|He is the oldest of the three brothers.|He is the older of the three brothers.|He is oldest of three brothers the.|He is the most old of the three brothers.|Para três ou mais, usa-se o superlativo.
+3|Qual é o comparativo de "little" (quantidade)?|less|littler|lesser|fewer|"Fewer" é usado com substantivos contáveis.
+3|Qual frase está correta?|There are fewer accidents this year.|There are less accidents this year.|There are lesser accidents this year.|There are few accidents than this year.|Na norma formal, "fewer" é usado com contáveis.
+3|Qual é o superlativo de "far"?|the farthest (ou the furthest)|the farest|the most far|the farther|"The farthest planet".
+3|Qual é o comparativo de "safe"?|safer|more safe apenas|saffer|safest|"Wearing a helmet is safer".
+3|Qual frase está correta?|Which is the cheapest option?|Which is the most cheap option?|Which is the cheaper option of all?|Which is cheapest the option?|"Cheap" é curto: recebe "-est".
+4|Qual frase está correta?|She speaks English more fluently than I do.|She speaks English fluentlier than I do.|She speaks English more fluent than me do.|She speaks English most fluently than I do.|Advérbios terminados em "-ly" usam "more".
+4|Qual frase está correta?|This is by far the best restaurant in town.|This is by far the better restaurant in town.|This is far by the best restaurant in town.|This is the by far best restaurant in town.|"By far" reforça o superlativo.
+4|Qual é o comparativo de "clever"?|cleverer (ou more clever)|cleverest|cleveer|most clever|Alguns adjetivos de duas sílabas aceitam as duas formas.
+4|Qual frase está correta?|It's one of the most dangerous jobs in the world.|It's one of the most dangerous job in the world.|It's one of the more dangerous jobs of world.|It's one the most dangerous jobs in the world.|Depois de "one of the", o substantivo vai para o plural.
+4|Qual frase está correta?|He drives more carefully than his brother.|He drives carefuller than his brother.|He drives more careful than his brother.|He drives most carefully than his brother.|Advérbio: "carefully".
+4|Qual frase está correta?|My new house is twice as big as the old one.|My new house is twice bigger as the old one.|My new house is two times as bigger as the old one.|My new house is twice big than the old one.|"Twice as ... as" significa o dobro.
+4|O que significa "The sooner, the better"?|Quanto antes, melhor|Mais cedo é pior|Tanto faz|Logo será melhor|É uma expressão fixa.
+4|Qual frase está correta?|Nothing is more important than safety.|Nothing is importanter than safety.|Nothing is most important than safety.|Nothing is more importanter than safety.|É também uma frase comum em campanhas de segurança do trabalho.
+4|Qual frase está correta?|She is less experienced than her colleague.|She is less experienceder than her colleague.|She is lesser experienced than her colleague.|She is least experienced than her colleague.|"Less" indica inferioridade.
+4|Qual é o superlativo de "little" (quantidade)?|the least|the littlest|the less|the lesser|"The least you can do".
+5|Qual frase está correta?|He's no taller than his sister.|He's no tall than his sister.|He's not taller as his sister.|He's no tallest than his sister.|"No + comparativo" significa "não mais que".
+5|Qual frase está correta?|The elder of the two sisters is a nurse.|The older of the two sisters are a nurse.|The eldest of the two sisters is a nurse.|The elder sisters of two is a nurse.|Com apenas duas pessoas, usa-se o comparativo, como em "the elder of the two".
+5|Qual é a diferença entre "further" e "farther"?|Ambos indicam distância; "further" também significa adicional ("further information")|São totalmente diferentes|"Farther" significa adicional|"Further" só é usado nos EUA|Muitos falantes usam "further" nos dois sentidos.
+5|Qual frase está correta?|This is the worst-case scenario.|This is the baddest-case scenario.|This is the worse-case scenario.|This is the most bad-case scenario.|"Worst-case scenario" é o pior cenário possível.
+5|Qual frase está correta?|The risk is far greater than we thought.|The risk is very greater than we thought.|The risk is far more great than we thought.|The risk is far greatest than we thought.|"Far" e "much" intensificam comparativos.
+5|Qual é o comparativo de "well" (advérbio)?|better|weller|more well|best|"She sings better than I do".
+5|Qual frase está correta?|Of all the options, this one is the least risky.|Of all the options, this one is the less risky.|Of all the options, this one is the lesser risky.|Of all the options, this one is least the risky.|"The least" é o superlativo de inferioridade.
+5|O que significa "a lesser-known author"?|Um autor menos conhecido|Um autor que conhece pouco|Um autor desconhecido de todos|Um autor mais famoso|"Lesser" é usado antes de substantivos e adjetivos compostos.
+5|Qual frase está correta?|Her latest book is more interesting than her earlier ones.|Her latest book is interestinger than her earlier ones.|Her lastest book is more interesting than her earlier ones.|Her latest book is most interesting than her earlier ones.|"Latest" significa mais recente; "last", último.
+5|Qual frase está correta?|The bigger the company, the more complex the safety program.|Bigger the company, more complex the safety program.|The biggest the company, the most complex the safety program.|The bigger company, the complexer the safety program.|Estrutura de proporção com dois comparativos.
