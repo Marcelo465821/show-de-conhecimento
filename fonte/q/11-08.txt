@@ -1,0 +1,51 @@
+#TEMA Por que ouvimos ecos e como o som se propaga
+1|O que é o eco?|O som refletido que volta e é ouvido separado do som original|Um som muito alto|Um som agudo|O silêncio|Ocorre quando o som bate em obstáculos distantes.
+1|O som consegue se propagar no vácuo do espaço?|Não, pois precisa de um meio material|Sim, mais rápido|Sim, igual ao ar|Só sons agudos|No espaço, uma explosão seria silenciosa.
+1|Qual é a velocidade aproximada do som no ar, a 20 °C?|Cerca de 343 m/s|Cerca de 3.000 m/s|Cerca de 30 m/s|300.000 km/s|Varia com a temperatura do ar.
+1|Em qual meio o som viaja mais rápido?|Nos sólidos, como o aço|No ar|No vácuo|No gás hélio frio|No aço, passa de 5.000 m/s.
+1|Qual animal usa o eco para se orientar e caçar no escuro?|Morcego|Coruja|Gato|Cobra|É a ecolocalização.
+1|Qual unidade mede a frequência do som?|Hertz (Hz)|Decibel (dB)|Metro (m)|Watt (W)|1 Hz é uma vibração por segundo.
+1|Qual unidade se usa para expressar o nível de intensidade do som?|Decibel (dB)|Hertz|Newton|Pascal apenas|O ouvido humano é sensível a uma faixa enorme de intensidades.
+1|O que diferencia um som grave de um agudo?|A frequência: sons agudos têm frequência maior|O volume|A duração|A cor|O apito é agudo; o trovão, grave.
+1|Por que ouvimos eco em cavernas e vales?|As paredes refletem o som de volta|O ar da caverna é diferente|Por magia|Por causa da escuridão|Em salas pequenas, o reflexo se mistura ao som original.
+1|Qual é a faixa aproximada de frequências que o ouvido humano jovem consegue ouvir?|De 20 Hz a 20.000 Hz|De 1 Hz a 100 Hz|De 1.000 Hz a 1 milhão de Hz|Só 440 Hz|Com a idade, perdemos a audição das frequências mais altas.
+2|O que é o ultrassom?|Som com frequência acima de 20.000 Hz, que não ouvimos|Som muito alto|Som muito grave|Som do vácuo|É usado em exames médicos e por morcegos.
+2|O que é o infrassom?|Som com frequência abaixo de 20 Hz|Som muito agudo|Som do espaço|Som de ultrassonografia|Elefantes e baleias usam infrassons.
+2|Qual é a distância mínima aproximada de um obstáculo para se ouvir um eco distinto?|Cerca de 17 metros|Cerca de 1 metro|Cerca de 1 km|Cerca de 100 metros|O ouvido separa sons com intervalo de pelo menos 0,1 s.
+2|Uma pessoa grita diante de um paredão e ouve o eco 2 segundos depois. A que distância está o paredão (som a 340 m/s)?|340 m|680 m|170 m|1.020 m|O som vai e volta: 340 × 2 ÷ 2.
+2|O que é a reverberação?|Prolongamento do som pelas múltiplas reflexões num ambiente fechado|Eco distante e separado|Som cortado|Som no vácuo|Igrejas grandes têm muita reverberação.
+2|Por que estúdios de gravação têm espumas nas paredes?|Para absorver o som e reduzir reflexões|Por decoração|Para esquentar a sala|Para refletir mais o som|O tratamento acústico controla a reverberação.
+2|Como funciona o sonar dos navios?|Emite som na água e mede o tempo do eco para localizar objetos ou o fundo|Usa luz|Usa ímãs|Usa ondas de rádio no ar|O nome vem de "sound navigation and ranging".
+2|O que é o efeito Doppler?|Mudança aparente na frequência do som quando a fonte e o ouvinte se aproximam ou se afastam|Eco múltiplo|Som que some|Som no vácuo|A sirene da ambulância parece mais aguda ao se aproximar.
+2|O som é uma onda de que tipo?|Mecânica e longitudinal (no ar)|Eletromagnética|Transversal no vácuo|Luminosa|As partículas do ar vibram na mesma direção da propagação.
+2|O que é a amplitude de uma onda sonora?|O "tamanho" da vibração, relacionado ao volume do som|A frequência|A velocidade|A duração|Maior amplitude, som mais forte.
+3|Por que encostar o ouvido no trilho permite ouvir o trem antes?|O som viaja muito mais rápido no aço do que no ar|O trilho amplia o som|O ar atrapalha o som|É uma lenda|No aço, o som chega muito mais depressa.
+3|O que acontece com a velocidade do som no ar quando a temperatura aumenta?|Aumenta|Diminui|Fica igual|Desaparece|Aumenta cerca de 0,6 m/s a cada grau Celsius.
+3|O que é o "estrondo sônico"?|Onda de choque produzida por um objeto que ultrapassa a velocidade do som|Um trovão|Um eco gigante|Um terremoto|Aviões supersônicos produzem esse estrondo.
+3|Qual foi o primeiro piloto a voar oficialmente mais rápido que o som, em 1947?|Chuck Yeager|Santos Dumont|Charles Lindbergh|Neil Armstrong|O avião era o Bell X-1.
+3|O que é o número de Mach?|A razão entre a velocidade de um objeto e a velocidade do som no meio|A altura de voo|A potência do motor|A frequência do som|Mach 2 é o dobro da velocidade do som.
+3|Qual exame médico usa ondas de ultrassom para gerar imagens do corpo?|Ultrassonografia|Raio X|Ressonância magnética|Tomografia|Não usa radiação ionizante.
+3|Por que a voz fica fina ao respirar gás hélio?|O som viaja mais rápido no hélio, alterando as ressonâncias da voz|O hélio aperta as cordas vocais|O hélio é colorido|Por causa do frio|Não é recomendado: pode causar asfixia.
+3|O que é ressonância?|Quando um objeto vibra com grande amplitude ao receber estímulos em sua frequência natural|Um eco duplo|Um som abafado|Um tipo de música|Pode até quebrar uma taça de cristal.
+3|Por que soldados quebram o passo ao atravessar pontes?|Para evitar que o ritmo da marcha entre em ressonância com a ponte|Por respeito|Para descansar|Por tradição sem motivo|A Ponte de Broughton, na Inglaterra, caiu em 1831 durante uma marcha.
+3|Qual ponte famosa desabou em 1940 por oscilações causadas pelo vento?|Ponte de Tacoma Narrows, nos EUA|Golden Gate|Ponte Rio-Niterói|Tower Bridge|O caso é estudado até hoje em engenharia.
+4|Qual é o limite de tolerância para ruído contínuo de 85 dB(A) numa jornada de 8 horas, segundo o Anexo 1 da NR-15?|8 horas|4 horas|2 horas|1 hora|Acima disso, o tempo permitido diminui.
+4|Segundo o Anexo 1 da NR-15, quanto tempo de exposição diária é permitido a 90 dB(A)?|4 horas|8 horas|2 horas|1 hora|A NR-15 usa o incremento de duplicação de dose (q) igual a 5.
+4|Qual norma de higiene ocupacional da Fundacentro trata da avaliação da exposição ao ruído, com incremento de duplicação de dose igual a 3?|NHO 01|NHO 06|NHO 09|NHO 03|Pela NHO 01, a 88 dB(A) o tempo permitido é de 4 horas.
+4|Por que o decibel é uma escala logarítmica?|Porque o ouvido percebe uma faixa enorme de intensidades|Porque é mais fácil de pronunciar|Porque o som é fraco|Não é logarítmica|Cada aumento de 10 dB significa 10 vezes mais intensidade.
+4|Quanto aumenta o nível sonoro quando duas fontes iguais de 80 dB funcionam juntas?|Cerca de 3 dB, chegando a 83 dB|Para 160 dB|Para 80 dB|Para 90 dB|Os decibéis não se somam de forma simples.
+4|Qual é a função do protetor auricular tipo plugue ou concha?|Atenuar o ruído que chega ao ouvido|Amplificar o som|Eliminar o eco|Aquecer o ouvido|A atenuação real depende da colocação correta.
+4|O que é a curva de ponderação "A" nos medidores de nível sonoro?|Filtro que aproxima a medição da sensibilidade do ouvido humano|Medição só de sons agudos|Medição de vibração|Medição de impacto|Por isso se fala em dB(A).
+4|Qual é a frequência da nota "lá" de referência, usada para afinar instrumentos?|440 Hz|100 Hz|1.000 Hz|20 Hz|O telefone de linha fixa emitia um tom de 425 Hz no Brasil.
+4|Por que as baleias conseguem se comunicar a centenas de quilômetros?|Sons graves se propagam muito bem na água, perdendo pouca energia|Porque gritam alto|Por telepatia|Por causa do sal|O canal SOFAR ajuda a conduzir esses sons.
+4|O que faz a "concha" do ouvido externo (pavilhão auditivo)?|Coleta e direciona as ondas sonoras para o canal auditivo|Produz som|Equilibra o corpo|Filtra a poeira apenas|Também ajuda a localizar a origem do som.
+5|Qual é a menor intensidade sonora audível, usada como referência de 0 dB?|10⁻¹² W/m²|1 W/m²|10⁻³ W/m²|100 W/m²|É o chamado limiar de audição.
+5|Qual estrutura do ouvido interno transforma as vibrações sonoras em sinais nervosos?|Cóclea|Tímpano|Martelo|Canal auditivo|A perda auditiva induzida por ruído danifica suas células ciliadas.
+5|Quais são os três ossículos do ouvido médio?|Martelo, bigorna e estribo|Tímpano, cóclea e nervo|Fêmur, tíbia e fíbula|Rádio, ulna e úmero|O estribo é o menor osso do corpo.
+5|O que é a PAIR em saúde ocupacional?|Perda Auditiva Induzida por Ruído|Programa de Avaliação de Iluminação|Proteção Auricular Individual Reforçada|Pressão Arterial Instável|É irreversível e afeta primeiro a faixa de 3.000 a 6.000 Hz.
+5|Qual exame é usado para monitorar a audição de trabalhadores expostos a ruído, previsto no PCMSO?|Audiometria tonal|Eletrocardiograma|Espirometria|Raio X de tórax|O Anexo II da NR-7 traz as diretrizes.
+5|Qual é a velocidade do som no ar a 0 °C, aproximadamente?|331 m/s|343 m/s|300 m/s|1.500 m/s|A 20 °C, é cerca de 343 m/s.
+5|O que é o "efeito coquetel" na audição?|A capacidade de focar numa conversa em meio a muitos ruídos|Um tipo de eco|Um defeito do ouvido|Um zumbido|O cérebro filtra os sons que interessam.
+5|O que são os ruídos de impacto, avaliados de forma diferente na NR-15?|Ruídos com picos de curta duração, inferior a 1 segundo, em intervalos maiores que 1 segundo|Ruídos contínuos de máquinas|Ruídos de música|Ruídos abaixo de 50 dB|São tratados no Anexo 2 da NR-15.
+5|Por que os fones com cancelamento ativo de ruído funcionam?|Geram uma onda sonora oposta que interfere destrutivamente com o ruído|Porque são mais grossos|Porque bloqueiam o ar|Porque tocam música alta|Funcionam melhor para ruídos graves e constantes.
+5|O que é o "tempo de reverberação" (RT60) de uma sala?|Tempo para o som cair 60 dB após a fonte parar|Tempo de um eco|Duração de uma música|Tempo de resposta do ouvido|Salas de concerto têm valores próximos de 2 segundos.

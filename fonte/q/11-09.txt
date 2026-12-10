@@ -1,0 +1,51 @@
+#TEMA Circuitos elétricos simples com pilhas e lâmpadas
+1|O que é necessário para uma lâmpada acender num circuito simples?|Um caminho fechado entre a pilha, os fios e a lâmpada|Apenas a pilha|Apenas os fios|Um ímã|Se o circuito estiver aberto, não há corrente.
+1|O que faz um interruptor num circuito?|Abre ou fecha o caminho da corrente|Aumenta a tensão|Produz energia|Mede a corrente|Desligado, ele "abre" o circuito.
+1|Qual é a tensão de uma pilha comum AA?|1,5 V|9 V|127 V|220 V|A bateria quadrada comum tem 9 V.
+1|Quais são os polos de uma pilha?|Positivo (+) e negativo (−)|Norte e sul|Quente e frio|Alto e baixo|A corrente convencional sai do polo positivo.
+1|Que tipo de corrente as pilhas fornecem?|Corrente contínua|Corrente alternada|Corrente pulsante de 60 Hz|Nenhuma corrente|A tomada de casa fornece corrente alternada.
+1|Por que os fios elétricos têm uma capa de plástico?|O plástico é isolante e evita choques e curtos-circuitos|Para ficar bonito|Para pesar menos|Para conduzir melhor|O metal dentro é que conduz.
+1|O que é um circuito aberto?|Um circuito interrompido, sem passagem de corrente|Um circuito sem fios|Um circuito muito grande|Um circuito sem pilha apenas|A lâmpada fica apagada.
+1|Qual parte da lâmpada incandescente acende?|O filamento|O vidro|A rosca|O gás|O filamento esquenta tanto que brilha.
+1|Ao colocar duas pilhas de 1,5 V em série, alinhadas corretamente, qual é a tensão total?|3 V|1,5 V|0 V|0,75 V|Em série, as tensões se somam.
+1|Qual destes materiais conduz eletricidade?|Cobre|Borracha|Vidro|Madeira seca|Por isso os fios são de cobre.
+2|Em um circuito em série com duas lâmpadas, o que acontece se uma queimar?|A outra também apaga|A outra brilha mais|Nada muda|A pilha explode|O caminho da corrente é único.
+2|Em um circuito em paralelo com duas lâmpadas, o que acontece se uma queimar?|A outra continua acesa|A outra apaga|As duas queimam|A pilha descarrega na hora|Cada lâmpada tem seu próprio caminho.
+2|Por que as lâmpadas de uma casa são ligadas em paralelo?|Para funcionarem de forma independente e receberem a mesma tensão|Para economizar fio|Para brilharem menos|Por estética|Assim, uma lâmpada queimada não apaga as outras.
+2|Em lâmpadas iguais ligadas em série numa mesma pilha, o que acontece com o brilho ao aumentar o número de lâmpadas?|Diminui|Aumenta|Fica igual|Elas piscam|A tensão se divide entre elas.
+2|O que é um curto-circuito numa pilha?|Ligar os polos diretamente por um fio, sem resistência, gerando corrente alta e aquecimento|Ligar a pilha ao contrário|Desligar a pilha|Usar a pilha numa lanterna|Pode esquentar o fio e danificar a pilha.
+2|Qual é a lei que relaciona tensão, corrente e resistência?|Lei de Ohm (U = R · i)|Lei de Newton|Lei de Arquimedes|Lei de Pascal|A tensão também é chamada de diferença de potencial (ddp).
+2|Um resistor de 10 Ω ligado a 5 V é percorrido por qual corrente?|0,5 A|50 A|2 A|15 A|i = U ÷ R.
+2|Qual é a resistência de uma lâmpada que, ligada a 12 V, é percorrida por 2 A?|6 Ω|24 Ω|14 Ω|10 Ω|R = U ÷ i.
+2|Para que serve o fusível num circuito?|Derreter e abrir o circuito quando a corrente fica alta demais|Aumentar a corrente|Guardar energia|Acender a lâmpada|Hoje, em casas, foi substituído pelo disjuntor.
+2|Quem inventou a pilha elétrica, em 1800?|Alessandro Volta|Thomas Edison|Benjamin Franklin|Michael Faraday|Usou discos de zinco e cobre separados por papel molhado em salmoura.
+3|Qual é a resistência equivalente de dois resistores de 4 Ω ligados em série?|8 Ω|2 Ω|4 Ω|16 Ω|Em série, as resistências se somam.
+3|Qual é a resistência equivalente de dois resistores de 4 Ω ligados em paralelo?|2 Ω|8 Ω|4 Ω|1 Ω|Para resistores iguais em paralelo, divide-se pelo número deles.
+3|Qual é a potência de uma lâmpada de 12 V percorrida por 0,5 A?|6 W|24 W|12,5 W|0,04 W|P = U · i.
+3|Qual destes aparelhos transforma energia química em energia elétrica?|Pilha|Lâmpada|Motor|Resistor|A lâmpada transforma energia elétrica em luz e calor.
+3|O que é um LED num circuito?|Um diodo que emite luz e só conduz corrente num sentido|Uma lâmpada com filamento|Um tipo de pilha|Um fio especial|Se ligado ao contrário, não acende.
+3|Por que se usa um resistor em série com um LED?|Para limitar a corrente e não queimar o LED|Para deixá-lo mais forte|Para mudar a cor|Não é necessário|O LED tem resistência muito baixa quando conduz.
+3|O que mede o amperímetro e como deve ser ligado?|Corrente elétrica, ligado em série|Tensão, ligado em paralelo|Resistência, com o circuito ligado|Potência, em série|O voltímetro, que mede tensão, é ligado em paralelo.
+3|Por que pilhas usadas devem ir para pontos de coleta?|Contêm metais que contaminam o solo e a água|Porque podem ser recarregadas sempre|Porque explodem sozinhas sempre|Por lei sem motivo|Fazem parte da logística reversa.
+3|Por que uma lâmpada pisca ou apaga quando o contato da pilha está sujo ou oxidado?|O mau contato aumenta a resistência e interrompe a corrente|Porque a pilha é fraca|Porque a lâmpada é velha|Por magnetismo|Limpar os contatos pode resolver.
+3|Qual é a principal diferença entre pilha e bateria, no uso técnico?|A bateria é um conjunto de células (pilhas) ligadas|São totalmente diferentes|A pilha é recarregável sempre|A bateria não tem polos|No dia a dia, os termos se confundem.
+4|Num circuito em série com uma pilha de 9 V e dois resistores de 3 Ω e 6 Ω, qual é a corrente?|1 A|3 A|0,5 A|9 A|Resistência total de 9 Ω; i = 9 ÷ 9.
+4|No circuito anterior (9 V, 3 Ω e 6 Ω em série), qual é a tensão no resistor de 6 Ω?|6 V|3 V|9 V|4,5 V|U = R · i = 6 × 1.
+4|Qual é a resistência equivalente de um resistor de 6 Ω em paralelo com um de 3 Ω?|2 Ω|9 Ω|4,5 Ω|18 Ω|(6 × 3) ÷ (6 + 3).
+4|Uma pilha recarregável de 2.000 mAh alimenta um circuito de 200 mA. Por quanto tempo, aproximadamente?|10 horas|2 horas|100 horas|1 hora|2.000 ÷ 200.
+4|O que é a resistência interna de uma pilha?|Uma resistência própria da pilha que reduz a tensão útil quando há corrente|A resistência do fio|A resistência da lâmpada|Um defeito raro|Quando a pilha envelhece, a resistência interna aumenta.
+4|Como se chamam as regras que dizem que a soma das correntes num nó é zero e a soma das tensões numa malha é zero?|Leis de Kirchhoff|Leis de Newton|Leis de Ohm apenas|Leis de Faraday|São a base da análise de circuitos.
+4|Duas lâmpadas iguais de 6 W cada ligadas em paralelo numa fonte adequada consomem juntas:|12 W|6 W|3 W|24 W|Em paralelo, cada uma recebe a tensão nominal.
+4|O que é um circuito misto?|Circuito com partes em série e partes em paralelo|Circuito com pilha e tomada|Circuito sem resistores|Circuito de corrente alternada apenas|A resistência equivalente é calculada por etapas.
+4|O que é um potenciômetro?|Resistor variável usado, por exemplo, para controlar o volume|Um medidor de potência|Uma pilha|Um tipo de fusível|Tem um cursor que muda a resistência.
+4|Qual é a energia consumida por uma lâmpada LED de 10 W ligada por 5 horas?|50 Wh (0,05 kWh)|2 Wh|500 Wh|15 Wh|E = P · t.
+5|Num circuito com pilha de 12 V, um resistor de 2 Ω em série com um paralelo de dois resistores de 4 Ω, qual é a corrente total?|3 A|6 A|1,2 A|2 A|O paralelo vale 2 Ω; total de 4 Ω; 12 ÷ 4.
+5|Por que uma pilha ligada a um curto-circuito esquenta?|A corrente alta dissipa muita energia na resistência interna (efeito Joule)|Porque a pilha tem fogo dentro|Por reação nuclear|Porque o fio é magnético|Pode até vazar ou romper.
+5|Qual é a potência dissipada num resistor de 100 Ω percorrido por 0,1 A?|1 W|10 W|0,1 W|100 W|P = R · i².
+5|O que é o "sentido convencional" da corrente elétrica?|Do polo positivo para o negativo, por fora da fonte|Do negativo para o positivo, que é o movimento real dos elétrons|Do norte para o sul|Não existe sentido|Os elétrons, na verdade, se movem no sentido oposto.
+5|Qual é a carga elétrica de um elétron?|Cerca de −1,6 × 10⁻¹⁹ C|−1 C|+1,6 × 10⁻¹⁹ C|Zero|O coulomb (C) é a unidade de carga.
+5|O que é 1 ampère de corrente?|Passagem de 1 coulomb de carga por segundo|1 volt por segundo|1 watt por hora|1 ohm por metro|Equivale a cerca de 6,24 × 10¹⁸ elétrons por segundo.
+5|Por que as baterias de lítio podem pegar fogo quando danificadas?|Um curto interno pode causar aquecimento descontrolado (fuga térmica)|Porque o lítio é molhado|Porque são velhas sempre|Nunca pegam fogo|Por isso há regras para transportá-las em aviões.
+5|O que é um capacitor num circuito?|Componente que armazena carga elétrica temporariamente|Uma lâmpada|Um tipo de pilha química|Um interruptor|É usado em flashes de câmeras.
+5|Por que a corrente alternada é usada nas redes de distribuição?|Pode ter a tensão facilmente elevada ou reduzida com transformadores|Porque é mais fraca|Porque não dá choque|Porque é mais barata de gerar apenas|Altas tensões reduzem perdas na transmissão.
+5|Qual é a resistência de um fio de cobre de 1 km com seção de 1 mm² (resistividade ≈ 0,017 Ω·mm²/m)?|Cerca de 17 Ω|Cerca de 1,7 Ω|Cerca de 170 Ω|Cerca de 0,17 Ω|R = ρ · L ÷ A = 0,017 × 1.000 ÷ 1.

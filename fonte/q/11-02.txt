@@ -1,0 +1,51 @@
+#TEMA Velocidade, distância e tempo em situações do dia a dia
+1|Um carro percorre 120 km em 2 horas. Qual é sua velocidade média?|60 km/h|120 km/h|240 km/h|30 km/h|Velocidade média = distância ÷ tempo.
+1|Quanto tempo leva para percorrer 100 km a 50 km/h?|2 horas|1 hora|50 minutos|5 horas|Tempo = distância ÷ velocidade.
+1|Uma pessoa caminha a 5 km/h durante 3 horas. Quantos km percorre?|15 km|8 km|5 km|1,6 km|Distância = velocidade × tempo.
+1|Qual é a unidade de velocidade no Sistema Internacional?|Metro por segundo (m/s)|Quilômetro por hora (km/h)|Nó|Milha por hora|No trânsito, usamos km/h.
+1|Para converter km/h em m/s, devemos:|Dividir por 3,6|Multiplicar por 3,6|Dividir por 60|Multiplicar por 1.000|Ex.: 36 km/h = 10 m/s.
+1|Um ciclista anda 30 km em 1 hora e meia. Qual é sua velocidade média?|20 km/h|30 km/h|45 km/h|15 km/h|30 ÷ 1,5 = 20.
+1|Qual é a velocidade máxima permitida, em geral, em vias urbanas de trânsito rápido sem sinalização, pelo Código de Trânsito Brasileiro?|80 km/h|120 km/h|40 km/h|60 km/h|Nas vias arteriais, o limite é 60 km/h; nas coletoras, 40 km/h; nas locais, 30 km/h.
+1|Se um ônibus faz um trajeto de 10 km em 30 minutos, qual é sua velocidade média?|20 km/h|10 km/h|30 km/h|5 km/h|30 minutos = 0,5 hora.
+1|O que é aceleração?|A variação da velocidade ao longo do tempo|A distância percorrida|A velocidade máxima|O tempo de viagem|Frear também é uma aceleração, chamada de desaceleração.
+1|Em uma corrida de 100 m, quem vence?|Quem fizer o percurso em menos tempo|Quem der mais passos|Quem tiver a maior velocidade no começo|Quem for mais alto|Maior velocidade média significa menor tempo.
+2|Quanto é 108 km/h em metros por segundo?|30 m/s|108 m/s|10,8 m/s|60 m/s|108 ÷ 3,6 = 30.
+2|Quanto é 15 m/s em quilômetros por hora?|54 km/h|15 km/h|4,2 km/h|150 km/h|15 × 3,6 = 54.
+2|Um avião voa a 900 km/h. Quanto tempo leva para percorrer 2.700 km?|3 horas|30 horas|1 hora|9 horas|2.700 ÷ 900 = 3.
+2|O som viaja no ar a cerca de 340 m/s. Se o trovão é ouvido 3 segundos após o relâmpago, a que distância caiu o raio?|Cerca de 1 km|Cerca de 3 km|Cerca de 340 m|Cerca de 100 m|340 × 3 = 1.020 m.
+2|Por que vemos o relâmpago antes de ouvir o trovão?|A luz é muito mais rápida que o som|O trovão acontece depois|O som é bloqueado pelas nuvens|Por ilusão|A luz percorre cerca de 300 mil km por segundo.
+2|Qual é a velocidade da luz no vácuo, aproximadamente?|300.000 km/s|300 km/s|340 m/s|3.000 km/h|É a maior velocidade possível no Universo.
+2|Um carro vai de 0 a 100 km/h em 10 segundos. Qual é, aproximadamente, sua aceleração média?|Cerca de 2,8 m/s²|10 m/s²|100 m/s²|0,1 m/s²|100 km/h ≈ 27,8 m/s; 27,8 ÷ 10 ≈ 2,8.
+2|Num trajeto de ida e volta para o mesmo ponto, qual é o deslocamento total?|Zero|O dobro da distância|A distância de ida|Não é possível calcular|Deslocamento é a diferença entre a posição final e a inicial.
+2|O que mede o velocímetro de um carro?|A velocidade instantânea|A velocidade média da viagem|A distância total|O consumo de combustível|O hodômetro mede a distância percorrida.
+2|Um corredor faz uma maratona (42 km) em 3 horas. Qual é sua velocidade média aproximada?|14 km/h|42 km/h|3 km/h|21 km/h|42 ÷ 3 = 14.
+3|Um carro anda a 60 km/h na primeira metade do tempo e a 100 km/h na segunda metade. Qual é a velocidade média?|80 km/h|75 km/h|160 km/h|70 km/h|Com tempos iguais, a média é a média aritmética.
+3|Um carro percorre 60 km a 60 km/h e mais 60 km a 120 km/h. Qual é a velocidade média total?|80 km/h|90 km/h|60 km/h|100 km/h|Tempo total = 1 h + 0,5 h = 1,5 h; 120 km ÷ 1,5 h.
+3|O que é um movimento uniforme?|Movimento com velocidade constante|Movimento com aceleração constante|Movimento circular|Movimento parado|A distância cresce igualmente a cada intervalo de tempo.
+3|Dois carros saem do mesmo ponto em sentidos opostos, a 60 km/h e 80 km/h. Qual é a distância entre eles depois de 2 horas?|280 km|140 km|40 km|160 km|(60 + 80) × 2.
+3|Um trem de 200 m, a 20 m/s, atravessa uma ponte de 400 m. Quanto tempo leva para atravessá-la totalmente?|30 segundos|20 segundos|10 segundos|40 segundos|É preciso percorrer 200 + 400 = 600 m.
+3|Qual é a velocidade de rotação aproximada de um ponto no Equador da Terra?|Cerca de 1.670 km/h|Cerca de 100 km/h|Cerca de 30.000 km/h|Cerca de 10 km/h|A circunferência equatorial é de cerca de 40 mil km.
+3|Um objeto cai livremente a partir do repouso. Qual é sua velocidade após 3 segundos (g = 10 m/s²)?|30 m/s|10 m/s|90 m/s|3 m/s|v = g · t, desprezando a resistência do ar.
+3|Qual distância um objeto em queda livre percorre nos primeiros 2 segundos (g = 10 m/s²)?|20 m|10 m|40 m|5 m|d = g · t² ÷ 2 = 10 × 4 ÷ 2.
+3|O que é o "nó", unidade usada por navios e aviões?|Uma milha náutica por hora (cerca de 1,852 km/h)|Um quilômetro por hora|Uma milha terrestre por hora|Um metro por segundo|A milha náutica equivale a 1.852 m.
+3|Se um carro mantém 80 km/h, quanto tempo leva para percorrer 20 km?|15 minutos|20 minutos|25 minutos|4 minutos|20 ÷ 80 = 0,25 hora.
+4|Um caminhão de 20 m de comprimento, a 72 km/h, é ultrapassado por um carro a 90 km/h. Qual é a velocidade do carro em relação ao caminhão?|18 km/h|162 km/h|90 km/h|72 km/h|Para corpos no mesmo sentido, subtraem-se as velocidades.
+4|Qual é a velocidade orbital aproximada da Estação Espacial Internacional?|Cerca de 28.000 km/h|Cerca de 2.800 km/h|Cerca de 280.000 km/h|Cerca de 280 km/h|Ela dá uma volta na Terra a cada 90 minutos aproximadamente.
+4|A luz do Sol leva cerca de 8 minutos para chegar à Terra. Isso significa que vemos o Sol:|Como ele era cerca de 8 minutos antes|Exatamente como está agora|Como estará daqui a 8 minutos|Como era há 8 anos|Com estrelas distantes, vemos a luz de anos ou séculos atrás.
+4|O que é um ano-luz?|A distância que a luz percorre em um ano|O tempo que a luz leva para chegar à Lua|Uma unidade de tempo|Um ano em outro planeta|Equivale a cerca de 9,46 trilhões de km.
+4|Um carro freia de 20 m/s até parar, com desaceleração de 5 m/s². Quanto tempo leva?|4 segundos|5 segundos|100 segundos|2 segundos|t = 20 ÷ 5.
+4|No exemplo anterior (de 20 m/s até parar, a 5 m/s²), qual distância o carro percorre freando?|40 m|20 m|100 m|80 m|d = v² ÷ (2 · a) = 400 ÷ 10.
+4|Um barco atravessa um rio a 4 m/s, perpendicular à correnteza de 3 m/s. Qual é sua velocidade resultante em relação à margem?|5 m/s|7 m/s|1 m/s|12 m/s|Pelo teorema de Pitágoras: √(4² + 3²).
+4|Qual é a velocidade do som na água, aproximadamente?|Cerca de 1.500 m/s|Cerca de 340 m/s|Cerca de 300.000 km/s|Cerca de 100 m/s|O som é mais rápido nos líquidos e nos sólidos que no ar.
+4|O que é a "velocidade terminal" de um paraquedista?|Velocidade constante atingida quando a resistência do ar se iguala ao peso|A velocidade ao saltar|A velocidade ao pousar sempre|A velocidade do avião|Sem paraquedas, fica em torno de 200 km/h.
+4|Por que os radares de velocidade usam o efeito Doppler?|A frequência da onda refletida muda conforme a velocidade do veículo|Porque medem o barulho do motor|Porque fotografam a placa|Porque medem o calor|Também há radares que usam laser.
+5|Um corredor faz 400 m em 50 s. Qual é sua velocidade média em km/h?|28,8 km/h|8 km/h|20 km/h|40 km/h|400 ÷ 50 = 8 m/s; 8 × 3,6 = 28,8.
+5|Um carro acelera de 0 a 30 m/s em 6 s. Que distância ele percorre nesse tempo (aceleração constante)?|90 m|180 m|30 m|60 m|d = (0 + 30) ÷ 2 × 6.
+5|Quanto tempo a luz leva para percorrer a distância entre a Terra e a Lua (cerca de 384 mil km)?|Cerca de 1,3 segundo|Cerca de 8 minutos|Cerca de 1 hora|Cerca de 0,01 segundo|Por isso havia atraso nas conversas das missões Apollo.
+5|Num movimento circular uniforme, o que acontece com a velocidade?|O módulo é constante, mas a direção muda o tempo todo|Ela é zero|Ela aumenta sempre|Ela diminui sempre|Por isso existe aceleração centrípeta.
+5|Um objeto lançado verticalmente para cima a 20 m/s atinge qual altura máxima (g = 10 m/s²)?|20 m|40 m|10 m|200 m|h = v² ÷ (2 · g) = 400 ÷ 20.
+5|Quanto tempo um objeto leva para cair de 45 m de altura, a partir do repouso (g = 10 m/s²)?|3 segundos|4,5 segundos|9 segundos|2 segundos|45 = 5 · t², então t² = 9.
+5|A velocidade de escape da Terra, necessária para sair da sua gravidade sem propulsão adicional, é cerca de:|11,2 km/s|1,1 km/s|112 km/s|300 km/s|Equivale a mais de 40 mil km/h.
+5|Por que um objeto jogado horizontalmente cai no chão ao mesmo tempo que outro solto da mesma altura (sem resistência do ar)?|Os movimentos horizontal e vertical são independentes|Porque o jogado é mais leve|Porque o ar empurra|Isso não acontece|Galileu foi um dos primeiros a perceber isso.
+5|Qual é a velocidade média de translação da Terra ao redor do Sol, em km/h?|Cerca de 107.000 km/h|Cerca de 1.700 km/h|Cerca de 10.000 km/h|Cerca de 1 milhão de km/h|Cerca de 30 km/s.
+5|Um motorista dirige 2 horas a 90 km/h e para 30 minutos. Qual foi a velocidade média considerando a parada?|72 km/h|90 km/h|60 km/h|80 km/h|180 km em 2,5 horas.

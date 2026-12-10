@@ -1,0 +1,51 @@
+#TEMA Como os espelhos e as lentes desviam a luz
+1|O que acontece com a luz quando bate num espelho plano?|É refletida|É absorvida totalmente|Some|Vira som|O ângulo de reflexão é igual ao ângulo de incidência.
+1|Como aparece a imagem de uma pessoa num espelho plano?|Do mesmo tamanho, mas invertida da esquerda para a direita|Maior e de cabeça para baixo|Menor e colorida|Sem a cabeça|Por isso a palavra "AMBULÂNCIA" é escrita ao contrário nas ambulâncias.
+1|Por que um canudo parece "quebrado" dentro de um copo com água?|A luz muda de direção ao passar da água para o ar (refração)|O canudo dobra de verdade|Por causa da cor da água|Por ilusão do copo|A luz muda de velocidade ao trocar de meio.
+1|Qual tipo de lente é mais grossa no centro e concentra a luz?|Convergente (convexa)|Divergente (côncava)|Plana|Espelhada|A lupa é uma lente convergente.
+1|Qual instrumento usa uma lente convergente para aumentar objetos pequenos?|Lupa|Periscópio|Espelho retrovisor|Prisma|Também pode concentrar a luz do Sol num ponto.
+1|Qual tipo de espelho é usado em retrovisores de motos e em lojas para ampliar o campo de visão?|Convexo|Côncavo|Plano|Duplo|A imagem fica menor, mas mostra uma área maior.
+1|Qual tipo de espelho é usado para maquiagem e barbear, aumentando a imagem?|Côncavo|Convexo|Plano|Translúcido|A pessoa precisa ficar perto do espelho.
+1|Por que conseguimos enxergar os objetos que não emitem luz?|Eles refletem a luz que chega até eles|Eles emitem luz fraca|Nossos olhos emitem luz|Por causa do ar|Sem luz, não vemos nada.
+1|Qual parte do olho funciona como uma lente, focando a imagem na retina?|Cristalino|Íris|Pupila|Esclera|Ele muda de forma para focar perto ou longe.
+1|Em que meio a luz viaja mais rápido?|No vácuo|Na água|No vidro|No diamante|No vácuo, a velocidade é de cerca de 300 mil km/s.
+2|Que tipo de lente corrige a miopia?|Divergente|Convergente|Bifocal sempre|Plana|O míope enxerga mal de longe.
+2|Que tipo de lente corrige a hipermetropia?|Convergente|Divergente|Plana|Espelhada|O hipermetrope tem dificuldade para ver de perto.
+2|O que é a presbiopia ("vista cansada")?|Perda da capacidade do cristalino de focar objetos próximos com a idade|Uma doença da retina|Daltonismo|Miopia infantil|Costuma aparecer depois dos 40 anos.
+2|Que instrumento usa espelhos para ver por cima de obstáculos, como em submarinos?|Periscópio|Telescópio|Microscópio|Caleidoscópio|Usa dois espelhos inclinados a 45°.
+2|Qual brinquedo usa espelhos para formar desenhos coloridos simétricos?|Caleidoscópio|Periscópio|Lupa|Binóculo|Foi patenteado por David Brewster em 1817.
+2|Que fenômeno faz uma piscina parecer mais rasa do que realmente é?|Refração da luz|Reflexão|Difração|Polarização|Por isso é preciso cuidado ao mergulhar.
+2|O que é a reflexão total interna, usada nas fibras ópticas?|A luz fica presa dentro do material, refletindo nas paredes sem escapar|A luz sai pela lateral|A luz é absorvida|A luz vira eletricidade|Permite transmitir dados a longas distâncias.
+2|O que causa as miragens no asfalto quente?|A refração da luz em camadas de ar com temperaturas diferentes|Água real no chão|Óleo derramado|Reflexo das nuvens no carro|Parece haver uma poça de água na estrada.
+2|O que acontece com a luz que atravessa uma lente divergente?|Os raios se espalham|Os raios se concentram num ponto|A luz para|A luz muda de cor|A imagem formada fica menor.
+2|Qual é a função da íris do olho?|Controlar a quantidade de luz que entra pela pupila|Focar a imagem|Formar a imagem|Proteger o cristalino da poeira|É a parte colorida do olho.
+3|O que é o ponto focal (foco) de uma lente convergente?|Ponto onde os raios paralelos se cruzam depois de atravessar a lente|O centro da lente|A borda da lente|O ponto mais grosso|A distância até ele é a distância focal.
+3|O que é a "dioptria", unidade usada nas receitas de óculos?|O inverso da distância focal em metros|O peso da lente|A espessura da lente em milímetros|O tamanho da armação|Uma lente de 2 dioptrias tem foco a 0,5 m.
+3|Qual é a distância focal de uma lente de 4 dioptrias?|25 cm|4 cm|40 cm|4 m|1 ÷ 4 = 0,25 m.
+3|Qual cientista árabe do século XI, Alhazen, é considerado um pioneiro da óptica?|Ibn al-Haytham|Avicena|Al-Khwarizmi|Averróis|Explicou que vemos porque a luz entra nos olhos.
+3|O que acontece com a imagem projetada na retina?|Ela se forma invertida, e o cérebro a "desvira"|Ela se forma direita|Ela não se forma|Ela fica colorida demais|Câmeras também formam imagens invertidas.
+3|Que tipo de imagem uma lente convergente forma de um objeto distante numa tela?|Real e invertida|Virtual e direita|Virtual e maior|Não forma imagem|É o princípio das câmeras e dos projetores.
+3|O que é o índice de refração de um material?|A razão entre a velocidade da luz no vácuo e a velocidade da luz no material|O peso do material|A cor do material|A temperatura do material|Quanto maior o índice, mais a luz desvia.
+3|Qual material tem índice de refração muito alto, o que explica seu brilho intenso?|Diamante|Água|Ar|Vidro comum|Seu índice é cerca de 2,42.
+3|Qual instrumento usa duas lentes para ampliar objetos minúsculos, como células?|Microscópio óptico composto|Telescópio refletor|Periscópio|Lupa simples|Pode ampliar mais de mil vezes.
+3|Qual tipo de telescópio usa um espelho côncavo no lugar de uma lente principal?|Telescópio refletor|Telescópio refrator|Binóculo|Periscópio|Isaac Newton construiu um dos primeiros.
+4|O que é astigmatismo?|Deformação na curvatura da córnea ou do cristalino que causa visão distorcida|Miopia severa|Olho preguiçoso|Daltonismo|É corrigido com lentes cilíndricas.
+4|Qual lei relaciona os ângulos de incidência e de refração da luz?|Lei de Snell-Descartes|Lei de Ohm|Lei de Hooke|Lei de Coulomb|n₁ · sen θ₁ = n₂ · sen θ₂.
+4|Por que um espelho côncavo é usado nos faróis de carro e nas lanternas?|Uma lâmpada colocada no foco gera um feixe de luz paralelo|Porque é barato|Porque não esquenta|Porque espalha a luz|Também é usado em antenas parabólicas, com ondas de rádio.
+4|Qual é a velocidade aproximada da luz na água?|Cerca de 225.000 km/s|300.000 km/s|340 m/s|100.000 km/s|O índice de refração da água é cerca de 1,33.
+4|Qual telescópio espacial usa um grande espelho dourado formado por 18 segmentos hexagonais?|James Webb|Hubble|Kepler|Chandra|O espelho tem 6,5 m de diâmetro.
+4|Por que é possível queimar um papel com uma lupa ao sol?|A lente concentra a energia da luz num ponto pequeno, aquecendo-o|A lupa produz fogo|O vidro esquenta e queima|Por reflexão|Garrafas e vidros esquecidos podem causar incêndios na vegetação.
+4|Qual é o "ponto cego" do olho humano?|Região da retina onde sai o nervo óptico, sem células sensíveis à luz|A pupila|O centro da íris|A pálpebra|O cérebro "preenche" a falha na imagem.
+4|O que são lentes fotocromáticas?|Lentes que escurecem com a luz ultravioleta e clareiam em ambientes internos|Lentes coloridas fixas|Lentes de aumento|Lentes de contato|São comuns em óculos de grau.
+4|Por que os óculos de sol polarizados reduzem o reflexo da água e do asfalto?|Bloqueiam a luz refletida, que fica polarizada horizontalmente|Escurecem toda a luz igualmente|Aumentam o brilho|Mudam a cor da luz|São muito usados por pescadores e motoristas.
+4|Por que um objeto visto pela janela de um avião parece menor?|A distância faz a imagem na retina ficar menor|O vidro diminui os objetos|O ar comprime a imagem|Por causa da altitude apenas|O tamanho angular diminui com a distância.
+5|Num espelho plano, se uma pessoa se afasta 1 m do espelho, quanto aumenta a distância entre ela e sua imagem?|2 m|1 m|0,5 m|4 m|A imagem também se afasta 1 m do espelho.
+5|Qual é o tamanho mínimo de um espelho plano vertical para uma pessoa se ver de corpo inteiro?|Metade da altura da pessoa|Igual à altura da pessoa|O dobro da altura|Um quarto da altura|Isso vale para qualquer distância do espelho.
+5|Qual é a equação dos pontos conjugados (Gauss) para lentes e espelhos esféricos?|1/f = 1/p + 1/p'|f = p + p'|f = p · p'|1/f = p − p'|f é a distância focal; p, do objeto; p', da imagem.
+5|Uma lente convergente de foco 10 cm forma imagem de um objeto a 30 cm. A que distância da lente fica a imagem?|15 cm|20 cm|30 cm|10 cm|1/10 = 1/30 + 1/p', então p' = 15 cm.
+5|O que é a aberração cromática em lentes?|Diferentes cores focadas em pontos diferentes, gerando bordas coloridas|Lente arranhada|Lente muito grossa|Lente sem foco|Lentes acromáticas combinam vidros diferentes para corrigi-la.
+5|O que é a "lente gravitacional" na astronomia?|Desvio da luz de objetos distantes pela gravidade de massas no caminho|Um telescópio especial|Uma lente de gelo no espaço|Uma nuvem de poeira|Foi prevista pela relatividade geral de Einstein.
+5|Qual é o ângulo-limite aproximado para a reflexão total da luz passando da água para o ar?|Cerca de 49°|Cerca de 10°|Cerca de 90°|Cerca de 30°|Acima desse ângulo, a luz não sai da água.
+5|Qual cientista mostrou, com o experimento da fenda dupla em 1801, que a luz se comporta como onda?|Thomas Young|Isaac Newton|Albert Einstein|Christiaan Huygens|O padrão de franjas mostra interferência.
+5|Qual tecnologia de cirurgia ocular remodela a córnea com laser para corrigir miopia?|LASIK (e PRK)|Catarata|Transplante de retina|Tomografia|O laser muda a curvatura da córnea.
+5|Por que os peixes "enxergam" o mundo fora da água de forma comprimida num círculo?|Pela refração na superfície, todo o céu aparece num cone de cerca de 97°, a "janela de Snell"|Porque têm olhos pequenos|Porque a água é escura|Porque não veem fora da água|Fora desse círculo, veem reflexos do fundo.

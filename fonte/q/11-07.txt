@@ -1,0 +1,51 @@
+#TEMA Como se formam as cores do arco-íris
+1|Quantas cores são tradicionalmente citadas no arco-íris?|7|5|3|10|Vermelho, laranja, amarelo, verde, azul, anil e violeta.
+1|Qual cor fica na parte de fora (no alto) do arco-íris principal?|Vermelho|Violeta|Verde|Azul|O violeta fica na parte de dentro.
+1|O que acontece com a luz branca ao passar por um prisma?|Separa-se nas cores do arco-íris|Fica mais forte|Vira escuridão|Fica só azul|É a chamada dispersão da luz.
+1|Quem demonstrou, no século XVII, que a luz branca é formada por várias cores?|Isaac Newton|Galileu Galilei|Thomas Edison|Albert Einstein|Usou prismas de vidro.
+1|Para ver um arco-íris, onde o Sol deve estar?|Atrás do observador|À frente do observador|Bem no alto, ao meio-dia|Escondido atrás de nuvens|E deve haver gotas de chuva à frente.
+1|O que faz as gotas de chuva formarem o arco-íris?|Refratam, refletem e dispersam a luz do Sol|Emitem luz própria|São coloridas|Refletem as cores do chão|Cada gota funciona como um pequeno prisma.
+1|Por que o céu é azul durante o dia?|O ar espalha mais a luz azul do que as outras cores|Porque reflete o mar|Porque o ar é azul|Por causa das nuvens|É o espalhamento de Rayleigh.
+1|Por que vemos uma folha verde?|Ela reflete principalmente a luz verde e absorve as outras cores|Ela emite luz verde|Ela é transparente|Por causa do Sol|A clorofila absorve vermelho e azul para a fotossíntese.
+1|De que cor vemos um objeto que absorve todas as cores da luz?|Preto|Branco|Cinza claro|Vermelho|Objetos pretos esquentam mais ao sol.
+1|De que cor vemos um objeto que reflete todas as cores da luz?|Branco|Preto|Transparente|Amarelo|Roupas brancas esquentam menos ao sol.
+2|Por que as cores se separam no prisma?|Cada cor sofre um desvio diferente, pois tem comprimento de onda diferente|O prisma é pintado|A luz bate e quebra|O vidro tem várias cores|A luz violeta desvia mais; a vermelha, menos.
+2|Quais são as cores primárias da luz, usadas nas telas de TV e celular?|Vermelho, verde e azul (RGB)|Vermelho, amarelo e azul|Ciano, magenta e amarelo|Preto, branco e cinza|Somadas, formam a luz branca.
+2|Quais são as cores primárias usadas na impressão colorida?|Ciano, magenta e amarelo (com o preto, CMYK)|Vermelho, verde e azul|Laranja, roxo e verde|Branco, preto e cinza|Na mistura de pigmentos, as cores se subtraem.
+2|O que acontece ao misturar luz vermelha e luz verde?|Forma-se luz amarela|Forma-se luz marrom|Forma-se luz azul|Forma-se escuridão|Na mistura de luzes, as cores se somam.
+2|Qual cor da luz tem o maior comprimento de onda entre as visíveis?|Vermelho|Violeta|Azul|Verde|O violeta tem o menor comprimento de onda.
+2|O que é um arco-íris duplo?|Um segundo arco, mais fraco, formado por duas reflexões dentro das gotas, com cores invertidas|Dois arco-íris iguais|Um arco-íris refletido no mar|Uma ilusão de óptica|Entre os dois, o céu fica mais escuro.
+2|Qual ângulo aproximado em relação à sombra da cabeça do observador forma o arco-íris principal?|Cerca de 42°|Cerca de 10°|Cerca de 90°|Cerca de 180°|O arco secundário fica a cerca de 51°.
+2|Por que o pôr do sol é avermelhado?|A luz atravessa mais atmosfera e o azul é espalhado, sobrando os tons vermelhos e laranjas|O Sol esfria à tarde|As nuvens são vermelhas|Por causa da poluição apenas|Poeira e fumaça podem intensificar as cores.
+2|Por que as nuvens são brancas?|As gotas grandes espalham todas as cores da luz igualmente|Porque são feitas de gelo sempre|Porque refletem o mar|Porque são frias|Nuvens grossas ficam cinzentas por bloquearem a luz.
+2|O que é a luz ultravioleta?|Radiação com comprimento de onda menor que o violeta, invisível para nós|Luz roxa visível|Luz da Lua|Luz infravermelha|Causa queimaduras solares.
+3|O que é a luz infravermelha?|Radiação com comprimento de onda maior que o vermelho, invisível, associada ao calor|Luz vermelha muito forte|Luz ultravioleta|Raio X|Câmeras térmicas captam o infravermelho.
+3|Qual é a faixa aproximada de comprimentos de onda da luz visível?|De cerca de 380 a 750 nanômetros|De 1 a 10 metros|De 1 a 10 milímetros|De 0,01 a 0,1 nanômetro|Abaixo fica o ultravioleta; acima, o infravermelho.
+3|Por que é possível ver um arco-íris completo, em forma de círculo, de um avião?|Do alto, não há o chão para "cortar" o arco|Porque o avião é colorido|Porque o Sol fica mais perto|Não é possível|Do solo, vemos apenas parte do círculo.
+3|O que é um "arco-íris lunar"?|Arco-íris fraco formado pela luz da Lua cheia|Arco-íris visto na Lua|Halo ao redor da Lua|Eclipse colorido|Parece quase branco aos nossos olhos.
+3|O que é o daltonismo?|Dificuldade de distinguir certas cores, geralmente vermelho e verde|Cegueira total|Miopia|Visão noturna fraca|É mais comum em homens.
+3|Que células da retina nos permitem ver cores?|Cones|Bastonetes|Neurônios motores|Glóbulos vermelhos|Há três tipos de cones, sensíveis a faixas diferentes.
+3|De que cor parece uma camisa vermelha iluminada apenas por luz azul?|Preta (escura)|Vermelha|Roxa|Branca|Não há luz vermelha para ser refletida.
+3|O que é a "faixa escura de Alexandre"?|A região mais escura do céu entre o arco-íris principal e o secundário|Uma nuvem de chuva|A sombra da Terra|Uma lua escura|Leva o nome de Alexandre de Afrodísias.
+3|Por que as bolhas de sabão mostram cores?|Pela interferência da luz refletida nas duas superfícies da fina película|Porque o sabão é colorido|Porque refletem o céu apenas|Pela dispersão em prismas|A mesma causa explica as cores de manchas de óleo na água.
+3|Qual instrumento separa a luz em suas cores para estudar a composição de estrelas?|Espectroscópio|Telescópio comum|Periscópio|Lupa|Cada elemento químico produz linhas próprias no espectro.
+4|Qual cientista identificou linhas escuras no espectro do Sol, em 1814, usadas depois para descobrir elementos?|Joseph von Fraunhofer|Isaac Newton|Albert Einstein|Niels Bohr|São as "linhas de Fraunhofer".
+4|Qual elemento químico foi descoberto primeiro no espectro do Sol e só depois na Terra?|Hélio|Hidrogênio|Oxigênio|Ferro|O nome vem de Hélios, o Sol na mitologia grega.
+4|Qual é a ordem das cores do arco-íris, da parte externa para a interna, no arco principal?|Vermelho, laranja, amarelo, verde, azul, anil e violeta|Violeta, anil, azul, verde, amarelo, laranja e vermelho|Azul, verde, vermelho, amarelo, laranja, anil e violeta|Amarelo, vermelho, verde, azul, violeta, anil e laranja|No arco secundário, a ordem se inverte.
+4|Por que Newton incluiu o anil como cor do arco-íris?|Por razões teóricas e por analogia com as 7 notas musicais|Porque era muito visível|Por erro de tradução|Porque era sua cor favorita|Muitos cientistas hoje consideram o anil difícil de distinguir.
+4|Como a luz branca pode ser recomposta depois de separada por um prisma?|Passando as cores por um segundo prisma invertido ou por uma lente convergente|Desligando a luz|Usando um espelho plano apenas|Não é possível|Newton fez esse experimento.
+4|O que é o "disco de Newton"?|Disco com as cores do arco-íris que parece branco ao girar rapidamente|Um tipo de espelho|Um prisma redondo|Uma lente de óculos|Mostra que a luz branca é a soma das cores.
+4|O que é a "glória" vista às vezes de aviões sobre as nuvens?|Anéis coloridos ao redor da sombra do avião, causados pela difração da luz nas gotículas|Um arco-íris comum|Um raio|Um halo de gelo|Aparece no ponto oposto ao Sol.
+4|Por que uma laranja parece laranja?|Reflete principalmente a luz de comprimentos de onda alaranjados|Emite luz laranja|É transparente|Absorve toda a luz laranja|A cor depende também da luz que a ilumina.
+4|O que é o "espalhamento de Rayleigh"?|Espalhamento da luz por partículas muito menores que seu comprimento de onda, mais forte para o azul|Reflexão em espelhos|Refração em lentes|Absorção pela água|Explica o céu azul.
+4|Por que o céu de Marte é avermelhado de dia e azulado no pôr do sol?|A poeira fina de óxido de ferro espalha a luz de forma diferente da atmosfera da Terra|Porque Marte é vermelho|Porque o Sol é diferente|Por causa da Lua|É o oposto do que vemos na Terra.
+5|Qual é a principal causa da dispersão da luz no prisma?|O índice de refração do vidro varia com o comprimento de onda|O vidro é colorido|A luz é refletida|O prisma tem bolhas|Esse fenômeno é chamado de dispersão cromática.
+5|Qual cientista explicou corretamente a formação do arco-íris por refração e reflexão nas gotas, no século XVII, antes de Newton completar a explicação das cores?|René Descartes|Galileu Galilei|Robert Hooke|Johannes Kepler|Ele estudou a luz em esferas de vidro cheias de água.
+5|Qual monge do século XIV, Teodorico de Freiberg, fez experimentos com o arco-íris usando:|Esferas de vidro cheias de água|Prismas de cristal|Espelhos de bronze|Lentes de óculos|Foi um dos primeiros a explicar o arco-íris corretamente.
+5|O que é um "arco de neblina" (fogbow)?|Arco-íris quase branco formado em gotículas muito pequenas de neblina|Arco-íris noturno|Halo de gelo|Arco-íris refletido|Gotículas pequenas espalham as cores e borram o arco.
+5|Por que o arco-íris tem forma de arco?|A luz sai das gotas sempre num ângulo próximo de 42° em relação ao ponto oposto ao Sol, formando um cone|Porque a Terra é redonda|Porque as nuvens são curvas|Por causa do vento|Cada pessoa vê o "seu" próprio arco-íris.
+5|O que é a "temperatura de cor" da luz branca do Sol ao meio-dia?|Cerca de 5.500 a 6.500 K|Cerca de 1.000 K|Cerca de 20.000 K|Cerca de 300 K|Lâmpadas "luz do dia" imitam esse valor.
+5|Por que os pores do sol ficaram mais avermelhados em várias partes do mundo após a erupção do Krakatoa, em 1883?|As cinzas lançadas na atmosfera espalharam a luz|Porque o Sol mudou|Por causa de um eclipse|Por causa dos oceanos|Há quem associe o céu do quadro "O Grito" a esse fenômeno.
+5|O que são os "arcos supranumerários" vistos às vezes dentro do arco-íris principal?|Faixas extras de cores fracas, causadas pela interferência da luz|Arcos refletidos na água|Arcos de outro Sol|Halos de gelo|Mostram a natureza ondulatória da luz.
+5|Qual é a cor complementar do vermelho na mistura de luzes?|Ciano|Verde apenas|Azul apenas|Amarelo|Vermelho e ciano somados formam luz branca.
+5|O que é "metamerismo" de cores?|Duas cores que parecem iguais sob uma luz e diferentes sob outra|Mistura de tintas|Daltonismo|Brilho excessivo|Por isso é bom conferir a cor de roupas sob luz natural.

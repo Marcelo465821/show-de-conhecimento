@@ -1,0 +1,51 @@
+#TEMA Como alavancas, rampas e roldanas facilitam o trabalho
+1|Qual destas é uma máquina simples?|Alavanca|Computador|Motor elétrico|Celular|Outras máquinas simples são a roldana, o plano inclinado, a cunha, o parafuso e a roda com eixo.
+1|Qual cientista grego teria dito "Deem-me um ponto de apoio e moverei o mundo"?|Arquimedes|Aristóteles|Pitágoras|Euclides|A frase se refere ao poder da alavanca.
+1|Como se chama o ponto em que a alavanca se apoia e gira?|Ponto de apoio (fulcro)|Ponto de força|Ponto de carga|Eixo da roda|A posição do fulcro define o tipo de alavanca.
+1|Qual é o nome de uma rampa usada para subir cargas com menos força?|Plano inclinado|Roldana|Alavanca|Cunha|Quanto mais longa e suave a rampa, menor a força necessária.
+1|Qual máquina simples é uma roda com uma corda que muda a direção da força?|Roldana (polia)|Alavanca|Cunha|Parafuso|É usada em poços, mastros e guindastes.
+1|Qual destes objetos funciona como uma alavanca?|Gangorra|Escada|Parafuso|Martelo pneumático|O ponto de apoio fica no meio.
+1|Uma faca e um machado são exemplos de qual máquina simples?|Cunha|Roldana|Plano inclinado apenas|Roda|A cunha transforma uma força em forças laterais que separam o material.
+1|Por que é mais fácil abrir uma porta empurrando longe da dobradiça?|Quanto maior a distância do eixo, menor a força necessária para girar|Porque a porta é mais leve ali|Por causa da maçaneta|Não há diferença|É o conceito de torque (momento de uma força).
+1|Qual destes é um exemplo de roda com eixo?|Volante de carro|Tesoura|Pinça|Cunha|Uma força pequena no volante gera um giro forte no eixo.
+1|O parafuso é uma forma de qual máquina simples?|Plano inclinado enrolado em espiral|Alavanca|Roldana|Cunha reta|Cada volta avança uma pequena distância.
+2|Uma tesoura é composta de quais máquinas simples?|Duas alavancas e duas cunhas (as lâminas)|Uma roldana|Um plano inclinado|Uma roda com eixo|O ponto de apoio é o parafuso central.
+2|Num carrinho de mão, onde fica a carga em relação ao apoio (a roda) e à força (as mãos)?|Entre o apoio e a força|Do lado de fora|Sobre as mãos|Antes da roda|É uma alavanca interresistente (de segunda classe).
+2|Numa pinça, onde fica a força aplicada?|Entre o apoio e a carga|Fora do apoio|Sobre o apoio|Na carga|É uma alavanca interpotente (de terceira classe).
+2|Numa gangorra, onde fica o ponto de apoio?|Entre as duas forças|Numa das pontas|Fora da gangorra|Não tem apoio|É uma alavanca interfixa (de primeira classe).
+2|Qual é a vantagem de uma roldana fixa?|Muda a direção da força, facilitando puxar para baixo em vez de levantar|Reduz a força pela metade|Aumenta a força|Elimina o peso|Ela não diminui a força necessária.
+2|Qual é a vantagem de uma roldana móvel?|Reduz pela metade a força necessária para levantar a carga|Muda apenas a direção da força|Dobra a força necessária|Não tem vantagem|Em compensação, é preciso puxar o dobro de corda.
+2|O que é um "cadernal" ou talha?|Conjunto de várias roldanas que multiplica a vantagem mecânica|Uma única alavanca|Uma rampa|Um tipo de cunha|É usado em guindastes e oficinas.
+2|O que é o "torque"?|O efeito de giro de uma força, igual à força vezes a distância ao eixo|A velocidade de giro|O peso de uma roda|A força de atrito|É medido em newton-metro (N·m).
+2|Por que uma chave de roda com cabo mais comprido facilita soltar o parafuso?|Aumenta o braço de alavanca e, assim, o torque|Porque é mais pesada|Porque é de aço|Não facilita|A mesma força produz mais efeito de giro.
+2|O que as máquinas simples não conseguem fazer?|Reduzir a quantidade total de trabalho (energia) necessária|Diminuir a força necessária|Mudar a direção da força|Facilitar o serviço|Elas trocam força por distância.
+3|Numa gangorra, uma criança de 30 kg senta a 2 m do apoio. A que distância deve sentar outra de 40 kg para equilibrar?|1,5 m|2 m|1 m|3 m|30 × 2 = 40 × d, então d = 1,5 m.
+3|Uma rampa tem 5 m de comprimento e 1 m de altura. Desprezando o atrito, qual força é necessária para empurrar uma caixa de 500 N rampa acima?|100 N|500 N|50 N|250 N|Força × comprimento = peso × altura.
+3|Qual é a vantagem mecânica de um sistema com uma roldana fixa e uma móvel, desprezando atritos?|2|1|4|0,5|A força necessária é metade do peso.
+3|O que é "trabalho" na física?|Força aplicada vezes o deslocamento na direção da força|Qualquer esforço físico|O tempo gasto numa tarefa|A potência de um motor|Segurar uma mala parada não realiza trabalho, no sentido da física.
+3|Qual é a unidade de trabalho e energia no Sistema Internacional?|Joule (J)|Watt (W)|Newton (N)|Pascal (Pa)|1 J é o trabalho de 1 N ao longo de 1 m.
+3|Quanto trabalho é feito ao levantar um peso de 200 N a 3 m de altura?|600 J|200 J|67 J|3 J|W = F × d.
+3|O que é potência?|Trabalho realizado por unidade de tempo|Força vezes tempo|Massa vezes velocidade|Energia acumulada|Sua unidade é o watt (W), igual a 1 J por segundo.
+3|Um elevador realiza 6.000 J de trabalho em 3 s. Qual é a potência média?|2.000 W|18.000 W|600 W|3.000 W|P = W ÷ t.
+3|Qual parte do corpo humano funciona como uma alavanca interpotente, como o antebraço?|O antebraço, com o cotovelo como apoio e o bíceps aplicando a força entre o apoio e a mão|O crânio|A coluna|O pé parado|Esse tipo de alavanca favorece a velocidade e não a força.
+3|Por que estradas de montanha fazem curvas em zigue-zague?|Funcionam como um plano inclinado mais longo e suave, reduzindo a força necessária para subir|Por estética|Para evitar túneis|Para os carros andarem mais rápido|O caminho fica maior, mas a subida fica mais fácil.
+4|O que é rendimento de uma máquina?|A razão entre o trabalho útil e o trabalho total fornecido|A velocidade da máquina|A força máxima|O peso da máquina|Por causa das perdas, é sempre menor que 100%.
+4|Quanto vale 1 cavalo-vapor (cv), aproximadamente?|735,5 W|100 W|1.000 W|10 W|O horsepower (hp) inglês vale cerca de 745,7 W.
+4|Qual máquina simples Arquimedes usou para elevar água, um parafuso dentro de um tubo?|O parafuso de Arquimedes|A roldana de Arquimedes|A alavanca dupla|A roda d'água|Ainda é usado em estações de tratamento.
+4|Num macaco de carro do tipo "sanfona", qual máquina simples ajuda a levantar o veículo?|Parafuso (rosca)|Roldana|Cunha apenas|Alavanca de terceira classe|Cada volta da manivela sobe o carro um pouco.
+4|O que é o "momento de uma força" em relação a um ponto?|Produto da força pela distância perpendicular até o ponto|A força multiplicada pelo tempo|A massa vezes a aceleração|A energia potencial|É o mesmo conceito de torque.
+4|Por que as maçanetas ficam longe das dobradiças das portas?|Para maximizar o braço de alavanca e reduzir a força necessária|Por estética|Por norma de segurança apenas|Para facilitar a pintura|Tente empurrar uma porta perto da dobradiça.
+4|Por que as engrenagens de uma bicicleta facilitam as subidas?|Uma coroa menor na frente ou maior atrás exige menos força nos pedais, embora seja preciso pedalar mais|Porque deixam a bicicleta mais leve|Porque aumentam a velocidade|Não ajudam|É uma troca entre força e distância.
+4|Um guindaste usa uma talha com vantagem mecânica de 4. Quanta força é necessária para levantar 2.000 N, desprezando atritos?|500 N|2.000 N|8.000 N|200 N|2.000 ÷ 4.
+4|Qual é a energia potencial gravitacional de um corpo de 10 kg a 5 m de altura (g = 10 m/s²)?|500 J|50 J|15 J|5.000 J|Ep = m · g · h.
+4|O que acontece com a energia potencial de um objeto que cai?|Transforma-se em energia cinética|Desaparece|Aumenta|Vira massa|Na ausência de atrito, a energia mecânica total se conserva.
+5|Em segurança do trabalho, por que se recomenda usar carrinhos e talhas para mover cargas pesadas?|Reduzem a força exigida do trabalhador, diminuindo o risco de lesões|Porque são mais bonitos|Porque são obrigatórios em qualquer caso|Porque aumentam a carga|A NR-17 trata do levantamento e transporte manual de cargas.
+5|Qual norma regulamentadora trata da ergonomia, incluindo o transporte manual de cargas?|NR-17|NR-12|NR-11|NR-35|A NR-11 trata do transporte e da movimentação de materiais com equipamentos.
+5|Por que a pirâmide de Quéops pode ter sido construída com rampas?|Rampas funcionam como planos inclinados, permitindo subir blocos pesados com menos força|Porque os egípcios tinham guindastes|Porque os blocos eram leves|Porque usavam ímãs|Os métodos exatos ainda são debatidos.
+5|Por que o rendimento de uma talha real é menor que o teórico?|Há perdas por atrito nas roldanas e na corda|Porque a corda estica|Porque o peso aumenta|Não é menor|Parte do trabalho vira calor.
+5|Num sistema de engrenagens, se a engrenagem motora tem 10 dentes e a movida tem 40, o que acontece com o torque na engrenagem movida (sem perdas)?|Fica 4 vezes maior, com velocidade 4 vezes menor|Fica 4 vezes menor|Fica igual|Dobra|É assim que funciona uma caixa de redução.
+5|Por que o abridor de garrafas é uma alavanca interresistente?|A tampa (resistência) fica entre o ponto de apoio e a mão (força)|O apoio fica no meio|A força fica no meio|Não é uma alavanca|O apoio é a borda da tampa do outro lado.
+5|Qual é a vantagem mecânica de uma rampa de 10 m de comprimento e 2 m de altura, sem atrito?|5|2|10|20|Vantagem mecânica = comprimento ÷ altura.
+5|Por que a roda foi tão importante na história da humanidade?|Reduziu muito o atrito no transporte de cargas|Porque era decorativa|Porque permitiu voar|Porque substituiu o fogo|As primeiras rodas conhecidas têm cerca de 5.500 anos.
+5|Em que alavanca a vantagem mecânica é sempre menor que 1, favorecendo a velocidade e o alcance?|Interpotente (terceira classe), como a vara de pescar|Interfixa|Interresistente|Todas|O pescador move pouco a mão e a ponta da vara se move muito.
+5|Qual tipo de alavanca é o alicate?|Interfixa (primeira classe), com o eixo entre as mãos e a ponta|Interpotente|Interresistente|Não é alavanca|Quanto mais perto do eixo, maior a força de aperto.

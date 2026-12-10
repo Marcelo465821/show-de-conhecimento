@@ -1,0 +1,51 @@
+#TEMA Ímãs, polos magnéticos e o funcionamento da bússola
+1|Quais são os polos de um ímã?|Norte e Sul|Positivo e negativo|Alto e baixo|Leste e Oeste|Todo ímã tem os dois polos.
+1|O que acontece quando aproximamos dois polos iguais de dois ímãs?|Eles se repelem|Eles se atraem|Nada acontece|Eles se derretem|Polos opostos se atraem.
+1|O que acontece quando aproximamos o polo norte de um ímã do polo sul de outro?|Eles se atraem|Eles se repelem|Eles giram|Nada acontece|Polos diferentes se atraem.
+1|Qual destes objetos é atraído por um ímã?|Prego de ferro|Moeda de alumínio|Copo de vidro|Lápis de madeira|Ferro, níquel e cobalto são atraídos.
+1|Para que serve a bússola?|Indicar a direção do norte magnético|Medir a temperatura|Medir a distância|Marcar as horas|Foi essencial para as grandes navegações.
+1|O que acontece se quebrarmos um ímã ao meio?|Cada metade vira um novo ímã com polos norte e sul|Uma metade fica só com o polo norte|Os pedaços perdem o magnetismo sempre|Os pedaços explodem|Não existe ímã de um polo só.
+1|Por que a agulha da bússola aponta para o norte?|A Terra se comporta como um enorme ímã|Porque é atraída pelo Sol|Por causa do vento|Porque é pesada de um lado|A agulha é um pequeno ímã.
+1|Em que país a bússola foi inventada?|China|Portugal|Grécia|Egito|Os primeiros instrumentos usavam a magnetita.
+1|Como se chama o mineral que é um ímã natural?|Magnetita|Quartzo|Granito|Calcário|O nome vem da região de Magnésia, na Grécia antiga.
+1|O alumínio das latas de refrigerante é atraído por um ímã comum?|Não|Sim, sempre|Só quando está frio|Só quando está amassado|As latas de aço, sim, são atraídas.
+2|O polo norte da agulha de uma bússola aponta para qual polo magnético da Terra?|Para o polo sul magnético, que fica perto do Polo Norte geográfico|Para o polo norte magnético|Para o Equador|Para o Sol|Polos opostos se atraem.
+2|O que é o campo magnético?|Região ao redor de um ímã onde aparecem forças magnéticas|A cor do ímã|O peso do ímã|O calor do ímã|Pode ser visualizado com limalha de ferro.
+2|O que acontece com limalha de ferro espalhada sobre um papel com um ímã embaixo?|Forma linhas que mostram o campo magnético|Fica parada sem forma|Some|Esquenta|As linhas saem do polo norte e entram no sul.
+2|O que é um eletroímã?|Ímã formado por corrente elétrica numa bobina, que pode ser ligado e desligado|Um ímã natural|Uma pilha|Um tipo de bússola|É usado em guindastes de ferro-velho e campainhas.
+2|Quem descobriu, em 1820, que a corrente elétrica desvia a agulha de uma bússola?|Hans Christian Ørsted|Isaac Newton|Thomas Edison|Galileu|Foi o início do eletromagnetismo.
+2|Qual cientista descobriu que um ímã em movimento perto de uma bobina gera corrente elétrica?|Michael Faraday|Alessandro Volta|Benjamin Franklin|Georg Ohm|É o princípio dos geradores de usinas.
+2|O que protege a Terra do vento solar e de partículas carregadas do espaço?|O campo magnético terrestre (magnetosfera)|A camada de ozônio|As nuvens|A Lua|As auroras aparecem quando parte dessas partículas chega à atmosfera.
+2|Por que não se deve aproximar ímãs fortes de cartões com tarja magnética?|Podem apagar ou danificar os dados gravados|Porque os cartões explodem|Porque o ímã quebra|Não há problema|Discos rígidos antigos também podem ser afetados.
+2|Por que alguns animais, como aves e tartarugas, conseguem se orientar em longas viagens?|Percebem o campo magnético da Terra|Leem mapas|Seguem o cheiro do mar apenas|Usam a Lua só|Esse sentido é chamado de magnetorrecepção.
+2|Qual destes itens da cozinha funciona com ímãs?|Ímãs de geladeira|Garfos|Panelas de barro|Copos de vidro|A porta da geladeira também usa uma borracha magnética para vedar.
+3|O que é declinação magnética?|O ângulo entre o norte magnético e o norte geográfico|A inclinação da bússola|A força do ímã|O peso da agulha|Varia conforme o lugar e muda com o tempo.
+3|O polo norte geográfico e o polo magnético da Terra estão no mesmo lugar?|Não; o polo magnético fica a centenas de km do geográfico e se desloca|Sim, exatamente|Sim, mas só no verão|Não existe polo magnético|O polo magnético norte vem se movendo em direção à Sibéria.
+3|O que gera o campo magnético da Terra?|Movimentos do ferro líquido no núcleo externo (efeito dínamo)|Os oceanos|As montanhas|O Sol diretamente|O núcleo externo é metálico e fluido.
+3|O que são as inversões geomagnéticas?|Trocas dos polos magnéticos da Terra ao longo de milhares de anos|Mudanças das estações|Terremotos fortes|Eclipses|A última grande inversão ocorreu há cerca de 780 mil anos.
+3|Como as rochas do fundo do oceano registram as inversões magnéticas?|Minerais magnéticos se alinham com o campo da época em que a lava esfriou|Pela cor da areia|Pelos fósseis|Pelas ondas|Isso ajudou a confirmar a tectônica de placas.
+3|Por que materiais como o ferro são atraídos por ímãs?|Seus "domínios magnéticos" se alinham com o campo do ímã|Porque são pesados|Porque são metálicos, como todos os metais|Porque são frios|São chamados de materiais ferromagnéticos.
+3|O que acontece com um ímã aquecido acima de certa temperatura?|Perde o magnetismo|Fica mais forte|Muda de cor apenas|Vira eletricidade|Essa temperatura se chama ponto de Curie.
+3|Qual é a temperatura de Curie aproximada do ferro?|Cerca de 770 °C|Cerca de 100 °C|Cerca de 0 °C|Cerca de 3.000 °C|Acima dela, o ferro deixa de ser ferromagnético.
+3|Qual ímã de terras raras é um dos mais fortes disponíveis comercialmente?|Ímã de neodímio (NdFeB)|Ímã de ferrite|Ímã de alumínio|Ímã de cobre|É usado em motores, fones e discos rígidos.
+3|Qual é a unidade de densidade de fluxo magnético no Sistema Internacional?|Tesla (T)|Weber por grama|Gauss apenas|Volt|O campo da Terra tem cerca de 25 a 65 microtesla.
+4|Como funciona um motor elétrico simples?|A corrente numa bobina dentro de um campo magnético gera forças que a fazem girar|A eletricidade aquece e gira|O ímã empurra o ar|A bobina pula|Transforma energia elétrica em mecânica.
+4|Como funciona o gerador de uma usina hidrelétrica?|A água gira turbinas que movem ímãs e bobinas, induzindo corrente elétrica|A água produz eletricidade sozinha|A água carrega cargas elétricas|O vapor gera eletricidade direto|É a indução eletromagnética de Faraday.
+4|Qual exame médico usa campos magnéticos muito fortes para gerar imagens do corpo?|Ressonância magnética|Raio X|Ultrassonografia|Eletrocardiograma|Por isso pacientes não podem entrar com objetos metálicos.
+4|Qual é a intensidade típica do campo de uma máquina de ressonância magnética hospitalar?|1,5 a 3 tesla|1 microtesla|0,001 tesla|100 tesla|É dezenas de milhares de vezes o campo da Terra.
+4|O que são os trens de levitação magnética (maglev)?|Trens que flutuam sobre os trilhos graças a forças magnéticas, quase sem atrito|Trens movidos a vapor|Trens com rodas de ímã|Trens elétricos comuns|O maglev de Xangai passa de 400 km/h.
+4|O que é a "regra da mão direita" no eletromagnetismo?|Regra para determinar a direção do campo magnético ao redor de uma corrente|Uma regra de trânsito|Regra de soldagem|Regra para ligar pilhas|O polegar indica a corrente; os dedos, o campo.
+4|Qual equipamento elétrico de casa usa um eletroímã para fazer o martelo bater no sino?|Campainha elétrica tradicional|Lâmpada|Ventilador|Televisão|O circuito abre e fecha rapidamente.
+4|O que são os cinturões de Van Allen?|Regiões ao redor da Terra onde o campo magnético aprisiona partículas carregadas|Anéis de poeira|Camadas de ozônio|Correntes oceânicas|Foram descobertos pelo satélite Explorer 1 em 1958.
+4|Por que a bússola não funciona bem perto de estruturas de ferro ou motores?|O campo magnético desses objetos interfere na agulha|Porque esquenta|Porque o ferro é pesado|Funciona normalmente|Em navios, usa-se a compensação da bússola.
+4|O que é um material diamagnético?|Material que é levemente repelido por campos magnéticos, como a água e o cobre|Material que vira ímã permanente|Material que conduz luz|Material magnético forte|Com ímãs muito fortes, até uma rã já foi levitada em laboratório.
+5|O que é a força de Lorentz?|Força sobre uma carga elétrica que se move num campo magnético|A força peso|A força de atrito|A força do empuxo|É a base dos motores e dos aceleradores de partículas.
+5|Qual instrumento detecta a direção do campo magnético terrestre também na vertical, mostrando sua inclinação?|Bússola de inclinação (inclinômetro magnético)|Barômetro|Termômetro|Teodolito|No Equador magnético, a inclinação é zero.
+5|Qual equação de Maxwell afirma que não existem monopolos magnéticos isolados?|A lei de Gauss para o magnetismo|A lei de Faraday|A lei de Ampère|A lei de Coulomb|Por isso todo ímã tem polo norte e sul.
+5|O que diz a lei de Lenz?|A corrente induzida surge num sentido que se opõe à variação que a produziu|A corrente é sempre a mesma|O campo magnético não varia|A energia não se conserva|Explica os freios magnéticos de trens e montanhas-russas.
+5|Por que um ímã cai devagar dentro de um tubo de cobre?|Correntes induzidas no cobre criam um campo que freia o ímã|Porque o cobre é magnético|Porque o tubo é estreito|Por causa do ar|São as correntes de Foucault (parasitas).
+5|Qual é a intensidade aproximada do campo magnético da Terra na superfície?|Entre 25 e 65 microtesla|1 tesla|10 tesla|1 nanotesla|É fraco, mas suficiente para orientar bússolas.
+5|Qual cientista inglês publicou "De Magnete", em 1600, propondo que a Terra é um grande ímã?|William Gilbert|Isaac Newton|Michael Faraday|James Maxwell|É considerado um pioneiro do estudo do magnetismo.
+5|O que é a supercondutividade, usada em ímãs muito fortes?|Estado em que certos materiais, muito resfriados, conduzem corrente sem resistência|Condução de calor perfeita|Magnetismo natural|Eletricidade estática|Os ímãs das ressonâncias costumam ser supercondutores resfriados com hélio líquido.
+5|Qual é a principal anomalia magnética sobre o Brasil e o Atlântico Sul?|Anomalia Magnética do Atlântico Sul, onde o campo é mais fraco|Anomalia do Polo Sul|Cinturão de Kuiper|Linha de Wallace|Satélites sofrem mais falhas ao passar por ela.
+5|Por que o polo magnético norte da Terra é, fisicamente, um polo sul magnético?|Porque atrai o polo norte da agulha da bússola, e polos opostos se atraem|Por erro histórico de nomes apenas|Porque fica no Hemisfério Sul|Não é|O nome "polo norte magnético" é geográfico, não físico.
