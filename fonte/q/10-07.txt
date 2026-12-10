@@ -1,0 +1,51 @@
+#TEMA Olimpíadas, modalidades e curiosidades
+1|Quantos anéis tem o símbolo olímpico?|5|4|6|7|Representam a união dos continentes.
+1|Em que país surgiram os Jogos Olímpicos da Antiguidade?|Grécia|Itália|Egito|França|Eram disputados em Olímpia.
+1|Em que cidade aconteceram os primeiros Jogos Olímpicos da era moderna, em 1896?|Atenas|Paris|Londres|Roma|Foram organizados por iniciativa do Barão de Coubertin.
+1|Qual cidade brasileira sediou os Jogos Olímpicos de 2016?|Rio de Janeiro|São Paulo|Brasília|Salvador|Foram os primeiros Jogos na América do Sul.
+1|Qual cidade sediou os Jogos Olímpicos de 2024?|Paris|Los Angeles|Tóquio|Londres|Paris já havia sediado os Jogos em 1900 e 1924.
+1|Qual cidade vai sediar os Jogos Olímpicos de 2028?|Los Angeles|Brisbane|Madri|Pequim|Brisbane, na Austrália, sediará os de 2032.
+1|De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?|4 anos|2 anos|5 anos|3 anos|Os Jogos de Inverno também acontecem a cada 4 anos, intercalados.
+1|Onde é acesa a chama olímpica antes de cada edição?|Em Olímpia, na Grécia, com os raios do Sol|Na cidade-sede|Em Roma|Em Lausanne|Usa-se um espelho côncavo para concentrar a luz solar.
+1|Qual atleta jamaicano é recordista mundial dos 100 m e dos 200 m rasos?|Usain Bolt|Carl Lewis|Jesse Owens|Asafa Powell|Conquistou 8 medalhas de ouro olímpicas.
+1|Qual nadador americano é o maior medalhista da história olímpica?|Michael Phelps|Mark Spitz|Ryan Lochte|Caeleb Dressel|Conquistou 28 medalhas, sendo 23 de ouro.
+2|Quais são as cores dos anéis olímpicos?|Azul, amarelo, preto, verde e vermelho|Azul, branco, vermelho, verde e amarelo|Preto, branco, verde, azul e roxo|Vermelho, laranja, amarelo, verde e azul|Junto com o fundo branco, essas cores aparecem nas bandeiras de todos os países.
+2|Quem é considerado o pai dos Jogos Olímpicos modernos?|Pierre de Coubertin|Juan Antonio Samaranch|Avery Brundage|Thomas Bach|Era um educador francês.
+2|Qual é o lema olímpico tradicional, em latim?|Citius, Altius, Fortius|Veni, Vidi, Vici|Carpe Diem|Ordem e Progresso|Significa "mais rápido, mais alto, mais forte"; em 2021 foi acrescentado "juntos".
+2|Qual ginasta brasileira se tornou a maior medalhista olímpica do Brasil nos Jogos de Paris 2024?|Rebeca Andrade|Daiane dos Santos|Flávia Saraiva|Jade Barbosa|Somou 6 medalhas olímpicas, incluindo 2 de ouro.
+2|Qual surfista brasileiro conquistou o primeiro ouro olímpico da história do surfe, em Tóquio?|Ítalo Ferreira|Gabriel Medina|Filipe Toledo|Adriano de Souza|O surfe estreou nos Jogos de Tóquio, disputados em 2021.
+2|Qual skatista brasileira ganhou medalha olímpica com apenas 13 anos, em Tóquio?|Rayssa Leal|Pâmela Rosa|Letícia Bufoni|Dora Varella|Ficou conhecida como "Fadinha".
+2|Por que os Jogos de Tóquio 2020 foram disputados em 2021?|Por causa da pandemia de covid-19|Por um terremoto|Por falta de dinheiro|Por um boicote|Mantiveram o nome "Tóquio 2020".
+2|Qual modalidade de dança estreou nos Jogos de Paris 2024?|Breaking|Balé|Dança de salão|Hip-hop coreográfico|Não foi incluída no programa de Los Angeles 2028.
+2|Qual atleta americano ganhou 4 medalhas de ouro em Berlim, em 1936, desmentindo a propaganda nazista?|Jesse Owens|Carl Lewis|Jim Thorpe|Bob Beamon|Venceu os 100 m, os 200 m, o salto em distância e o revezamento.
+2|Qual ginasta romena tirou a primeira nota 10 da ginástica olímpica, em 1976?|Nadia Comăneci|Olga Korbut|Simone Biles|Larisa Latynina|O placar só mostrava "1.00", pois não estava preparado para o 10.
+3|Qual foi o primeiro brasileiro a ganhar medalha de ouro olímpica, em 1920?|Guilherme Paraense, no tiro|Adhemar Ferreira da Silva|Joaquim Cruz|Aurélio Miguel|Foi nos Jogos da Antuérpia, na Bélgica.
+3|Qual atleta brasileiro foi bicampeão olímpico do salto triplo, em 1952 e 1956?|Adhemar Ferreira da Silva|Nelson Prudêncio|João do Pulo|Joaquim Cruz|Uma estrela no escudo do São Paulo homenageia suas conquistas.
+3|Quais foram as primeiras brasileiras a ganhar ouro olímpico, em 1996?|Jacqueline Silva e Sandra Pires, no vôlei de praia|Hortência e Paula, no basquete|Daiane e Jade, na ginástica|Fofão e Fabiana, no vôlei|Foi nos Jogos de Atlanta.
+3|Quantas medalhas de ouro o Brasil conquistou em Paris 2024?|3|7|1|10|Rebeca Andrade, Beatriz Souza e a dupla Ana Patrícia e Duda.
+3|Qual foi o maior número de medalhas de ouro do Brasil numa única edição olímpica, alcançado em 2016 e em 2021?|7|5|10|3|Foram nos Jogos do Rio e de Tóquio.
+3|Qual saltador americano quebrou o recorde do salto em distância em quase 55 cm, em 1968?|Bob Beamon|Carl Lewis|Mike Powell|Jesse Owens|Saltou 8,90 m na altitude da Cidade do México.
+3|Em que ano as mulheres participaram pela primeira vez dos Jogos Olímpicos modernos?|1900, em Paris|1896, em Atenas|1924, em Paris|1948, em Londres|Disputaram tênis, golfe, vela, croqué e hipismo.
+3|Quando foram disputados os primeiros Jogos Olímpicos da Antiguidade, segundo os registros tradicionais?|776 a.C.|1896|300 d.C.|1000 a.C.|Foram proibidos pelo imperador Teodósio no fim do século IV.
+3|Do que são feitas, majoritariamente, as medalhas de "ouro" olímpicas?|De prata, banhadas a ouro|De ouro maciço|De bronze dourado|De latão|A última de ouro maciço foi dada em 1912.
+3|Quais esportes estrearam nos Jogos de Tóquio, disputados em 2021?|Surfe, skate, escalada esportiva e caratê|Golfe e rúgbi|Breaking e críquete|Futsal e beach tennis|O caratê não voltou em Paris 2024.
+4|Qual velejador brasileiro tem cinco medalhas olímpicas, assim como Torben Grael?|Robert Scheidt|Lars Grael|Marcelo Ferreira|Bruno Prada|Ambos foram superados por Rebeca Andrade em 2024.
+4|Qual judoca brasileira ganhou ouro em Paris 2024 na categoria acima de 78 kg?|Beatriz Souza|Mayra Aguiar|Rafaela Silva|Sarah Menezes|Também conquistou bronze por equipes.
+4|Qual judoca brasileira foi a primeira campeã olímpica do Brasil no judô feminino, em 2012?|Sarah Menezes|Rafaela Silva|Mayra Aguiar|Ketleyn Quadros|Venceu em Londres, na categoria até 48 kg.
+4|Qual corredor brasileiro ganhou o ouro nos 800 m em Los Angeles 1984?|Joaquim Cruz|Vanderlei Cordeiro de Lima|Robson Caetano|Adhemar Ferreira da Silva|Ainda tem recorde sul-americano de longa duração.
+4|Qual maratonista brasileiro foi atacado por um espectador durante a prova em Atenas 2004 e terminou com o bronze?|Vanderlei Cordeiro de Lima|Joaquim Cruz|Marílson Gomes dos Santos|Ronaldo da Costa|Recebeu a medalha Pierre de Coubertin pelo espírito esportivo.
+4|Qual é o nome dos Jogos para atletas com deficiência, disputados logo após as Olimpíadas?|Paralimpíadas|Jogos Pan-Americanos|Jogos da Juventude|Jogos Mundiais|O Brasil costuma ficar entre os primeiros do quadro de medalhas.
+4|Qual nadador paralímpico brasileiro é um dos maiores medalhistas da história dos Jogos Paralímpicos?|Daniel Dias|Clodoaldo Silva|André Brasil|Gabriel Araújo|Conquistou 27 medalhas paralímpicas.
+4|Em qual edição o atletismo e a natação mais usaram tecnologia de "supermaiôs", depois proibidos?|Pequim 2008|Atlanta 1996|Sydney 2000|Londres 2012|Dezenas de recordes caíram; os trajes foram proibidos em 2010.
+4|Qual país lidera historicamente o quadro geral de medalhas olímpicas de verão?|Estados Unidos|China|Rússia|Reino Unido|Também ficou em primeiro em Paris 2024.
+4|O que é o pentatlo moderno?|Modalidade que combina esgrima, natação, hipismo, tiro e corrida|Cinco provas de atletismo|Cinco esportes coletivos|Cinco provas de natação|Foi criado por Coubertin; o hipismo será substituído por uma prova de obstáculos.
+5|Qual é o juramento feito por atletas, árbitros e técnicos na cerimônia de abertura?|O juramento olímpico, de respeitar as regras e o espírito esportivo|Um hino nacional|Uma oração|O lema "Citius, Altius, Fortius"|Foi feito pela primeira vez em 1920.
+5|Por que a maratona tem 42,195 km?|A distância usada nos Jogos de Londres de 1908 foi adotada oficialmente depois|É a distância exata de Maratona a Atenas|Foi escolhida por sorteio|É um múltiplo de milhas|O percurso de 1908 terminava diante do camarote real.
+5|Qual país boicotou os Jogos de Moscou, em 1980, liderando um movimento de vários países?|Estados Unidos|União Soviética|China|Brasil|Em resposta, a URSS boicotou Los Angeles 1984.
+5|Qual atentado marcou os Jogos de Munique, em 1972?|O ataque a atletas israelenses por um grupo terrorista|Um terremoto|Um incêndio no estádio|Um apagão|Onze membros da delegação de Israel foram mortos.
+5|Qual atleta brasileiro foi o primeiro a ganhar medalha olímpica no boxe feminino, em 2012?|Adriana Araújo|Beatriz Ferreira|Viviane Obenauf|Rose Volante|Ganhou bronze em Londres.
+5|Qual ginasta americana, com mais de 10 medalhas olímpicas, é considerada uma das maiores da história?|Simone Biles|Gabby Douglas|Nastia Liukin|Mary Lou Retton|Tem 11 medalhas olímpicas, 7 delas de ouro.
+5|Qual é o nome do primeiro mascote olímpico oficial, um cão dachshund, de Munique 1972?|Waldi|Misha|Vinicius|Sam|O urso Misha foi o mascote de Moscou 1980.
+5|Como se chamava o mascote dos Jogos Olímpicos do Rio 2016?|Vinicius|Tom|Waldi|Phryge|O mascote paralímpico se chamava Tom.
+5|Em qual edição o Brasil ganhou sua primeira medalha de ouro no futebol masculino?|Rio 2016|Atlanta 1996|Pequim 2008|Seul 1988|A seleção repetiu o ouro em Tóquio.
+5|Qual país sediou os Jogos de Inverno de 2026, em Milão e Cortina d'Ampezzo?|Itália|Suíça|França|Áustria|Foi a terceira vez que a Itália sediou os Jogos de Inverno.

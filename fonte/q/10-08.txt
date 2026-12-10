@@ -1,0 +1,51 @@
+#TEMA Profissões e as ferramentas que usam
+1|Qual instrumento o médico usa para ouvir o coração e os pulmões?|Estetoscópio|Termômetro|Bisturi|Otoscópio|Foi inventado por René Laennec em 1816.
+1|Qual ferramenta o pedreiro usa para espalhar e alisar a argamassa?|Colher de pedreiro|Serrote|Alicate|Chave de fenda|Também usa desempenadeira para dar acabamento.
+1|Qual instrumento o cirurgião usa para fazer cortes precisos?|Bisturi|Fórceps|Pinça apenas|Seringa|Tem lâminas descartáveis muito afiadas.
+1|Qual ferramenta é usada por bombeiros para combater princípios de incêndio?|Extintor|Martelo|Trena|Alicate|Cada classe de fogo exige o agente extintor adequado.
+1|Qual instrumento o maestro usa para conduzir a orquestra?|Batuta|Diapasão|Metrônomo|Arco|Muitos maestros também regem só com as mãos.
+1|Qual ferramenta o carpinteiro usa para alisar a superfície da madeira?|Plaina|Prumo|Colher|Trena|Existem plainas manuais e elétricas.
+1|Qual instrumento o pintor artístico usa para misturar as tintas?|Paleta|Cavalete|Pincel apenas|Espátula de pedreiro|O cavalete serve para apoiar a tela.
+1|Qual aparelho mede a pressão arterial?|Esfigmomanômetro|Termômetro|Oxímetro|Glicosímetro|É popularmente chamado de "aparelho de pressão".
+1|Qual ferramenta o agricultor usa para capinar e revolver a terra?|Enxada|Serrote|Martelo|Chave inglesa|É uma das ferramentas agrícolas mais antigas.
+1|Qual objeto ajuda o costureiro a empurrar a agulha sem machucar o dedo?|Dedal|Alfinete|Carretel|Agulheiro|Pode ser de metal, couro ou plástico.
+2|Qual instrumento o pedreiro usa para verificar se uma parede está perfeitamente vertical?|Prumo|Nível de bolha|Trena|Esquadro|O prumo é um peso preso a um fio.
+2|Qual instrumento mostra se uma superfície está na horizontal, com uma bolha de ar?|Nível de bolha|Prumo|Paquímetro|Compasso|A bolha deve ficar centralizada.
+2|Qual instrumento o eletricista usa para medir tensão, corrente e resistência?|Multímetro|Termômetro|Barômetro|Luxímetro|Deve ter categoria de segurança adequada à instalação.
+2|Qual instrumento mede com precisão diâmetros e espessuras pequenas, usado por torneiros e mecânicos?|Paquímetro|Trena|Régua escolar|Esquadro|Mede décimos e até centésimos de milímetro.
+2|Qual instrumento o médico usa para examinar o ouvido?|Otoscópio|Oftalmoscópio|Estetoscópio|Laringoscópio|O oftalmoscópio é usado para examinar os olhos.
+2|Qual ferramenta é usada para apertar parafusos com uma força (torque) definida?|Torquímetro|Alicate|Chave de fenda comum|Martelo|É essencial em montagens mecânicas.
+2|Qual instrumento o topógrafo usa para medir ângulos horizontais e verticais?|Teodolito|Microscópio|Barômetro|Sextante|Hoje existem as estações totais, eletrônicas.
+2|Qual ferramenta o ferreiro usa como apoio para martelar o metal quente?|Bigorna|Plaina|Torno|Formão|O metal é aquecido na forja.
+2|Qual instrumento o navegador antigo usava para medir a altura dos astros e calcular a latitude?|Sextante (e antes, o astrolábio)|Bússola apenas|Telescópio|Relógio de sol|Ainda é ensinado como alternativa ao GPS.
+2|Qual equipamento o cineasta usa para sincronizar som e imagem no início de cada tomada?|Claquete|Tripé|Refletor|Microfone|O estalo serve de referência na edição.
+3|Qual instrumento o técnico de segurança do trabalho usa para medir o nível de ruído instantâneo?|Decibelímetro (medidor de nível de pressão sonora)|Luxímetro|Anemômetro|Termômetro de globo|Para a dose ao longo da jornada, usa-se o dosímetro.
+3|Qual instrumento mede a dose de ruído recebida pelo trabalhador durante a jornada?|Dosímetro de ruído|Decibelímetro comum|Luxímetro|Bomba de amostragem|A avaliação segue a NHO 01 da Fundacentro.
+3|Qual instrumento mede a iluminância nos postos de trabalho?|Luxímetro|Decibelímetro|Multímetro|Anemômetro|O resultado é dado em lux.
+3|Qual equipamento é usado para avaliar a exposição ao calor pelo índice IBUTG?|Medidor de estresse térmico com termômetro de globo|Luxímetro|Dosímetro de ruído|Explosímetro|A metodologia está na NHO 06 da Fundacentro.
+3|Qual instrumento mede a velocidade do ar, usado em avaliações de ventilação?|Anemômetro|Barômetro|Higrômetro|Termômetro|Também é usado em meteorologia.
+3|Qual equipamento detecta gases inflamáveis antes da entrada em espaços confinados?|Detector de gases (explosímetro)|Luxímetro|Decibelímetro|Termômetro|A NR-33 exige a avaliação da atmosfera antes da entrada.
+3|Qual equipamento é usado para coletar amostras de poeiras e fumos no ar respirado pelo trabalhador?|Bomba de amostragem com filtro|Aspirador de pó|Extintor|Anemômetro|A amostragem segue metodologias como as NHOs da Fundacentro.
+3|Qual EPI é usado contra quedas em trabalhos em altura?|Cinturão de segurança tipo paraquedista|Capacete apenas|Luvas de raspa|Protetor auricular|A NR-35 trata do trabalho em altura.
+3|Qual instrumento o dentista usa para ver regiões da boca difíceis de enxergar?|Espelho clínico|Estetoscópio|Bisturi|Fórceps apenas|Ajuda também a afastar a língua e as bochechas.
+3|Qual vidraria o químico usa para medir volumes com precisão e fazer titulações?|Bureta|Béquer|Funil|Tubo de ensaio|A pipeta também mede volumes com precisão.
+4|Qual EPI o eletricista deve usar em serviços com risco de choque, testadas para a classe de tensão?|Luvas isolantes de borracha|Luvas de raspa|Luvas de látex comum|Luvas térmicas|A NR-10 exige equipamentos adequados ao risco elétrico.
+4|Qual documento comprova que um EPI foi aprovado pelo Ministério do Trabalho?|Certificado de Aprovação (CA)|Nota fiscal|ASO|PPP|A exigência está na NR-6.
+4|Qual ferramenta é usada para cortar e dobrar vergalhões na construção civil?|Policorte e dobradeira (ou bancada de armador)|Serrote|Plaina|Esquadro|O armador prepara as ferragens das estruturas.
+4|Qual instrumento o agrimensor ou topógrafo moderno usa para medir distâncias com laser e ângulos ao mesmo tempo?|Estação total|Trena de fibra|Prumo|Bússola|Também se usam receptores GNSS de precisão.
+4|Qual ferramenta é usada pelo marceneiro para fazer encaixes e cortes finos na madeira, batendo com um martelo?|Formão|Plaina|Lixa|Grosa|Deve ser mantido sempre afiado.
+4|Qual instrumento o meteorologista usa para medir a pressão atmosférica?|Barômetro|Anemômetro|Higrômetro|Pluviômetro|O pluviômetro mede a chuva.
+4|Qual equipamento do eletricista testa se um circuito está energizado sem contato direto com o condutor?|Detector de tensão por aproximação|Alicate universal|Chave de fenda comum|Trena|Deve ser testado antes e depois do uso.
+4|Qual instrumento mede a corrente elétrica sem precisar abrir o circuito?|Alicate amperímetro|Voltímetro|Ohmímetro|Megômetro|Ele mede o campo magnético ao redor do condutor.
+4|Qual instrumento mede a resistência de isolamento de cabos e motores?|Megômetro|Luxímetro|Termômetro|Paquímetro|Aplica uma tensão alta e mede a corrente de fuga.
+4|Qual EPI protege os olhos contra respingos de produtos químicos?|Óculos de segurança de ampla visão (ou protetor facial)|Óculos escuros comuns|Máscara PFF2|Protetor auricular|A seleção depende do tipo de risco.
+5|Qual instrumento o veterinário e o zootecnista usam para medir a espessura de gordura ou fazer exames de prenhez em grandes animais?|Ultrassom|Estetoscópio|Bisturi|Otoscópio|O exame reprodutivo também pode ser feito por palpação.
+5|Qual instrumento é usado para medir a umidade relativa do ar?|Higrômetro (ou psicrômetro)|Barômetro|Anemômetro|Luxímetro|O psicrômetro usa termômetros de bulbo seco e úmido.
+5|Qual equipamento da construção civil é usado para compactar o concreto, eliminando bolhas de ar?|Vibrador de imersão|Betoneira|Desempenadeira|Prumo|O excesso de vibração pode separar os componentes do concreto.
+5|Qual ferramenta o técnico de redes usa para fixar conectores RJ45 nos cabos?|Alicate de crimpar|Alicate de bico|Ferro de solda|Chave Phillips|Depois, o cabo é testado com um testador de rede.
+5|Qual instrumento óptico o oftalmologista usa para examinar o fundo do olho?|Oftalmoscópio|Otoscópio|Estetoscópio|Laringoscópio|Permite ver a retina e o nervo óptico.
+5|Qual instrumento o joalheiro usa para avaliar a pureza e a lapidação das pedras, com aumento de 10 vezes?|Lupa de joalheiro (conta-fios)|Microscópio eletrônico|Paquímetro|Telescópio|A escala de 10x é padrão na classificação de diamantes.
+5|Qual equipamento é usado para avaliar vibrações transmitidas às mãos e ao corpo inteiro do trabalhador?|Medidor de vibração com acelerômetro|Decibelímetro|Luxímetro|Bomba de amostragem|A avaliação segue as NHO 09 e NHO 10 da Fundacentro.
+5|Qual dispositivo o eletricista usa para bloquear a energização de um equipamento durante a manutenção?|Cadeado e etiqueta de bloqueio (sistema LOTO)|Fita isolante|Extensão|Disjuntor comum|A NR-10 e a NR-12 exigem medidas de bloqueio e sinalização.
+5|Qual equipamento de proteção respiratória filtra poeiras finas, com eficiência mínima de 94%?|Peça semifacial filtrante PFF2|Máscara cirúrgica|Máscara de tecido|PFF1|A seleção segue o Programa de Proteção Respiratória da Fundacentro.
+5|Qual instrumento o geólogo usa para medir a direção e a inclinação das camadas de rocha?|Bússola de geólogo (tipo Brunton ou Clar)|Barômetro|Teodolito apenas|Luxímetro|Também carrega o martelo de geólogo.

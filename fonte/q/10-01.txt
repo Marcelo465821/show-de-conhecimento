@@ -1,0 +1,51 @@
+#TEMA Esportes e suas regras mais curiosas
+1|Quantos jogadores cada time tem em campo numa partida oficial de futebol?|11|10|9|12|Um deles é o goleiro.
+1|Quantos jogadores cada time tem em quadra no vôlei de quadra?|6|5|7|11|No vôlei de praia, são 2.
+1|Quantos jogadores cada time tem em quadra no basquete?|5|6|7|4|As substituições são ilimitadas.
+1|No futebol, a que distância do gol fica a marca do pênalti?|11 metros|9 metros|16 metros|5 metros|A grande área tem 16,5 m de profundidade.
+1|No tênis, como se chama o placar "zero"?|Love|Nil|Zero point|Deuce|Uma explicação liga a palavra ao francês "l'oeuf" (o ovo), mas a origem é incerta.
+1|Quantos toques, no máximo, um time pode dar na bola antes de passá-la no vôlei?|3|2|4|5|O toque do bloqueio não conta.
+1|No golfe, quem vence a partida?|Quem fizer o percurso com o menor número de tacadas|Quem acertar a bola mais longe|Quem terminar mais rápido|Quem fizer mais pontos|Um percurso completo tem 18 buracos.
+1|No xadrez, qual peça pode se transformar em outra ao chegar ao outro lado do tabuleiro?|Peão|Rei|Torre|Cavalo|É a promoção do peão, geralmente a uma dama.
+1|Quantos jogadores tem cada time de futsal em quadra?|5|6|7|11|Inclui o goleiro.
+1|Qual é a distância oficial de uma maratona?|42,195 km|40 km|21 km|50 km|A meia-maratona tem 21,097 km.
+2|No basquete (regras da Fiba), quanto tempo um time tem para arremessar depois de pegar a bola?|24 segundos|10 segundos|30 segundos|1 minuto|Se não arremessar, perde a posse.
+2|No basquete, quantos pontos vale um arremesso feito de fora da linha de três?|3|2|4|1|Os lances livres valem 1 ponto cada.
+2|No tênis, qual é a sequência de pontos de um game?|15, 30, 40 e game|10, 20, 30 e game|1, 2, 3 e game|5, 10, 15 e game|O empate em 40 se chama "deuce" (iguais).
+2|No vôlei, qual jogador usa camisa de cor diferente e só atua na defesa?|Líbero|Levantador|Oposto|Central|Não pode atacar acima da altura da rede nem bloquear.
+2|No handebol, quantos passos o jogador pode dar com a bola nas mãos?|3|1|5|Ilimitados|Também não pode segurá-la por mais de 3 segundos.
+2|No rúgbi, para qual direção a bola pode ser passada com as mãos?|Apenas para trás ou para o lado|Para qualquer direção|Apenas para frente|Apenas para cima|Para avançar, é preciso correr ou chutar.
+2|No rúgbi, quantos pontos vale um "try"?|5|3|6|7|É quando a bola é apoiada no chão da área de meta.
+2|No futebol americano, quantos pontos vale um "touchdown"?|6|7|3|10|Depois, o time tenta pontos extras.
+2|No beisebol, quantos "strikes" eliminam o rebatedor?|3|4|2|5|Quatro "balls" dão ao rebatedor a primeira base.
+2|No sumô, como um lutador perde a luta?|Ao tocar o chão com outra parte do corpo além das solas dos pés ou ao sair do círculo|Ao cair só de costas|Ao perder a faixa|Ao ficar cansado|O ringue circular se chama dohyō.
+3|No xadrez, como se chama o empate em que um jogador não está em xeque, mas não tem nenhum lance legal?|Afogamento (rei afogado)|Xeque-mate|Roque|En passant|Mesmo em desvantagem, o jogador escapa da derrota.
+3|No xadrez, o que é o "roque"?|Movimento especial em que o rei e a torre se movem juntos|A captura do rei|A promoção do peão|Um empate|O rei anda duas casas e a torre passa por cima dele.
+3|No críquete, quantas bolas formam um "over"?|6|4|10|12|Os jogos podem durar até cinco dias.
+3|No tênis de mesa, até quantos pontos vai cada set (game)?|11|21|15|25|Até 2001, os games iam até 21 pontos.
+3|No vôlei de quadra, até quantos pontos vai o quinto set (tie-break)?|15|25|21|10|Os outros sets vão até 25 pontos, com diferença de 2.
+3|No badminton, qual objeto é rebatido pelos jogadores?|Peteca (volante)|Bola de tênis|Disco|Bola de borracha|Em golpes potentes, pode passar de 400 km/h.
+3|Na Fórmula 1, o que indica a bandeira azul?|Que o piloto deve dar passagem a um carro mais rápido que vai ultrapassá-lo|Fim da corrida|Perigo na pista|Pista molhada|A bandeira quadriculada indica o fim da prova.
+3|Na Fórmula 1, o que indica a bandeira amarela?|Perigo na pista; é proibido ultrapassar no trecho|Último giro|Início da prova|Desclassificação|A bandeira vermelha interrompe a corrida.
+3|No snooker, qual é a pontuação máxima numa única tacada contínua (break) "perfeita"?|147|100|180|200|O brasileiro conhece o jogo como sinuca, com regras parecidas.
+3|Em qual esporte há as armas florete, espada e sabre?|Esgrima|Tiro com arco|Pentatlo|Kendô|Cada arma tem uma área válida de toque diferente.
+4|No futebol, quando surgiu oficialmente o árbitro de vídeo (VAR) numa Copa do Mundo?|2018, na Rússia|2014, no Brasil|2010, na África do Sul|2022, no Catar|Antes, já havia sido testado em outras competições.
+4|No basquete da NBA, quanto dura cada um dos quatro quartos?|12 minutos|10 minutos|15 minutos|20 minutos|Nas regras da Fiba, cada quarto dura 10 minutos.
+4|No curling, como se chama o alvo circular no gelo?|Casa (house)|Buraco|Gol|Cesta|Os jogadores varrem o gelo para controlar a pedra.
+4|No hóquei no gelo, quantos jogadores cada time tem no gelo?|6, incluindo o goleiro|5|11|7|As substituições ocorrem com o jogo em andamento.
+4|No judô, qual pontuação encerra a luta imediatamente?|Ippon|Waza-ari|Yuko|Shido|O shido é uma punição.
+4|Na natação, qual é a ordem dos estilos no medley individual?|Borboleta, costas, peito e livre|Livre, peito, costas e borboleta|Costas, peito, borboleta e livre|Peito, livre, costas e borboleta|No revezamento medley, a ordem começa pelo costas.
+4|Qual é a duração de cada round no boxe profissional masculino?|3 minutos|5 minutos|1 minuto|10 minutos|O intervalo entre rounds é de 1 minuto.
+4|No polo aquático, quantos jogadores cada time tem na água?|7|6|11|5|Os jogadores não podem tocar o fundo da piscina.
+4|No futebol, o que é um "impedimento"?|Quando o atacante está mais perto da linha de fundo adversária que a bola e o penúltimo defensor no momento do passe, participando da jogada|Quando a bola sai pela lateral|Quando o goleiro sai da área|Quando há falta dura|Não há impedimento em cobrança de lateral, tiro de meta ou escanteio.
+4|No golfe, como se chama acertar o buraco com uma tacada a menos que o "par"?|Birdie|Eagle|Bogey|Albatross|O eagle é duas tacadas abaixo do par.
+5|Qual esporte do Sudeste Asiático parece um vôlei jogado com os pés?|Sepaktakraw|Kabaddi|Muay thai|Hurling|A bola é de vime ou plástico trançado.
+5|Qual foi o recorde mundial dos 100 m rasos estabelecido por Usain Bolt em 2009?|9,58 segundos|9,69 segundos|9,79 segundos|10,0 segundos|Foi no Mundial de Berlim.
+5|No críquete, o que significa um "duck"?|O rebatedor ser eliminado sem marcar nenhuma corrida|Uma rebatida perfeita|Um arremesso proibido|Uma vitória por pontos|A ideia é que o zero lembra um ovo de pato.
+5|No futebol, quantas substituições cada time pode fazer numa partida oficial pelas regras atuais da IFAB?|Até 5 (em até 3 paradas, mais o intervalo)|Até 3|Até 7|Ilimitadas|A regra de 5 substituições virou permanente em 2022.
+5|Em qual esporte existe a posição de "líbero" e também o "rodízio" obrigatório?|Vôlei|Basquete|Handebol|Futsal|O rodízio é feito no sentido horário a cada recuperação do saque.
+5|No tênis, o que é um "tie-break"?|Game de desempate disputado em 6 a 6 no set|Uma falta dupla|Um saque perfeito|O fim da partida|Vence quem chegar primeiro a 7 pontos, com 2 de diferença.
+5|Qual torneio de tênis exige que os jogadores usem roupas predominantemente brancas?|Wimbledon|US Open|Roland Garros|Australian Open|É disputado na grama, em Londres.
+5|No futebol, qual é a circunferência oficial da bola tamanho 5?|Entre 68 e 70 cm|Entre 50 e 55 cm|Entre 80 e 85 cm|Exatamente 1 m|O peso fica entre 410 e 450 gramas.
+5|No xadrez, o que é a captura "en passant"?|Captura especial de um peão que avançou duas casas, como se tivesse andado uma|A captura do rei|Uma jogada da dama|A troca de torre por bispo|Só pode ser feita no lance imediatamente seguinte.
+5|No beisebol, quantas entradas (innings) tem uma partida regular?|9|7|5|12|Em caso de empate, joga-se mais entradas.

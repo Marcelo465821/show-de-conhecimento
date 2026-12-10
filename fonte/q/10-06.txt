@@ -1,0 +1,51 @@
+#TEMA Livros famosos e seus personagens
+1|Qual é o nome do fiel escudeiro de Dom Quixote?|Sancho Pança|Rocinante|Dulcineia|Sansão Carrasco|Rocinante é o cavalo de Dom Quixote.
+1|Quem é o fiel amigo e assistente de Sherlock Holmes?|Dr. Watson|Moriarty|Lestrade|Hercule Poirot|Moriarty é o grande inimigo de Holmes.
+1|Qual boneca de pano falante é personagem do "Sítio do Picapau Amarelo", de Monteiro Lobato?|Emília|Narizinho|Cuca|Tia Nastácia|Ela foi feita por Tia Nastácia.
+1|Qual personagem de Monteiro Lobato é um sábio feito de sabugo de milho?|Visconde de Sabugosa|Pedrinho|Saci|Rabicó|Rabicó é o porco do sítio.
+1|Quem escreveu "Romeu e Julieta"?|William Shakespeare|Charles Dickens|Miguel de Cervantes|Victor Hugo|As famílias rivais são os Montéquio e os Capuleto.
+1|Qual personagem de Carlo Collodi tem o nariz que cresce quando mente?|Pinóquio|Peter Pan|João e Maria|Gulliver|Foi esculpido em madeira por Gepeto.
+1|Em qual livro um náufrago vive anos numa ilha deserta e conhece Sexta-Feira?|Robinson Crusoé|Moby Dick|A Ilha do Tesouro|As Viagens de Gulliver|Foi escrito por Daniel Defoe em 1719.
+1|Quem é o capitão obcecado por caçar a baleia branca em "Moby Dick"?|Capitão Ahab|Capitão Nemo|Capitão Gancho|Capitão Flint|O livro é de Herman Melville.
+1|Em "Alice no País das Maravilhas", qual animal apressado Alice segue até a toca?|Coelho Branco|Gato de Cheshire|Lagarta|Lebre de Março|O livro é de Lewis Carroll, de 1865.
+1|Qual é o inimigo de Peter Pan, que tem um gancho no lugar da mão?|Capitão Gancho|Barba Negra|Capitão Ahab|Long John Silver|Um crocodilo engoliu sua mão.
+2|Quem são os três mosqueteiros do romance de Alexandre Dumas?|Athos, Porthos e Aramis|D'Artagnan, Athos e Richelieu|Porthos, Planchet e Aramis|Athos, Milady e Porthos|D'Artagnan é o jovem que se junta a eles.
+2|No romance "Vidas Secas", de Graciliano Ramos, como se chama a cadela da família?|Baleia|Lassie|Pituca|Diana|É uma das personagens mais marcantes da literatura brasileira.
+2|Quem são os protagonistas de "Auto da Compadecida", de Ariano Suassuna?|João Grilo e Chicó|Macunaíma e Jiguê|Riobaldo e Diadorim|Pedro Bala e Sem-Pernas|A peça é de 1955.
+2|Qual personagem de Mário de Andrade é chamado de "herói sem nenhum caráter"?|Macunaíma|Policarpo Quaresma|Jeca Tatu|Brás Cubas|O livro foi publicado em 1928.
+2|Quem é o líder dos meninos de rua em "Capitães da Areia", de Jorge Amado?|Pedro Bala|João Grilo|Fabiano|Riobaldo|O livro se passa em Salvador.
+2|Em "O Guarani", de José de Alencar, quem é o herói indígena?|Peri|Ubirajara|Poti|Martim|Ele se dedica a proteger Ceci.
+2|Quem é o narrador de "Grande Sertão: Veredas", de Guimarães Rosa?|Riobaldo|Diadorim|Hermógenes|Zé Bebelo|O livro é de 1956.
+2|Em "O Mágico de Oz", como se chama o cachorro de Dorothy?|Totó|Rex|Bidu|Snoopy|A história foi escrita por L. Frank Baum.
+2|Em "Frankenstein", de Mary Shelley, quem é Victor Frankenstein?|O cientista que cria a criatura|O nome da criatura|Um caçador de monstros|O pai de Mary Shelley|A criatura não tem nome no livro.
+2|Quem escreveu "Drácula", publicado em 1897?|Bram Stoker|Mary Shelley|Edgar Allan Poe|Oscar Wilde|O livro é escrito em forma de cartas e diários.
+3|Em "Os Miseráveis", de Victor Hugo, qual crime levou Jean Valjean à prisão?|Roubar um pão|Matar um soldado|Assaltar um banco|Fugir do exército|Ele ficou 19 anos preso.
+3|Em "O Corcunda de Notre-Dame", quem é o sineiro da catedral?|Quasímodo|Frollo|Febo|Gringoire|Ele se apaixona por Esmeralda.
+3|Em "Vinte Mil Léguas Submarinas", de Júlio Verne, qual é o nome do submarino do Capitão Nemo?|Náutilus|Netuno|Leviatã|Atlântida|Verne imaginou detalhes técnicos muito à frente de seu tempo.
+3|Em "O Médico e o Monstro", de Robert Louis Stevenson, qual é o nome do "monstro"?|Mr. Hyde|Mr. Holmes|Dr. Frankenstein|Mr. Darcy|Ele é a outra face do Dr. Jekyll.
+3|Em "Orgulho e Preconceito", de Jane Austen, quem é a protagonista?|Elizabeth Bennet|Jane Eyre|Emma Woodhouse|Catherine Earnshaw|Seu par é o Sr. Darcy.
+3|Em "A Metamorfose", de Franz Kafka, em que Gregor Samsa acorda transformado?|Num inseto monstruoso|Num lobo|Num pássaro|Numa árvore|O livro foi publicado em 1915.
+3|Em "Crime e Castigo", de Dostoiévski, qual é o nome do protagonista?|Raskólnikov|Míchkin|Karamázov|Oblomov|O livro se passa em São Petersburgo.
+3|Em "O Retrato de Dorian Gray", de Oscar Wilde, o que acontece com o retrato?|Ele envelhece e mostra os vícios, enquanto Dorian continua jovem|Ele desaparece|Ele fala|Ele é roubado|O livro é de 1890.
+3|Em "Os Lusíadas", de Camões, qual navegador é o herói da viagem narrada?|Vasco da Gama|Pedro Álvares Cabral|Fernão de Magalhães|Bartolomeu Dias|Narra a viagem à Índia em 1497-1498.
+3|Em "Os Lusíadas", qual gigante representa o Cabo das Tormentas?|Adamastor|Netuno|Polifemo|Golias|O cabo foi renomeado Cabo da Boa Esperança.
+4|Em "A Divina Comédia", de Dante, quem guia o poeta pelo Inferno e pelo Purgatório?|Virgílio|Homero|Beatriz|Ovídio|Beatriz o guia no Paraíso.
+4|Em "O Cortiço", de Aluísio Azevedo, quem é o ambicioso dono do cortiço?|João Romão|Miranda|Jerônimo|Firmo|Ele explora os moradores para enriquecer.
+4|Em "Dona Flor e Seus Dois Maridos", de Jorge Amado, como se chama o primeiro marido, boêmio, de Dona Flor?|Vadinho|Teodoro|Nacib|Quincas|Teodoro é o segundo marido, farmacêutico.
+4|Em "Gabriela, Cravo e Canela", de Jorge Amado, em qual cidade se passa a história?|Ilhéus|Salvador|Recife|Itabuna|A cidade vivia o auge do cacau.
+4|Em "Anna Kariênina", de Tolstói, por quem Anna se apaixona?|Conde Vronski|Liévin|Kariênin|Oblónski|O romance começa com uma frase famosa sobre famílias felizes.
+4|Em "Jane Eyre", de Charlotte Brontë, quem é o patrão de Jane, dono de Thornfield Hall?|Sr. Rochester|Sr. Darcy|Heathcliff|St. John Rivers|O livro foi publicado em 1847.
+4|Em "O Morro dos Ventos Uivantes", de Emily Brontë, qual é o nome do protagonista apaixonado por Catherine?|Heathcliff|Rochester|Edgar Linton|Hindley|É irmã de Charlotte Brontë.
+4|Em "A Ilha do Tesouro", de Stevenson, quem é o famoso pirata de uma perna só?|Long John Silver|Capitão Gancho|Barba Negra|Capitão Flint|Flint é o pirata que escondeu o tesouro.
+4|Em "Cem Anos de Solidão", de Gabriel García Márquez, qual é a cidade fictícia onde vive a família Buendía?|Macondo|Comala|Santa María|Yoknapatawpha|O autor ganhou o Nobel de Literatura em 1982.
+4|Em "Os Sertões", de Euclides da Cunha, qual conflito é narrado?|A Guerra de Canudos|A Revolução Farroupilha|A Guerra do Paraguai|A Cabanagem|O livro foi publicado em 1902.
+5|Em "Memórias Póstumas de Brás Cubas", de Machado de Assis, a quem o narrador dedica o livro?|Ao verme que primeiro roeu as frias carnes do seu cadáver (o do narrador)|À sua mãe|A Virgília|Ao leitor amigo|É um dos começos mais irônicos da literatura brasileira.
+5|Em "Triste Fim de Policarpo Quaresma", de Lima Barreto, o que o protagonista propõe ao governo?|Que o tupi seja a língua oficial do Brasil|Que a capital mude para o interior|Que a monarquia volte|Que o Brasil vire colônia|Seu nacionalismo exagerado o leva à loucura e à tragédia.
+5|Em "A Hora da Estrela", de Clarice Lispector, qual é o nome da protagonista nordestina?|Macabéa|Gabriela|Capitu|Lucíola|O narrador é Rodrigo S.M.
+5|Em "Quarto de Despejo", de Carolina Maria de Jesus, o livro é escrito em forma de:|Diário|Poema|Carta|Peça de teatro|Retrata a vida na favela do Canindé, em São Paulo.
+5|Em "O Alienista", de Machado de Assis, quem é o médico que interna quase toda a cidade de Itaguaí?|Simão Bacamarte|Quincas Borba|Brás Cubas|Bentinho|Ao final, ele próprio se interna.
+5|Em "O Primo Basílio", de Eça de Queirós, qual empregada chantageia a patroa Luísa?|Juliana|Joana|Amélia|Capitu|O romance é de 1878.
+5|Em "Ensaio sobre a Cegueira", de José Saramago, o que acontece com a população?|Uma epidemia de "cegueira branca" se espalha|Todos perdem a memória|Todos ficam surdos|A cidade desaparece|Saramago ganhou o Nobel em 1998.
+5|Em "A Moreninha", de Joaquim Manuel de Macedo, em que local se passa a história?|Numa ilha (Paquetá)|Numa fazenda de café|Em Lisboa|No sertão|É considerado um dos primeiros romances brasileiros de sucesso.
+5|Em "Iracema", de José de Alencar, qual é o nome do filho de Iracema e Martim?|Moacir|Peri|Poti|Ubirajara|O nome significaria "filho da dor".
+5|Em "Inocência", de Visconde de Taunay, em que região se passa o romance?|Sertão de Mato Grosso (hoje Mato Grosso do Sul)|Litoral paulista|Pampa gaúcho|Amazônia|É um clássico do regionalismo romântico.

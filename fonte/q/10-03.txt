@@ -1,0 +1,51 @@
+#TEMA Instrumentos musicais e como produzem som
+1|Como o som é produzido em qualquer instrumento musical?|Por vibrações que se propagam pelo ar|Por luz|Por calor|Por eletricidade apenas|Sem vibração, não há som.
+1|Quantas cordas tem um violão comum?|6|4|10|12|Existe também o violão de 7 cordas, muito usado no choro.
+1|Quantas cordas tem um violino?|4|6|5|3|As cordas são sol, ré, lá e mi.
+1|Quantas teclas tem um piano moderno padrão?|88|61|100|52|São 52 brancas e 36 pretas.
+1|A qual família pertence o trompete?|Metais (sopro)|Cordas|Percussão|Madeiras|O som é produzido pela vibração dos lábios no bocal.
+1|A qual família pertence o tambor?|Percussão|Cordas|Sopro|Teclados|Produz som ao ser batido.
+1|Quantas cordas tem um cavaquinho?|4|6|5|8|É essencial no samba e no choro.
+1|Qual instrumento usa um fole para produzir som, comum no forró?|Sanfona (acordeão)|Pandeiro|Zabumba|Triângulo|O trio clássico do forró é sanfona, zabumba e triângulo.
+1|Qual instrumento de percussão tem platinelas e couro, muito usado no samba e na capoeira?|Pandeiro|Tambor de corda|Bumbo|Gongo|As platinelas são pequenas lâminas metálicas.
+1|O que acontece com o som quando se encurta uma corda vibrante?|Ele fica mais agudo|Fica mais grave|Fica mais alto|Desaparece|Por isso os violonistas apertam as cordas nos trastes.
+2|Como se chama a qualidade do som que nos permite diferenciar um violino de uma flauta tocando a mesma nota?|Timbre|Altura|Intensidade|Duração|Depende dos harmônicos de cada instrumento.
+2|O saxofone é de metal, mas pertence a qual família?|Madeiras, por usar palheta|Metais|Cordas|Percussão|Foi inventado por Adolphe Sax nos anos 1840.
+2|O piano é classificado como instrumento de:|Cordas percutidas|Sopro|Cordas dedilhadas|Percussão sem cordas|Os martelos batem nas cordas quando as teclas são pressionadas.
+2|Quantas cordas tem a viola caipira?|10, em 5 pares|6|4|12|É símbolo da música sertaneja de raiz.
+2|Qual instrumento brasileiro produz som pela fricção de uma vareta presa ao couro, por dentro?|Cuíca|Atabaque|Agogô|Reco-reco|O músico esfrega a vareta com um pano úmido.
+2|O trombone se diferencia de outros metais por usar:|Uma vara deslizante para mudar as notas|Teclas|Cordas|Palheta|Também existem trombones de pistões.
+2|Qual instrumento de sopro é tocado sem palheta, soprando-se sobre um orifício?|Flauta transversal|Clarinete|Oboé|Saxofone|O som nasce do ar que se divide na borda do orifício.
+2|Qual instrumento aborígene australiano é um longo tubo de madeira oca?|Didgeridoo|Gaita de foles|Sitar|Koto|É feito de troncos escavados por cupins.
+2|Qual instrumento é símbolo da Escócia, com sacola de ar e tubos?|Gaita de foles|Acordeão|Harmônica|Flauta de pã|O tocador infla a bolsa soprando.
+2|Qual é a frequência padrão da nota "lá" usada na afinação dos instrumentos?|440 Hz|100 Hz|1.000 Hz|220 Hz exatamente para todos|Muitas orquestras afinam em 442 Hz.
+3|Qual instrumento eletrônico é tocado sem ser tocado, movendo as mãos perto de antenas?|Teremim|Sintetizador|Órgão Hammond|Guitarra|Foi criado pelo russo Léon Theremin em 1920.
+3|Quem inventou o piano, por volta de 1700, na Itália?|Bartolomeo Cristofori|Wolfgang Mozart|Johann Sebastian Bach|Antonio Stradivari|O nome original era "gravicembalo col piano e forte".
+3|Quem foi Antonio Stradivari?|Luthier italiano famoso por seus violinos|Compositor alemão|Pianista austríaco|Inventor da flauta|Seus instrumentos valem milhões de dólares.
+3|Como se chama o profissional que fabrica e conserta instrumentos de corda?|Luthier|Afinador|Maestro|Ourives|A palavra vem do alaúde, "luth" em francês.
+3|A harpa de concerto moderna tem cerca de quantas cordas?|47|12|100|20|Possui pedais que alteram a afinação.
+3|Qual instrumento indiano tem cordas que vibram por simpatia, sem serem tocadas?|Cítara (sitar)|Koto|Balalaica|Ukulele|Ravi Shankar o tornou famoso no Ocidente.
+3|Qual instrumento havaiano, parente do cavaquinho, foi levado ao Havaí por imigrantes portugueses?|Ukulele|Banjo|Bandolim|Charango|O braguinha da Madeira é um de seus ancestrais.
+3|A balalaica, instrumento russo de cordas, tem caixa em forma de:|Triângulo|Círculo|Coração|Estrela|Geralmente tem três cordas.
+3|O que é o diapasão usado pelos músicos?|Garfo metálico que vibra numa frequência fixa para afinação|Um tipo de flauta|Uma partitura|Um metrônomo|O mais comum vibra em 440 Hz.
+3|Qual instrumento caribenho, de Trinidad e Tobago, é feito de tambores de óleo reaproveitados?|Steel drum (steelpan)|Bongô|Conga|Marimba|Foi criado no século XX.
+4|Qual é o nome do sistema de classificação que divide os instrumentos em idiofones, membranofones, cordofones e aerofones?|Hornbostel-Sachs|Sistema Dó-Ré-Mi|Escala Richter|Sistema de Pitágoras|Depois foi acrescentada a categoria dos eletrofones.
+4|Qual destes é um idiofone, que vibra o próprio corpo para produzir som?|Triângulo|Tambor|Violino|Flauta|Os chocalhos e o agogô também são idiofones.
+4|O tambor, com uma pele esticada, é classificado como:|Membranofone|Idiofone|Cordofone|Aerofone|A pele (membrana) é que vibra.
+4|Qual filósofo grego estudou a relação entre o comprimento das cordas e as notas musicais?|Pitágoras|Platão|Aristóteles|Sócrates|Descobriu que razões simples produzem sons harmoniosos.
+4|Qual instrumento de teclado produz som com tubos e ar, sendo comum em igrejas?|Órgão de tubos|Cravo|Piano de cauda|Celesta|Alguns órgãos têm milhares de tubos.
+4|O cravo, antecessor do piano, produz som:|Beliscando as cordas com pequenas palhetas|Batendo nas cordas com martelos|Soprando ar|Raspando as cordas com arco|Por isso não permite variar o volume com a força do toque.
+4|O que é um metrônomo?|Aparelho que marca o andamento (pulso) da música|Um afinador|Um tipo de tambor|Um amplificador|Mede batidas por minuto (BPM).
+4|Por que a flauta produz notas diferentes quando se tapam seus furos?|O comprimento da coluna de ar que vibra muda|A flauta esquenta|O músico sopra mais forte apenas|Os furos mudam a cor do som|Coluna mais curta produz sons mais agudos.
+4|Qual instrumento de percussão afinado é composto de placas de madeira tocadas com baquetas?|Xilofone (ou marimba)|Bateria|Tímpano|Triângulo|O vibrafone tem placas de metal.
+4|Qual instrumento de sopro duplo de palheta é usado para afinar toda a orquestra?|Oboé|Fagote|Tuba|Clarinete|Ele dá o "lá" no início do concerto.
+5|Qual é a ordem dos instrumentos de cordas da orquestra, do mais agudo ao mais grave?|Violino, viola, violoncelo e contrabaixo|Contrabaixo, viola, violino e violoncelo|Violão, viola, violino e harpa|Cavaquinho, violino, viola e baixo|O violoncelo é tocado sentado, apoiado no chão.
+5|Qual instrumento brasileiro de cordas tem um corpo feito tradicionalmente de cabaça e uma corda de aço?|Berimbau|Viola caipira|Rabeca|Bandolim|A cabaça funciona como caixa de ressonância.
+5|Qual instrumento de arco, parente popular do violino, é muito usado nas festas nordestinas?|Rabeca|Viola|Violoncelo|Bandolim|Mestres da cultura popular, como Mestre Salustiano, a tornaram famosa.
+5|Qual é a função das "pestanas" ou "trastes" no braço do violão?|Marcar as posições das notas e encurtar a corda vibrante|Prender as cordas|Amplificar o som|Decorar o instrumento|Cada traste equivale a um semitom.
+5|O que são os harmônicos de uma nota?|Vibrações secundárias, em frequências múltiplas da fundamental, que definem o timbre|Notas erradas|Batidas de bateria|Ecos da sala|Por isso uma mesma nota soa diferente em cada instrumento.
+5|Qual instrumento eletrônico, popularizado por Robert Moog nos anos 1960, gera sons por circuitos elétricos?|Sintetizador|Teremim|Piano elétrico|Guitarra|Revolucionou a música pop e eletrônica.
+5|Qual é o instrumento de sopro mais grave da família dos metais?|Tuba|Trompete|Trompa|Corneta|Seus tubos, enrolados, têm vários metros de comprimento.
+5|Qual instrumento japonês de cordas é tocado deitado no chão, com 13 cordas?|Koto|Shamisen|Sitar|Pipa|O shamisen tem apenas 3 cordas.
+5|O que é o "cajón", instrumento de percussão de origem peruana?|Uma caixa de madeira em que o músico senta e bate com as mãos|Um tambor de metal|Uma flauta|Um tipo de violão|Tornou-se popular no flamenco espanhol.
+5|O que mede o decibel (dB) em acústica?|O nível de intensidade sonora, numa escala logarítmica|A altura da nota|A frequência|A duração do som|Na Segurança do Trabalho, a NR-15 usa o dB(A) para avaliar o ruído.

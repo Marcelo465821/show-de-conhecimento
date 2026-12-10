@@ -1,0 +1,51 @@
+#TEMA Símbolos que aparecem em placas e embalagens
+1|Qual é o formato da placa de trânsito "Pare"?|Octógono vermelho|Triângulo amarelo|Círculo azul|Quadrado verde|É a única placa com oito lados.
+1|O que indica o símbolo de três setas formando um triângulo numa embalagem?|Que o material é reciclável (ou reciclado)|Que é tóxico|Que é frágil|Que deve ser mantido em pé|É baseado na fita de Möbius.
+1|Qual cor de lixeira da coleta seletiva é usada para papel e papelão?|Azul|Vermelho|Verde|Amarelo|O padrão é da Resolução Conama 275/2001.
+1|Qual cor de lixeira da coleta seletiva é usada para plástico?|Vermelho|Azul|Verde|Amarelo|O vidro vai no verde; o metal, no amarelo.
+1|Qual cor de lixeira da coleta seletiva é usada para vidro?|Verde|Azul|Vermelho|Amarelo|Vidros quebrados devem ser embalados com cuidado.
+1|Qual cor de lixeira da coleta seletiva é usada para metal?|Amarelo|Verde|Azul|Marrom|Latas de alumínio e aço vão nela.
+1|O que indica uma taça desenhada numa caixa de transporte?|Conteúdo frágil|Bebida alcoólica|Material para festa|Produto de vidro reciclado|Pede manuseio cuidadoso.
+1|O que indica o símbolo de uma caveira com ossos cruzados numa embalagem?|Produto tóxico, que pode matar|Produto pirata|Produto vencido|Produto para Halloween|É um dos pictogramas do sistema GHS.
+1|O que significa o símbolo internacional de uma pessoa em cadeira de rodas?|Acesso ou vaga para pessoas com deficiência|Hospital|Área de descanso|Proibido entrar|É o Símbolo Internacional de Acesso.
+1|O que indica uma chama num losango de borda vermelha numa embalagem?|Produto inflamável|Produto para cozinhar|Produto quente|Produto aquecível no micro-ondas|O pictograma faz parte do GHS.
+2|Que formato e cor têm as placas de advertência no trânsito brasileiro?|Losango amarelo|Círculo vermelho|Retângulo azul|Octógono branco|Avisam sobre curvas, lombadas e outros perigos.
+2|Que formato têm as placas de regulamentação (como "proibido estacionar") no Brasil?|Circular, com borda vermelha|Losango amarelo|Retangular verde|Triangular azul|A placa "Pare" e a "Dê a preferência" são exceções.
+2|Qual é o formato da placa "Dê a preferência"?|Triângulo com a ponta para baixo|Octógono|Losango|Círculo|É branca com borda vermelha.
+2|De que cor são as placas de indicação turística no Brasil?|Marrom|Azul|Verde|Vermelho|As de orientação de destino costumam ser verdes ou azuis.
+2|O que indica o desenho de uma lixeira riscada com um X numa pilha ou aparelho eletrônico?|Não deve ser jogado no lixo comum; precisa de descarte especial|Pode ser jogado em qualquer lixo|É reciclável no lixo orgânico|É produto proibido|Pilhas e eletrônicos seguem a logística reversa.
+2|O que indica a letra "T" preta num triângulo amarelo nas embalagens de alimentos?|Contém ingrediente transgênico|Produto tóxico|Produto tradicional|Produto tributado|A identificação é obrigatória no Brasil.
+2|Nas etiquetas de roupa, o que indica o símbolo de uma bacia com uma mão dentro?|Lavar apenas à mão|Não lavar|Lavar a seco|Passar a ferro|Os símbolos de cuidado com roupas seguem a norma ISO 3758.
+2|Nas etiquetas de roupa, o que indica um ferro de passar com um ponto?|Passar em temperatura baixa|Passar em temperatura alta|Não passar|Passar a vapor|Dois pontos indicam temperatura média; três, alta.
+2|Nas etiquetas de roupa, o que indica um triângulo?|Uso de alvejante|Secagem|Lavagem a seco|Passar a ferro|Riscado com um X, significa "não usar alvejante".
+2|O que significa o desenho de um pote aberto com "12M" numa embalagem de cosmético?|Prazo de uso de 12 meses depois de aberto|Produto para maiores de 12 anos|Embalagem com 12 ml|Validade total de 12 meses fechado|É o símbolo PAO (período após abertura).
+3|O que indica um número de 1 a 7 dentro do símbolo de reciclagem em embalagens plásticas?|O tipo de resina plástica|O número de reciclagens possíveis|A validade|O peso da embalagem|O número 1 é o PET; o 5, o polipropileno.
+3|O que significa o número 1 no triângulo de reciclagem dos plásticos?|PET|PVC|Polipropileno|Isopor|É comum em garrafas de refrigerante e água.
+3|O que significa o número 3 no triângulo de reciclagem dos plásticos?|PVC|PET|PEAD|Polipropileno|É usado em canos e alguns filmes.
+3|O que significa o número 6 no triângulo de reciclagem dos plásticos?|PS (poliestireno), incluindo o isopor|PET|PEAD|PVC|O isopor é o poliestireno expandido.
+3|Qual cor de lixeira da coleta seletiva é usada para resíduos orgânicos?|Marrom|Preto|Cinza|Laranja|O preto é usado para madeira.
+3|Qual cor de lixeira da Resolução Conama 275/2001 é usada para resíduos perigosos?|Laranja|Roxo|Branco|Cinza|O branco é para resíduos de serviços de saúde.
+3|Qual cor de lixeira é usada para resíduos radioativos, segundo a Resolução Conama 275/2001?|Roxo|Laranja|Branco|Preto|Esses resíduos têm regras específicas da CNEN.
+3|Qual cor de lixeira é usada para resíduos gerais não recicláveis ou misturados?|Cinza|Preto|Marrom|Verde|Também se usa para resíduos contaminados que não podem ser separados.
+3|O que indica o pictograma GHS de uma mão e uma superfície sendo corroídas por gotas?|Produto corrosivo|Produto inflamável|Produto explosivo|Produto oxidante|Pode causar queimaduras na pele e lesões nos olhos.
+3|O que indica o pictograma GHS de um cilindro de gás?|Gás sob pressão|Produto tóxico|Produto inflamável|Produto explosivo|O recipiente pode explodir se aquecido.
+4|O que indica o pictograma GHS de uma silhueta humana com uma "estrela" no peito?|Perigo grave à saúde, como câncer ou dano a órgãos|Produto para primeiros socorros|Produto inflamável|Produto seguro|Inclui agentes cancerígenos, mutagênicos e sensibilizantes respiratórios.
+4|O que indica o pictograma GHS de um ponto de exclamação?|Perigos menos graves, como irritação ou toxicidade aguda leve|Explosão|Produto radioativo|Produto biológico|É usado também para sensibilização da pele.
+4|O que indica o pictograma GHS de uma árvore seca e um peixe morto?|Perigo ao meio ambiente aquático|Produto natural|Produto vencido|Produto alimentício|Não deve ser descartado em rios ou esgotos.
+4|O que indica o pictograma GHS de uma chama sobre um círculo?|Produto oxidante, que pode intensificar o fogo|Produto inflamável comum|Gás sob pressão|Produto explosivo|Não deve ser armazenado junto com inflamáveis.
+4|Qual norma regulamentadora trata da sinalização de segurança e da classificação e rotulagem de produtos químicos?|NR-26|NR-10|NR-35|NR-12|A rotulagem segue o Sistema Globalmente Harmonizado (GHS).
+4|Na sinalização de segurança (ISO 7010 e ABNT), o que indica um círculo vermelho com uma faixa diagonal?|Proibição|Obrigação|Alerta|Condição segura|Ex.: proibido fumar.
+4|Na sinalização de segurança, o que indica um círculo azul com um pictograma branco?|Ação obrigatória|Proibição|Perigo|Saída de emergência|Ex.: uso obrigatório de protetor auricular.
+4|Na sinalização de segurança, o que indica um triângulo amarelo com borda preta?|Alerta (advertência de perigo)|Proibição|Obrigação|Rota de fuga|Ex.: risco elétrico.
+4|Na sinalização de segurança, o que indica um retângulo ou quadrado verde com pictograma branco?|Condição segura, como saída de emergência ou primeiros socorros|Proibição|Equipamento de combate a incêndio|Obrigação|O retângulo vermelho indica equipamentos de combate a incêndio.
+4|Qual símbolo de três folhas (trifólio) sobre fundo amarelo indica perigo?|Radiação ionizante|Risco biológico|Risco elétrico|Laser|O símbolo de risco biológico tem três "anéis" entrelaçados.
+5|Qual norma brasileira define as cores e formas da sinalização de segurança contra incêndio e pânico?|ABNT NBR 13434|ABNT NBR 5410|ABNT NBR 9050|ABNT NBR 14725|Inclui placas de rota de fuga e de equipamentos.
+5|Qual norma ABNT trata da classificação, rotulagem e FDS de produtos químicos no Brasil, seguindo o GHS?|ABNT NBR 14725|ABNT NBR 7195|ABNT NBR 13434|ABNT NBR 5410|A versão de 2023 unificou as partes anteriores.
+5|O que é a FDS citada em rótulos de produtos químicos?|Ficha com Dados de Segurança, com informações sobre perigos e cuidados|Fórmula do Sabão|Fatura de Despacho de Substâncias|Ficha de Desconto Sazonal|Antes, era chamada de FISPQ no Brasil.
+5|O que indica o pictograma GHS de uma "bomba" explodindo?|Explosivos, autorreativos ou peróxidos orgânicos|Gás sob pressão|Produto corrosivo|Produto radioativo|É um dos nove pictogramas do GHS.
+5|Quantos pictogramas de perigo existem no Sistema Globalmente Harmonizado (GHS)?|9|5|12|20|Cada um fica num losango de borda vermelha.
+5|O que significa a marcação "CE" em produtos vendidos na Europa?|Que o produto atende aos requisitos de segurança e saúde da União Europeia|Que foi fabricado na China|Que é ecológico|Que é certificado pelo Inmetro|Não é um selo de qualidade, mas de conformidade.
+5|No Brasil, qual instituto certifica a conformidade de produtos como brinquedos, capacetes e extintores?|Inmetro|Anvisa|Ibama|ABNT|O selo do Inmetro aparece em produtos de certificação obrigatória.
+5|Qual palavra de advertência o GHS usa para os perigos mais graves nos rótulos?|Perigo|Atenção|Cuidado|Aviso|"Atenção" é usada para perigos menos graves.
+5|O que indica o símbolo de risco biológico (biohazard)?|Material que pode conter agentes infecciosos, como resíduos de saúde|Produto orgânico|Produto vegano|Resíduo reciclável|Foi criado nos anos 1960 nos EUA.
+5|O que indicam as letras "Ex" num equipamento elétrico, num triângulo ou hexágono?|Que é certificado para uso em atmosferas explosivas|Que é um produto de exportação|Que é extintor|Que é excesso de peso|A certificação é exigida em postos de combustíveis e indústrias, conforme as normas aplicáveis.

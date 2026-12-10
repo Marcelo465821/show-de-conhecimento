@@ -1,0 +1,51 @@
+#TEMA Pratos típicos e seus ingredientes
+1|Qual é a base da feijoada brasileira?|Feijão-preto e carnes de porco|Feijão-branco e frango|Lentilha e carne bovina|Grão-de-bico e peixe|Costuma ser servida com arroz, couve, farofa e laranja.
+1|Quais são os principais ingredientes do pão de queijo mineiro?|Polvilho e queijo|Farinha de trigo e presunto|Fubá e manteiga apenas|Mandioca cozida e açúcar|É uma tradição de Minas Gerais.
+1|Qual prato italiano tem uma versão com tomate, muçarela e manjericão, nas cores da bandeira italiana?|Pizza margherita|Lasanha|Risoto|Carbonara|A tradição diz que homenageou a rainha Margherita.
+1|Qual é o principal ingrediente do guacamole mexicano?|Abacate|Tomate|Milho|Feijão|É temperado com limão, cebola e pimenta.
+1|O sushi japonês leva arroz temperado com:|Vinagre de arroz, açúcar e sal|Leite de coco|Molho de tomate|Azeite de dendê|Pode ser servido com peixe cru, legumes ou frutos do mar.
+1|Qual doce brasileiro é feito com leite condensado, chocolate e manteiga?|Brigadeiro|Quindim|Cocada|Pé de moleque|No Rio Grande do Sul, é chamado de "negrinho".
+1|Qual é o principal ingrediente da paçoca?|Amendoim|Castanha|Coco|Milho|Leva também açúcar e farinha.
+1|Qual é o ingrediente principal do pastel de nata português?|Creme de ovos em massa folhada|Bacalhau|Chocolate|Queijo|Os mais famosos são os de Belém, em Lisboa.
+1|O baião de dois, típico do Nordeste, mistura:|Arroz e feijão, geralmente com queijo coalho|Macarrão e carne|Peixe e mandioca|Milho e leite|O nome também lembra o ritmo musical "baião".
+1|Qual prato do Pará leva tucupi, jambu, goma e camarão?|Tacacá|Vatapá|Moqueca|Acarajé|É servido quente numa cuia.
+2|Qual é a principal diferença entre a moqueca capixaba e a baiana?|A capixaba não leva azeite de dendê nem leite de coco|A capixaba leva carne de porco|A baiana não leva peixe|Não há diferença|A moqueca capixaba é feita em panela de barro.
+2|Qual prato paranaense é cozido por horas em panela de barro lacrada com uma massa de farinha?|Barreado|Arroz carreteiro|Virado à paulista|Galinhada|É tradição em Morretes e Paranaguá.
+2|Qual prato gaúcho é feito com arroz e charque?|Arroz carreteiro|Barreado|Tutu|Baião de dois|Era preparado por tropeiros e carreteiros nas viagens.
+2|Qual prato mineiro mistura feijão, farinha de mandioca, linguiça, ovo e couve?|Feijão tropeiro|Tutu de feijão|Feijoada|Baião de dois|Era comida dos tropeiros, que viajavam pelo interior.
+2|O "pato no tucupi" é um prato típico de qual estado?|Pará|Bahia|Minas Gerais|Santa Catarina|É servido no almoço do Círio de Nazaré.
+2|A paella espanhola tem cor amarelada principalmente por causa do:|Açafrão|Urucum|Curry|Mostarda|É típica de Valência.
+2|O ceviche peruano é feito com:|Peixe cru marinado em suco de limão|Carne de lhama|Batata cozida apenas|Milho e feijão|O ácido do limão "cozinha" o peixe.
+2|O goulash húngaro é um ensopado de carne temperado principalmente com:|Páprica|Canela|Açafrão|Cominho apenas|A páprica é um símbolo da culinária húngara.
+2|O hummus, pasta do Oriente Médio, é feito principalmente com:|Grão-de-bico e tahine|Lentilha e iogurte|Berinjela e alho|Feijão-branco e queijo|Tahine é uma pasta de gergelim.
+2|O kimchi coreano é feito principalmente com:|Acelga ou repolho fermentado com pimenta|Arroz e algas|Carne de porco grelhada|Macarrão frio|É servido em quase todas as refeições.
+3|O chucrute alemão é feito com:|Repolho fermentado|Batata ralada|Linguiça defumada|Pepino em conserva|Em alemão, Sauerkraut significa "repolho azedo".
+3|O borscht, sopa típica do Leste Europeu, tem cor avermelhada por causa da:|Beterraba|Pimenta|Tomate apenas|Cenoura|É tradicional na Ucrânia e em países vizinhos.
+3|O tiramisù italiano leva:|Café, mascarpone e biscoitos champanhe|Chocolate branco e morango|Doce de leite e coco|Ricota e limão|O nome significa "me levanta" ou "me anima".
+3|O pho vietnamita é:|Uma sopa de macarrão de arroz com caldo de carne e ervas|Um bolinho frito|Um tipo de pão|Uma sobremesa|É servido no café da manhã no Vietnã.
+3|O haggis, prato nacional da Escócia, é feito com:|Miúdos de carneiro, aveia e temperos, cozidos tradicionalmente no estômago do animal|Salmão defumado|Batata e cebola|Carne de vaca moída|É servido com purê de nabo e batata.
+3|A poutine canadense é feita com batatas fritas, molho de carne e:|Pedaços de queijo coalho fresco|Bacon|Ovo frito|Feijão|É típica da província de Quebec.
+3|O "virado à paulista" leva arroz, tutu de feijão, couve, ovo, banana empanada e:|Bisteca de porco|Frango assado|Peixe frito|Carne seca|É tradicionalmente servido às segundas-feiras em São Paulo.
+3|Qual peixe é o ingrediente do bacalhau à Gomes de Sá, prato português?|Bacalhau, com batatas, cebola, ovos e azeitonas|Sardinha|Atum|Salmão|O bacalhau chega a Portugal salgado e seco.
+3|O "arroz com pequi" é típico de qual estado?|Goiás|Bahia|Paraná|Pernambuco|O pequi tem espinhos internos; é preciso cuidado ao comer.
+3|Qual é o ingrediente principal do escondidinho?|Purê de mandioca (ou batata) com carne-seca|Massa de lasanha|Pão|Arroz|O nome vem da carne "escondida" sob o purê.
+4|O falafel é um bolinho frito feito de:|Grão-de-bico ou fava moídos com temperos|Carne moída|Batata|Arroz|É muito popular no Oriente Médio e no Egito.
+4|Qual prato francês da Provença mistura berinjela, abobrinha, pimentão e tomate?|Ratatouille|Bouillabaisse|Coq au vin|Crème brûlée|É um cozido de legumes.
+4|Qual é o queijo tradicional da pizza napolitana?|Muçarela (de búfala ou fior di latte)|Parmesão|Cheddar|Gorgonzola|A arte do pizzaiolo napolitano é Patrimônio Imaterial da Unesco desde 2017.
+4|O fondue tradicional suíço é feito com:|Queijos derretidos com vinho branco|Chocolate apenas|Carne frita em óleo|Leite e açúcar|O pão é mergulhado no queijo com garfos longos.
+4|Qual prato pernambucano é feito com miúdos de bode cozidos dentro do próprio estômago do animal?|Buchada de bode|Sarapatel|Mão de vaca|Rabada|É comum no sertão nordestino.
+4|O "cuscuz nordestino" é feito principalmente com:|Flocos de milho cozidos no vapor|Semolina de trigo|Arroz|Mandioca ralada|O cuscuz paulista é uma versão salgada com sardinha e legumes.
+4|O "arrumadinho" pernambucano leva feijão-verde (ou fradinho), carne de sol, farofa e:|Vinagrete|Molho branco|Queijo parmesão|Purê de batata|É servido em camadas.
+4|A "francesinha", sanduíche típico do Porto, é coberta com:|Queijo derretido e molho à base de tomate e cerveja|Chocolate|Creme de leite e cogumelos|Ovos mexidos apenas|Leva várias carnes entre fatias de pão.
+4|Qual prato goiano leva frango, arroz, açafrão-da-terra e, muitas vezes, pequi?|Galinhada|Barreado|Carreteiro|Paçoca de pilão|O açafrão-da-terra (cúrcuma) dá a cor amarela.
+4|Qual é o principal ingrediente do "tutu de feijão" mineiro?|Feijão cozido engrossado com farinha de mandioca ou de milho|Arroz doce|Fubá e leite|Carne moída|É servido com linguiça, couve e ovo.
+5|Qual é a origem do nome "feijoada" segundo historiadores da alimentação?|Ela deriva de cozidos portugueses com feijão e carnes; a ideia de que nasceu nas senzalas é contestada|Foi inventada em 1950|Veio do Japão|Foi criada por Dom Pedro II|Câmara Cascudo e outros estudaram suas origens.
+5|O "sarapatel" é preparado com:|Miúdos e sangue de porco ou carneiro|Peixe e coco|Frango e milho|Feijão e carne-seca|É muito apreciado no Nordeste.
+5|Qual é o ingrediente que dá o sabor característico do "pesto alla genovese"?|Manjericão, com pinoli, alho, parmesão e azeite|Tomate seco|Salsa|Hortelã|É típico da Ligúria, no norte da Itália.
+5|O "tacacá" é servido com jambu, uma folha que causa qual sensação?|Formigamento e leve dormência na boca|Ardência de pimenta|Frio intenso|Gosto doce|O jambu é usado também em cachaças e cosméticos.
+5|A "maniçoba" paraense, chamada de "feijoada paraense", precisa cozinhar por cerca de quantos dias?|Cerca de 7 dias|1 hora|1 dia|1 mês|As folhas de mandioca têm substâncias tóxicas eliminadas no cozimento.
+5|Qual é o principal ingrediente do "cassoulet" francês?|Feijão-branco com carnes|Batatas|Lentilhas|Ervilhas|É típico do sudoeste da França.
+5|O "cuscuz marroquino" é feito com:|Sêmola de trigo|Milho em flocos|Arroz moído|Mandioca|É diferente do cuscuz nordestino.
+5|O "Sachertorte", bolo austríaco famoso, é de:|Chocolate com geleia de damasco|Maçã e canela|Queijo|Coco|Foi criado em Viena no século XIX.
+5|O "kibe", popular no Brasil, chegou com imigrantes de quais países?|Líbano e Síria|Japão e China|Itália e Espanha|Alemanha e Áustria|Leva trigo para quibe e carne moída.
+5|Qual peixe é a base do "pirarucu de casaca", prato amazônico?|Pirarucu seco e desfiado|Tambaqui|Tucunaré|Bacalhau|O prato é montado em camadas com farofa e banana.
