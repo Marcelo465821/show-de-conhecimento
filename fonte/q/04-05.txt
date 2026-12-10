@@ -1,0 +1,51 @@
+#TEMA Civilizações da Antiguidade
+1|Qual civilização construiu as pirâmides de Gizé?|Egípcia|Romana|Grega|Chinesa|A maior é a pirâmide de Quéops.
+1|Qual rio foi essencial para a civilização egípcia?|Nilo|Tigre|Amazonas|Danúbio|Suas cheias fertilizavam as margens.
+1|Como era chamado o rei do Egito Antigo?|Faraó|Imperador|Czar|Sultão|Era considerado um deus vivo.
+1|Qual cidade grega é considerada o berço da democracia?|Atenas|Esparta|Tróia|Corinto|Ali os cidadãos votavam nas assembleias.
+1|Os Jogos Olímpicos tiveram origem em qual civilização?|Grega|Romana|Egípcia|Persa|Eram disputados em Olímpia, em honra a Zeus.
+1|Qual era a capital do Império Romano?|Roma|Atenas|Alexandria|Cartago|Mais tarde, Constantinopla tornou-se capital do Império do Oriente.
+1|O Coliseu, onde ocorriam lutas de gladiadores, fica em:|Roma|Atenas|Cairo|Jerusalém|Foi inaugurado no ano 80 d.C.
+1|Qual muralha foi construída para proteger a China de invasões?|Grande Muralha|Muralha de Adriano|Muro de Berlim|Muralha de Tróia|Foi erguida e ampliada ao longo de muitos séculos.
+1|Qual era a escrita usada pelos antigos egípcios em monumentos?|Hieróglifos|Alfabeto latino|Cuneiforme|Ideogramas chineses|Os sumérios usavam a escrita cuneiforme.
+1|Qual era o principal deus da mitologia grega?|Zeus|Júpiter|Rá|Odin|Júpiter era seu equivalente romano.
+2|A Mesopotâmia ficava entre quais rios?|Tigre e Eufrates|Nilo e Jordão|Indo e Ganges|Reno e Danúbio|O nome significa "terra entre rios", no atual Iraque.
+2|Qual povo da Mesopotâmia criou a escrita cuneiforme?|Sumérios|Egípcios|Gregos|Romanos|É uma das escritas mais antigas conhecidas.
+2|O Código de Hamurábi ficou famoso pelo princípio:|"Olho por olho, dente por dente"|"Penso, logo existo"|"Todos são iguais perante a lei"|"Dividir para conquistar"|É a Lei de Talião, da antiga Babilônia.
+2|Qual cidade-estado grega era famosa pela formação militar rígida?|Esparta|Atenas|Delfos|Tebas|Os meninos começavam o treinamento aos 7 anos.
+2|Qual rainha egípcia se aliou a Júlio César e Marco Antônio?|Cleópatra VII|Nefertiti|Hatshepsut|Néfer|Foi a última governante do Egito ptolomaico.
+2|Qual filósofo grego foi condenado a beber cicuta?|Sócrates|Platão|Aristóteles|Pitágoras|Foi condenado em Atenas em 399 a.C.
+2|Alexandre, o Grande, foi aluno de qual filósofo?|Aristóteles|Sócrates|Platão|Heráclito|Seu império ia da Grécia à Índia.
+2|Qual povo antigo é famoso por criar um alfabeto que influenciou o grego e o latino?|Fenícios|Hititas|Persas|Assírios|Eram grandes navegadores e comerciantes.
+2|O que era o Senado na Roma Antiga?|Conselho formado por membros da elite, com grande influência política|Uma arena de combates|Um templo|O exército romano|Teve papel central durante a República romana.
+2|Qual imperador romano oficializou a liberdade de culto aos cristãos em 313 d.C.?|Constantino|Nero|Júlio César|Augusto|O Édito de Milão encerrou as perseguições oficiais.
+3|Em que ano é tradicionalmente datada a queda do Império Romano do Ocidente?|476 d.C.|1453|33 d.C.|1000 d.C.|1453 marca a queda de Constantinopla, capital do Império do Oriente.
+3|Qual foi o primeiro imperador romano?|Augusto (Otávio)|Júlio César|Nero|Calígula|Júlio César foi ditador, mas não imperador.
+3|Qual cidade romana foi soterrada pela erupção do Vesúvio em 79 d.C.?|Pompeia|Cartago|Ravena|Atenas|Herculano também foi destruída.
+3|As Guerras Púnicas foram travadas entre Roma e:|Cartago|Esparta|Pérsia|Egito|Aníbal atravessou os Alpes com elefantes na Segunda Guerra Púnica.
+3|Qual faraó ficou famoso pela tumba praticamente intacta descoberta em 1922?|Tutancâmon|Ramsés II|Quéops|Akhenaton|A descoberta foi de Howard Carter.
+3|Qual pedra permitiu decifrar os hieróglifos egípcios?|Pedra de Roseta|Pedra Filosofal|Pedra do Calendário Asteca|Pedra do Sol|Champollion a decifrou em 1822.
+3|O que era o Oráculo de Delfos?|Santuário onde se consultava Apolo sobre o futuro|Um teatro grego|O palácio de Zeus|Uma escola de filosofia|A sacerdotisa era chamada de Pítia.
+3|Qual civilização antiga se desenvolveu no vale do rio Indo?|Civilização Harappiana|Civilização Maia|Civilização Inca|Civilização Etrusca|Mohenjo-Daro e Harappa foram suas grandes cidades.
+3|Qual império persa foi derrotado pelos gregos nas Guerras Médicas?|Aquemênida|Otomano|Mongol|Bizantino|As batalhas de Maratona e Salamina são famosas.
+3|O que era o "pão e circo" em Roma?|Política de distribuir alimento e espetáculos para acalmar a população|Uma festa religiosa|Um imposto|Um tipo de teatro grego|A expressão é do poeta Juvenal.
+4|A Batalha das Termópilas (480 a.C.) ficou famosa pela resistência de:|300 espartanos liderados por Leônidas|Gladiadores romanos|Soldados egípcios|Cavaleiros persas|Retardaram o avanço persa.
+4|Qual sistema de governo vigorou em Roma entre a monarquia e o império?|República|Democracia direta|Tirania|Teocracia|Durou de 509 a.C. a 27 a.C.
+4|Qual biblioteca da Antiguidade foi a mais famosa do mundo helenístico?|Biblioteca de Alexandria|Biblioteca de Atenas|Biblioteca de Roma|Biblioteca de Babilônia|Ficava no Egito ptolomaico.
+4|Qual foi a primeira dinastia imperial a unificar a China, em 221 a.C.?|Qin|Han|Ming|Tang|O imperador Qin Shi Huang é famoso pelo Exército de Terracota.
+4|Os sumérios contavam o tempo em base 60. Isso influencia até hoje:|A divisão da hora em 60 minutos|O sistema métrico|O calendário lunar|A numeração romana|Também o círculo de 360 graus.
+4|Quem escreveu a "Ilíada" e a "Odisseia", segundo a tradição?|Homero|Heródoto|Sófocles|Virgílio|Virgílio escreveu a "Eneida", poema romano.
+4|Heródoto é considerado o "pai" de qual disciplina?|História|Medicina|Matemática|Filosofia|Hipócrates é o "pai da medicina".
+4|O que eram os plebeus na Roma Antiga?|Cidadãos comuns, sem os privilégios dos patrícios|Os escravizados|Os sacerdotes|Os estrangeiros|As lutas plebeias levaram à criação dos tribunos da plebe.
+4|A "Lei das Doze Tábuas" foi importante porque:|Registrou por escrito as leis romanas, acessíveis a todos|Criou a democracia ateniense|Proibiu a escravidão|Unificou a Grécia|Foi elaborada por volta de 450 a.C.
+4|O rei babilônico Nabucodonosor II é associado a quais construções lendárias?|Jardins Suspensos da Babilônia|Pirâmides de Gizé|Coliseu|Partenon|A existência dos jardins ainda é debatida.
+5|O que foi a "reforma de Clístenes" em Atenas (508 a.C.)?|Reorganização política que lançou as bases da democracia ateniense|A criação dos Jogos Olímpicos|A unificação com Esparta|A fundação de Roma|Ele criou o ostracismo, segundo a tradição.
+5|O que era o ostracismo em Atenas?|Exílio de um cidadão por votação, por 10 anos|Pena de morte|Um tipo de imposto|A escolha dos generais|Os votos eram escritos em cacos de cerâmica (óstracos).
+5|Qual faraó tentou impor o culto a um único deus, Aton?|Akhenaton|Tutancâmon|Ramsés II|Quéops|Sua esposa era Nefertiti.
+5|Qual era a língua franca do Mediterrâneo oriental no período helenístico?|Grego koiné|Latim clássico|Aramaico|Egípcio demótico|O Novo Testamento foi escrito em grego koiné.
+5|Qual batalha de 31 a.C. consolidou o poder de Otávio sobre Marco Antônio e Cleópatra?|Batalha de Áccio|Batalha de Canas|Batalha de Zama|Batalha de Farsália|Pouco depois, o Egito virou província romana.
+5|Os Gracos (Tibério e Caio) ficaram conhecidos por propor:|Reforma agrária em Roma|O fim da república|A conquista da Gália|A criação do Senado|Ambos foram mortos em conflitos políticos.
+5|Qual foi a capital do Império Persa Aquemênida famosa por seus palácios cerimoniais?|Persépolis|Babilônia|Nínive|Ur|Foi incendiada por Alexandre, o Grande, em 330 a.C.
+5|O "Mecanismo de Anticítera", encontrado num naufrágio grego, é considerado:|Um antigo computador analógico para cálculos astronômicos|Uma arma de cerco|Um relógio de sol|Um instrumento musical|Data de cerca de 100 a.C.
+5|A civilização olmeca, uma das mais antigas da Mesoamérica, é famosa por:|Cabeças colossais de pedra|Pirâmides de Gizé|Escrita cuneiforme|Templos gregos|Floresceu no atual México, antes dos maias.
+5|O que foi a "Pax Romana"?|Período de relativa estabilidade no Império Romano, iniciado com Augusto|Tratado com Cartago|Fim da escravidão romana|Guerra civil romana|Durou cerca de dois séculos.

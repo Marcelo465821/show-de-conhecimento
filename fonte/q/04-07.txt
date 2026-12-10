@@ -1,0 +1,51 @@
+#TEMA Estados, capitais e regiões do Brasil
+1|Qual é a capital do Brasil?|Brasília|Rio de Janeiro|São Paulo|Salvador|Foi inaugurada em 21 de abril de 1960.
+1|Quantos estados tem o Brasil?|26, mais o Distrito Federal|27, mais o Distrito Federal|25|30|São 27 unidades federativas no total.
+1|Quantas regiões tem o Brasil, segundo o IBGE?|5|4|6|7|Norte, Nordeste, Centro-Oeste, Sudeste e Sul.
+1|Qual é a capital da Bahia?|Salvador|Feira de Santana|Ilhéus|Porto Seguro|Foi a primeira capital do Brasil.
+1|Qual é a capital do Paraná?|Curitiba|Londrina|Cascavel|Maringá|Curitiba é conhecida por seu planejamento urbano.
+1|Qual é o maior estado do Brasil em área?|Amazonas|Pará|Mato Grosso|Minas Gerais|Ocupa cerca de 18% do território nacional.
+1|Qual é o estado mais populoso do Brasil?|São Paulo|Minas Gerais|Rio de Janeiro|Bahia|Tem mais de 44 milhões de habitantes.
+1|Qual é a capital de Minas Gerais?|Belo Horizonte|Ouro Preto|Uberlândia|Juiz de Fora|Ouro Preto foi a capital até 1897.
+1|Qual é a capital do Rio Grande do Sul?|Porto Alegre|Caxias do Sul|Pelotas|Santa Maria|Fica às margens do lago Guaíba.
+1|Qual é a capital de Pernambuco?|Recife|Olinda|Caruaru|Petrolina|É conhecida como "Veneza brasileira" por suas pontes e rios.
+2|Qual é a capital do Tocantins?|Palmas|Araguaína|Gurupi|Porto Nacional|É uma das capitais mais novas, fundada em 1989.
+2|Qual é a capital de Santa Catarina?|Florianópolis|Joinville|Blumenau|Chapecó|Fica em grande parte numa ilha.
+2|Qual é a capital do Espírito Santo?|Vitória|Vila Velha|Serra|Cariacica|Também fica numa ilha.
+2|Qual é a capital de Mato Grosso?|Cuiabá|Campo Grande|Rondonópolis|Sinop|Campo Grande é a capital de Mato Grosso do Sul.
+2|Qual é a capital do Amapá?|Macapá|Santana|Oiapoque|Belém|É cortada pela Linha do Equador.
+2|Qual é a capital de Rondônia?|Porto Velho|Ji-Paraná|Rio Branco|Vilhena|Rio Branco é a capital do Acre.
+2|Qual é a capital da Paraíba?|João Pessoa|Campina Grande|Patos|Natal|Tem o ponto mais oriental das Américas, a Ponta do Seixas.
+2|Qual é a capital do Piauí?|Teresina|Parnaíba|Picos|São Luís|É a única capital do Nordeste fora do litoral.
+2|Qual é a capital de Roraima?|Boa Vista|Pacaraima|Caracaraí|Manaus|É a única capital brasileira totalmente ao norte do Equador.
+2|Qual é a capital do Rio Grande do Norte?|Natal|Mossoró|Parnamirim|Fortaleza|Ganhou o nome por ter sido fundada perto do Natal de 1599.
+3|Quais estados formam a Região Sul?|Paraná, Santa Catarina e Rio Grande do Sul|São Paulo, Paraná e Santa Catarina|Rio Grande do Sul e Mato Grosso do Sul|Paraná e São Paulo|É a menor região em área.
+3|Quais estados formam a Região Sudeste?|São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo|São Paulo, Paraná e Rio de Janeiro|Minas Gerais, Goiás e Bahia|Rio de Janeiro e Espírito Santo apenas|É a região mais populosa.
+3|Quantos estados formam a Região Nordeste?|9|7|5|11|É a região com mais estados.
+3|Qual é o estado mais novo do Brasil, criado pela Constituição de 1988?|Tocantins|Mato Grosso do Sul|Rondônia|Acre|Foi desmembrado de Goiás.
+3|Qual estado brasileiro tem o menor território?|Sergipe|Alagoas|Rio de Janeiro|Espírito Santo|O Distrito Federal é menor, mas não é estado.
+3|Qual era a capital do Brasil antes de Brasília?|Rio de Janeiro|Salvador|São Paulo|Belo Horizonte|Foi capital de 1763 a 1960.
+3|Qual capital brasileira foi planejada pelo urbanista Aarão Reis e inaugurada em 1897?|Belo Horizonte|Goiânia|Brasília|Palmas|Goiânia foi planejada nos anos 1930.
+3|Qual estado foi comprado da Bolívia pelo Tratado de Petrópolis (1903)?|Acre|Rondônia|Amapá|Roraima|O Barão do Rio Branco negociou o acordo.
+3|Em qual região fica o Distrito Federal?|Centro-Oeste|Sudeste|Norte|Nordeste|Junto com Goiás, Mato Grosso e Mato Grosso do Sul.
+3|Qual estado brasileiro faz fronteira com o maior número de países?|Amazonas|Paraná|Rio Grande do Sul|Roraima|O Amazonas faz fronteira com Peru, Colômbia e Venezuela.
+4|Quem foram os principais responsáveis pelo projeto de Brasília?|Lúcio Costa (urbanismo) e Oscar Niemeyer (arquitetura)|Burle Marx e Le Corbusier|Aarão Reis e Pereira Passos|Rino Levi e Vilanova Artigas|O presidente era Juscelino Kubitschek.
+4|O Plano Piloto de Brasília tem forma que lembra:|Um avião (ou pássaro)|Um círculo|Um quadrado|Uma estrela|Os eixos Monumental e Rodoviário se cruzam.
+4|Qual estado tem a maior faixa litorânea do Brasil?|Bahia|Rio de Janeiro|Ceará|São Paulo|São mais de 900 km de costa.
+4|Qual foi o antigo território federal que se tornou o estado de Rondônia, em 1981?|Território do Guaporé (depois Território de Rondônia)|Território do Acre|Território de Ponta Porã|Território do Iguaçu|O nome homenageia o Marechal Rondon.
+4|Qual era o nome antigo de Fernando de Noronha como unidade administrativa, antes de passar a Pernambuco em 1988?|Território Federal de Fernando de Noronha|Estado de Noronha|Capitania de Noronha|Distrito Atlântico|Hoje é um distrito estadual de Pernambuco.
+4|Qual é a capital brasileira mais populosa da Região Norte?|Manaus|Belém|Porto Velho|Macapá|Tem mais de 2 milhões de habitantes.
+4|Qual capital brasileira foi fundada em 1554 por padres jesuítas?|São Paulo|Rio de Janeiro|Salvador|Vitória|O Colégio de São Paulo de Piratininga foi fundado em 25 de janeiro de 1554.
+4|Qual estado tem a sigla "MA"?|Maranhão|Mato Grosso|Minas Gerais|Amapá|A capital é São Luís.
+4|O IBGE divide o país também em "regiões geoeconômicas" (complexos regionais). Quantas são?|3 (Amazônia, Nordeste e Centro-Sul)|5|7|2|A divisão foi proposta pelo geógrafo Pedro Geiger em 1967.
+4|Qual capital fica às margens da Baía do Guajará, na região da foz do Amazonas?|Belém|Macapá|Manaus|São Luís|Macapá fica na margem esquerda do Amazonas, em frente.
+5|Qual capital brasileira é a única fundada por franceses?|São Luís|Recife|Natal|Florianópolis|Foi fundada em 1612 durante a França Equinocial.
+5|Qual estado brasileiro tem o menor número de municípios?|Roraima|Amapá|Acre|Sergipe|Roraima tem 15 municípios; o Amapá, 16.
+5|Qual foi o primeiro nome da atual Florianópolis?|Nossa Senhora do Desterro|São Miguel|Vila Rica|São Sebastião|Mudou em 1894, em homenagem a Floriano Peixoto.
+5|Qual capital nordestina substituiu São Cristóvão como capital de Sergipe, em 1855?|Aracaju|Maceió|Itabaiana|Lagarto|Aracaju foi uma das primeiras capitais planejadas do país.
+5|Qual capital brasileira foi transferida de Marechal Deodoro em 1839?|Maceió|Aracaju|Natal|João Pessoa|A antiga capital de Alagoas foi a cidade de Alagoas, atual Marechal Deodoro.
+5|Qual estado brasileiro tem fronteira com a Guiana Francesa?|Amapá|Roraima|Pará|Amazonas|A ponte binacional sobre o rio Oiapoque liga os dois lados.
+5|Quantos municípios o Brasil tinha, aproximadamente, segundo o IBGE no Censo de 2022?|5.570|1.200|12.000|3.500|Minas Gerais é o estado com mais municípios (853).
+5|O Censo de 2022 contou a população brasileira em aproximadamente:|203 milhões|180 milhões|230 milhões|150 milhões|Foi a menor taxa de crescimento já registrada até então.
+5|Qual é o ponto mais ao norte do território brasileiro?|Monte Caburaí, em Roraima|Oiapoque, no Amapá|Pico da Neblina|Ilha de Marajó|O dito "do Oiapoque ao Chuí" é impreciso.
+5|Qual é o ponto mais ao sul do Brasil?|Arroio Chuí, no Rio Grande do Sul|Ilha de Santa Catarina|Foz do Iguaçu|Cabo de Santa Marta|Fica na divisa com o Uruguai.

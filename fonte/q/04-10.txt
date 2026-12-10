@@ -1,0 +1,51 @@
+#TEMA Relevo, rios e climas do Brasil
+1|Qual é o ponto mais alto do Brasil?|Pico da Neblina|Pico da Bandeira|Monte Roraima|Pico das Agulhas Negras|Tem cerca de 2.995 m e fica no Amazonas.
+1|Qual é o maior rio totalmente brasileiro?|São Francisco|Amazonas|Paraná|Tocantins|É chamado de "Velho Chico" e "rio da integração nacional".
+1|Qual tipo de clima predomina na Amazônia?|Equatorial|Semiárido|Subtropical|Temperado|É quente e úmido o ano todo.
+1|Qual clima é característico do sertão nordestino?|Semiárido|Equatorial|Subtropical|Tropical de altitude|Chove pouco e de forma irregular.
+1|Qual região brasileira tem os invernos mais frios?|Sul|Norte|Nordeste|Centro-Oeste|Pode haver geada e até neve em áreas serranas.
+1|As Cataratas do Iguaçu ficam na divisa entre o Brasil e:|Argentina|Paraguai|Uruguai|Bolívia|Ficam no Paraná.
+1|Qual rio forma a maior bacia hidrográfica do mundo?|Amazonas|Nilo|Paraná|Mississipi|A bacia ocupa vários países da América do Sul.
+1|O clima tropical, comum em grande parte do Brasil, tem:|Verão chuvoso e inverno seco|Neve todo ano|Chuva diária o ano todo|Frio intenso|Predomina no Brasil Central.
+1|O relevo brasileiro é formado principalmente por:|Planaltos, planícies e depressões|Altas cordilheiras|Vulcões ativos|Geleiras|Não há grandes cadeias montanhosas recentes no Brasil.
+1|Em que estado fica o Pico da Bandeira, um dos mais altos do país?|Na divisa entre Minas Gerais e Espírito Santo|São Paulo|Bahia|Rio de Janeiro|Tem cerca de 2.892 m.
+2|Qual rio nasce na Serra da Canastra, em Minas Gerais?|São Francisco|Paraná|Tietê|Amazonas|Atravessa MG, BA, PE, AL e SE.
+2|O rio Tietê é famoso por:|Correr para o interior, em direção ao rio Paraná|Desaguar no mar em Santos|Ser o maior do Brasil|Ficar na Amazônia|Facilitou a interiorização dos bandeirantes.
+2|O que é o "encontro das águas", perto de Manaus?|O encontro dos rios Negro e Solimões, que correm lado a lado sem se misturar por quilômetros|Uma cachoeira|Uma represa|O encontro com o mar|As diferenças de temperatura, velocidade e densidade explicam o fenômeno.
+2|Qual massa de ar provoca as frentes frias no Sul e Sudeste do Brasil?|Massa Polar Atlântica|Massa Equatorial Continental|Massa Tropical Atlântica|Massa Equatorial Atlântica|Vem do sul do continente.
+2|Qual é a principal característica do clima subtropical?|Estações bem definidas, com invernos frios|Calor e chuva o ano todo|Seca o ano todo|Neve constante|Predomina no Sul do Brasil.
+2|Qual é a maior usina hidrelétrica totalmente brasileira?|Belo Monte|Itaipu|Tucuruí|Ilha Solteira|Itaipu é binacional.
+2|Em que rio fica a usina de Itaipu?|Paraná|São Francisco|Iguaçu|Tocantins|Fica entre o Brasil e o Paraguai.
+2|O que são chapadas?|Formas de relevo planas no topo e com encostas íngremes|Planícies alagadas|Montanhas vulcânicas|Vales profundos|Ex.: Chapada Diamantina e Chapada dos Veadeiros.
+2|Qual é o "Polígono das Secas"?|Área do semiárido sujeita a secas prolongadas|Uma reserva florestal|Uma região de neve|Um parque nacional|Criado oficialmente em 1951.
+2|O Pão de Açúcar, no Rio de Janeiro, é exemplo de:|Morro de granito/gnaisse em forma de "pão"|Vulcão extinto|Duna|Chapada|Esse tipo de relevo é chamado de inselberg ou "pão de açúcar".
+3|Qual geógrafo propôs a classificação do relevo brasileiro em 28 unidades (1989)?|Jurandyr Ross|Aroldo de Azevedo|Aziz Ab'Saber|Milton Santos|Divide o relevo em planaltos, planícies e depressões.
+3|Quais são as três maiores bacias hidrográficas do Brasil?|Amazônica, Tocantins-Araguaia e Paraná|São Francisco, Uruguai e Parnaíba|Atlântico Sul, Leste e Nordeste|Paraguai, Tietê e Doce|A divisão oficial usa 12 regiões hidrográficas.
+3|Qual rio brasileiro é conhecido pela pororoca?|Amazonas (e afluentes, como o Araguari)|Paraná|São Francisco|Tietê|A pororoca é o encontro do mar com o rio na maré cheia.
+3|Qual é o tipo de vegetação típico do clima semiárido?|Caatinga|Floresta Amazônica|Mata de Araucárias|Pampa|Adaptada à seca.
+3|Onde se localiza o Monte Roraima?|Na tríplice fronteira entre Brasil, Venezuela e Guiana|No Amazonas, perto de Manaus|No Pará|Em Mato Grosso|É um tepui, montanha de topo plano.
+3|O que é um planalto?|Superfície elevada, em que predomina o desgaste (erosão)|Área baixa onde há acúmulo de sedimentos|Uma montanha vulcânica|Um vale estreito|Na planície predomina a deposição de sedimentos.
+3|A Serra do Mar acompanha qual parte do Brasil?|O litoral do Sudeste e do Sul|O interior do Nordeste|A Amazônia|O Pantanal|Dificultou historicamente o acesso ao interior.
+3|Por que as chuvas são abundantes no litoral do Sudeste?|A umidade do oceano encontra a Serra do Mar e sobe, formando chuvas orográficas|Por causa do deserto|Por causa da neve|Não chove no litoral|A cidade de Ubatuba é uma das mais chuvosas do país.
+3|O clima tropical de altitude predomina em áreas como:|Serras de São Paulo, Minas Gerais e Rio de Janeiro|Litoral do Nordeste|Amazônia|Pampa gaúcho|A altitude deixa as temperaturas mais amenas.
+3|Qual rio é considerado o "rio da integração nacional"?|São Francisco|Amazonas|Paraná|Iguaçu|Liga o Sudeste ao Nordeste.
+4|Qual planalto do Nordeste barra parte da umidade vinda do oceano, contribuindo para a seca do interior?|Planalto da Borborema|Planalto Central|Planalto Meridional|Serra do Mar|Estende-se de Alagoas ao Rio Grande do Norte.
+4|O Aquífero Guarani ocupa áreas de quais regiões brasileiras?|Sul, Sudeste e Centro-Oeste|Norte e Nordeste|Somente o Sul|Somente a Amazônia|Também se estende a Argentina, Paraguai e Uruguai.
+4|Qual é o rio que forma o Pantanal e dá nome a uma bacia hidrográfica?|Paraguai|Amazonas|São Francisco|Tietê|O Pantanal é uma grande planície do alto rio Paraguai.
+4|O que caracteriza o clima equatorial em termos de amplitude térmica anual?|Pequena amplitude, com temperaturas altas o ano todo|Grande amplitude|Invernos rigorosos|Neve frequente|A variação entre o mês mais quente e o mais frio é pequena.
+4|Qual geógrafo brasileiro definiu os "domínios morfoclimáticos" do Brasil?|Aziz Ab'Saber|Milton Santos|Josué de Castro|Jurandyr Ross|São seis grandes domínios e as faixas de transição.
+4|Os "mares de morros" são domínio característico de qual região?|Mata Atlântica do Sudeste|Caatinga|Pampa|Amazônia|Têm morros arredondados, chamados de "meias-laranjas".
+4|As coxilhas são formas de relevo típicas de qual região?|Pampa gaúcho|Sertão nordestino|Amazônia|Pantanal|São colinas suaves cobertas por campos.
+4|Qual rio separa o Brasil do Uruguai em parte da fronteira?|Quaraí (e o Jaguarão)|Paraná|Paraguai|Iguaçu|O rio Uruguai separa o Brasil da Argentina.
+4|O fenômeno da "friagem" atinge qual região, apesar de quente?|Partes da Amazônia ocidental, como Rondônia e Acre|Litoral do Nordeste|Sertão|Ilha de Marajó|É a chegada de massas de ar polar que derrubam a temperatura.
+4|A Depressão Periférica Paulista fica entre:|O Planalto Atlântico e o Planalto Ocidental Paulista|O mar e a Serra do Mar|A Amazônia e o Cerrado|O Pantanal e o Pampa|É uma área rebaixada pela erosão.
+5|Qual foi a menor temperatura oficial registrada no Brasil, segundo o Inmet, em 1952?|−14 °C, em Caçador (SC)|−5 °C, em Curitiba|−20 °C, em Urubici|0 °C, em Campos do Jordão|Medições não oficiais apontam valores ainda menores em outras áreas.
+5|Qual é a maior ilha fluvial do mundo?|Ilha do Bananal, no rio Araguaia|Ilha de Marajó|Ilha do Mel|Ilha Grande|Marajó é fluviomarinha e bem maior.
+5|O que é uma cuesta, comum no interior de São Paulo e no Paraná?|Relevo assimétrico, com uma encosta íngreme e outra suave|Planície costeira|Dunas de areia|Lago de cratera|A Serra Geral do Paraná tem trechos de cuesta.
+5|O rio Paraná é formado pela junção de quais rios?|Grande e Paranaíba|Tietê e Paranapanema|Iguaçu e Uruguai|São Francisco e Tocantins|A junção fica na divisa de SP, MG e MS.
+5|O fenômeno das "chuvas de verão" no Centro-Sul está ligado a qual sistema?|Zona de Convergência do Atlântico Sul (ZCAS)|Massa Polar|El Niño apenas|Ciclones extratropicais|A ZCAS forma uma faixa de nuvens da Amazônia ao Atlântico.
+5|Qual é a maior planície costeira com dunas e lagoas do Brasil, no Maranhão?|Lençóis Maranhenses|Jalapão|Canoa Quebrada|Genipabu|É Patrimônio Natural da Humanidade desde 2024.
+5|Qual é a idade aproximada das rochas mais antigas do embasamento cristalino brasileiro?|Mais de 3 bilhões de anos|10 mil anos|1 milhão de anos|100 milhões de anos|Os escudos cristalinos são muito antigos e erodidos.
+5|O que é a "Zona de Convergência Intertropical" (ZCIT)?|Faixa de baixa pressão perto do Equador que concentra nuvens e chuvas|Uma corrente marinha|Um tipo de vegetação|Uma placa tectônica|Seu posicionamento influencia as chuvas no Norte e Nordeste.
+5|Por que o Brasil quase não tem terremotos fortes?|Está no interior da Placa Sul-Americana, longe das bordas|Porque não há rochas|Porque o clima é quente|Porque tem muitos rios|Ainda assim, há tremores de pequena magnitude.
+5|Em qual estado fica o Cânion do Itaimbezinho, no Parque Nacional de Aparados da Serra?|Rio Grande do Sul|Paraná|Minas Gerais|Bahia|O parque fica na divisa com Santa Catarina, mas o cânion está no lado gaúcho.

@@ -1,0 +1,51 @@
+#TEMA Continentes, oceanos e localização de países
+1|Quantos continentes são tradicionalmente reconhecidos no ensino brasileiro?|6 (ou 7, separando as Américas)|3|10|12|Em geral: América, Europa, Ásia, África, Oceania e Antártida.
+1|Qual é o maior continente do mundo?|Ásia|África|América|Europa|Ocupa cerca de 30% das terras emersas.
+1|Qual é o maior oceano do mundo?|Pacífico|Atlântico|Índico|Ártico|É maior que todas as terras emersas juntas.
+1|Qual oceano banha o litoral brasileiro?|Atlântico|Pacífico|Índico|Ártico|São cerca de 7.400 km de litoral.
+1|Em qual continente fica o Brasil?|América (do Sul)|África|Europa|Oceania|Ocupa quase metade da América do Sul.
+1|O Egito fica em qual continente?|África|Ásia|Europa|Oceania|Uma pequena parte, a Península do Sinai, fica na Ásia.
+1|A Austrália fica em qual continente?|Oceania|Ásia|África|América|É o maior país da Oceania.
+1|Qual continente é coberto quase totalmente por gelo?|Antártida|Ásia|Europa|Oceania|Não tem população permanente.
+1|O Japão fica em qual continente?|Ásia|Oceania|Europa|América|É formado por milhares de ilhas.
+1|Qual é o maior país do mundo em área?|Rússia|Canadá|China|Brasil|O Brasil é o quinto maior.
+2|Qual é o menor continente?|Oceania|Europa|Antártida|América|A Europa vem em seguida.
+2|Qual é o oceano mais frio e menor do mundo?|Ártico|Índico|Atlântico Sul|Antártico|Fica em torno do Polo Norte.
+2|Qual linha imaginária divide a Terra em hemisférios Norte e Sul?|Linha do Equador|Meridiano de Greenwich|Trópico de Capricórnio|Círculo Polar Ártico|Greenwich divide Leste e Oeste.
+2|Qual país é o maior da América do Sul?|Brasil|Argentina|Peru|Colômbia|O segundo maior é a Argentina.
+2|A Turquia tem território em quais continentes?|Europa e Ásia|África e Ásia|Europa e África|Apenas Ásia|O Estreito de Bósforo separa as duas partes.
+2|Qual país é o mais populoso do mundo desde 2023, segundo a ONU?|Índia|China|Estados Unidos|Indonésia|A Índia superou a China em 2023.
+2|Qual é o menor país do mundo?|Vaticano|Mônaco|San Marino|Malta|Fica dentro da cidade de Roma.
+2|Qual canal liga o oceano Atlântico ao Pacífico na América Central?|Canal do Panamá|Canal de Suez|Canal da Mancha|Estreito de Gibraltar|Foi inaugurado em 1914.
+2|Qual canal liga o Mar Mediterrâneo ao Mar Vermelho?|Canal de Suez|Canal do Panamá|Canal de Corinto|Estreito de Ormuz|Fica no Egito e foi inaugurado em 1869.
+2|Qual país tem formato de "bota"?|Itália|Portugal|Grécia|Chile|A península itálica avança no Mediterrâneo.
+3|Qual país sul-americano é atravessado pela Linha do Equador e leva seu nome?|Equador|Colômbia|Peru|Venezuela|O Brasil e a Colômbia também são cortados pela linha.
+3|Quais são os dois países da América do Sul que NÃO fazem fronteira com o Brasil?|Chile e Equador|Peru e Bolívia|Uruguai e Paraguai|Colômbia e Venezuela|O Brasil faz fronteira com dez países.
+3|O Estreito de Gibraltar separa quais continentes?|Europa e África|Europa e Ásia|Ásia e África|América e Europa|Liga o Mediterrâneo ao Atlântico.
+3|Qual é o país mais extenso da África?|Argélia|Egito|Nigéria|África do Sul|Desde 2011, quando o Sudão se dividiu.
+3|Qual oceano fica entre a África, a Ásia e a Oceania?|Índico|Pacífico|Atlântico|Ártico|É o terceiro maior oceano.
+3|O Estreito de Bering separa quais continentes?|Ásia e América|Europa e África|Oceania e Ásia|América e Antártida|Separa a Rússia do Alasca.
+3|Qual país tem o maior litoral do mundo?|Canadá|Brasil|Austrália|Rússia|O Canadá tem milhares de ilhas.
+3|Qual é o país mais populoso da África?|Nigéria|Egito|Etiópia|África do Sul|Tem mais de 200 milhões de habitantes.
+3|O Mar Cáspio é considerado:|O maior corpo de água fechado (lago) do mundo|Um oceano|Parte do Mediterrâneo|Um rio|Fica entre a Europa e a Ásia.
+3|A Groenlândia, maior ilha do mundo, pertence politicamente a qual país?|Dinamarca|Canadá|Estados Unidos|Noruega|Tem amplo governo autônomo.
+4|Qual é o país mais populoso da América do Sul depois do Brasil?|Colômbia|Argentina|Peru|Venezuela|Tem mais de 50 milhões de habitantes.
+4|Qual país é atravessado tanto pela Linha do Equador quanto por um dos trópicos?|Brasil|Equador|Quênia|Indonésia|O Trópico de Capricórnio passa por SP e PR.
+4|O Trópico de Capricórnio passa por qual capital brasileira, aproximadamente?|São Paulo|Rio de Janeiro|Curitiba|Belo Horizonte|Passa bem perto do centro da cidade.
+4|Qual é o ponto mais profundo dos oceanos?|Fossa das Marianas|Fossa de Porto Rico|Fossa de Java|Fossa do Atlântico Sul|Tem quase 11 mil metros de profundidade.
+4|O Cazaquistão é o maior país do mundo:|Sem saída para o mar|Em população|Em litoral|Da Europa|Fica na Ásia Central.
+4|Qual país fica entre a Espanha e a França, nos Pireneus?|Andorra|Mônaco|Luxemburgo|Liechtenstein|É um principado com dois copríncipes.
+4|Qual é o único país do mundo que ocupa todo um continente?|Austrália|Groenlândia|Japão|Islândia|A Oceania inclui outros países, mas a Austrália ocupa sozinha sua massa continental.
+4|A Rússia se estende por quantos fusos horários, aproximadamente?|11|3|6|24|Vai da Europa Oriental ao Pacífico.
+4|Qual é o país de maior área da Europa inteiramente europeu?|Ucrânia|França|Alemanha|Espanha|A Rússia é maior, mas é transcontinental.
+4|Qual país asiático é formado por mais de 17 mil ilhas?|Indonésia|Japão|Filipinas|Malásia|É o maior arquipélago do mundo em países.
+5|Qual é o país mais novo do mundo reconhecido pela ONU?|Sudão do Sul (2011)|Timor-Leste (2002)|Montenegro (2006)|Kosovo (2008)|Kosovo não é membro da ONU.
+5|O "Chifre da África" é a região onde fica:|A Somália e a Etiópia|O Egito e a Líbia|A África do Sul|O Senegal|É a península no extremo leste do continente.
+5|Qual país sul-americano tem duas capitais, uma constitucional e uma sede de governo?|Bolívia (Sucre e La Paz)|Peru|Equador|Chile|Sucre é a capital constitucional; La Paz, a sede do governo.
+5|Qual país europeu é dividido em comunidades flamenga, valã e germanófona?|Bélgica|Suíça|Holanda|Luxemburgo|A capital é Bruxelas.
+5|Qual é o lago mais profundo do mundo?|Baikal, na Rússia|Titicaca|Tanganica|Superior|Passa de 1.600 m e guarda cerca de 20% da água doce superficial líquida.
+5|Qual país é um enclave dentro do território da África do Sul?|Lesoto|Botsuana|Namíbia|Zimbábue|Essuatíni é quase cercado, mas também faz fronteira com Moçambique.
+5|O Oceano Austral (Antártico) foi reconhecido oficialmente por qual instituição em 2021?|National Geographic|ONU|Nasa|Unesco|A Organização Hidrográfica Internacional havia proposto o nome em 2000.
+5|Qual é o país com mais fronteiras terrestres com outros países?|China (com 14 países, empatada com a Rússia)|Brasil|Alemanha|Índia|O Brasil faz fronteira com 10 países.
+5|Qual país fica totalmente acima do Círculo Polar Ártico?|Nenhum país soberano|Noruega|Islândia|Finlândia|Partes de vários países ficam além do círculo, mas nenhum inteiramente.
+5|Em que continente fica o Cazaquistão, apesar de pequena parte de seu território estar na Europa?|Ásia|Europa|África|Oceania|A parte europeia fica a oeste do rio Ural.

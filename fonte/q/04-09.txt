@@ -1,0 +1,51 @@
+#TEMA Cartografia e orientação por mapas
+1|Quais são os quatro pontos cardeais?|Norte, Sul, Leste e Oeste|Nordeste, Sudeste, Noroeste e Sudoeste|Cima, Baixo, Direita e Esquerda|Equador, Trópico, Polo e Meridiano|Os colaterais ficam entre os cardeais.
+1|Em que direção o Sol nasce?|Leste (nascente)|Oeste|Norte|Sul|E se põe no Oeste (poente).
+1|Qual instrumento indica o Norte magnético?|Bússola|Termômetro|Barômetro|Relógio|Sua agulha é imantada.
+1|O que é a legenda de um mapa?|A explicação dos símbolos e cores usados no mapa|O título do mapa|A escala|O autor do mapa|Ajuda a interpretar as informações.
+1|O que representa a escala de um mapa?|A relação entre as medidas no mapa e no terreno real|A cor dos países|A altitude|A direção do vento|Ex.: 1:100.000.
+1|Qual é o nome da representação da Terra em formato esférico?|Globo terrestre|Planisfério|Croqui|Planta baixa|O planisfério é o mapa-múndi plano.
+1|Qual ponto colateral fica entre o Norte e o Leste?|Nordeste|Noroeste|Sudeste|Sudoeste|Entre o Norte e o Oeste fica o Noroeste.
+1|Num mapa comum, o Norte geralmente fica:|Na parte de cima|Na parte de baixo|À esquerda|À direita|É uma convenção, indicada pela rosa dos ventos.
+1|O que é a rosa dos ventos?|Figura que indica os pontos cardeais, colaterais e subcolaterais|Uma flor do deserto|Um tipo de vento|Um mapa do clima|Aparece em mapas e cartas náuticas.
+1|Qual mapa representa a planta de uma casa ou de um terreno pequeno?|Planta (planta baixa)|Planisfério|Mapa político|Mapa-múndi|Usa escala grande, com muitos detalhes.
+2|O que são as coordenadas geográficas?|Latitude e longitude, que localizam qualquer ponto da Terra|Os nomes das cidades|A altitude e a temperatura|Os fusos horários|São medidas em graus.
+2|A latitude mede a distância de um ponto em relação a:|Linha do Equador|Meridiano de Greenwich|Polo Norte|Trópico de Câncer|Varia de 0° a 90° Norte ou Sul.
+2|A longitude mede a distância de um ponto em relação a:|Meridiano de Greenwich|Linha do Equador|Trópico de Capricórnio|Polo Sul|Varia de 0° a 180° Leste ou Oeste.
+2|Os paralelos são linhas imaginárias:|Horizontais, paralelas ao Equador|Verticais, de polo a polo|Diagonais|Curvas aleatórias|Os meridianos ligam um polo ao outro.
+2|Num mapa de escala 1:100.000, 1 cm no mapa equivale a:|1 km no terreno|100 m|10 km|100 km|100.000 cm = 1.000 m = 1 km.
+2|O que é um mapa político?|Mapa que mostra divisões entre países, estados e capitais|Mapa de partidos|Mapa de relevo|Mapa de climas|Os mapas físicos mostram relevo e hidrografia.
+2|O que são curvas de nível em mapas topográficos?|Linhas que ligam pontos de mesma altitude|Rios|Estradas|Fronteiras|Linhas muito próximas indicam terreno íngreme.
+2|O que é o GPS?|Sistema de posicionamento global por satélites|Um tipo de bússola mecânica|Um mapa em papel|Um relógio atômico de pulso|Foi desenvolvido pelos Estados Unidos.
+2|Qual é a escala maior: 1:1.000 ou 1:1.000.000?|1:1.000|1:1.000.000|São iguais|Depende do papel|Escala grande mostra área pequena com muitos detalhes.
+2|Os mapas de climas, vegetação e população são exemplos de mapas:|Temáticos|Políticos apenas|Topográficos|Náuticos|Representam um tema específico.
+3|Por que o mapa de Mercator distorce o tamanho de regiões próximas aos polos?|Preserva os ângulos (formas locais), mas amplia as áreas nas altas latitudes|Porque foi feito à mão|Porque esconde os oceanos|Não distorce|Por isso a Groenlândia parece do tamanho da África.
+3|A projeção de Peters ficou conhecida por:|Preservar as proporções de área dos países|Preservar os ângulos|Mostrar a Terra em 3D|Usar só o hemisfério norte|Os continentes aparecem "esticados" na vertical.
+3|Qual é a latitude da Linha do Equador?|0°|90°|23°27'|180°|Os polos ficam a 90°.
+3|O que é a cartografia?|Ciência e arte de elaborar mapas|Estudo das rochas|Estudo do clima|Estudo das estrelas|Envolve medições, projeções e símbolos.
+3|O que é sensoriamento remoto?|Obtenção de informações da superfície por satélites, aviões ou drones, sem contato direto|Uso de bússola|Medição a pé|Desenho à mão livre|O Inpe usa satélites para monitorar o desmatamento.
+3|O Trópico de Capricórnio está localizado a aproximadamente:|23° de latitude Sul|23° de latitude Norte|66° de latitude Sul|0°|O Trópico de Câncer fica a cerca de 23° Norte.
+3|Qual instituição brasileira é responsável pela cartografia oficial e pelos censos?|IBGE|Inpe|Embrapa|Ibama|O Exército também produz cartas topográficas.
+3|O que é um GIS (SIG – Sistema de Informação Geográfica)?|Sistema de computador que reúne e analisa dados georreferenciados em camadas|Um aparelho de GPS|Um mapa de papel|Um satélite|É muito usado em planejamento urbano e ambiental.
+3|Se você está de frente para o Norte, o Leste fica:|À sua direita|À sua esquerda|Atrás de você|À sua frente|O Oeste fica à esquerda e o Sul atrás.
+3|Qual é a longitude do Meridiano de Greenwich?|0°|180°|90°|45°|Passa pelo Observatório Real, em Londres.
+4|Num mapa de escala 1:50.000, uma distância de 4 cm equivale a:|2 km|20 km|200 m|50 km|4 × 50.000 = 200.000 cm = 2 km.
+4|A agulha da bússola aponta para o Norte magnético, que:|Não coincide exatamente com o Norte geográfico|É sempre igual ao Norte geográfico|Fica no Polo Sul|Fica sobre o Equador|A diferença é a declinação magnética.
+4|O que é a declinação magnética?|O ângulo entre o Norte magnético e o Norte geográfico|A inclinação do eixo da Terra|A altitude de um ponto|O ângulo do Sol ao meio-dia|Varia conforme o lugar e o tempo.
+4|O antimeridiano de Greenwich, a 180°, serve de referência para:|A Linha Internacional de Data|O Equador|O Trópico de Câncer|O Polo Norte|A linha real tem desvios para não dividir países.
+4|Qual sistema de coordenadas planas é muito usado em cartas topográficas e GPS?|UTM (Universal Transversa de Mercator)|Projeção de Peters|Sistema solar|Sistema métrico decimal|Divide a Terra em 60 fusos de 6° cada.
+4|Qual é o datum geodésico oficial adotado pelo Brasil?|SIRGAS2000|WGS-84 antigo apenas|Córrego Alegre|SAD-69|SAD-69 e Córrego Alegre foram os sistemas anteriores.
+4|Um grau de latitude corresponde, aproximadamente, a:|111 km|1 km|11 km|1.111 km|A distância varia pouco ao longo do meridiano.
+4|O que é uma projeção cilíndrica?|Projeção em que a superfície terrestre é transferida para um cilindro que envolve o globo|Projeção em forma de cone|Projeção sobre um plano tangente|Um mapa em 3D|A de Mercator é o exemplo mais famoso.
+4|As projeções azimutais (planas) são muito usadas para representar:|Regiões polares|O Equador|Apenas a América do Sul|Os oceanos tropicais|A bandeira da ONU usa uma projeção azimutal.
+4|Quantos satélites, no mínimo, um receptor GPS precisa captar para determinar uma posição em três dimensões?|4|1|2|10|Três para a posição e um para corrigir o relógio do receptor.
+5|O que é anamorfose em cartografia?|Mapa que distorce áreas proporcionalmente a um dado, como população ou PIB|Mapa sem escala|Mapa em relevo|Mapa de satélite|Também é chamado de cartograma.
+5|Quem é considerado o autor do primeiro mapa-múndi conhecido com o nome "América"?|Martin Waldseemüller (1507)|Gerardus Mercator|Ptolomeu|Américo Vespúcio|O nome homenageia Américo Vespúcio.
+5|O sistema europeu de navegação por satélite chama-se:|Galileo|GLONASS|BeiDou|Navstar|GLONASS é russo; BeiDou, chinês.
+5|O que é georreferenciamento de imóveis rurais no Brasil?|Definição precisa dos limites do imóvel por coordenadas, exigida pelo Incra|Pintura das cercas|Registro da produção agrícola|Cobrança de imposto urbano|Está previsto na Lei 10.267/2001.
+5|Qual é a principal característica da projeção de Robinson?|Equilibrar distorções de área e forma, sem preservar nenhuma totalmente|Preservar todos os ângulos|Preservar todas as áreas|Mostrar só os polos|Foi usada por muito tempo pela National Geographic.
+5|O que é escala gráfica?|Uma barra dividida que mostra visualmente as distâncias reais|Uma fração como 1:100.000|A legenda de cores|A rosa dos ventos|Continua válida mesmo se o mapa for ampliado ou reduzido.
+5|O que mede o "azimute" na orientação?|O ângulo horizontal medido a partir do Norte, no sentido horário|A altitude|A latitude|A velocidade do vento|O Leste tem azimute de 90°.
+5|Qual satélite brasileiro-chinês faz parte do programa de monitoramento da Terra?|CBERS|Landsat|Sentinel|Amazonia-1|O Amazonia-1 (2021) é o primeiro satélite de observação totalmente projetado no Brasil.
+5|Os portulanos medievais eram:|Cartas náuticas com linhas de rumo usadas na navegação|Mapas de cidades|Mapas religiosos|Atlas escolares|Foram muito usados no Mediterrâneo.
+5|O "Mapa de Cantino" (1502) é importante para o Brasil porque:|É um dos primeiros mapas a representar o litoral brasileiro e a linha de Tordesilhas|Mostra as capitanias hereditárias|Foi feito por Cabral|Mostra Brasília|Está hoje na Biblioteca Estense, em Módena, na Itália.

@@ -1,0 +1,51 @@
+#TEMA Povos indígenas no Brasil, ontem e hoje
+1|Em que data se comemora o Dia dos Povos Indígenas no Brasil?|19 de abril|22 de abril|7 de setembro|20 de novembro|A Lei 14.402/2022 trocou o nome "Dia do Índio" por "Dia dos Povos Indígenas".
+1|Qual tronco linguístico indígena era predominante no litoral brasileiro em 1500?|Tupi|Jê|Aruak|Karib|Muitos nomes de lugares no Brasil vêm do tupi.
+1|Qual alimento, de origem indígena, é base da farinha consumida em todo o Brasil?|Mandioca|Trigo|Arroz|Cevada|A mandioca também gera tapioca, beiju e tucupi.
+1|A palavra "Ipiranga" vem do tupi e significa, aproximadamente:|Rio vermelho|Terra alta|Água doce|Mata grande|Muitos topônimos brasileiros são de origem tupi.
+1|Qual destes hábitos brasileiros tem origem indígena?|Dormir em rede|Tomar chá da tarde|Comer pão de trigo|Usar garfo|A rede de dormir é uma herança indígena.
+1|Qual é o maior território indígena do Brasil em extensão?|Terra Indígena Yanomami|Parque Indígena do Xingu|TI Raposa Serra do Sol|TI Kayapó|Fica em Roraima e no Amazonas, com cerca de 9,6 milhões de hectares.
+1|O Parque Indígena do Xingu fica em qual estado?|Mato Grosso|Amazonas|Pará|Bahia|Foi criado em 1961, por iniciativa dos irmãos Villas-Bôas.
+1|Os povos indígenas são considerados os primeiros habitantes:|Do território que hoje é o Brasil|Apenas da Amazônia|Somente do litoral|Da Europa|Já viviam aqui milhares de anos antes da chegada dos portugueses.
+1|Qual é o nome do ministério criado em 2023 para tratar das questões indígenas?|Ministério dos Povos Indígenas|Ministério da Cultura|Ministério da Agricultura|Ministério do Meio Ambiente|A primeira ministra foi Sônia Guajajara.
+1|Qual é o nome do órgão federal indigenista?|Funai (Fundação Nacional dos Povos Indígenas)|Ibama|Incra|Embrapa|Criada em 1967, mudou de nome em 2023.
+2|Segundo o Censo de 2022 do IBGE, quantas pessoas se declararam indígenas no Brasil, aproximadamente?|1,7 milhão|170 mil|17 milhões|500 mil|O número quase dobrou em relação ao Censo de 2010.
+2|Qual estado brasileiro tinha a maior população indígena no Censo de 2022?|Amazonas|Bahia|São Paulo|Rio Grande do Sul|O município com mais indígenas é Manaus.
+2|A Constituição de 1988 reconheceu aos indígenas os direitos originários sobre:|As terras que tradicionalmente ocupam|Todo o território nacional|Apenas o litoral|Terras compradas do governo|O tema está no artigo 231.
+2|Os jesuítas, no período colonial, procuravam:|Catequizar os indígenas e reuni-los em aldeamentos|Escravizá-los no litoral|Levá-los para a Europa|Ensinar navegação|José de Anchieta e Manuel da Nóbrega são nomes marcantes.
+2|José de Anchieta escreveu uma gramática de qual língua?|Tupi|Guarani paraguaio|Quéchua|Latim indígena|A obra é de 1595.
+2|A "língua geral" (nheengatu) era:|Uma língua de base tupi usada na comunicação na colônia|O português arcaico|Uma língua africana|O espanhol colonial|Ainda é falada no Alto Rio Negro.
+2|Quais irmãos sertanistas ficaram famosos pela defesa dos povos do Xingu?|Villas-Bôas|Rondon|Bandeirantes Paes|Sardinha|Orlando, Cláudio e Leonardo.
+2|O Marechal Cândido Rondon ficou conhecido pelo lema:|"Morrer se preciso for; matar, nunca"|"Ordem e progresso"|"Independência ou morte"|"Tudo pela pátria"|Ele fundou o Serviço de Proteção aos Índios (SPI) em 1910.
+2|A palavra "pindorama", atribuída aos tupis, significaria:|Terra das palmeiras|Terra do ouro|Terra da chuva|Rio grande|É uma das formas como o Brasil é chamado poeticamente.
+2|O que são as "terras indígenas demarcadas"?|Áreas reconhecidas oficialmente pelo Estado como de posse indígena|Terras vendidas aos indígenas|Parques de turismo|Áreas militares|A demarcação é feita em várias etapas pela Funai e pelo governo.
+3|Qual povo indígena ficou conhecido pela resistência na chamada "Confederação dos Tamoios"?|Tupinambás|Guaranis|Kayapós|Yanomamis|Aliados aos franceses, lutaram contra os portugueses no século XVI.
+3|A Guerra Guaranítica (1753-1756) aconteceu por causa:|Do Tratado de Madri, que transferia os Sete Povos das Missões|Da Independência|Da mineração do ouro|Do tráfico atlântico|Sepé Tiaraju é seu personagem mais famoso.
+3|Sepé Tiaraju é lembrado pela frase:|"Esta terra tem dono!"|"Independência ou morte!"|"Fico!"|"Liberdade ainda que tardia"|Foi declarado herói da pátria por lei em 2009.
+3|O que é a tese do "marco temporal"?|A ideia de que só seriam terras indígenas as ocupadas em 5 de outubro de 1988|A data do Descobrimento|O prazo de demarcação de 5 anos|Uma lei de 1500|O STF rejeitou a tese em 2023; o Congresso aprovou lei sobre o tema, que segue em disputa.
+3|O kuarup é um ritual de qual região indígena?|Alto Xingu|Litoral de Santa Catarina|Sertão nordestino|Pantanal|Homenageia mortos ilustres.
+3|Qual destes alimentos foi domesticado pelos povos ameríndios?|Milho|Trigo|Arroz|Café|Também o tomate, a batata e o cacau.
+3|Qual ativista indígena kayapó ficou mundialmente conhecido pela defesa da Amazônia?|Raoni Metuktire|Ailton Krenak|Davi Kopenawa|Sônia Guajajara|Ele viajou pelo mundo nos anos 1980 com o cantor Sting.
+3|Ailton Krenak, em 2023, tornou-se o primeiro indígena a:|Ocupar uma cadeira na Academia Brasileira de Letras|Ser presidente do Brasil|Ganhar o Nobel|Ser governador|Autor de "Ideias para adiar o fim do mundo".
+3|O xamã e líder Davi Kopenawa pertence a qual povo?|Yanomami|Guarani|Pataxó|Terena|Escreveu "A queda do céu", com Bruce Albert.
+3|O que eram as "entradas e bandeiras" para os povos indígenas?|Expedições que, entre outros fins, capturavam e escravizavam indígenas|Missões de catequese|Festas populares|Acordos de paz|Também buscavam metais preciosos.
+4|O Sítio Arqueológico da Serra da Capivara, com pinturas rupestres, fica em qual estado?|Piauí|Minas Gerais|Bahia|Goiás|É Patrimônio Mundial da Unesco desde 1991.
+4|A arqueóloga ligada à Serra da Capivara e a teorias de ocupação humana antiga nas Américas é:|Niède Guidon|Marie Curie|Bertha Lutz|Nise da Silveira|Ela propôs datas muito antigas para a presença humana no Piauí.
+4|"Luzia", um dos fósseis humanos mais antigos das Américas, foi encontrada em qual região?|Lagoa Santa, Minas Gerais|Serra da Capivara|Ilha de Marajó|Pantanal|Seu crânio foi parcialmente danificado no incêndio do Museu Nacional, em 2018.
+4|A cerâmica marajoara foi produzida por povos que viveram:|Na Ilha de Marajó, no Pará|No litoral gaúcho|No sertão da Bahia|No interior de São Paulo|É famosa por seus desenhos elaborados.
+4|Quantas línguas indígenas, aproximadamente, foram registradas no Censo de 2022?|Cerca de 295|Cerca de 10|Cerca de 2.000|Apenas 3|Também foram contadas mais de 390 etnias.
+4|Os "sambaquis" do litoral brasileiro são:|Montes formados por conchas e restos deixados por povos antigos|Aldeias atuais|Igrejas jesuíticas|Fortes portugueses|Alguns têm milhares de anos.
+4|O que foi o Relatório Figueiredo, redescoberto em 2013?|Documento dos anos 1960 que denunciou crimes contra indígenas, inclusive por agentes do SPI|Plano de demarcação|Censo indígena|Lei de proteção|Levou à extinção do SPI e à criação da Funai.
+4|Qual povo indígena, em grande parte de Mato Grosso do Sul, vive intensos conflitos fundiários?|Guarani-Kaiowá|Yanomami|Ticuna|Kayapó|Muitos vivem em pequenas áreas à beira de estradas.
+4|O que é o Estatuto do Índio?|Lei de 1973 (Lei 6.001) que regulou a situação jurídica dos indígenas|A Constituição de 1988|Um tratado internacional|Um decreto colonial|Várias de suas ideias foram superadas pela Constituição de 1988.
+4|A Convenção 169 da OIT garante aos povos indígenas o direito a:|Consulta prévia, livre e informada sobre medidas que os afetem|Isenção de todos os impostos|Voto obrigatório|Serviço militar especial|O Brasil a ratificou em 2002.
+5|A "Batalha de Uruçumirim" (1567) foi decisiva para:|A expulsão dos franceses e a derrota dos Tamoios no Rio de Janeiro|A independência|A conquista de Pernambuco|O fim das Missões|Estácio de Sá foi ferido nela e morreu dias depois.
+5|A "Guerra dos Bárbaros" (séculos XVII-XVIII) envolveu:|Resistência de povos indígenas do sertão nordestino à expansão colonial|Conflito com os holandeses|Guerra com o Paraguai|Revolta de escravizados urbanos|Os povos tapuias, como os janduís, resistiram por décadas.
+5|A Lei 11.645/2008 tornou obrigatório nas escolas:|O ensino de história e cultura afro-brasileira e indígena|O ensino do tupi|O ensino religioso|A educação física diária|Alterou a Lei de Diretrizes e Bases (LDB).
+5|O que significa "povos isolados" segundo a Funai?|Grupos que não mantêm contato regular com a sociedade nacional|Povos em ilhas|Povos que vivem em cidades|Povos extintos|A política oficial é de não contato, para protegê-los.
+5|Qual foi o primeiro deputado federal indígena do Brasil, eleito em 1982?|Mário Juruna|Raoni|Ailton Krenak|Marcos Terena|Ficou famoso por gravar as promessas dos políticos num gravador.
+5|A maior parte das línguas indígenas brasileiras pertence a quais dois grandes troncos?|Tupi e Macro-Jê|Latino e Bantu|Quéchua e Aimará|Karib e Maia|Há também várias famílias isoladas.
+5|Em 2023, o governo declarou emergência de saúde pública por desassistência ao povo:|Yanomami|Pataxó|Xavante|Munduruku|A crise envolveu garimpo ilegal, desnutrição e malária.
+5|A primeira deputada federal indígena do Brasil, eleita em 2018, foi:|Joenia Wapichana|Sônia Guajajara|Célia Xakriabá|Txai Suruí|Em 2023 ela assumiu a presidência da Funai.
+5|O termo "tapuia" era usado pelos colonizadores para designar:|Povos que não falavam línguas do tronco tupi|Os tupinambás|Os africanos escravizados|Os jesuítas|Era uma classificação genérica e pejorativa.
+5|O que é etnodesenvolvimento?|Desenvolvimento que respeita a cultura, a autonomia e os projetos dos próprios povos|Exploração de minério em terras indígenas|Turismo massificado|Agricultura de exportação|A ideia é que os povos decidam seu próprio futuro.

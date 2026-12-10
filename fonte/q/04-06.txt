@@ -1,0 +1,51 @@
+#TEMA Revolução Industrial e transformações no trabalho
+1|Em qual país começou a Revolução Industrial?|Inglaterra|Estados Unidos|França|Alemanha|Começou na segunda metade do século XVIII.
+1|Qual máquina foi símbolo da Primeira Revolução Industrial?|Máquina a vapor|Computador|Motor elétrico|Robô industrial|Ela movia fábricas, trens e navios.
+1|Qual setor foi o primeiro a se mecanizar na Revolução Industrial?|Têxtil|Automobilístico|Eletrônico|Aeronáutico|Teares e fiandeiras mecânicas aceleraram a produção de tecidos.
+1|Qual combustível alimentava as máquinas a vapor?|Carvão mineral|Petróleo|Energia solar|Gás natural|A Inglaterra tinha grandes reservas de carvão.
+1|Com a Revolução Industrial, muitas pessoas se mudaram do campo para:|As cidades|As florestas|Os desertos|Outros continentes somente|Foi o início da urbanização acelerada.
+1|Qual meio de transporte se expandiu com a máquina a vapor?|Trem (ferrovia)|Avião|Automóvel elétrico|Helicóptero|A primeira ferrovia pública a vapor foi inaugurada em 1825, na Inglaterra.
+1|Como eram as jornadas de trabalho nas primeiras fábricas?|Muito longas, muitas vezes de 14 a 16 horas|De 4 horas|De 8 horas com folgas|Apenas nos fins de semana|Crianças também trabalhavam.
+1|O trabalho infantil era comum nas fábricas do século XIX?|Sim|Não, era proibido|Só no Brasil|Só nos fins de semana|As leis de proteção surgiram aos poucos.
+1|Qual é o nome dos trabalhadores que vendem sua força de trabalho em troca de salário nas fábricas?|Operários (proletários)|Senhores feudais|Servos|Burgueses|Os donos das fábricas eram a burguesia industrial.
+1|Em que data se comemora o Dia do Trabalhador?|1º de maio|7 de setembro|15 de novembro|25 de dezembro|Lembra a luta pela jornada de 8 horas em Chicago, em 1886.
+2|Quem aperfeiçoou a máquina a vapor no século XVIII, tornando-a eficiente?|James Watt|Thomas Edison|Henry Ford|Isaac Newton|A unidade de potência "watt" homenageia seu nome.
+2|O que foi o ludismo?|Movimento de trabalhadores que destruíam máquinas por medo de perder o emprego|Movimento pela jornada de 8 horas|Partido político inglês|Associação de empresários|O nome viria de Ned Ludd, figura lendária.
+2|O que foi o cartismo?|Movimento operário inglês que reivindicava direitos políticos, como o voto|Destruição de máquinas|Uma ferrovia|Uma escola de engenharia|O nome vem da "Carta do Povo", de 1838.
+2|A Segunda Revolução Industrial (fim do século XIX) teve como marcas:|Eletricidade, petróleo, aço e química|Somente o vapor|Internet e robótica|Teares manuais|Foi liderada por EUA, Alemanha e outros países.
+2|Quem criou a linha de montagem móvel para produzir automóveis em massa?|Henry Ford|Frederick Taylor|Karl Marx|James Watt|O Ford Modelo T se tornou acessível a milhões.
+2|O taylorismo propunha:|Dividir e cronometrar tarefas para aumentar a produtividade|Destruir máquinas|Reduzir a jornada a 4 horas|Abolir o salário|Frederick Taylor publicou seus princípios em 1911.
+2|O que são sindicatos?|Associações de trabalhadores que defendem seus interesses|Empresas de transporte|Órgãos do governo|Bancos|Negociam salários e condições de trabalho.
+2|Qual pensador escreveu "O Capital" e criticou a exploração do trabalho?|Karl Marx|Adam Smith|John Locke|Max Weber|Com Engels, escreveu também o "Manifesto Comunista" (1848).
+2|Qual economista escreveu "A Riqueza das Nações" (1776), defendendo o livre mercado?|Adam Smith|Karl Marx|John Keynes|David Hume|Usou o exemplo da fábrica de alfinetes para explicar a divisão do trabalho.
+2|A Terceira Revolução Industrial é marcada por:|Informática, eletrônica e automação|Máquina a vapor|Moinhos de vento|Trabalho escravo|Ganhou força a partir da segunda metade do século XX.
+3|Qual lei brasileira reuniu as normas trabalhistas em 1943?|CLT (Consolidação das Leis do Trabalho)|Lei Áurea|Constituição de 1988|Lei do Inquilinato|Foi assinada por Getúlio Vargas em 1º de maio de 1943.
+3|Qual é a jornada máxima de trabalho semanal prevista na Constituição de 1988?|44 horas|40 horas|48 horas|36 horas|O limite diário é de 8 horas.
+3|O que é o toyotismo?|Modelo de produção flexível, com estoques mínimos (just in time) e trabalhadores multifuncionais|Linha de montagem rígida|Produção artesanal|Trabalho escravo|Surgiu no Japão, na Toyota, após a Segunda Guerra.
+3|Qual organização internacional, criada em 1919, trata dos direitos do trabalho?|OIT (Organização Internacional do Trabalho)|OMS|FMI|OMC|Tem sede em Genebra.
+3|O que caracteriza a "Indústria 4.0"?|Integração de automação, internet das coisas, dados e inteligência artificial|Uso de máquinas a vapor|Produção manual|Trabalho exclusivamente agrícola|É também chamada de Quarta Revolução Industrial.
+3|O que é "êxodo rural"?|Saída em massa da população do campo para as cidades|Migração para outros países|Fuga para o campo|Turismo rural|Intensificou-se no Brasil a partir dos anos 1950.
+3|O que é a "uberização" do trabalho?|Trabalho intermediado por aplicativos, geralmente sem vínculo empregatício formal|Trabalho em fábricas|Trabalho rural|Trabalho público concursado|Levanta debates sobre direitos e proteção social.
+3|O que é o "home office" (teletrabalho)?|Trabalho realizado fora das instalações do empregador, com uso de tecnologia|Trabalho noturno|Trabalho em feriados|Trabalho voluntário|A CLT regula o teletrabalho desde a reforma de 2017.
+3|Qual era a condição dos bairros operários nas cidades industriais do século XIX?|Superlotados, insalubres e com doenças frequentes|Planejados e arborizados|Vazios|Exclusivos para a burguesia|O escritor Charles Dickens retratou essa realidade.
+3|O "enclosure" (cercamento) na Inglaterra contribuiu para a industrialização porque:|Expulsou camponeses das terras comunais, que foram para as cidades|Criou fábricas no campo|Aumentou o número de agricultores|Proibiu o comércio|Formou uma grande massa de mão de obra disponível.
+4|Qual foi o primeiro país a ter uma lei de proteção ao trabalho infantil nas fábricas?|Inglaterra (Factory Acts, a partir de 1802 e 1833)|Brasil|Estados Unidos|Japão|A lei de 1833 proibiu o trabalho de menores de 9 anos nas tecelagens.
+4|Qual inventor criou a "spinning jenny", máquina de fiar, por volta de 1764?|James Hargreaves|Richard Arkwright|Edmund Cartwright|Eli Whitney|Ela permitia fiar vários fios ao mesmo tempo.
+4|Quem inventou o tear mecânico, em 1785?|Edmund Cartwright|James Watt|John Kay|Samuel Morse|John Kay havia inventado a lançadeira volante, em 1733.
+4|Qual foi o primeiro industrial brasileiro de destaque no século XIX, o Barão (depois Visconde) de Mauá?|Irineu Evangelista de Sousa|Francisco Matarazzo|Roberto Simonsen|Assis Chateaubriand|Construiu a primeira ferrovia do Brasil, inaugurada em 1854.
+4|Qual foi a primeira greve geral do Brasil, que paralisou São Paulo?|Greve Geral de 1917|Greve do ABC de 1980|Greve dos Caminhoneiros de 2018|Greve de 1888|Foi liderada principalmente por operários anarquistas.
+4|O 13º salário foi instituído no Brasil em qual ano?|1962|1943|1988|2000|Lei 4.090/1962.
+4|O que é a "mais-valia", segundo Marx?|O valor produzido pelo trabalhador além do que recebe como salário|O lucro dos bancos|O preço da terra|O imposto sobre fábricas|É central na crítica marxista ao capitalismo.
+4|O que é o fordismo, além da linha de montagem?|Produção em massa com salários mais altos para criar consumo em massa|Produção artesanal de luxo|Trabalho escravo|Agricultura familiar|Ford pagou US$ 5 por dia em 1914, valor alto para a época.
+4|A Revolução Industrial também gerou impactos ambientais como:|Poluição do ar e dos rios nas cidades industriais|Aumento das florestas|Fim do uso do carvão|Redução do CO₂|A famosa névoa (smog) de Londres é um exemplo extremo.
+4|Qual reforma alterou profundamente a CLT em 2017?|Reforma Trabalhista (Lei 13.467/2017)|Reforma da Previdência|Lei Áurea|Lei Eloy Chaves|Criou o trabalho intermitente e regulamentou o teletrabalho.
+5|O "Massacre de Peterloo" (1819), em Manchester, foi:|Ataque da cavalaria a uma multidão que reivindicava reforma política|Uma revolta de luditas|A inauguração de uma ferrovia|Uma greve de mineiros brasileiros|Matou cerca de 18 pessoas e feriu centenas.
+5|A Lei Eloy Chaves (1923) é considerada marco inicial de qual sistema no Brasil?|Previdência social|Educação pública|Sistema bancário|Justiça eleitoral|Criou caixas de aposentadoria para ferroviários.
+5|A primeira Norma Regulamentadora de segurança e saúde do trabalho no Brasil foi aprovada por qual portaria?|Portaria 3.214/1978|Portaria 1/1943|Portaria 485/2005|Portaria 25/1994|Aprovou as NRs originais, de 1 a 28.
+5|O que foi o "Triangle Shirtwaist Fire" (1911), em Nova York?|Incêndio em fábrica de roupas que matou 146 trabalhadores, impulsionando leis de segurança|Uma greve geral|A inauguração da linha de montagem|Um acidente ferroviário|Muitas portas estavam trancadas.
+5|O que significa "alienação do trabalho" na teoria de Marx?|O trabalhador se afasta do produto e do sentido de seu trabalho|Trabalho em outro país|Trabalho voluntário|Trabalho bem pago|A divisão extrema das tarefas intensifica esse efeito.
+5|O "Domingo Sangrento" de 1905, na Rússia, começou com:|Uma marcha pacífica de trabalhadores reprimida a tiros pelas tropas do czar|A revolução bolchevique|Uma greve na Inglaterra|O fim da servidão|Foi o estopim da Revolução de 1905.
+5|Qual país asiático se industrializou rapidamente após a Restauração Meiji (1868)?|Japão|Índia|China|Indonésia|Modernizou-se adotando tecnologias ocidentais.
+5|A acidentalidade no trabalho passou a ser obrigatoriamente comunicada no Brasil por meio de qual documento?|CAT (Comunicação de Acidente de Trabalho)|CTPS|PPP|ASO|A CAT está prevista na Lei 8.213/1991, art. 22.
+5|O que é a "economia de plataforma" (gig economy)?|Modelo de trabalho por tarefas avulsas mediadas por plataformas digitais|Economia de fábricas|Economia agrícola|Economia do petróleo|Motoristas e entregadores de aplicativo são exemplos.
+5|Qual convenção da OIT trata da eliminação das piores formas de trabalho infantil?|Convenção 182|Convenção 155|Convenção 169|Convenção 100|Foi adotada em 1999 e ratificada pelo Brasil em 2000.
