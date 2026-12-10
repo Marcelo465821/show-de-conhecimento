@@ -1,0 +1,51 @@
+#TEMA Democracia ateniense e quem podia participar
+1|O que significa a palavra "democracia", de origem grega?|Governo do povo|Governo de um só|Governo dos ricos|Governo dos sábios|"Demos" é povo e "kratos" é poder.
+1|Quem podia votar na democracia ateniense?|Homens adultos, livres, nascidos de pais atenienses|Todos os moradores da cidade|Homens e mulheres|Apenas os reis|Era uma minoria da população.
+1|As mulheres atenienses podiam votar na assembleia?|Não|Sim, todas|Só as ricas|Só as viúvas|Eram excluídas da vida política.
+1|Os escravos podiam participar da democracia ateniense?|Não|Sim, com voto pleno|Só nas guerras|Só em festas|Os escravos eram muito numerosos em Atenas.
+1|Como se chamavam os estrangeiros que viviam em Atenas, sem direitos políticos?|Metecos|Hilotas|Patrícios|Plebeus|Pagavam impostos e serviam ao exército, mas não votavam.
+1|Como se chamava a assembleia em que os cidadãos atenienses votavam as leis?|Eclésia|Senado|Parlamento|Conselho de Anciãos|Reunia-se na colina da Pnyx.
+1|Qual tipo de democracia existia em Atenas?|Direta: os próprios cidadãos votavam nas assembleias|Representativa, com deputados eleitos|Monarquia constitucional|Ditadura|É diferente da democracia representativa atual.
+1|Qual praça pública de Atenas era o centro da vida comercial e política?|Ágora|Acrópole|Fórum|Coliseu|Lá aconteciam conversas, negócios e julgamentos.
+1|Qual colina de Atenas abriga o Partenon?|Acrópole|Pnyx|Areópago|Olimpo|"Acrópole" significa "cidade alta".
+1|Qual político ateniense, do século V a.C., liderou o período de maior esplendor da democracia?|Péricles|Sólon|Drácon|Alexandre|O período é chamado de "Século de Péricles".
+2|Qual legislador ateniense acabou com a escravidão por dívidas, por volta de 594 a.C.?|Sólon|Drácon|Clístenes|Péricles|Suas reformas são vistas como um passo rumo à democracia.
+2|Qual legislador ateniense criou leis tão duras que seu nome virou adjetivo para medidas severas?|Drácon|Sólon|Péricles|Clístenes|Daí vem a palavra "draconiano".
+2|Como eram escolhidos muitos cargos públicos em Atenas, além do voto?|Por sorteio entre os cidadãos|Por herança|Por concurso escrito|Pelo rei|Os atenienses viam o sorteio como mais democrático que a eleição.
+2|O que era o "Conselho dos Quinhentos" (Bulé)?|Órgão que preparava as leis votadas na assembleia|Exército de elite|Tribunal religioso|Grupo de sacerdotes|Seus membros eram sorteados entre as tribos.
+2|Qual cargo militar ateniense era escolhido por eleição, e não por sorteio?|Estratego (general)|Arconte|Juiz|Escriba|Péricles foi estratego por muitos anos seguidos.
+2|O que Péricles instituiu para permitir que cidadãos pobres participassem da vida pública?|Pagamento (misthos) a quem exercia cargos e servia nos tribunais|Voto feminino|Fim da escravidão|Eleições para rei|Assim, quem trabalhava podia deixar o serviço para participar.
+2|Qual cidade grega rival de Atenas era governada por dois reis e um conselho de anciãos?|Esparta|Corinto|Tebas|Delfos|Tinha um sistema oligárquico e militarizado.
+2|Que nome recebiam os tribunais populares atenienses, com centenas de jurados sorteados?|Helieia|Areópago|Senado|Inquisição|Os jurados votavam com pequenas fichas de bronze.
+2|Qual guerra, entre Atenas e Esparta, enfraqueceu a democracia ateniense no fim do século V a.C.?|Guerra do Peloponeso|Guerras Médicas|Guerra de Troia|Guerras Púnicas|Durou de 431 a 404 a.C. e terminou com a vitória de Esparta.
+2|Qual historiador grego narrou a Guerra do Peloponeso e registrou um famoso discurso de Péricles?|Tucídides|Heródoto|Homero|Platão|É o "Discurso Fúnebre", elogio à democracia ateniense.
+3|Qual era a proporção aproximada de cidadãos com direitos políticos na população total da Ática?|Cerca de 10% a 20%|Cerca de 90%|Cerca de 50%|Todos|As estimativas variam bastante.
+3|O que eram os "óstracos", usados na votação do ostracismo?|Cacos de cerâmica em que se escrevia o nome do político a ser exilado|Moedas de prata|Tábuas de cera|Pedras brancas e pretas|Arqueólogos encontraram milhares deles.
+3|Qual lei de Péricles, de 451 a.C., restringiu ainda mais a cidadania?|A exigência de que pai e mãe fossem atenienses|O voto feminino|A cidadania para escravos|O fim das assembleias|Diminuiu o número de cidadãos.
+3|Qual tirano governou Atenas antes da democracia e é lembrado por obras públicas?|Pisístrato|Péricles|Sólon|Temístocles|Governou com apoio popular no século VI a.C.
+3|Qual antigo conselho de ex-arcontes julgava crimes de homicídio em Atenas?|Areópago|Bulé|Eclésia|Helieia|Seu poder político foi reduzido em 462 a.C.
+3|Qual filósofo grego criticou a democracia ateniense, que condenou seu mestre Sócrates?|Platão|Aristóteles|Heráclito|Pitágoras|Em "A República", defendeu o governo dos filósofos.
+3|Qual filósofo classificou os regimes em monarquia, aristocracia e "politeia", e suas formas degeneradas?|Aristóteles|Platão|Sócrates|Tales|Fez isso na obra "Política".
+3|O que era a "isegoria" em Atenas?|O direito igual de falar na assembleia|O direito de não pagar impostos|O direito de ter escravos|O direito de votar duas vezes|Era um dos valores centrais da democracia.
+3|A partir de que idade, aproximadamente, o jovem ateniense podia participar da assembleia?|Por volta dos 18 a 20 anos, após o registro como cidadão|30 anos|12 anos|50 anos|Para ser jurado ou conselheiro, exigia-se 30 anos.
+3|Qual político ateniense liderou a construção da frota que venceu os persas em Salamina?|Temístocles|Péricles|Sólon|Alcibíades|A frota era tripulada por cidadãos pobres, o que fortaleceu seu peso político.
+4|Por que a marinha ateniense é associada ao fortalecimento da democracia?|Os remadores eram cidadãos pobres, cujo papel militar aumentou seu peso político|Porque os marinheiros eram estrangeiros|Porque os navios eram dos reis|Não há relação|Os hoplitas, por sua vez, precisavam pagar seu próprio equipamento.
+4|Qual instrumento de pedra com fendas era usado para sortear cidadãos para cargos e tribunais?|Kleroterion|Clepsidra|Óstraco|Ábaco|Fichas de identificação eram colocadas nas fendas e bolas pretas e brancas definiam os sorteados.
+4|Qual golpe oligárquico derrubou temporariamente a democracia ateniense em 411 a.C.?|O golpe dos Quatrocentos|O golpe dos Trinta Tiranos|O golpe de Pisístrato|O golpe de Drácon|Durou poucos meses.
+4|Quem foram os "Trinta Tiranos"?|Oligarcas impostos por Esparta após a derrota de Atenas em 404 a.C.|Reis de Esparta|Generais de Péricles|Filósofos|A democracia foi restaurada no ano seguinte.
+4|Qual acusação levou Sócrates à condenação em 399 a.C.?|Impiedade e corrupção da juventude|Traição militar|Roubo|Assassinato|O julgamento é narrado na "Apologia" de Platão.
+4|Que restrição havia ao uso do ostracismo?|Só podia ser votado uma vez por ano e exigia um número mínimo de votos|Era usado todos os dias|Só para mulheres|Não havia regras|Fala-se num quórum de 6.000 votos, conforme a interpretação.
+4|Qual liga de cidades gregas, liderada por Atenas, financiou parte das obras do século V a.C.?|Liga de Delos|Liga do Peloponeso|Liga Hanseática|Liga Aqueia|O tesouro foi transferido de Delos para Atenas.
+4|O que era a "graphe paranomon" na democracia ateniense?|Ação judicial contra quem propusesse uma lei ilegal|Um imposto|Um tipo de voto secreto|Uma festa|Servia de freio às propostas abusivas.
+4|Qual dramaturgo cômico ateniense satirizou políticos e até Sócrates em suas peças?|Aristófanes|Sófocles|Ésquilo|Eurípides|Em "As Nuvens", ridiculariza Sócrates.
+4|Qual era o papel das mulheres atenienses de famílias de cidadãos?|Cuidar da casa e dos filhos, com participação em festas religiosas|Comandar o exército|Votar nas assembleias|Ser juízas|Algumas sacerdotisas tinham prestígio, mas nenhum direito político.
+5|Qual era o quórum de cidadãos necessário para certas decisões da assembleia, como o ostracismo?|6.000|600|60.000|60|A Pnyx comportava alguns milhares de pessoas.
+5|Quantas tribos Clístenes criou para reorganizar os cidadãos atenienses?|Dez|Quatro|Doze|Cem|Cada tribo misturava moradores do litoral, da cidade e do interior.
+5|Como se chamavam as pequenas unidades locais (bairros e vilas) da reforma de Clístenes?|Demos|Fratrias|Polis|Ágoras|Os cidadãos passaram a ser identificados pelo seu demo.
+5|Qual político ateniense foi ostracizado, segundo a anedota, porque um eleitor se cansou de ouvi-lo chamado de "o Justo"?|Aristides|Temístocles|Címon|Péricles|A história é contada por Plutarco.
+5|Qual foi o último político ateniense conhecido a ser ostracizado, por volta de 417 a.C.?|Hipérbolo|Péricles|Temístocles|Alcibíades|Depois disso, o instituto caiu em desuso.
+5|Qual orador ateniense alertou contra o avanço de Filipe II da Macedônia em discursos famosos?|Demóstenes|Isócrates|Péricles|Ésquines|Os discursos ficaram conhecidos como "Filípicas".
+5|Qual batalha de 338 a.C. marcou o fim da independência política de Atenas diante da Macedônia?|Batalha de Queroneia|Batalha de Maratona|Batalha de Salamina|Batalha das Termópilas|Filipe II e seu filho Alexandre venceram a coalizão grega.
+5|Qual era o pagamento diário criado no século IV a.C. para estimular a presença na assembleia?|Ekklesiastikon|Misthos dikastikos|Teórico|Dracma de ouro|Foi criado porque a participação estava caindo.
+5|Qual documento descreve o funcionamento das instituições atenienses e é atribuído à escola de Aristóteles?|Constituição dos Atenienses|A República|As Leis|A Política|Foi redescoberto num papiro no fim do século XIX.
+5|Qual "fundo teórico" ateniense pagava ingressos de teatro aos cidadãos pobres?|Theorikon|Ekklesiastikon|Liturgia|Phoros|Era alvo de críticas de Demóstenes.

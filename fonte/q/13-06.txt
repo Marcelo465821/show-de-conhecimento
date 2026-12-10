@@ -1,0 +1,51 @@
+#TEMA Grandes navegações e seus impactos sobre os povos indígenas
+1|Qual país europeu foi pioneiro nas grandes navegações, no século XV?|Portugal|Inglaterra|Alemanha|Rússia|Sua posição no Atlântico e o apoio da Coroa favoreceram as viagens.
+1|Em que ano Cristóvão Colombo chegou à América?|1492|1500|1415|1532|Desembarcou numa ilha das Bahamas, em 12 de outubro.
+1|Qual país financiou a viagem de Colombo?|Espanha|Portugal|Itália|França|Os Reis Católicos, Fernando e Isabel, apoiaram a expedição.
+1|Qual navegador português chegou à Índia por mar, em 1498?|Vasco da Gama|Pedro Álvares Cabral|Bartolomeu Dias|Fernão de Magalhães|Abriu a rota marítima das especiarias.
+1|Por que os europeus buscavam novas rotas para o Oriente?|Para obter especiarias, seda e outros produtos sem depender de intermediários|Para fugir do frio|Para encontrar gelo|Para conhecer a Lua|A tomada de Constantinopla pelos otomanos, em 1453, dificultou o comércio terrestre.
+1|Qual tipo de embarcação, leve e ágil, foi muito usada pelos portugueses nas navegações?|Caravela|Submarino|Navio a vapor|Jangada|Podia navegar contra o vento com suas velas triangulares.
+1|Qual instrumento ajudava os navegadores a se orientar pelo norte magnético?|Bússola|Telescópio|Relógio de pulso|GPS|Foi inventada na China e chegou à Europa na Idade Média.
+1|Como Colombo chamou os povos que encontrou, por achar que havia chegado à Índia?|Índios|Americanos|Africanos|Orientais|O equívoco deu origem ao termo ainda usado hoje.
+1|Qual foi uma das principais consequências da chegada dos europeus para os povos indígenas?|Grande queda da população por doenças, guerras e trabalho forçado|Aumento da população|Nenhuma mudança|Mudança para a Europa|Em muitas regiões a população caiu drasticamente no primeiro século.
+1|Qual navegador italiano deu nome ao continente americano?|Américo Vespúcio|Cristóvão Colombo|Marco Polo|João Caboto|Ele defendeu que se tratava de um "Novo Mundo".
+2|Qual expedição completou a primeira volta ao mundo, entre 1519 e 1522?|A de Fernão de Magalhães, concluída por Juan Sebastián Elcano|A de Vasco da Gama|A de Colombo|A de Cabral|Magalhães morreu nas Filipinas em 1521.
+2|Qual navegador português dobrou o extremo sul da África em 1488?|Bartolomeu Dias|Vasco da Gama|Gil Eanes|Diogo Cão|O cabo depois recebeu o nome de Boa Esperança.
+2|Qual cidade do norte da África os portugueses conquistaram em 1415, marco inicial da expansão?|Ceuta|Marrakech|Túnis|Argel|Fica no estreito de Gibraltar.
+2|Qual doença trazida pelos europeus foi a mais letal para os povos indígenas americanos?|Varíola|Malária|Dengue|Febre amarela|Os indígenas não tinham imunidade contra ela.
+2|Qual nome se dá à troca de plantas, animais, pessoas e doenças entre a Europa, a África e a América após 1492?|Intercâmbio colombiano|Rota da Seda|Globalização digital|Revolução Verde|O termo foi popularizado pelo historiador Alfred Crosby.
+2|Quais alimentos americanos se espalharam pelo mundo após as navegações?|Batata, milho, tomate e mandioca|Trigo, arroz e cevada|Uva e oliva|Café e chá|A batata transformou a alimentação europeia.
+2|Quais animais os europeus levaram para a América, que não existiam lá?|Cavalos, bois e porcos|Lhamas e alpacas|Onças e capivaras|Perus|O cavalo mudou a vida de vários povos das planícies.
+2|Qual sistema espanhol entregava grupos de indígenas a colonos em troca de "proteção" e catequese?|Encomienda|Capitania|Sesmaria|Plantation|Na prática, funcionou como trabalho forçado.
+2|Qual frade espanhol denunciou os maus-tratos aos indígenas na "Brevíssima Relação da Destruição das Índias"?|Bartolomé de las Casas|Diego de Landa|José de Anchieta|Bernardino de Sahagún|Foi chamado de "Protetor dos Índios".
+2|Qual grande comércio de pessoas cresceu com a colonização, para suprir mão de obra na América?|Tráfico transatlântico de africanos escravizados|Imigração de chineses|Migração de europeus pobres apenas|Comércio de indígenas para a Europa|Cerca de 12 milhões de africanos foram embarcados.
+3|Qual infante português é associado ao incentivo às navegações no século XV?|Dom Henrique, o Navegador|Dom Manuel I|Dom Sebastião|Dom João II|A ligação com uma "Escola de Sagres" é hoje vista como lenda.
+3|Qual navegador português ultrapassou o cabo Bojador, em 1434, vencendo o medo de um "mar tenebroso"?|Gil Eanes|Bartolomeu Dias|Diogo Cão|Vasco da Gama|O cabo marcava o limite do mundo conhecido pelos europeus.
+3|Qual era o nome dos três navios da primeira viagem de Colombo?|Santa María, Pinta e Niña|São Gabriel, São Rafael e Bérrio|Victoria, Trinidad e Concepción|Mayflower, Speedwell e Discovery|A Santa María encalhou no Haiti.
+3|Qual era o nome do navio que completou a volta ao mundo na expedição de Magalhães?|Victoria|Santa María|São Gabriel|Endeavour|Apenas 18 tripulantes originais voltaram nele à Espanha.
+3|Qual instrumento media a altura dos astros para calcular a latitude?|Astrolábio|Barômetro|Sextante digital|Ampulheta|Depois foram usados o quadrante e o sextante.
+3|Qual debate de 1550-1551, na Espanha, discutiu se os indígenas eram plenamente humanos e livres?|Junta de Valladolid|Concílio de Trento|Tratado de Tordesilhas|Dieta de Worms|Opôs Bartolomé de las Casas a Juan Ginés de Sepúlveda.
+3|Qual bula papal de 1537 afirmou que os indígenas eram seres humanos livres e não deviam ser escravizados?|Sublimis Deus|Inter Caetera|Rerum Novarum|Unam Sanctam|Foi publicada pelo papa Paulo III.
+3|Qual povo indígena do Caribe foi quase dizimado nas primeiras décadas após a chegada de Colombo?|Taínos|Guaranis|Maias|Mapuches|Viviam em ilhas como Hispaniola e Cuba.
+3|Qual era a principal mercadoria do comércio português na Índia?|Especiarias, como pimenta, canela e cravo|Ouro em pó|Café|Petróleo|O lucro de algumas viagens era enorme.
+3|Qual cidade indiana os portugueses conquistaram em 1510 e transformaram em capital do Estado da Índia?|Goa|Calicute|Mumbai|Chennai|Permaneceu portuguesa até 1961.
+4|Quais foram as "Leis Novas" de 1542, na América espanhola?|Leis que tentaram limitar a encomienda e proibir a escravização indígena|Leis de impostos sobre o ouro|Leis que criaram o vice-reino do Brasil|Leis militares|Enfrentaram forte resistência dos colonos.
+4|Qual povo indígena das Antilhas deu ao português palavras como "canoa", "furacão" e "batata"?|Taínos (língua aruaque)|Astecas|Incas|Tupis|Muitas foram transmitidas pelo espanhol.
+4|Qual mina de prata, nos Andes, explorada com trabalho indígena forçado, tornou-se símbolo de riqueza e sofrimento?|Potosí|Minas Gerais|Zacatecas|Ouro Preto|Fica na atual Bolívia.
+4|Quem foram os primeiros europeus a chegar ao Japão, por volta de 1543?|Comerciantes portugueses levados por uma tempestade a Tanegashima|Marinheiros ingleses|Missionários espanhóis vindos do México|Holandeses da Companhia das Índias|Introduziram armas de fogo no Japão.
+4|Qual palavra japonesa vem do português e lembra esse contato do século XVI?|"Pan" (pão)|"Sushi"|"Samurai"|"Origami"|Também se cita "tempura", cuja origem é debatida.
+4|Qual navegador italiano, a serviço da Inglaterra, chegou à América do Norte em 1497?|João Caboto (Giovanni Caboto)|Américo Vespúcio|Colombo|Verrazzano|Chegou provavelmente à Terra Nova.
+4|Qual mapa de 1507 foi o primeiro a usar o nome "America"?|Mapa de Waldseemüller|Mapa de Cantino|Mapa de Piri Reis|Atlas Catalão|A Biblioteca do Congresso dos EUA o comprou em 2003.
+4|Qual oceano Magalhães batizou assim por ter encontrado águas calmas?|Oceano Pacífico|Oceano Índico|Oceano Atlântico|Oceano Ártico|Ele atravessou o estreito que hoje leva seu nome.
+4|Qual navegador espanhol atravessou o istmo do Panamá e avistou o oceano Pacífico em 1513?|Vasco Núñez de Balboa|Hernán Cortés|Francisco Pizarro|Juan Ponce de León|Chamou-o de "Mar do Sul".
+4|Qual foi o impacto das navegações sobre a economia europeia, chamado de "revolução dos preços"?|Inflação causada pela entrada maciça de prata e ouro americanos|Queda de todos os preços|Fim do comércio|Moeda única|Afetou especialmente a Espanha.
+5|Qual era o nome da instituição portuguesa que controlava o comércio com a Índia em Lisboa?|Casa da Índia|Casa de Contratación|Companhia das Índias Ocidentais|Banco de Portugal|A equivalente espanhola ficava em Sevilha.
+5|Qual estimativa é frequentemente citada para a queda da população indígena do México central no século XVI?|De cerca de 25 milhões para cerca de 1 milhão, segundo estimativas clássicas|Nenhuma queda|Aumento de 50%|Queda de 5%|Os números são debatidos, mas a catástrofe demográfica é consenso.
+5|Qual epidemia, chamada pelos astecas de "cocoliztli", matou milhões no México no século XVI?|Uma doença de causa debatida, possivelmente salmonela|Gripe espanhola|Peste negra|Covid|Estudos de DNA de 2018 apontaram a Salmonella Paratyphi C.
+5|Qual marinheiro malaio, escravizado, pode ter sido o primeiro a dar a volta ao mundo, segundo alguns historiadores?|Henrique de Malaca|Elcano|Pigafetta|Duarte Barbosa|Ele acompanhou Magalhães e teria voltado à sua região de origem.
+5|Qual cronista italiano registrou o diário da viagem de Magalhães?|Antonio Pigafetta|Américo Vespúcio|Marco Polo|Pero Vaz de Caminha|Foi um dos poucos sobreviventes.
+5|Qual mapa otomano de 1513 mostra parte da costa da América do Sul e da África?|Mapa de Piri Reis|Mapa de Waldseemüller|Mapa de Cantino|Mapa de Mercator|Foi feito com base em mapas anteriores, inclusive de Colombo.
+5|Qual rio Francisco de Orellana percorreu pela primeira vez até a foz, em 1541-1542?|Amazonas|Orinoco|Mississippi|Prata|O nome do rio veio do relato de mulheres guerreiras.
+5|Qual pesquisa de 2019 associou a grande mortandade indígena a um resfriamento global no século XVII?|Estudo que relacionou o reflorestamento de áreas abandonadas à queda de CO₂ e à "Pequena Idade do Gelo"|Estudo sobre vulcões apenas|Estudo sobre manchas solares apenas|Nenhum estudo|A hipótese foi publicada por pesquisadores da University College London.
+5|Qual navegador português, a serviço da Coroa, explorou a foz do rio Congo em 1482?|Diogo Cão|Gil Eanes|Bartolomeu Dias|Nuno Tristão|Deixou padrões de pedra marcando a posse portuguesa.
+5|Qual reino africano mantinha relações diplomáticas com Portugal e teve um rei cristão, Afonso I, no início do século XVI?|Reino do Congo|Império do Mali|Reino de Benin|Império Songai|Afonso I escreveu cartas ao rei de Portugal protestando contra o tráfico.

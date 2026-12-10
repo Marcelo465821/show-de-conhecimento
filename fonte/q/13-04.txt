@@ -1,0 +1,51 @@
+#TEMA Expansão do Império Romano
+1|Segundo a lenda, quais irmãos gêmeos fundaram Roma?|Rômulo e Remo|Castor e Pólux|Caim e Abel|Hércules e Teseu|Teriam sido amamentados por uma loba.
+1|Em que ano, segundo a tradição, Roma foi fundada?|753 a.C.|476 d.C.|1500 a.C.|100 d.C.|É uma data lendária, usada pelos próprios romanos.
+1|Qual mar os romanos chamavam de "Mare Nostrum" ("nosso mar")?|Mar Mediterrâneo|Mar do Norte|Mar Negro|Oceano Atlântico|O império cercou todo o Mediterrâneo.
+1|Qual língua era falada pelos romanos e deu origem ao português?|Latim|Grego|Árabe|Celta|Também deu origem ao espanhol, francês, italiano e romeno.
+1|Qual famoso general romano conquistou a Gália (atual França)?|Júlio César|Augusto|Nero|Constantino|Narrou a campanha nos "Comentários sobre a Guerra da Gália".
+1|Como se chamavam as grandes unidades do exército romano?|Legiões|Falanges|Batalhões de samurais|Hordas|Uma legião tinha alguns milhares de soldados.
+1|Qual frase atribuída a Júlio César resume uma vitória rápida?|"Vim, vi e venci" ("Veni, vidi, vici")|"Alea jacta est"|"Carpe diem"|"Panem et circenses"|Ele a teria usado em 47 a.C., após vencer no Ponto.
+1|Por que os romanos construíram tantas estradas?|Para deslocar tropas, mercadorias e mensageiros pelo império|Para corridas de carros apenas|Para decorar as cidades|Para separar povos|Daí o ditado "todos os caminhos levam a Roma".
+1|Em que ano caiu o Império Romano do Ocidente?|476 d.C.|1453|753 a.C.|1000 d.C.|O último imperador foi Rômulo Augusto.
+1|Que obras levavam água às cidades romanas por longas distâncias?|Aquedutos|Pirâmides|Zigurates|Moinhos|Muitos ainda estão de pé, como o de Segóvia, na Espanha.
+2|Em qual país atual ficava a cidade de Cartago?|Tunísia|Egito|Marrocos|Líbia|Suas ruínas ficam perto da capital, Túnis.
+2|Qual general cartaginês atravessou os Alpes com elefantes para atacar Roma?|Aníbal|Asdrúbal|Cipião|Amílcar|Foi na Segunda Guerra Púnica, em 218 a.C.
+2|Qual general romano derrotou Aníbal na Batalha de Zama, em 202 a.C.?|Cipião, o Africano|Júlio César|Pompeu|Marco Antônio|A vitória encerrou a Segunda Guerra Púnica.
+2|O que aconteceu com Cartago ao fim da Terceira Guerra Púnica, em 146 a.C.?|Foi destruída por Roma|Tornou-se capital do império|Venceu Roma|Fez aliança permanente|No mesmo ano Roma destruiu Corinto, na Grécia.
+2|Qual imperador romano levou o império à sua maior extensão territorial?|Trajano|Nero|Calígula|Constantino|Conquistou a Dácia, atual Romênia, e partes da Mesopotâmia.
+2|Qual muralha os romanos construíram no norte da Grã-Bretanha?|Muralha de Adriano|Grande Muralha|Muralha de Constantinopla|Muralha de Berlim|Foi erguida a partir de 122 d.C.
+2|Qual título Otávio recebeu do Senado em 27 a.C., que virou o nome de um mês?|Augusto|César|Pontífice|Ditador|O mês de agosto homenageia o imperador.
+2|Qual cidade Constantino transformou na nova capital do império em 330 d.C.?|Constantinopla (antiga Bizâncio)|Roma|Milão|Ravena|É a atual Istambul.
+2|Qual era o regime político de Roma antes do Império, entre 509 e 27 a.C.?|República|Monarquia absoluta|Democracia direta|Teocracia|O Senado e os cônsules tinham grande poder.
+2|Como se chamavam as terras conquistadas e administradas por Roma fora da Itália?|Províncias|Colônias espaciais|Feudos|Capitanias|Eram governadas por magistrados romanos.
+3|Qual era a principal arma de arremesso do legionário romano?|Pilum (dardo)|Arco longo|Catapulta portátil|Bumerangue|O gládio era a espada curta.
+3|Qual formação romana protegia os soldados com escudos por cima e pelos lados?|Testudo ("tartaruga")|Falange|Cunha|Quadrado napoleônico|Era usada para se aproximar de muralhas sob ataque.
+3|Qual material de construção romano permitiu obras como a cúpula do Panteão?|Concreto romano (com cinza vulcânica)|Aço|Plástico|Vidro temperado|A cinza de Pozzuoli tornava o concreto muito resistente.
+3|Qual imperador concedeu a cidadania romana a quase todos os homens livres do império, em 212 d.C.?|Caracala|Trajano|Augusto|Nero|O ato é conhecido como Édito de Caracala.
+3|Qual batalha de 9 d.C. impediu a expansão romana na Germânia?|Batalha da Floresta de Teutoburgo|Batalha de Zama|Batalha de Áccio|Batalha de Alésia|Três legiões foram destruídas por Armínio.
+3|Qual batalha de 52 a.C. marcou a vitória de César sobre o líder gaulês Vercingetórix?|Batalha de Alésia|Batalha de Farsália|Batalha de Canas|Batalha de Teutoburgo|César cercou os gauleses com duas linhas de fortificações.
+3|Em qual batalha de 216 a.C. Aníbal impôs a Roma uma de suas piores derrotas?|Batalha de Canas|Batalha de Zama|Batalha de Alésia|Batalha de Actium|O cerco tático de Aníbal ainda é estudado em escolas militares.
+3|Qual imperador dividiu a administração do império entre vários governantes, na chamada Tetrarquia?|Diocleciano|Constantino|Teodósio|Adriano|A Tetrarquia começou por volta de 293 d.C.
+3|Qual imperador dividiu definitivamente o império entre os filhos, em 395 d.C.?|Teodósio I|Constantino|Justiniano|Augusto|Arcádio ficou com o Oriente e Honório, com o Ocidente.
+3|Qual povo germânico saqueou Roma em 410 d.C., sob o comando de Alarico?|Visigodos|Vândalos|Hunos|Francos|Foi o primeiro saque da cidade em cerca de 800 anos.
+4|Qual chefe germânico depôs o último imperador do Ocidente, em 476 d.C.?|Odoacro|Átila|Alarico|Genserico|Enviou as insígnias imperiais a Constantinopla.
+4|Qual imperador romano incorporou a Britânia ao império, a partir de 43 d.C.?|Cláudio|Júlio César|Nero|Calígula|César havia feito apenas incursões, em 55 e 54 a.C.
+4|Qual era a função dos "limes" no Império Romano?|Fronteiras fortificadas com fortes, muralhas e torres|Impostos sobre o sal|Leis de casamento|Corridas de cavalos|Partes do limes germânico são Patrimônio Mundial.
+4|Como os romanos costumavam integrar os povos conquistados?|Concedendo cidadania gradualmente, fundando colônias e difundindo o latim e o direito romano|Expulsando todos|Proibindo comércio|Exterminando sempre a população|O processo é chamado de romanização.
+4|Qual era o salário dos soldados romanos associado, pela tradição, à origem da palavra "salário"?|Uma ração de sal ou dinheiro para comprá-lo|Moedas de ouro|Terras|Escravos|A ligação direta com pagamento em sal é discutida por historiadores.
+4|Qual reino, herdado em testamento, Roma recebeu em 133 a.C. na Ásia Menor?|Pérgamo|Egito|Pártia|Ponto|O rei Átalo III deixou o reino aos romanos.
+4|Qual província foi anexada por Augusto após a morte de Cleópatra, tornando-se o celeiro de Roma?|Egito|Dácia|Hispânia|Gália|Seu trigo alimentava a capital.
+4|Qual império oriental foi o grande rival de Roma na fronteira do Eufrates?|Império Parta (depois Sassânida)|Império Chinês|Império Inca|Império Mongol|O general Crasso morreu contra os partas em Carras, em 53 a.C.
+4|Qual era a política de distribuir trigo e oferecer espetáculos para acalmar a plebe?|"Pão e circo"|"Dividir para conquistar"|"Paz armada"|"Terra arrasada"|A expressão vem do poeta Juvenal.
+4|Qual imperador recuou das conquistas de Trajano na Mesopotâmia, preferindo consolidar as fronteiras?|Adriano|Nero|Cômodo|Vespasiano|Viajou muito pelas províncias.
+5|Qual foi o primeiro imperador romano nascido fora da Itália?|Trajano, nascido na Hispânia|Augusto|Nero|Constantino|Nasceu em Itálica, perto da atual Sevilha.
+5|Qual monumento de Roma narra em relevos em espiral as campanhas na Dácia?|Coluna de Trajano|Arco de Tito|Ara Pacis|Coluna de Marco Aurélio|Tem cerca de 30 metros de altura.
+5|Qual arco de Roma celebra a tomada de Jerusalém em 70 d.C.?|Arco de Tito|Arco de Constantino|Arco de Septímio Severo|Arco do Triunfo|Mostra soldados levando o candelabro do Templo.
+5|Qual general romano liquidou os piratas do Mediterrâneo em 67 a.C., em poucos meses?|Pompeu|César|Crasso|Cipião|Recebeu poderes extraordinários do Senado.
+5|Qual foi a maior extensão aproximada do Império Romano, sob Trajano?|Cerca de 5 milhões de km²|Cerca de 500 mil km²|Cerca de 50 milhões de km²|Cerca de 50 mil km²|A população é estimada em 50 a 70 milhões de pessoas.
+5|Qual reforma militar, atribuída a Caio Mário no fim do século II a.C., profissionalizou o exército?|Recrutamento de cidadãos pobres pagos pelo Estado|Uso de elefantes|Fim das legiões|Recrutamento apenas de nobres|Os soldados passaram a depender de seus generais.
+5|Qual rei do Ponto travou três guerras contra Roma no século I a.C.?|Mitrídates VI|Jugurta|Pirro|Antíoco III|Ordenou o massacre de dezenas de milhares de romanos na Ásia em 88 a.C.
+5|De onde vem a expressão "vitória de Pirro", uma vitória com perdas tão grandes que parece derrota?|Do rei Pirro do Épiro, que venceu os romanos com pesadas baixas em 280-279 a.C.|De um general romano|De uma lenda egípcia|De uma batalha naval cartaginesa|Teria dito que mais uma vitória assim o arruinaria.
+5|Qual código de leis, compilado por ordem de Justiniano, preservou o direito romano?|Corpus Juris Civilis|Lei das Doze Tábuas|Código de Hamurabi|Código Napoleônico|Influencia até hoje os sistemas jurídicos ocidentais, incluindo o brasileiro.
+5|Até quando sobreviveu o Império Romano do Oriente (Bizantino)?|Até 1453, com a tomada de Constantinopla pelos otomanos|Até 476|Até 800|Até 1918|O sultão Maomé II comandou a conquista.

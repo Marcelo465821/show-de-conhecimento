@@ -1,0 +1,51 @@
+#TEMA Sociedades incas, maias e astecas
+1|Em qual país atual ficava o centro do Império Inca?|Peru|México|Brasil|Argentina|Sua capital era Cusco.
+1|Qual era a capital do Império Inca?|Cusco|Tenochtitlán|Lima|Quito|Em quíchua, o nome é interpretado como "umbigo do mundo".
+1|Qual era a capital dos astecas, sobre a qual foi construída a Cidade do México?|Tenochtitlán|Cusco|Tikal|Chichén Itzá|Ficava numa ilha no lago Texcoco.
+1|Em qual região viveram os maias?|Sul do México e América Central|Andes peruanos|Amazônia|Patagônia|Ocupavam a península de Iucatã, a Guatemala e áreas vizinhas.
+1|Qual conquistador espanhol derrotou os astecas?|Hernán Cortés|Francisco Pizarro|Cristóvão Colombo|Pedro Álvares Cabral|A conquista terminou em 1521.
+1|Qual conquistador espanhol derrotou os incas?|Francisco Pizarro|Hernán Cortés|Vasco da Gama|Fernão de Magalhães|Capturou o imperador Atahualpa em 1532.
+1|Qual alimento, domesticado na Mesoamérica, era a base da alimentação de maias e astecas?|Milho|Trigo|Arroz|Soja|Na mitologia maia, os humanos foram feitos de milho.
+1|Qual alimento andino, com milhares de variedades, era essencial para os incas?|Batata|Café|Trigo|Banana|Os incas a desidratavam para fazer o chuño.
+1|Qual animal andino era usado pelos incas para carga e lã?|Lhama|Cavalo|Camelo|Boi|A alpaca também fornecia lã fina.
+1|Qual bebida, feita de cacau, era valorizada por maias e astecas?|Chocolate (bebida amarga de cacau)|Café|Chá-mate|Vinho|As sementes de cacau também serviam como moeda.
+2|Como os incas registravam números e informações sem escrita?|Com o quipu, um sistema de cordões com nós|Com tábuas de argila|Com papiro|Com pedras pintadas|Os quipucamayocs eram os especialistas em lê-los.
+2|Qual era a língua oficial do Império Inca, falada até hoje nos Andes?|Quíchua|Náuatle|Guarani|Maia iucateco|É falada por milhões de pessoas.
+2|Qual era a língua dos astecas, que deu ao português palavras como "chocolate" e "tomate"?|Náuatle|Quíchua|Tupi|Aimará|Também deu "abacate" e "chiclete".
+2|Qual cidade maia, na península de Iucatã, tem a pirâmide de Kukulcán ("El Castillo")?|Chichén Itzá|Tikal|Palenque|Copán|Nos equinócios, a sombra forma uma serpente descendo a escadaria.
+2|Qual deus serpente emplumada era cultuado pelos astecas?|Quetzalcóatl|Huitzilopochtli|Inti|Viracocha|Os maias o chamavam de Kukulcán.
+2|Qual era o deus do Sol, principal divindade dos incas?|Inti|Quetzalcóatl|Tláloc|Kinich Ahau|O imperador era considerado "filho do Sol".
+2|Como os astecas cultivavam alimentos nos lagos ao redor de Tenochtitlán?|Com chinampas, ilhas artificiais de lama e vegetação|Com terraços de pedra|Com estufas de vidro|Com irrigação por pivô|Algumas ainda existem em Xochimilco.
+2|Como os incas aproveitavam as encostas das montanhas para a agricultura?|Com terraços em degraus (andenes)|Com chinampas|Com desmatamento total|Não plantavam em montanhas|Os terraços reduziam a erosão e aproveitavam diferentes climas.
+2|Qual imperador asteca recebeu Cortés em Tenochtitlán em 1519?|Montezuma II (Moctezuma)|Atahualpa|Cuauhtémoc|Pachacuti|Morreu em 1520, em circunstâncias discutidas.
+2|Qual foi o último imperador inca independente, capturado por Pizarro em Cajamarca?|Atahualpa|Montezuma|Huáscar|Manco Cápac|Ofereceu um quarto cheio de ouro como resgate, mas foi executado em 1533.
+3|Qual sistema de estradas os incas construíram ao longo dos Andes?|Qhapaq Ñan, com dezenas de milhares de quilômetros|Via Ápia|Rota da Seda|Caminho de Santiago|É Patrimônio Mundial da Unesco desde 2014.
+3|Como se chamavam os mensageiros incas que corriam em revezamento pelas estradas?|Chasquis|Quipucamayocs|Curacas|Mitimaes|Podiam levar mensagens por centenas de quilômetros em poucos dias.
+3|O que era a "mita" no Império Inca?|Trabalho obrigatório por turnos prestado ao Estado|Uma festa do Sol|Um tipo de moeda|Uma lei de casamento|Os espanhóis depois a adaptaram para explorar as minas de Potosí.
+3|Qual era o nome do Império Inca na língua quíchua?|Tawantinsuyu ("as quatro partes juntas")|Mexica|Anáhuac|Iucatã|Era dividido em quatro regiões a partir de Cusco.
+3|Qual imperador inca expandiu o império no século XV e reconstruiu Cusco?|Pachacuti|Atahualpa|Huáscar|Manco Inca|Seu nome significa "aquele que transforma o mundo".
+3|Que conhecimento matemático os maias dominavam, raro na Antiguidade?|O uso do zero|Os logaritmos|O cálculo diferencial|A geometria analítica|Usavam um sistema de base 20.
+3|Qual planeta os maias acompanhavam com grande precisão em seus registros astronômicos?|Vênus|Marte|Júpiter|Saturno|O Códice de Dresden traz tabelas de Vênus.
+3|Qual deus asteca da guerra e do Sol exigia sacrifícios, segundo a religião mexica?|Huitzilopochtli|Quetzalcóatl|Tláloc|Inti|Seu templo ficava no alto do Templo Mayor.
+3|Qual era a lenda que orientou a fundação de Tenochtitlán?|Os astecas deveriam se estabelecer onde vissem uma águia sobre um cacto devorando uma serpente|Onde nascesse o Sol|Onde encontrassem ouro|Onde um rio se dividisse|Por volta de 1325, segundo a tradição.
+3|Qual fator, além das armas espanholas, mais contribuiu para a queda de astecas e incas?|Epidemias trazidas pelos europeus, como a varíola|Terremotos|Falta de comida apenas|Rendição voluntária|As doenças mataram grande parte da população nativa.
+4|Que papel tiveram os povos indígenas inimigos dos astecas na conquista espanhola?|Milhares de guerreiros, como os tlaxcaltecas, aliaram-se a Cortés|Defenderam os astecas|Não participaram|Fugiram para o Caribe|Sem esses aliados a conquista teria sido muito mais difícil.
+4|Quem foi Malinche (Doña Marina)?|Indígena que serviu de intérprete e conselheira de Cortés|Uma rainha inca|Uma deusa maia|A esposa de Montezuma|Sua figura é vista de formas muito diferentes no México.
+4|Qual guerra civil dividia o Império Inca quando os espanhóis chegaram?|A disputa entre os irmãos Atahualpa e Huáscar|A guerra contra os astecas|A revolta dos chasquis|Uma guerra contra o Brasil|A divisão facilitou a conquista.
+4|Qual era o nome do grande templo duplo de Tenochtitlán, escavado no centro da Cidade do México?|Templo Mayor|Templo do Sol|Coricancha|El Castillo|Foi redescoberto em 1978 por trabalhadores de uma companhia elétrica.
+4|Qual templo de Cusco era revestido de placas de ouro dedicadas ao Sol?|Coricancha|Sacsayhuamán|Templo Mayor|Ollantaytambo|Sobre ele os espanhóis construíram o convento de São Domingos.
+4|Qual fortaleza inca, perto de Cusco, tem enormes pedras encaixadas sem argamassa?|Sacsayhuamán|Machu Picchu|Coricancha|Tiwanaku|Algumas pedras pesam mais de 100 toneladas.
+4|Qual frade espanhol escreveu uma grande obra sobre a cultura asteca com informantes nativos?|Bernardino de Sahagún|Bartolomé de las Casas|Diego de Landa|José de Anchieta|É o "Códice Florentino".
+4|Qual bispo espanhol queimou códices maias em 1562, mas depois escreveu sobre a cultura maia?|Diego de Landa|Bernardino de Sahagún|Bartolomé de las Casas|Juan de Zumárraga|Restam apenas quatro códices maias pré-hispânicos reconhecidos.
+4|Qual cidade maia da Guatemala, com templos altos na selva, foi uma das maiores do período clássico?|Tikal|Chichén Itzá|Teotihuacan|Cusco|Chegou a ter dezenas de milhares de habitantes.
+4|Qual cidade, anterior aos astecas, tem as Pirâmides do Sol e da Lua?|Teotihuacan|Tenochtitlán|Tikal|Palenque|Os astecas a encontraram já abandonada e lhe deram esse nome.
+5|Qual soberano maia de Palenque tinha um famoso sarcófago com tampa esculpida?|Pakal, o Grande|Kukulcán|Montezuma|Pachacuti|Sua tumba foi descoberta em 1952, no Templo das Inscrições.
+5|Qual foi o fenômeno conhecido como "colapso maia clássico", por volta do século IX?|Abandono de grandes cidades do sul das terras baixas maias|O fim de todos os maias|A conquista espanhola|Um único terremoto|Secas, guerras e problemas ambientais são algumas das explicações.
+5|Qual foi o último reduto inca de resistência, conquistado pelos espanhóis em 1572?|Vilcabamba|Machu Picchu|Cajamarca|Quito|O último líder, Túpac Amaru, foi executado em Cusco.
+5|Qual rebelião indígena de 1780, no Peru, usou o nome de um antigo líder inca?|Rebelião de Túpac Amaru II|Revolta dos Comuneros|Guerra do Pacífico|Revolta de Potosí|Foi uma das maiores revoltas indígenas da América colonial.
+5|Qual é a data final de um grande ciclo do calendário maia, associada a falsas profecias de fim do mundo?|21 de dezembro de 2012|1º de janeiro de 2000|31 de dezembro de 1999|12 de outubro de 1492|Para os maias, marcava apenas o fim de um ciclo da Conta Longa.
+5|Qual era a moeda de troca comum entre astecas, além das sementes de cacau?|Mantas de algodão (quachtli)|Moedas de ouro cunhadas|Papel-moeda|Conchas de ostra apenas|Havia uma tabela de equivalência entre mantas e sementes.
+5|Qual era o nome do grande mercado de Tlatelolco, que impressionou os espanhóis?|Mercado de Tlatelolco|Ágora|Fórum|Bazar de Istambul|Cronistas relataram dezenas de milhares de pessoas por dia.
+5|Qual explorador americano divulgou Machu Picchu ao mundo em 1911?|Hiram Bingham|Howard Carter|Heinrich Schliemann|Alexander von Humboldt|Moradores locais já conheciam o lugar.
+5|Qual soldado espanhol escreveu a "História Verdadeira da Conquista da Nova Espanha"?|Bernal Díaz del Castillo|Hernán Cortés|Pedro de Alvarado|Francisco de Orellana|Descreveu Tenochtitlán com admiração.
+5|Qual sistema de escrita maia combinava sinais para palavras inteiras e para sílabas?|Escrita logossilábica maia|Alfabeto latino|Quipu|Cuneiforme|Foi decifrada em grande parte a partir dos anos 1950 a 1980.

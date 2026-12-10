@@ -1,0 +1,51 @@
+#TEMA Egito Antigo e a vida às margens do rio Nilo
+1|Qual rio foi fundamental para a civilização do Egito Antigo?|Nilo|Amazonas|Tigre|Danúbio|O historiador grego Heródoto chamou o Egito de "dádiva do Nilo".
+1|Como era chamado o rei do Egito Antigo?|Faraó|Imperador|Czar|Califa|Era considerado um deus ou intermediário dos deuses.
+1|Por que as cheias do Nilo eram importantes para os egípcios?|Deixavam um lodo fértil nas margens, ideal para a agricultura|Destruíam as plantações|Traziam ouro|Afastavam os inimigos|O calendário agrícola seguia o ritmo das cheias.
+1|Qual planta, que crescia às margens do Nilo, era usada para fazer um tipo de papel?|Papiro|Bambu|Algodão|Cana-de-açúcar|A palavra "papel" vem de "papiro".
+1|Qual técnica os egípcios usavam para conservar os corpos dos mortos?|Mumificação|Cremação|Congelamento|Enterro no mar|Acreditavam que o corpo era necessário na vida após a morte.
+1|Qual monumento com corpo de leão e cabeça humana fica em Gizé?|Grande Esfinge|Colosso de Rodes|Partenon|Zigurate de Ur|Está ao lado das pirâmides.
+1|Em qual continente fica o Egito?|África|Ásia apenas|Europa|Oceania|A península do Sinai fica na Ásia.
+1|Qual deus egípcio do Sol era muito importante?|Rá|Zeus|Thor|Netuno|Era representado com cabeça de falcão e um disco solar.
+1|Qual era a principal atividade econômica do Egito Antigo?|Agricultura, sobretudo de trigo e cevada|Mineração de carvão|Pesca de baleias|Indústria|Os excedentes eram guardados em celeiros do Estado.
+1|Para que serviam as pirâmides de Gizé?|Eram túmulos de faraós|Eram celeiros|Eram observatórios militares|Eram palácios|A maior é a de Quéops.
+2|Qual deus egípcio dos mortos era representado com cabeça de chacal?|Anúbis|Osíris|Hórus|Set|Era protetor dos embalsamadores.
+2|Durante qual expedição militar foi encontrada a Pedra de Roseta, em 1799?|A campanha de Napoleão no Egito|A conquista romana do Egito|As Cruzadas|A expedição de Howard Carter|Depois a pedra foi levada pelos britânicos ao Museu Britânico.
+2|Qual estudioso francês decifrou os hieróglifos, em 1822?|Jean-François Champollion|Napoleão Bonaparte|Howard Carter|Heródoto|Sua descoberta fundou a egiptologia moderna.
+2|Em qual direção corre o rio Nilo?|Do sul para o norte|Do norte para o sul|De leste para oeste|De oeste para leste|Deságua no mar Mediterrâneo, formando um grande delta.
+2|Qual livro funerário reunia fórmulas para ajudar o morto na viagem ao além?|Livro dos Mortos|Livro de Thot|Epopeia de Gilgamesh|Vedas|Era colocado nas tumbas em rolos de papiro.
+2|O que acontecia na cerimônia da "pesagem do coração", segundo a crença egípcia?|O coração do morto era pesado contra a pena da deusa Maat|O corpo era pesado em ouro|O faraó escolhia o herdeiro|Os sacerdotes mediam o Nilo|Se o coração fosse mais pesado, era devorado por um monstro.
+2|Qual deus, assassinado pelo irmão Set, tornou-se senhor do mundo dos mortos?|Osíris|Rá|Anúbis|Ptah|Sua esposa Ísis o fez renascer.
+2|Como era dividido o Egito antes da unificação, por volta de 3100 a.C.?|Alto Egito (sul) e Baixo Egito (norte, no delta)|Egito Oriental e Ocidental|Egito do Mar e do Deserto|Não havia divisão|A coroa dupla simbolizava a união das duas terras.
+2|Qual faraó é tradicionalmente apontado como unificador do Egito?|Menés (ou Narmer)|Ramsés II|Quéops|Tutancâmon|A Paleta de Narmer mostra essa unificação.
+2|Qual foi a capital egípcia associada ao Antigo Império, perto do Cairo atual?|Mênfis|Tebas|Alexandria|Amarna|Suas necrópoles incluem Saqqara e Gizé.
+3|Qual faraó, de longo reinado, construiu os templos de Abu Simbel?|Ramsés II|Quéops|Akhenaton|Tutancâmon|Reinou por cerca de 66 anos.
+3|Por que os templos de Abu Simbel foram desmontados e remontados nos anos 1960?|Para não serem inundados pela represa de Assuã|Para irem a um museu|Por causa de um terremoto|Para serem vendidos|A operação foi coordenada pela Unesco.
+3|Qual faraó mulher governou o Egito e é famosa pelo templo de Deir el-Bahari?|Hatshepsut|Nefertiti|Cleópatra|Nefertari|Era representada com barba postiça, símbolo do poder.
+3|Qual instrumento egípcio, usado para tirar água do rio para irrigar, ainda é usado em algumas áreas?|Shaduf (cegonha)|Moinho de vento|Roda-d'água elétrica|Bomba a vapor|É uma alavanca com um balde numa ponta e um contrapeso na outra.
+3|Qual região dos túmulos reais de Tebas abriga a tumba de Tutancâmon?|Vale dos Reis|Vale das Rainhas|Gizé|Saqqara|Os faraós do Novo Império preferiram tumbas escavadas na rocha.
+3|Qual arqueólogo britânico descobriu a tumba de Tutancâmon?|Howard Carter|Flinders Petrie|Champollion|Heinrich Schliemann|A expedição foi financiada por Lorde Carnarvon.
+3|Qual pirâmide é considerada a mais antiga do Egito, com formato de degraus?|Pirâmide de Djoser, em Saqqara|Pirâmide de Quéops|Pirâmide de Quéfren|Pirâmide Vermelha|Foi projetada pelo arquiteto Imhotep.
+3|Qual rainha, esposa de Akhenaton, ficou famosa por um busto de calcário pintado?|Nefertiti|Hatshepsut|Cleópatra|Ísis|O busto está no Neues Museum, em Berlim.
+3|Como se chamava a escrita cursiva simplificada usada pelos sacerdotes egípcios no dia a dia?|Hierática|Cuneiforme|Grega|Runa|Depois surgiu a escrita demótica, ainda mais simples.
+3|Qual era a estação egípcia da cheia do Nilo?|Akhet|Peret|Shemu|Monção|Peret era a estação do plantio e Shemu, a da colheita.
+4|Quem trabalhava na construção das pirâmides, segundo as pesquisas arqueológicas recentes?|Trabalhadores egípcios organizados e alimentados pelo Estado, não principalmente escravos|Escravos hebreus apenas|Prisioneiros romanos|Extraterrestres|Vilas de trabalhadores foram escavadas perto de Gizé.
+4|Qual é considerado o primeiro registro conhecido de uma greve de trabalhadores, ocorrido no Egito por volta de 1157 a.C.?|Greve dos artesãos de Deir el-Medina, por atraso no pagamento de rações|Greve dos construtores de Gizé|Greve dos marinheiros do Nilo|Greve dos escribas de Mênfis|Aconteceu no reinado de Ramsés III e foi registrada num papiro.
+4|O que era Deir el-Medina?|Vila dos artesãos que construíam as tumbas do Vale dos Reis|Um templo de Rá|Um porto no Mediterrâneo|Uma pirâmide|Seus registros mostram faltas ao trabalho por doença e outros motivos.
+4|Qual papiro médico egípcio descreve tratamentos de ferimentos e fraturas de forma racional?|Papiro Edwin Smith|Papiro de Rhind|Livro dos Mortos|Papiro de Turim|É um dos textos cirúrgicos mais antigos do mundo.
+4|Qual papiro egípcio é uma das principais fontes sobre a matemática da época?|Papiro de Rhind|Papiro Edwin Smith|Papiro Ebers|Papiro Westcar|Inclui cálculos de áreas, volumes e frações.
+4|Que nome se dá ao período de Akhenaton, que mudou a capital para uma nova cidade?|Período de Amarna|Antigo Império|Período Ptolomaico|Período Saíta|A nova capital se chamava Akhetaton.
+4|Qual dinastia de origem grega governou o Egito após Alexandre, o Grande?|Ptolomaica|Selêucida|Macedônica|Hicsa|Cleópatra VII foi sua última governante.
+4|Qual era o nome do festival em que a estátua do deus Amon viajava de Karnak a Luxor pelo Nilo?|Festival de Opet|Festival de Ísis|Festa do Vale|Sed|Durava várias semanas na cheia do rio.
+4|Qual povo estrangeiro dominou o norte do Egito por volta de 1650 a.C., trazendo carros de guerra?|Hicsos|Romanos|Persas|Assírios|Foram expulsos por Ahmose I.
+4|Qual era a importância da estrela Sirius para os egípcios?|Seu aparecimento no horizonte anunciava a cheia do Nilo|Indicava guerras|Era usada para navegar no oceano|Não tinha importância|O Ano Novo egípcio era ligado a esse evento.
+5|Qual batalha entre egípcios e hititas, por volta de 1274 a.C., foi seguida anos depois por um dos primeiros tratados de paz conhecidos?|Batalha de Kadesh|Batalha de Megido|Batalha de Áccio|Batalha de Gaugamela|Uma réplica do tratado está exposta na sede da ONU.
+5|Qual faraó do Antigo Império mandou construir a "Pirâmide Curvada" e a "Pirâmide Vermelha"?|Snefru|Quéops|Djoser|Miquerinos|Foi pai de Quéops.
+5|Qual era a unidade de medida de comprimento usada na construção das pirâmides?|Côvado real|Pé romano|Metro|Polegada|Media cerca de 52 cm.
+5|Qual papiro médico egípcio é um dos mais extensos, com centenas de receitas?|Papiro Ebers|Papiro de Rhind|Papiro Edwin Smith|Papiro de Turim|Data de cerca de 1550 a.C.
+5|Qual mapa egípcio antigo, em papiro, mostra uma região de minas e pedreiras?|Papiro de Turim (mapa das minas)|Papiro de Rhind|Pedra de Palermo|Paleta de Narmer|É considerado um dos mapas geológicos mais antigos.
+5|Qual sacerdote egípcio escreveu em grego uma história do Egito que organizou os faraós em dinastias?|Maneton|Heródoto|Imhotep|Plutarco|Sua divisão em 30 dinastias ainda é usada.
+5|Qual foi a última fase de construção de pirâmides reais no Egito?|Médio Império, com pirâmides de tijolo de barro|Período Ptolomaico|Período Romano|Novo Império|No Novo Império os faraós passaram a usar tumbas escavadas.
+5|Qual cidade núbia, ao sul do Egito, tem mais pirâmides que o próprio Egito?|Meroé (no atual Sudão)|Mênfis|Alexandria|Tebas|O Sudão tem cerca de 200 pirâmides.
+5|Qual faraó núbio da 25ª dinastia governou o Egito e é citado na Bíblia?|Taharqa|Ramsés III|Psamético|Akhenaton|Os chamados "faraós negros" vieram do reino de Kush.
+5|Qual barca funerária foi encontrada desmontada junto à Grande Pirâmide em 1954?|Barca solar de Quéops|Barca de Tutancâmon|Barca de Ísis|Barca de Ramsés|Tem mais de 40 metros e foi feita de cedro do Líbano.
