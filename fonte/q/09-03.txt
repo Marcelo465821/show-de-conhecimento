@@ -1,0 +1,51 @@
+#TEMA Palavras regionais do português brasileiro
+1|No Nordeste, a mandioca é chamada principalmente de:|Macaxeira|Bergamota|Jerimum|Pinhão|No Rio de Janeiro e em outras regiões, chama-se aipim.
+1|Qual expressão é típica dos mineiros?|Uai|Bah|Oxente|Égua|Expressa surpresa ou reforça o que se diz.
+1|Qual interjeição é típica dos gaúchos?|Bah|Uai|Oxe|Vixe Maria apenas|Pode expressar surpresa, admiração ou indignação.
+1|Qual interjeição de surpresa é típica do Nordeste?|Oxente (ou oxe)|Bah|Uai|Tchê|Vem de "ó gente".
+1|No Rio Grande do Sul, como se chama a tangerina?|Bergamota|Mexerica|Ponkan|Laranja-cravo|Em Minas e em São Paulo, é comum chamar de mexerica.
+1|No Sul do Brasil, "guri" e "guria" significam:|Menino e menina|Avô e avó|Cachorro e cadela|Amigo e amiga|Também se usa em outras regiões, mas é típico do Sul.
+1|Em Minas Gerais, a palavra "trem" costuma significar:|Qualquer coisa, objeto ou situação|Apenas o veículo ferroviário|Uma comida típica|Um tipo de música|Ex.: "Passa esse trem aqui".
+1|No Nordeste, "jerimum" é o nome popular de:|Abóbora|Mandioca|Milho|Melancia|A palavra vem do tupi.
+1|No Paraná, como é chamado popularmente um menino?|Piá|Guri apenas|Moleque apenas|Curumim|A palavra também tem origem indígena.
+1|Qual palavra os gaúchos usam para chamar alguém, como "cara" ou "amigo"?|Tchê|Mano|Uai|Visse|É uma marca da fala gaúcha.
+2|No Rio Grande do Sul, como é chamado o pão francês?|Cacetinho|Pão de sal|Carioquinha|Pão careca|Os nomes do pão variam muito pelo país.
+2|Em Minas Gerais, como é comum chamar o pão francês?|Pão de sal|Cacetinho|Bisnaguinha|Pão d'água|No Ceará, ele é chamado de carioquinha.
+2|No Sul do Brasil, como se chama a pipa (papagaio)?|Pandorga|Arraia|Raia|Cafifa|Em algumas regiões do Nordeste, é chamada de arraia.
+2|Em São Paulo, como muita gente chama o semáforo?|Farol|Sinaleira|Sinal|Luzinha|No Rio Grande do Sul e na Bahia, é comum ouvir "sinaleira".
+2|Qual é a famosa diferença entre paulistas e cariocas sobre um alimento seco e crocante?|Paulistas costumam dizer "bolacha"; cariocas, "biscoito"|Paulistas dizem "pão"; cariocas, "bolo"|Todos dizem "biscoito"|Todos dizem "bolacha"|A discussão é uma brincadeira nacional.
+2|No Pará, o que significa a expressão "égua!"?|Expressa surpresa, espanto ou admiração|Um insulto|Um cavalo fêmea apenas|Um tipo de comida|É uma marca da fala paraense.
+2|No Pará, o que é algo "pai d'égua"?|Algo muito bom, excelente|Algo ruim|Um animal|Um homem idoso|É um elogio.
+2|No Rio de Janeiro, como se chama o sorvete de saquinho feito em casa?|Sacolé|Dindim|Geladinho|Chup-chup|No Nordeste, é comum chamá-lo de dindim.
+2|Na Bahia, como as crianças costumam chamar carinhosamente o pai e a mãe?|Painho e mainha|Papito e mamita|Paizão e mãezona|Velho e velha|É uma forma afetuosa típica.
+2|No Nordeste, o que significa "arretado"?|Muito bom, excelente (ou, conforme o contexto, zangado)|Atrasado|Cansado|Triste|O sentido depende da situação.
+3|Em Curitiba, como é chamada a salsicha?|Vina|Linguiça|Salsichão|Frankfurt|Vem do alemão "Wiener" (de Viena).
+3|No Paraná, qual é o nome do estojo escolar?|Penal|Bolsinha|Caixinha|Lapiseira|É uma das palavras típicas paranaenses.
+3|No Rio Grande do Sul, "chimia" é:|Geleia de frutas para passar no pão|Um tipo de chimarrão|Um doce de leite|Um pão alemão|Vem do alemão "Schmier".
+3|No Sul, a "cuca" é:|Um bolo de origem alemã, coberto com farofa doce|Um bicho-papão apenas|Uma bebida|Um tipo de chapéu|Vem do alemão "Kuchen" (bolo).
+3|No Rio Grande do Sul, uma "lomba" é:|Uma ladeira|Uma lombada de rua|Um morro de pedra|Um bairro|"Descer a lomba" é descer a ladeira.
+3|No Rio Grande do Sul, "capaz!" costuma significar:|"De jeito nenhum!" ou "imagina!"|"Consigo sim!"|"Que bom!"|"Até logo!"|Ex.: "Te incomodei?" "Capaz!".
+3|No Rio Grande do Sul, o que é um "cusco"?|Um cachorro pequeno, geralmente vira-lata|Um gato|Um cavalo|Um pássaro|Também é uma forma brincalhona de xingar.
+3|No Ceará, o que significa "abestado"?|Bobo, tolo|Esperto|Cansado|Bravo|É uma das palavras mais típicas do humor cearense.
+3|Em Pernambuco, qual expressão costuma terminar as frases, como um "viu?"?|Visse?|Uai?|Tchê?|Né, meu?|Ex.: "Tô indo, visse?".
+3|No Nordeste, o que significa "mangar" de alguém?|Zombar, caçoar|Ajudar|Comer manga|Abraçar|Ex.: "Para de mangar de mim!".
+4|No Rio Grande do Sul, "tri" significa:|Muito (como em "tri legal")|Três vezes|Triste|Pouco|É um intensificador típico gaúcho.
+4|No Nordeste, o que significa "cabra" quando se fala de uma pessoa?|Homem, sujeito|Animal apenas|Criança|Mulher|Ex.: "Cabra da peste" é alguém valente.
+4|No Ceará, "massa" costuma significar:|Legal, muito bom|Pesado|Comida italiana|Sujeira|Ex.: "Esse show foi massa!".
+4|Em São Paulo, a palavra "mano" é usada para:|Chamar alguém, como "cara" ou "amigo"|Falar apenas de irmão|Indicar a mão|Xingar|Tornou-se marca da fala paulistana.
+4|No Rio de Janeiro, "mermão" é:|Forma de chamar alguém, de "meu irmão"|Um tipo de peixe|Um bairro|Uma comida|É típica da fala carioca.
+4|Na Bahia, o que é "zoada"?|Barulho|Brincadeira|Festa|Briga|Ex.: "Que zoada é essa?".
+4|No Norte e no Nordeste, o que é "dindim"?|Sorvete de saquinho ou dinheiro, conforme o contexto|Um pássaro|Um tipo de pão|Uma dança|No sentido de sorvete, equivale ao sacolé carioca.
+4|No Rio Grande do Sul, qual é o nome popular da jaqueta ou casaco grosso?|Japona|Blusão|Capote|Poncho|O poncho é uma peça diferente, sem mangas.
+4|Em Minas Gerais, "nó" ou "nossa" é usado como:|Interjeição de surpresa|Pedido de ajuda|Saudação|Despedida|Vem de "Nossa Senhora".
+4|Qual destas palavras é usada no Nordeste para "irritado", "zangado"?|Retado (ou arretado, conforme o contexto)|Tri|Uai|Bah|Na Bahia, "retado" costuma indicar alguém zangado.
+5|O que estuda a dialetologia?|As variações regionais e sociais de uma língua|A origem das palavras apenas|A gramática normativa|As línguas mortas|O "Atlas Linguístico do Brasil" é um grande projeto nessa área.
+5|Como se chama o projeto que mapeia as falas regionais do português brasileiro em várias cidades?|Atlas Linguístico do Brasil (ALiB)|Dicionário Aurélio|Vocabulário Ortográfico|Museu da Língua Portuguesa|Começou oficialmente em 1996.
+5|No Pará, o que é "maniva"?|As folhas da mandioca, usadas na maniçoba|Um peixe|Um tipo de farinha|Um doce|A maniçoba é cozida por vários dias para eliminar toxinas.
+5|No Rio Grande do Sul, "cacetinho" e "negrinho" são, respectivamente:|Pão francês e brigadeiro|Doce e bebida|Bolacha e pastel|Pão doce e café|O brigadeiro é chamado de "negrinho" no Sul.
+5|Em várias regiões, o que é a "poncã"?|Uma variedade de tangerina|Uma flor|Um doce de coco|Uma bebida|Os nomes variam muito: mexerica, bergamota, tangerina, poncã.
+5|No Nordeste, o que significa "aperreado"?|Preocupado, aflito|Apertado de roupa|Muito alegre|Com fome|Ex.: "Tô aperreado com essa conta".
+5|Qual é o significado da palavra cearense "pirangueiro"?|Pão-duro, mão de vaca|Pescador|Corajoso|Festeiro|É usada em tom de brincadeira.
+5|No sotaque do interior de São Paulo e de partes de Minas e do Paraná, como é chamado o "r" pronunciado com a língua curvada?|R retroflexo ("r caipira")|R vibrante múltiplo|R aspirado|R mudo|É marca do chamado "dialeto caipira".
+5|Em Santa Catarina, a fala da Ilha de Florianópolis tem influência de imigrantes de qual arquipélago português?|Açores|Madeira|Cabo Verde|Canárias|Os açorianos chegaram no século XVIII.
+5|O sotaque cuiabano, de Mato Grosso, é conhecido por pronunciar o "ch" de "chuva" como:|"Tch", como em "tchuva"|"S", como em "suva"|"R", como em "ruva"|"Lh", como em "lhuva"|Também pronuncia o "j" como "dj", em "djanela".

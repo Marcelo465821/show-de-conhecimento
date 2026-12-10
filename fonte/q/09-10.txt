@@ -1,0 +1,51 @@
+#TEMA Palavras de outros idiomas que precisam de uma frase para serem traduzidas
+1|Qual palavra portuguesa é famosa por ser difícil de traduzir, indicando a falta que se sente de alguém ou de algo?|Saudade|Alegria|Tristeza|Amizade|Outras línguas usam frases para explicar seu sentido.
+1|Qual palavra dinamarquesa indica uma sensação de aconchego, conforto e bem-estar, com velas e amigos?|Hygge|Lagom|Fika|Sisu|Virou moda no mundo todo.
+1|Qual palavra alemã indica a alegria com a desgraça dos outros?|Schadenfreude|Wanderlust|Kindergarten|Zeitgeist|Vem de "Schaden" (dano) e "Freude" (alegria).
+1|Qual palavra japonesa indica "a razão de viver", aquilo que faz a pessoa levantar da cama?|Ikigai|Sushi|Karaokê|Tsunami|Muito citada em livros de autoajuda.
+1|Qual palavra sueca indica uma pausa para tomar café e conversar, geralmente com doces?|Fika|Hygge|Lagom|Smorgasbord|É quase um ritual na Suécia.
+1|Qual palavra espanhola indica o tempo de conversa à mesa depois da refeição?|Sobremesa|Siesta|Tapas|Merienda|Em português, "sobremesa" é o doce!
+1|Qual palavra sueca significa "nem demais, nem de menos, na medida certa"?|Lagom|Fika|Hygge|Sisu|Resume um ideal de equilíbrio.
+1|Qual palavra africana (zulu e xhosa) expressa a ideia "eu sou porque nós somos"?|Ubuntu|Hakuna matata|Safari|Jambo|Também deu nome a um sistema operacional de computador.
+1|Qual palavra japonesa indica a luz do sol que passa entre as folhas das árvores?|Komorebi|Ikigai|Origami|Kaizen|É uma imagem muito usada na poesia japonesa.
+1|Qual palavra brasileira, de origem banta, indica o carinho feito com os dedos nos cabelos?|Cafuné|Dengo|Chamego|Xodó|Muitos estrangeiros não têm uma palavra só para isso.
+2|Qual palavra japonesa indica o hábito de comprar livros e deixá-los empilhados sem ler?|Tsundoku|Ikigai|Wabi-sabi|Komorebi|Muitos leitores se identificam.
+2|Qual palavra alemã, que significa literalmente "toucinho de tristeza", indica o peso ganho por comer por emoção?|Kummerspeck|Schadenfreude|Fernweh|Gemütlichkeit|"Kummer" é tristeza; "Speck", toucinho.
+2|Qual palavra alemã indica o desejo de estar em lugares distantes, onde nunca se esteve?|Fernweh|Heimweh|Schadenfreude|Kummerspeck|"Heimweh" é saudade de casa.
+2|Qual expressão francesa indica a resposta perfeita que só nos ocorre depois que a conversa acabou?|L'esprit de l'escalier|Déjà vu|Joie de vivre|Savoir-faire|Literalmente, "o espírito da escada", ao ir embora.
+2|Qual palavra filipina (tagalo) indica a vontade de apertar algo muito fofo?|Gigil|Kilig|Bayanihan|Mabuhay|Comum diante de bebês e filhotes.
+2|Qual palavra galesa indica a saudade de um lar que talvez nunca tenha existido?|Hiraeth|Hygge|Saudade|Sehnsucht|É muito ligada à identidade galesa.
+2|Qual palavra finlandesa indica uma determinação e perseverança extraordinárias diante das dificuldades?|Sisu|Lagom|Fika|Hygge|É considerada um traço da cultura finlandesa.
+2|Qual palavra italiana indica a sonolência que bate depois de uma refeição farta?|Abbiocco|Dolce far niente|Ciao|Riposo|O "dolce far niente" é o prazer de não fazer nada.
+2|Qual palavra italiana indica a marca de umidade deixada por um copo frio na mesa?|Culaccino|Abbiocco|Pizzicato|Gelato|Uma palavra só para algo tão específico.
+2|Qual expressão japonesa indica a beleza das coisas imperfeitas, simples e passageiras?|Wabi-sabi|Kawaii|Ikigai|Tsundoku|É um conceito estético ligado ao zen-budismo.
+3|Qual palavra do povo yagan, da Terra do Fogo, foi considerada uma das mais difíceis de traduzir, descrevendo um olhar entre duas pessoas que esperam a iniciativa da outra?|Mamihlapinatapai|Ubuntu|Iktsuarpok|Hiraeth|Entrou no Guinness como palavra "mais sucinta".
+3|Qual palavra inuíte indica a ansiedade de ir olhar várias vezes se alguém está chegando?|Iktsuarpok|Mamihlapinatapai|Igloo|Kayak|Muito comum enquanto se espera uma visita.
+3|Qual palavra georgiana indica comer além da conta porque a comida está deliciosa?|Shemomedjamo|Gigil|Kummerspeck|Abbiocco|Significa algo como "comi tudo sem querer".
+3|Qual palavra indonésia indica uma piada tão sem graça que acaba fazendo rir?|Jayus|Gigil|Kilig|Ubuntu|Mostra o humor das línguas.
+3|Qual palavra finlandesa indica beber em casa, de roupa de baixo, sem intenção de sair?|Kalsarikännit|Sisu|Sauna|Löyly|O governo finlandês chegou a criar emojis para ela.
+3|Qual palavra alemã indica a sensação de estar sozinho e em paz numa floresta?|Waldeinsamkeit|Wanderlust|Fernweh|Zeitgeist|É muito usada na poesia romântica alemã.
+3|Qual palavra alemã indica o medo de que as oportunidades estejam acabando com o passar dos anos?|Torschlusspanik|Schadenfreude|Weltschmerz|Angst|Literalmente, "pânico do portão se fechando".
+3|Qual palavra alemã indica a dor ou tristeza diante dos problemas do mundo?|Weltschmerz|Schadenfreude|Gemütlichkeit|Fernweh|"Welt" é mundo; "Schmerz", dor.
+3|Qual palavra norueguesa indica a primeira cerveja tomada ao ar livre no ano, quando chega o tempo bom?|Utepils|Hygge|Fika|Skål|Marca a chegada da primavera.
+3|Qual palavra francesa indica a sensação de estranhamento por estar fora do próprio país ou ambiente?|Dépaysement|Déjà vu|Ennui|Flâneur|Pode ser positiva, como uma renovação.
+4|Qual palavra russa indica uma criança que faz perguntas demais?|Pochemuchka|Toska|Babushka|Matrioska|Vem de "pochemu", que significa "por quê".
+4|Qual palavra russa, descrita por Nabokov, indica uma angústia profunda, sem causa definida?|Toska|Pochemuchka|Dacha|Glasnost|Ele disse que nenhuma palavra inglesa capta todos os seus tons.
+4|Qual palavra escocesa indica a hesitação ao apresentar alguém cujo nome você esqueceu?|Tartle|Kilt|Loch|Glen|Uma situação constrangedora universal.
+4|Qual palavra sueca indica o reflexo da lua na água, formando uma espécie de caminho?|Mångata|Lagom|Fika|Hygge|Une "måne" (lua) e "gata" (rua).
+4|Qual palavra japonesa indica parecer pior depois de cortar o cabelo?|Age-otori|Tsundoku|Komorebi|Ikigai|Uma experiência que muitos conhecem.
+4|Qual expressão japonesa indica o "banho de floresta", caminhar na mata para relaxar?|Shinrin-yoku|Onsen|Ofurô|Ikebana|É recomendada por médicos no Japão.
+4|Qual técnica japonesa conserta peças de cerâmica quebradas com ouro, valorizando as rachaduras?|Kintsugi|Origami|Ikebana|Bonsai|É associada à filosofia do wabi-sabi.
+4|A expressão italiana "cavoli riscaldati" (couve requentada) é usada para falar de:|Tentar reviver uma relação amorosa que já acabou|Esquentar a comida|Um prato típico|Uma briga de família|A ideia é que couve requentada nunca fica tão boa.
+4|Qual palavra alemã indica a sensação de aconchego e hospitalidade, parecida com o "hygge" dinamarquês?|Gemütlichkeit|Schadenfreude|Weltschmerz|Torschlusspanik|É muito associada às cervejarias e festas bávaras.
+4|Qual palavra do português europeu indica a capacidade de improvisar uma solução de última hora?|Desenrascanço|Saudade|Jeitinho|Cafuné|No Brasil, o "jeitinho" tem um sentido parecido, mas com nuances diferentes.
+5|Qual palavra havaiana indica coçar a cabeça para tentar se lembrar de algo?|Pana po'o|Aloha|Mahalo|Ohana|Literalmente, algo como "bater na cabeça".
+5|Qual palavra romena é considerada parente da "saudade" portuguesa, expressando saudade e desejo?|Dor|Doina|Mamaliga|Noroc|Em romeno, "dor" não significa dor física.
+5|Qual palavra árabe, muito usada em vários países, expressa a ideia de "se Deus quiser"?|Inshallah|Habibi|Salam|Yalla|Chegou ao espanhol como "ojalá".
+5|Qual palavra espanhola indica a pessoa muito sensível ao frio?|Friolero|Sobremesa|Siesta|Madrugada|Em português, podemos dizer "friorento".
+5|Qual palavra iídiche indica atrevimento, ousadia, às vezes de forma admirável?|Chutzpah|Mazel tov|Shalom|Kitsch|Entrou no inglês como "chutzpah".
+5|Qual palavra alemã, usada também em outras línguas, indica o "espírito da época"?|Zeitgeist|Weltschmerz|Wanderlust|Leitmotiv|"Zeit" é tempo; "Geist", espírito.
+5|Qual palavra japonesa, adotada pela administração, indica a melhoria contínua com pequenos passos?|Kaizen|Ikigai|Tsundoku|Wabi-sabi|É muito usada na gestão da qualidade e da produção.
+5|Qual palavra filipina indica a sensação de "frio na barriga" causada por algo romântico?|Kilig|Gigil|Jayus|Bayanihan|É muito usada por fãs de comédias românticas.
+5|Qual palavra alemã indica a nostalgia por um tempo vivido, ou o desejo intenso por algo distante e indefinido?|Sehnsucht|Schadenfreude|Kindergarten|Doppelgänger|Foi muito explorada pelos poetas românticos.
+5|Qual palavra brasileira, segundo muitos estrangeiros, expressa a forma criativa e informal de resolver problemas, às vezes contornando regras?|Jeitinho|Saudade|Cafuné|Desenrascanço|Pode ter sentido positivo (criatividade) ou negativo (desrespeito às regras).

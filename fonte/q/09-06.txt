@@ -1,0 +1,51 @@
+#TEMA Falsos amigos entre português e espanhol
+1|Em espanhol, "exquisito" significa:|Delicioso, muito saboroso|Esquisito, estranho|Caro|Pequeno|Um elogio à comida pode parecer crítica para um brasileiro.
+1|Em espanhol, "embarazada" significa:|Grávida|Envergonhada|Embaraçada|Atrapalhada|Para "envergonhada", usa-se "avergonzada".
+1|Em espanhol, "polvo" significa:|Pó, poeira|O animal polvo|Povo|Pólvora|O animal polvo, em espanhol, é "pulpo".
+1|Em espanhol, "oficina" significa:|Escritório|Oficina mecânica|Ofício|Fábrica|Oficina mecânica, em espanhol, é "taller".
+1|Em espanhol, "borrar" significa:|Apagar|Sujar|Borrifar|Rasgar|"Borracha" de apagar, em espanhol, é "goma" ou "borrador".
+1|Em espanhol, "cena" significa:|Jantar|Cena de teatro|Palco|Cenário|Cena de teatro, em espanhol, é "escena".
+1|Em espanhol, "apellido" significa:|Sobrenome|Apelido|Nome próprio|Nome de família apenas no Brasil|Apelido, em espanhol, é "apodo".
+1|Em espanhol, "cachorro" significa:|Filhote de animal|Cachorro adulto|Gato|Lobo|O cachorro adulto, em espanhol, é "perro".
+1|Em espanhol, "rato" significa:|Momento, pouco tempo|Rato|Gato|Rápido|O animal rato, em espanhol, é "ratón" ou "rata".
+1|Em espanhol, "largo" significa:|Comprido|Largo|Grande|Lento|Largo, em espanhol, é "ancho".
+2|Em espanhol, "zurdo" significa:|Canhoto|Surdo|Sujo|Teimoso|Surdo, em espanhol, é "sordo".
+2|Em espanhol, "salsa" significa:|Molho|A erva salsa apenas|Salsicha|Sal|A erva salsa é "perejil".
+2|Em espanhol, "aceite" significa:|Azeite ou óleo|Aceitação|Aceito|Vinagre|"Aceito" se diz "acepto".
+2|Em espanhol, "presunto" significa:|Suposto, presumido|Presunto (frios)|Pressão|Preso|O presunto dos frios é "jamón".
+2|Em espanhol, "propina" significa:|Gorjeta|Propina (suborno)|Proposta|Propriedade|Suborno se diz "soborno" ou "coima".
+2|Em espanhol, "vaso" significa:|Copo|Vaso de flores|Vaso sanitário|Tigela|Vaso de flores pode ser "florero" ou "maceta".
+2|Em espanhol, "taza" significa:|Xícara|Taça|Taxa|Tesoura|Taça, em espanhol, é "copa".
+2|Em espanhol, "brincar" significa:|Pular, saltar|Brincar|Brindar|Brigar|Brincar, em espanhol, é "jugar".
+2|Em espanhol, "cola" pode significar:|Fila ou cauda|Cola de papel apenas|Colar|Colega|Ex.: "hacer cola" é fazer fila.
+2|Em espanhol, "rojo" significa:|Vermelho|Roxo|Rosa|Laranja|Roxo, em espanhol, é "morado".
+3|Em espanhol, "acordarse" significa:|Lembrar-se|Acordar|Concordar|Combinar|Acordar, em espanhol, é "despertar".
+3|Em espanhol, "contestar" significa:|Responder|Contestar|Contar|Contradizer apenas|Ex.: "contestar el teléfono" é atender o telefone.
+3|Em espanhol, "exprimir" significa:|Espremer|Exprimir ideias|Expressar|Exportar|Expressar, em espanhol, é "expresar".
+3|Em espanhol, "pastel" significa:|Bolo ou torta|Pastel frito brasileiro|Pasta|Pastilha|O pastel brasileiro se parece com a "empanada".
+3|Em espanhol, "tirar" significa:|Jogar fora ou atirar|Tirar algo de algum lugar apenas|Tirar foto apenas|Tirar férias|Ex.: "tirar la basura" é jogar o lixo fora.
+3|Em espanhol, "sótano" significa:|Porão|Sótão|Sala|Cozinha|Sótão, em espanhol, é "desván" ou "ático".
+3|Em espanhol, "esposas" pode significar, além de "esposas":|Algemas|Escovas|Espadas|Esponjas|O contexto define o sentido.
+3|Em espanhol, "cubiertos" significa:|Talheres|Cobertores|Cobertos|Coberturas|Cobertor, em espanhol, é "manta" ou "frazada".
+3|Em espanhol, "aula" significa:|Sala de aula|Aula (lição)|Auditório|Escola inteira|A aula, como lição, é "clase".
+3|Em espanhol, "tapa" pode significar:|Tampa ou petisco|Tapa no rosto|Tapete|Atalho|As "tapas" são petiscos típicos da Espanha.
+4|Em espanhol, "pelado" pode significar:|Careca (sem cabelo)|Pelado (nu)|Pelo|Pelotão|Nu, em espanhol, é "desnudo".
+4|Em espanhol, "berro" significa:|Agrião|Berro, grito|Bezerro|Barro|Grito, em espanhol, é "grito".
+4|Em espanhol, "escritorio" significa:|Escrivaninha (e, em vários países, escritório)|Escritor|Escritura|Cartório|O sentido varia entre países hispânicos.
+4|Em espanhol, "competencia" pode significar:|Concorrência ou competição|Apenas competência|Comparação|Compreensão|Ex.: "la competencia" é a empresa concorrente.
+4|Em espanhol, "sitio" significa:|Lugar|Sítio (chácara)|Site apenas|Cerco|Sítio no campo se diz "finca" ou "granja".
+4|Em espanhol, "fecha" significa:|Data|Fecha (de fechar)|Flecha|Festa|Flecha, em espanhol, é "flecha".
+4|Em espanhol, "firma" significa:|Assinatura|Empresa apenas|Firmeza|Fazenda|Também pode significar empresa, como em português.
+4|Em espanhol, "acostarse" significa:|Deitar-se|Acostumar-se|Encostar-se|Aproximar-se|Acostumar-se, em espanhol, é "acostumbrarse".
+4|Em espanhol, "jugo" significa:|Suco|Jogo|Julgamento|Jugo (opressão)|Na Espanha também se usa "zumo".
+4|Em espanhol, "experto" significa:|Especialista|Esperto|Experiente apenas|Desconfiado|Esperto, em espanhol, é "listo" ou "astuto".
+5|Em espanhol, "ligar" pode significar, na linguagem informal:|Paquerar, conquistar alguém|Telefonar|Ligar a luz|Juntar|Telefonar é "llamar".
+5|Em espanhol, "luego" significa geralmente:|Depois, mais tarde|Logo, imediatamente|Lugar|Fogo|"Hasta luego" significa "até mais tarde".
+5|Em espanhol, "goma" pode significar:|Borracha de apagar ou chiclete|Gomo de fruta|Goma de tapioca apenas|Cola|Na Argentina, "goma" também pode ser pneu.
+5|Em espanhol, "crianza" significa:|Criação, educação dos filhos|Criança|Crença|Crise|Criança, em espanhol, é "niño" ou "niña".
+5|Em espanhol, "ninguno" e "nadie" correspondem a:|Nenhum e ninguém|Nada e nunca|Ninho e nada|Neném e ninguém|Atenção à diferença de uso entre os dois.
+5|Em espanhol, "vaso de agua" e "taza de café" são, em português:|Copo de água e xícara de café|Vaso de flores e taça|Vaso sanitário e xícara|Copo de café e taça de água|Erros com essas palavras são comuns entre turistas.
+5|Em espanhol, "estar constipado" significa:|Estar resfriado|Estar com prisão de ventre|Estar cansado|Estar triste|Em português, "constipação" costuma indicar intestino preso.
+5|Em espanhol, "rubio" significa:|Loiro|Ruivo|Vermelho|Rubi|Ruivo, em espanhol, é "pelirrojo".
+5|Em espanhol, "tienda" significa:|Loja|Tenda de acampamento apenas|Tendência|Toalha|Tenda de acampamento pode ser "carpa" ou "tienda de campaña".
+5|Como se chamam, na linguística, palavras parecidas entre duas línguas mas com significados diferentes?|Falsos cognatos (falsos amigos)|Sinônimos|Antônimos|Homônimos perfeitos|Português e espanhol têm centenas de exemplos.

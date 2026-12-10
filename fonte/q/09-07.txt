@@ -1,0 +1,51 @@
+#TEMA Falsos cognatos entre português e inglês
+1|Em inglês, "pretend" significa:|Fingir|Pretender|Prender|Prometer|"Pretender" (ter intenção) é "intend".
+1|Em inglês, "push" significa:|Empurrar|Puxar|Pular|Pescar|Puxar é "pull".
+1|Em inglês, "library" significa:|Biblioteca|Livraria|Liberdade|Laboratório|Livraria se diz "bookstore".
+1|Em inglês, "parents" significa:|Pais (pai e mãe)|Parentes|Pares|Patrões|Parentes se diz "relatives".
+1|Em inglês, "actually" significa:|Na verdade|Atualmente|Exatamente|Ativamente|Atualmente se diz "currently" ou "nowadays".
+1|Em inglês, "college" significa:|Faculdade|Colégio|Colega|Coleção|Colégio (ensino médio) se diz "high school".
+1|Em inglês, "lunch" significa:|Almoço|Lanche|Lancha|Lanterna|Lanche se diz "snack".
+1|Em inglês, "exit" significa:|Saída|Êxito|Existir|Exibir|Êxito se diz "success".
+1|Em inglês, "costume" significa:|Fantasia (roupa)|Costume (hábito)|Custo|Costura|Costume, no sentido de hábito, é "custom" ou "habit".
+1|Em inglês, "tax" significa:|Imposto|Táxi|Taxa de juros apenas|Tacho|A palavra táxi é "taxi" ou "cab".
+2|Em inglês, "realize" significa geralmente:|Perceber, dar-se conta|Realizar|Relaxar|Reler|Realizar se diz "accomplish" ou "carry out".
+2|Em inglês, "attend" significa:|Comparecer|Atender|Atentar|Atestar|Atender (telefone) é "answer".
+2|Em inglês, "assist" significa:|Ajudar|Assistir (a um filme)|Assinar|Assustar|Assistir a um filme é "watch".
+2|Em inglês, "data" significa:|Dados|Data (dia do calendário)|Dado de jogar|Prazo|Data se diz "date".
+2|Em inglês, "eventually" significa:|Por fim, mais cedo ou mais tarde|Eventualmente, às vezes|Imediatamente|Raramente|Eventualmente (às vezes) é "occasionally".
+2|Em inglês, "novel" significa:|Romance (livro)|Novela de TV|Novidade apenas|Noiva|Novela de TV é "soap opera".
+2|Em inglês, "prejudice" significa:|Preconceito|Prejuízo|Prejudicar|Precipício|Prejuízo se diz "loss" ou "damage".
+2|Em inglês, "sensible" significa:|Sensato|Sensível|Sensual|Sentimental|Sensível se diz "sensitive".
+2|Em inglês, "fabric" significa:|Tecido|Fábrica|Fábula|Fabricação|Fábrica se diz "factory".
+2|Em inglês, "lecture" significa:|Palestra, aula expositiva|Leitura|Letreiro|Lição de casa|Leitura se diz "reading".
+3|Em inglês, "intend" significa:|Pretender, ter intenção|Entender|Atender|Estender|Entender se diz "understand".
+3|Em inglês, "comprehensive" significa:|Abrangente, completo|Compreensivo|Compressivo|Complicado|Compreensivo se diz "understanding".
+3|Em inglês, "injury" significa:|Lesão, ferimento|Injúria (ofensa)|Injeção|Injustiça|Injúria, ofensa, se diz "insult" ou "slander".
+3|Em inglês, "mayor" significa:|Prefeito|Maior|Major|Maioria|Maior se diz "bigger" ou "greater".
+3|Em inglês, "policy" significa:|Política, no sentido de diretriz ou norma|Polícia|Político|Polidez|Polícia é "police"; política partidária é "politics".
+3|Em inglês, "pull" significa:|Puxar|Pular|Empurrar|Polir|Pular se diz "jump".
+3|Em inglês, "resume" (verbo) significa:|Retomar, continuar|Resumir|Reunir|Responder|Resumir se diz "summarize".
+3|Em inglês, "support" significa:|Apoiar|Suportar (aguentar)|Supor|Superar|Suportar, aguentar, se diz "stand" ou "bear".
+3|Em inglês, "notice" (verbo) significa:|Perceber, notar|Noticiar|Anotar|Negar|Notícia se diz "news".
+3|Em inglês, "argument" significa geralmente:|Discussão, briga|Argumento apenas|Agradecimento|Acordo|Também pode significar argumento, mas é comum como "discussão".
+4|Em inglês, "hazard" significa:|Perigo, fonte de dano|Azar (falta de sorte)|Acaso|Jogo de azar apenas|Em segurança do trabalho, "hazard" é o perigo e "risk" é o risco.
+4|Em inglês, "deception" significa:|Engano, fraude|Decepção (desilusão)|Recepção|Desistência|Decepção, desilusão, se diz "disappointment".
+4|Em inglês, "cigar" significa:|Charuto|Cigarro|Cigarra|Cigano|Cigarro se diz "cigarette".
+4|Em inglês, "anthem" significa:|Hino|Antena|Antigo|Antes|O hino nacional é "national anthem".
+4|Em inglês, "enroll" significa:|Matricular-se, inscrever-se|Enrolar|Enrolar-se num cobertor|Enricar|Enrolar se diz "roll up".
+4|Em inglês, "collar" significa:|Gola, colarinho (ou coleira)|Colar (joia)|Colher|Colar papel|Colar, joia, se diz "necklace".
+4|Em inglês, "balcony" significa:|Sacada, varanda|Balcão|Balanço|Baleia|Balcão se diz "counter".
+4|Em inglês, "casualty" significa:|Vítima (morta ou ferida) de acidente ou guerra|Casualidade|Casamento|Coincidência|Casualidade se diz "chance" ou "coincidence".
+4|Em inglês, "appointment" significa:|Compromisso, consulta marcada|Apontamento|Anotação|Aposentadoria|Ex.: "doctor's appointment" é consulta médica.
+4|Em inglês, "tenant" significa:|Inquilino|Tenente|Tentativa|Tenaz|Tenente se diz "lieutenant".
+5|Em inglês, "terrific" significa:|Ótimo, excelente|Terrível|Terrífico, assustador|Territorial|Terrível se diz "terrible".
+5|Em inglês, "convict" (substantivo) significa:|Condenado, presidiário|Convicto|Convite|Convívio|Convite se diz "invitation".
+5|Em inglês, "exquisite" significa:|Refinado, requintado|Esquisito|Excessivo|Exigente|Esquisito se diz "weird" ou "strange".
+5|Em inglês, "expert" significa:|Especialista|Esperto|Experiente apenas|Expressivo|Esperto se diz "smart" ou "clever".
+5|Em inglês, "application" pode significar:|Inscrição, candidatura (ou aplicativo)|Aplicação financeira apenas|Aplique de cabelo|Explicação|Ex.: "job application" é candidatura a emprego.
+5|Em inglês, "pasta" significa:|Massa (macarrão)|Pasta de documentos|Pasta de dente|Pastel|Pasta de documentos é "folder".
+5|Em inglês, "legend" pode significar, em mapas e gráficos:|Legenda (explicação dos símbolos)|Apenas lenda|Legítimo|Legível|Legenda de filme, porém, é "subtitle".
+5|Em inglês, "physician" significa:|Médico|Físico|Fisioterapeuta|Psicólogo|Físico se diz "physicist".
+5|Em inglês, "large" significa:|Grande|Largo|Longo|Lento|Largo se diz "wide".
+5|Em inglês, "sympathetic" significa geralmente:|Solidário, compreensivo|Simpático (agradável)|Sintético|Sinfônico|Simpático, agradável, se diz "nice" ou "friendly".

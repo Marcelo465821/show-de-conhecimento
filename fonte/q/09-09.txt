@@ -1,0 +1,51 @@
+#TEMA Como diferentes idiomas escrevem sons de animais
+1|Como se escreve o latido do cachorro em português?|Au-au|Miau|Muu|Có-có|Em inglês, costuma ser "woof".
+1|Como os falantes de inglês escrevem o miado do gato?|Meow|Au-au|Quack|Oink|Em português, "miau".
+1|Como se escreve o som do pato em inglês?|Quack|Woof|Moo|Baa|Em português, "quá-quá".
+1|Como se escreve o canto do galo em português?|Cocoricó (ou có-có-ri-có)|Piu-piu|Muu|Béé|Em inglês, é "cock-a-doodle-doo".
+1|Como se escreve o canto do galo em inglês?|Cock-a-doodle-doo|Kikeriki|Cocorico|Quiquiriquí|Cada língua "ouve" o galo de um jeito.
+1|Como se escreve o som da vaca em português?|Muu|Béé|Oinc|Quá|Em inglês é quase igual: "moo".
+1|Como se chama a palavra que imita um som, como "tic-tac" ou "au-au"?|Onomatopeia|Metáfora|Hipérbole|Sinônimo|É uma figura de linguagem.
+1|Como os brasileiros costumam escrever o som do porco?|Oinc|Muu|Au-au|Quá-quá|Em inglês, "oink".
+1|Como se escreve o som da ovelha em português?|Méé (ou béé)|Muu|Oinc|Croc|Em inglês, "baa".
+1|Qual é o verbo que indica a voz do cachorro?|Latir|Miar|Mugir|Cacarejar|O substantivo é "latido".
+2|Como os falantes de espanhol escrevem o latido do cachorro?|Guau|Woof|Wan-wan|Bau-bau|Em italiano, é "bau bau".
+2|Como os japoneses escrevem o latido do cachorro?|Wan-wan|Au-au|Guau|Gav-gav|O gato japonês faz "nyā" (ou "nyan").
+2|Como os russos escrevem o latido do cachorro?|Gav-gav|Wan-wan|Woof|Au-au|É muito diferente do "au-au" brasileiro.
+2|Como os franceses escrevem o canto do galo?|Cocorico|Cock-a-doodle-doo|Kikeriki|Kokekokkō|O galo é um símbolo da França.
+2|Como os alemães escrevem o canto do galo?|Kikeriki|Cocorico|Quiquiriquí|Chicchirichì|Os espanhóis escrevem "quiquiriquí".
+2|Como os japoneses escrevem o canto do galo?|Kokekokkō|Cocoricó|Kikeriki|Cock-a-doodle-doo|É uma das versões mais curiosas.
+2|Como os franceses escrevem o som do pato?|Coin-coin|Quack|Quá-quá|Gā-gā|Lê-se aproximadamente "cuã-cuã".
+2|Qual é o verbo que indica a voz do gato?|Miar|Latir|Rugir|Uivar|O gato também ronrona quando está satisfeito.
+2|Qual é o verbo que indica a voz da vaca e do boi?|Mugir|Balir|Zurrar|Relinchar|O substantivo é "mugido".
+2|Qual é o verbo que indica a voz do cavalo?|Relinchar|Mugir|Zurrar|Grasnar|O substantivo é "relincho".
+3|Como os japoneses escrevem o som do sapo?|Kero-kero|Ribbit|Croac|Coax|Em inglês, o som mais conhecido é "ribbit".
+3|Como os falantes de inglês escrevem o coaxar do sapo?|Ribbit|Croc|Kero-kero|Quack|Em português, costuma-se escrever "croc" ou "cróac".
+3|Qual é o verbo que indica a voz do sapo?|Coaxar|Grasnar|Zumbir|Piar|O sapo macho canta para atrair fêmeas.
+3|Qual é o verbo que indica a voz da ovelha?|Balir|Mugir|Relinchar|Grunhir|O substantivo é "balido".
+3|Qual é o verbo que indica a voz do burro?|Zurrar|Relinchar|Mugir|Uivar|O substantivo é "zurro".
+3|Qual é o verbo que indica a voz do pato?|Grasnar|Cacarejar|Piar|Arrulhar|Também se usa "grasnar" para corvos e gansos.
+3|Qual é o verbo que indica a voz da galinha?|Cacarejar|Grasnar|Piar|Arrulhar|O pintinho pia.
+3|Como os franceses escrevem o canto dos passarinhos?|Cui-cui|Piu-piu|Tweet|Chun-chun|Em inglês, "tweet" deu nome a mensagens de uma rede social.
+3|Como os japoneses escrevem o canto do pardal?|Chun-chun|Piu-piu|Cui-cui|Tweet|O japonês tem muitíssimas onomatopeias.
+3|Como os coreanos escrevem o miado do gato?|Yaong|Miau|Nyā|Meow|Mostra como a mesma voz é percebida de formas diferentes.
+4|Qual é o verbo que indica a voz do leão?|Rugir|Uivar|Bramir apenas para leões|Latir|O substantivo é "rugido".
+4|Qual é o verbo que indica a voz do lobo?|Uivar|Rugir|Latir apenas|Ganir|O lobo uiva para se comunicar com o grupo.
+4|Qual é o verbo que indica a voz do pombo?|Arrulhar|Piar|Grasnar|Gorjear|O som é um "ru-ru" grave.
+4|Qual é o verbo que indica a voz do elefante?|Barrir (ou bramir)|Zurrar|Rugir|Mugir|O substantivo é "barrido".
+4|Qual é o verbo que indica o som da cobra?|Sibilar (ou silvar)|Uivar|Zumbir|Chilrear|O "sss" imita esse som.
+4|Qual é o verbo que indica o som da abelha?|Zumbir (ou zunir)|Piar|Arrulhar|Sibilar|O "zzz" imita o bater das asas.
+4|Qual é o verbo que indica a voz do porco?|Grunhir|Balir|Relinchar|Mugir|Também se diz que o porco "ronca".
+4|Qual é o verbo que indica a voz do macaco?|Guinchar|Rugir|Coaxar|Mugir|Alguns macacos, como o bugio, também "roncam".
+4|Como os italianos escrevem o latido do cachorro?|Bau bau|Wan-wan|Guau|Woof|Em alemão, é "wau wau".
+4|Como os japoneses escrevem o som do porco?|Buu-buu|Oinc|Grunz|Groin-groin|Em francês, o porco faz "groin-groin".
+5|Qual é o verbo que indica a voz da coruja?|Piar (ou chirrear)|Uivar|Grasnar|Arrulhar|Em inglês, a coruja faz "hoot".
+5|Qual é o verbo que indica o som da cigarra?|Cantar (ou chiar, estridular)|Zurrar|Relinchar|Balir|O som é produzido por membranas no abdômen.
+5|Qual é o verbo que indica o canto do grilo?|Cricrilar (ou estridular)|Coaxar|Grasnar|Zumbir|"Cri-cri" é a onomatopeia tradicional.
+5|Qual é o verbo que indica a voz do corvo?|Crocitar (ou grasnar)|Arrulhar|Gorjear|Ganir|Em inglês, o corvo faz "caw".
+5|Qual é o verbo que indica a voz da onça?|Esturrar|Uivar|Balir|Zurrar|É o som grave e rouco das onças-pintadas.
+5|Qual é o verbo que indica o choro do cachorro quando sente dor?|Ganir|Latir|Uivar|Rosnar|"Rosnar" é o som de ameaça.
+5|Qual é o verbo que indica o canto de muitos pássaros, como o sabiá?|Gorjear (ou trinar)|Grasnar|Crocitar|Arrulhar|Gonçalves Dias usou o verbo em "Canção do Exílio".
+5|Como os alemães escrevem o som do porco?|Grunz|Oink|Buu-buu|Groin|Cada idioma adapta o som à própria fonética.
+5|Por que as onomatopeias de animais variam entre idiomas?|Cada língua usa seus próprios sons e regras de escrita para imitar ruídos que não são palavras|Porque os animais falam línguas diferentes|Porque os animais de cada país são diferentes|Não variam|Os sons dos animais são parecidos no mundo todo; muda a forma de ouvi-los.
+5|Qual é o verbo que indica o som da galinha chamando os pintinhos, ou do peru?|Grugulejar (para o peru)|Zurrar|Mugir|Relinchar|O peru "grugulha" ou "gorgoleja".

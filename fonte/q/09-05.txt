@@ -1,0 +1,51 @@
+#TEMA Palavras de origem africana presentes no português
+1|A palavra "samba" tem origem em línguas de qual continente?|África|Ásia|Europa|Oceania|É associada ao quimbundo "semba", ligado à umbigada.
+1|Qual destas palavras de origem africana significa "o filho mais novo"?|Caçula|Moleque|Quitanda|Dengo|Vem do quimbundo "kasule", o último filho.
+1|Qual palavra de origem africana significa um carinho na cabeça, com os dedos nos cabelos?|Cafuné|Xodó|Chamego|Dengo|É uma palavra muito brasileira.
+1|A palavra "moleque" tem origem em qual tronco linguístico africano?|Banto|Semítico|Indo-europeu|Tupi|Vem do quimbundo "mu'leke", que significa menino.
+1|O que é uma "quitanda", palavra de origem africana?|Pequena loja de frutas e verduras|Um tipo de dança|Uma panela|Um instrumento|Vem do quimbundo "kitanda", feira.
+1|Qual doce tem nome de origem africana?|Quindim|Brigadeiro|Pé de moleque|Cocada|Leva gema, coco e açúcar.
+1|A palavra "dengo", que indica carinho e manha, tem origem:|Africana (banta)|Indígena|Francesa|Árabe|Também deu origem a "dengoso".
+1|Qual instrumento de uma só corda, usado na capoeira, tem nome de origem africana?|Berimbau|Violão|Pandeiro|Cavaquinho|É tocado com uma vareta e uma pedrinha ou moeda.
+1|Qual prato baiano, feito de massa de feijão-fradinho frita no azeite de dendê, tem nome de origem iorubá?|Acarajé|Moqueca|Feijoada|Vatapá|Vem do iorubá "àkàrà" (bolinho frito) e "jẹ" (comer).
+1|A saudação "axé", que deseja boa energia, vem de qual língua?|Iorubá|Quimbundo|Tupi|Latim|Significa força vital, energia.
+2|Quais são os dois grandes grupos de línguas africanas que mais influenciaram o português do Brasil?|Bantas (como quimbundo e quicongo) e da África Ocidental (como iorubá e fon)|Árabe e berbere|Suaíli e amárico|Zulu e africâner|Os bantos foram os primeiros a chegar em grande número.
+2|A palavra "senzala" tem origem em qual língua africana?|Quimbundo|Iorubá|Árabe|Suaíli|Significava morada, aldeia.
+2|A palavra "quilombo" vem do quimbundo "kilombo", que significava originalmente:|Acampamento ou povoação guerreira|Fuga|Floresta|Rio|No Brasil, passou a nomear comunidades de pessoas que fugiam da escravidão.
+2|A palavra "xingar" tem origem:|Banta (quimbundo)|Tupi|Latina|Francesa|Vem de "kuxinga", que significa insultar.
+2|A palavra "cochilar" tem origem:|Banta (quimbundo)|Tupi|Latina|Grega|Significa dormir um pouco.
+2|O "fubá", farinha de milho, tem nome de origem:|Banta (quimbundo)|Tupi|Portuguesa|Espanhola|É base do angu e de bolos.
+2|A "moqueca", prato de peixe, tem nome de provável origem:|Quimbundo ("mukeka")|Francesa|Tupi|Árabe|Na Bahia, leva dendê e leite de coco.
+2|Qual palavra de origem africana designa o vespão de picada dolorida?|Marimbondo|Abelha|Mosquito|Cupim|Vem do quimbundo "marimbondo".
+2|A palavra "banguela", pessoa sem dentes, vem de qual lugar africano?|Benguela, em Angola|Luanda|Moçambique|Congo|Segundo uma explicação comum, pessoas trazidas dali tinham o costume de limar ou retirar dentes.
+2|O "angu", comida feita de fubá, tem nome de origem:|Africana|Indígena|Portuguesa|Italiana|Era alimento comum nas senzalas e nas cidades.
+3|A palavra "bunda" tem origem:|Banta (quimbundo "mbunda")|Latina|Tupi|Francesa|Em Portugal, prefere-se "rabo" ou "traseiro".
+3|O que significa "muvuca", palavra de origem banta?|Aglomeração, bagunça|Silêncio|Comida|Festa religiosa|Ex.: "A praia estava uma muvuca".
+3|A palavra "zumbi", que hoje lembra mortos-vivos, vem do quimbundo "nzumbi", que significa:|Espírito ou alma de um morto|Guerreiro|Rei|Feiticeiro|Zumbi dos Palmares também teve esse nome.
+3|O "vatapá", prato baiano, tem nome de origem:|Africana (provavelmente iorubá ou fon)|Tupi|Portuguesa|Árabe|É feito com pão, camarão, amendoim e dendê.
+3|A palavra "orixá", divindade das religiões afro-brasileiras, vem de qual língua?|Iorubá|Quimbundo|Suaíli|Árabe|Exemplos: Iemanjá, Oxum, Xangô.
+3|A "cuíca", instrumento do samba, tem nome de origem:|Banta|Tupi|Portuguesa|Inglesa|Seu som lembra um "ronco".
+3|A palavra "miçanga", contas coloridas, tem origem:|Banta|Latina|Árabe|Japonesa|Eram usadas em colares e roupas.
+3|Qual linguista e etnolinguista brasileira é referência no estudo das palavras africanas no português do Brasil?|Yeda Pessoa de Castro|Cecília Meireles|Lélia Gonzalez|Clarice Lispector|Escreveu "Falares africanos na Bahia".
+3|O que é "batuque", palavra ligada à cultura afro-brasileira?|Ritmo e dança com tambores|Um tipo de comida|Uma roupa|Um instrumento de sopro|Também nomeia uma religião afro-gaúcha.
+3|O "jiló", legume amargo, tem nome de origem:|Banta (quimbundo)|Tupi|Portuguesa|Italiana|Também é chamado de jinjilo em Angola.
+4|A palavra "caçamba" tem origem banta e originalmente designava:|Um balde ou recipiente|Um caminhão|Um buraco|Uma casa|Hoje designa recipientes de carga.
+4|A palavra "cachimbo" tem origem:|Banta (quimbundo)|Tupi|Holandesa|Inglesa|Designa o objeto usado para fumar.
+4|A palavra "maxixe", nome de legume e de uma dança brasileira, tem origem:|Banta|Tupi|Francesa|Portuguesa|O maxixe foi uma dança urbana popular no fim do século XIX.
+4|A palavra "candomblé" é associada a qual tradição linguística?|Banta, com a palavra "kandombe" (dança, batuque)|Tupi|Latina|Árabe|O candomblé reúne tradições de várias nações africanas.
+4|A palavra "Iemanjá" vem do iorubá e significa algo como:|Mãe cujos filhos são peixes|Rainha do céu|Deusa do fogo|Senhora da floresta|É cultuada no litoral brasileiro em 2 de fevereiro.
+4|A palavra "abadá", camiseta usada no carnaval baiano, vem do iorubá e designava:|Uma túnica larga|Um tambor|Uma dança|Um chapéu|Era uma veste usada por muçulmanos africanos, os malês.
+4|De qual língua africana vem a palavra "caxumba"?|Banta (quimbundo)|Iorubá|Fon|Suaíli|É uma doença viral que incha as glândulas salivares.
+4|A palavra "muxoxo", estalo de língua que mostra desdém, tem origem:|Banta (quimbundo)|Tupi|Latina|Inglesa|Em algumas regiões, também significava beijo ou carinho.
+4|A palavra "minhoca" tem origem provável:|Banta (quimbundo "nhoka", cobra)|Tupi|Latina|Grega|É uma das palavras de origem africana mais usadas no dia a dia.
+4|Por que muitas palavras africanas entraram no português do Brasil?|Pela presença de milhões de africanos escravizados e seus descendentes, que moldaram a língua e a cultura|Por tratados comerciais modernos|Por escolas de idiomas|Pela televisão|Influenciaram também a pronúncia e a gramática popular.
+5|A palavra "quiabo" tem origem provável:|Banta|Tupi|Árabe|Grega|O legume é muito usado em pratos como o caruru.
+5|O "caruru", prato baiano, tem nome de origem discutida, mas fortemente associada a:|Línguas africanas e ao tupi, com uma planta de mesmo nome|Latim|Francês|Japonês|É servido em festas de São Cosme e Damião.
+5|A palavra "mocambo", refúgio de pessoas escravizadas, tem origem:|Quimbundo|Iorubá|Tupi|Português arcaico|Também significa casa humilde.
+5|A palavra "cafundó", lugar muito distante, tem origem:|Banta|Tupi|Holandesa|Latina|Ex.: "Mora lá no cafundó do judas".
+5|A comunidade quilombola Cafundó, em Salto de Pirapora (SP), é conhecida por:|Preservar um vocabulário de origem banta chamado "cupópia"|Produzir vinho|Falar inglês|Ser a primeira capital de São Paulo|Foi estudada por linguistas nos anos 1970.
+5|Qual palavra iorubá designa um bolinho de feijão-fradinho cozido no vapor, enrolado em folha de bananeira?|Abará|Acarajé|Vatapá|Quindim|É parente próximo do acarajé, mas não é frito.
+5|O "dendê", óleo de palmeira típico da Bahia, tem nome de origem:|Banta|Tupi|Árabe|Portuguesa|Vem do quimbundo "ndende".
+5|A palavra "sungar", puxar para cima (como as calças), tem origem:|Banta (quimbundo)|Tupi|Inglesa|Latina|Ex.: "Sunga essa calça!".
+5|A palavra "cachaça" tem origem:|Discutida; não há consenso sobre uma origem africana|Comprovadamente iorubá|Tupi|Latina, de "caccia"|Os dicionários apontam origem incerta.
+5|Qual palavra iorubá designa os pais e mães de santo no candomblé?|Babalorixá e ialorixá|Orixá e axé|Ogã e ekedi apenas|Pajé e cacique|"Babá" significa pai; "iyá", mãe.
