@@ -308,7 +308,7 @@ function misturar(arr) {
 }
 const store = {
   get(k, d) { try { const v = localStorage.getItem("showconhecimento:" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("showsst:" + k, JSON.stringify(v)); } catch {} }
+  set(k, v) { try { localStorage.setItem("showconhecimento:" + k, JSON.stringify(v)); } catch {} }
 };
 
 /* ===================== Sons (Web Audio – sem arquivos externos) ===================== */

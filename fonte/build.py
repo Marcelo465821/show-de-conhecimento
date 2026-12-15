@@ -126,7 +126,7 @@ R('.ref blockquote{', '.ref blockquote.exp{font-style:normal}\n.ref blockquote{'
 R('${jogo.misto ? " · " + q.origem : ""}', '${" · " + q.tema}')
 RX(r'document\.querySelectorAll\("\.seg button"\).*?\n\$\("btnIrNormas"\).*?\n',
    '$("btnMisto").addEventListener("click", () => iniciar("misto"));\n$("btnIrAreas").addEventListener("click", () => $("ancoraAreas").scrollIntoView({ behavior: "smooth" }));\n')
-R('"showsst:"', '"showconhecimento:"')
+R('"showsst:"', '"showconhecimento:"', 0)
 R('function origemDe(q, b) {', 'function origemDe(q, b) { return b.sigla || ""; }\nfunction _origemAntiga(q, b) {')
 
 RX(r'/\* =+\n   BANCOS DE PERGUNTAS.*?=+ \*/', '/* =====================================================================\n   AREAS: cada área tem nome, temas e perguntas {nivel, tema, pergunta,\n   alternativas {A,B,C,D}, correta, explicacao}. Gerado por build.py.\n   ===================================================================== */')
