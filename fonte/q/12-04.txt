@@ -9,7 +9,6 @@
 1|Qual era o objetivo principal dos inconfidentes?|Tornar Minas Gerais independente de Portugal, como uma república|Coroar um rei brasileiro|Unir o Brasil à Espanha|Acabar com a mineração|O movimento foi descoberto antes de começar.
 1|Que cor tem o triângulo da bandeira de Minas Gerais?|Vermelho|Azul|Verde|Amarelo|A bandeira foi inspirada na proposta dos inconfidentes.
 1|Qual governador suspendeu a derrama ao saber da conspiração, em 1789?|Visconde de Barbacena|Marquês de Pombal|Dom João VI|Conde dos Arcos|A suspensão esvaziou o motivo da revolta.
-2|Qual poeta inconfidente escreveu "Marília de Dirceu"?|Tomás Antônio Gonzaga|Cláudio Manuel da Costa|Alvarenga Peixoto|Gregório de Matos|Foi exilado em Moçambique, onde morreu.
 2|Qual poeta inconfidente morreu na prisão em Vila Rica, em 1789, em circunstâncias discutidas?|Cláudio Manuel da Costa|Tomás Antônio Gonzaga|Alvarenga Peixoto|Basílio da Gama|A versão oficial foi de suicídio.
 2|Qual movimento internacional inspirou os inconfidentes?|A Independência dos Estados Unidos e as ideias iluministas|A Revolução Russa|A Reforma Protestante|As Cruzadas|Alguns inconfidentes tinham estudado na Europa.
 2|Qual cidade os inconfidentes pretendiam transformar em capital?|São João del-Rei|Ouro Preto|Rio de Janeiro|Salvador|Também planejavam criar uma universidade em Vila Rica.
@@ -32,7 +31,6 @@
 4|Qual era o nome do tribunal especial criado para julgar os inconfidentes no Rio de Janeiro?|Alçada|Relação da Bahia|Supremo|Santo Ofício|A sentença foi lida em abril de 1792.
 4|Em quanto tempo, aproximadamente, durou o processo contra os inconfidentes?|Cerca de três anos|Um mês|Dez anos|Uma semana|Começou em 1789 e terminou em 1792.
 4|Onde estão hoje os restos mortais de vários inconfidentes que morreram no exílio, repatriados no século XX?|No Panteão do Museu da Inconfidência, em Ouro Preto|No Cristo Redentor|Em Brasília|Em Lisboa|O traslado foi organizado nos anos 1930.
-4|Qual escritora brasileira escreveu poemas sobre a Inconfidência num livro publicado em 1953?|Cecília Meireles|Clarice Lispector|Rachel de Queiroz|Cora Coralina|O livro é o "Romanceiro da Inconfidência".
 4|Qual inconfidente, coronel e poeta, era casado com Bárbara Heliodora, figura feminina associada ao movimento?|Inácio José de Alvarenga Peixoto|Tomás Antônio Gonzaga|Cláudio Manuel da Costa|Padre Rolim|Bárbara Heliodora também é lembrada como poetisa.
 4|Qual era a principal fonte de recursos de muitos inconfidentes?|Mineração, fazendas, contratos e cargos públicos|Comércio de especiarias|Indústria têxtil|Petróleo|Muitos deviam impostos à Coroa.
 4|Qual foi a principal diferença entre a Inconfidência Mineira e a Conjuração Baiana (1798)?|A baiana teve forte participação popular e defendia o fim da escravidão|A mineira foi popular e a baiana, da elite|Ambas eram iguais|A baiana queria um rei|Na Bahia, quatro homens negros e pardos foram executados.

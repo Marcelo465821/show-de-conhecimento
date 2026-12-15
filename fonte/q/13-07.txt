@@ -19,13 +19,11 @@
 2|Qual hino, composto em 1792, tornou-se o hino nacional da França?|A Marselhesa|A Internacional|Deus Salve o Rei|Ode à Alegria|Ganhou o nome por ser cantado por voluntários de Marselha.
 2|O que foi o "Grande Medo", no verão de 1789?|Onda de pânico e revoltas camponesas contra senhores no interior da França|Uma epidemia|Uma invasão estrangeira|Um eclipse|Levou à abolição dos privilégios feudais em agosto.
 2|Em que ano a monarquia foi abolida e proclamada a Primeira República Francesa?|1792|1789|1799|1815|A Convenção proclamou a República em setembro.
-3|Qual mulher escreveu a "Declaração dos Direitos da Mulher e da Cidadã", em 1791?|Olympe de Gouges|Maria Antonieta|Madame Roland|Charlotte Corday|Foi guilhotinada em 1793.
 3|Qual líder revolucionário foi assassinado na banheira por Charlotte Corday, em 1793?|Jean-Paul Marat|Robespierre|Danton|Saint-Just|A cena foi pintada por Jacques-Louis David.
 3|Qual órgão concentrou o poder durante o Terror?|Comitê de Salvação Pública|Diretório|Senado|Assembleia dos Notáveis|Robespierre era seu membro mais influente.
 3|Qual foi o golpe que derrubou Robespierre, em julho de 1794?|9 Termidor|18 Brumário|Golpe de Varennes|10 de Agosto|O nome vem do calendário revolucionário.
 3|Qual governo, formado por cinco diretores, dirigiu a França entre 1795 e 1799?|Diretório|Consulado|Convenção|Império|Foi derrubado por Napoleão.
 3|Qual filósofo iluminista defendeu a separação dos poderes, influenciando a revolução?|Montesquieu|Platão|Maquiavel|Hobbes|Expôs a ideia em "O Espírito das Leis".
-3|Qual filósofo escreveu "O Contrato Social", com a ideia de "vontade geral"?|Jean-Jacques Rousseau|Voltaire|Montesquieu|Descartes|Robespierre era seu admirador.
 3|Qual foi a dificuldade financeira que levou o rei a convocar os Estados Gerais?|Dívida enorme do Estado, agravada por guerras, como o apoio à independência dos EUA|Excesso de dinheiro|Falta de soldados|Uma peste|A crise foi agravada pela alta do preço do pão.
 3|Qual mês do calendário revolucionário francês correspondia ao meio do verão, ligado ao calor?|Termidor|Brumário|Nivoso|Germinal|Os meses tinham nomes ligados à natureza.
 3|Qual sistema de medidas, adotado pela França revolucionária, é usado hoje em quase todo o mundo?|Sistema métrico decimal|Sistema imperial britânico|Pés e polegadas|Côvados|O metro foi definido a partir do meridiano terrestre.
@@ -43,7 +41,6 @@
 5|Quantas pessoas, aproximadamente, foram executadas oficialmente durante o Terror?|Cerca de 17 mil|Cerca de 500|Cerca de 2 milhões|Nenhuma|Muitas outras morreram na prisão ou sem julgamento.
 5|Qual ministro das finanças de Luís XVI, popular entre o povo, teve a demissão como um dos estopins da tomada da Bastilha?|Jacques Necker|Colbert|Turgot|Calonne|Sua demissão ocorreu em 11 de julho de 1789.
 5|Qual era o nome do Senado e da Câmara criados pela Constituição do Ano III (1795)?|Conselho dos Anciãos e Conselho dos Quinhentos|Câmara dos Lordes e Comuns|Senado e Câmara|Estados Gerais|O poder executivo ficava com o Diretório.
-5|Qual sacerdote escreveu o panfleto "O que é o Terceiro Estado?", em 1789?|Emmanuel-Joseph Sieyès|Talleyrand|Robespierre|Fouché|Respondeu: "Tudo".
 5|Qual nobre liberal, herói da independência dos EUA, comandou a Guarda Nacional no início da revolução?|Marquês de Lafayette|Mirabeau|Danton|Condorcet|Ajudou a redigir a Declaração dos Direitos.
 5|Qual químico, considerado pai da química moderna, foi guilhotinado em 1794 por ter sido coletor de impostos?|Antoine Lavoisier|Louis Pasteur|Pierre Curie|Joseph Priestley|Diz-se que um juiz afirmou que "a República não precisa de sábios", frase de autenticidade duvidosa.
 5|Qual era o sistema de contagem de dias do calendário revolucionário?|Meses de 30 dias divididos em três décadas de 10 dias|Semanas de 7 dias|Meses lunares|Anos de 400 dias|Vigorou de 1793 a 1805.

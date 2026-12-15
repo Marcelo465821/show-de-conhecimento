@@ -1,0 +1,47 @@
+#TEMA Sintaxe: sujeito, predicado e complementos
+1|Em "O técnico inspecionou a máquina", qual é o sujeito?|O técnico|Inspecionou|A máquina|Inspecionou a máquina|O sujeito é o termo sobre o qual se declara algo; responde à pergunta "quem inspecionou?".
+1|Em "Choveu muito ontem", qual é o tipo de sujeito?|Oração sem sujeito|Sujeito simples|Sujeito composto|Sujeito oculto|Verbos que indicam fenômenos da natureza são impessoais.
+1|Em "Pedro e Ana viajaram", o sujeito é:|Composto|Simples|Oculto|Indeterminado|Sujeito composto tem dois ou mais núcleos.
+1|Em "Chegamos cedo", qual é o sujeito?|Oculto (nós)|Inexistente|Indeterminado|Simples (chegamos)|O sujeito não aparece, mas é identificado pela terminação do verbo.
+1|Em "Roubaram minha bicicleta", o sujeito é:|Indeterminado|Oculto|Simples|Composto|O verbo na 3ª pessoa do plural sem referência indica que não se sabe quem praticou a ação.
+1|Qual é o predicado em "Os trabalhadores usaram luvas"?|Usaram luvas|Os trabalhadores|Luvas|Os trabalhadores usaram|O predicado é tudo o que se declara sobre o sujeito.
+1|Em "Ela está cansada", "cansada" é:|Predicativo do sujeito|Objeto direto|Adjunto adverbial|Sujeito|Com verbo de ligação ("estar"), o termo que caracteriza o sujeito é o predicativo.
+1|Qual destes é um verbo de ligação?|Parecer|Correr|Comprar|Escrever|Verbos de ligação comuns: ser, estar, parecer, permanecer, ficar, continuar, andar (no sentido de estar).
+1|Em "Comprei pão", "pão" é:|Objeto direto|Objeto indireto|Sujeito|Predicativo|Completa o verbo sem preposição.
+2|Em "Gosto de café", "de café" é:|Objeto indireto|Objeto direto|Adjunto adnominal|Sujeito|"Gostar" pede preposição "de": o complemento é objeto indireto.
+2|Em "Entreguei o relatório ao chefe", os complementos são:|Objeto direto (o relatório) e objeto indireto (ao chefe)|Dois objetos diretos|Dois objetos indiretos|Sujeito e predicativo|"Entregar" é verbo transitivo direto e indireto: entrega-se algo a alguém.
+2|Em "Ele chegou ontem", "ontem" é:|Adjunto adverbial de tempo|Objeto direto|Predicativo|Sujeito|Indica a circunstância de tempo.
+2|Em "A porta foi aberta pelo vigia", "pelo vigia" é:|Agente da passiva|Objeto indireto|Adjunto adverbial de lugar|Sujeito|Na voz passiva, quem pratica a ação é o agente da passiva.
+2|Em "O livro de português sumiu", "de português" é:|Adjunto adnominal|Objeto indireto|Complemento nominal|Agente da passiva|Especifica o substantivo "livro", sem completar um sentido de ação.
+2|Em "Ele tem medo de altura", "de altura" é:|Complemento nominal|Objeto indireto|Adjunto adnominal|Agente da passiva|Completa o sentido do substantivo abstrato "medo".
+2|Em "Precisa-se de eletricistas", o sujeito é:|Indeterminado|Simples (eletricistas)|Oculto|Composto|Com verbo transitivo indireto + "se", o sujeito é indeterminado.
+2|Em "Alugam-se casas", o sujeito é:|Simples: "casas"|Indeterminado|Inexistente|Oculto|É voz passiva sintética: "casas são alugadas".
+2|Em "Há riscos na obra", o sujeito é:|Inexistente (oração sem sujeito)|"Riscos"|"A obra"|Oculto|"Haver" no sentido de existir é impessoal; "riscos" é objeto direto.
+3|Em "Nomearam-no coordenador", "coordenador" é:|Predicativo do objeto|Objeto direto|Sujeito|Adjunto adnominal|Caracteriza o objeto ("o") por meio de um verbo como "nomear", "eleger", "considerar".
+3|Em "O fiscal considerou a empresa irregular", "irregular" é:|Predicativo do objeto|Adjunto adnominal|Predicativo do sujeito|Objeto indireto|Atribui uma qualidade ao objeto direto "a empresa".
+3|Em "Paulo, venha cá!", "Paulo" é:|Vocativo|Sujeito|Aposto|Objeto direto|Vocativo é o termo usado para chamar ou interpelar alguém, separado por vírgula.
+3|Em "Brasília, a capital do país, foi inaugurada em 1960", "a capital do país" é:|Aposto|Vocativo|Predicativo|Adjunto adverbial|O aposto explica ou identifica outro termo, geralmente entre vírgulas.
+3|Em "Os alunos chegaram cansados", "cansados" é:|Predicativo do sujeito (predicado verbo-nominal)|Adjunto adverbial|Objeto direto|Adjunto adnominal|O verbo "chegar" é significativo, mas há também uma qualidade do sujeito: predicado verbo-nominal.
+3|Em "A obediência às normas é obrigatória", "às normas" é:|Complemento nominal|Objeto indireto|Adjunto adnominal|Agente da passiva|Completa o sentido do substantivo "obediência", que pede preposição.
+3|Qual é o tipo de predicado em "O operador ficou atento"?|Nominal|Verbal|Verbo-nominal|Inexistente|"Ficar" é verbo de ligação; o núcleo é o predicativo "atento".
+3|Qual é o tipo de predicado em "O operador desligou a máquina"?|Verbal|Nominal|Verbo-nominal|Inexistente|O núcleo é o verbo significativo "desligou".
+3|Em "Ele saiu do trabalho às 18h", há quantos adjuntos adverbiais?|Dois: "do trabalho" (lugar) e "às 18h" (tempo)|Um|Nenhum|Três|"Do trabalho" indica origem/lugar e "às 18h", tempo.
+4|Em "Era uma vez um rei", o sujeito é:|"Um rei"|Inexistente|Indeterminado|"Uma vez"|"Era" (existia) tem como sujeito "um rei"; a ordem inversa é comum em narrativas.
+4|Em "Fazia frio na madrugada", o sujeito é:|Inexistente|"Frio"|"A madrugada"|Oculto|"Fazer" indicando fenômeno natural é impessoal; "frio" é objeto direto.
+4|Em "Ele se feriu", o pronome "se" exerce a função de:|Objeto direto (reflexivo)|Sujeito|Partícula apassivadora|Índice de indeterminação|Ele feriu a si mesmo: o "se" é objeto direto reflexivo.
+4|Em "Obedeça-lhe", o pronome "lhe" é:|Objeto indireto|Objeto direto|Sujeito|Adjunto adnominal|"Obedecer a alguém": "lhe" substitui o objeto indireto.
+4|Em "Encontrei-o no corredor", o pronome "o" é:|Objeto direto|Objeto indireto|Sujeito|Predicativo|"Encontrar alguém": o pronome "o" é objeto direto.
+4|Em "Ele foi eleito presidente da CIPA", "presidente da CIPA" é:|Predicativo do sujeito|Objeto direto|Aposto|Vocativo|Na voz passiva, o predicativo do objeto passa a predicativo do sujeito.
+4|Em "A casa de que lhe falei foi vendida", "de que" exerce a função de:|Objeto indireto do verbo "falar"|Sujeito|Objeto direto|Adjunto adnominal|"Falar de algo": o pronome relativo "que", com a preposição, é objeto indireto dentro da oração adjetiva.
+4|Em "Acredito que ele venha", a oração "que ele venha" é:|Subordinada substantiva objetiva direta|Subordinada adjetiva restritiva|Coordenada sindética|Subordinada adverbial causal|Funciona como objeto direto de "acredito" (acredito isso).
+4|Em "O técnico que treinou a equipe foi promovido", a oração "que treinou a equipe" é:|Subordinada adjetiva restritiva|Subordinada substantiva subjetiva|Coordenada aditiva|Subordinada adverbial temporal|Especifica qual técnico, funcionando como adjetivo.
+5|Em "É necessário que todos colaborem", a oração "que todos colaborem" é:|Subordinada substantiva subjetiva|Subordinada substantiva objetiva direta|Adjetiva explicativa|Adverbial final|Funciona como sujeito de "é necessário" (isso é necessário).
+5|Qual é a diferença entre "Os funcionários, que fizeram o curso, foram promovidos" e "Os funcionários que fizeram o curso foram promovidos"?|Com vírgulas, todos fizeram o curso e foram promovidos; sem vírgulas, só os que fizeram o curso|Não há diferença|Com vírgulas, só alguns foram promovidos|Sem vírgulas, ninguém foi promovido|A oração entre vírgulas é explicativa (generaliza); sem vírgulas, é restritiva (delimita).
+5|Em "Embora estivesse cansado, terminou o laudo", a oração "Embora estivesse cansado" é adverbial:|Concessiva|Causal|Condicional|Final|Indica um fato contrário que não impede a ação principal.
+5|Em "Se chover, a obra para", a oração "Se chover" é adverbial:|Condicional|Concessiva|Temporal|Consecutiva|Indica a condição para que o fato principal ocorra.
+5|Em "Estudou tanto que passou", a oração "que passou" é adverbial:|Consecutiva|Causal|Final|Comparativa|Indica a consequência do que foi dito antes ("tanto").
+5|Em "Treinamos para que não haja acidentes", a oração "para que não haja acidentes" é adverbial:|Final|Causal|Concessiva|Conformativa|Indica a finalidade da ação.
+5|Em "Conforme determina a NR, o treinamento é obrigatório", a oração "Conforme determina a NR" é adverbial:|Conformativa|Concessiva|Condicional|Proporcional|Indica conformidade, acordo com algo.
+5|Em "À medida que o ruído aumenta, cresce o risco auditivo", a oração inicial é adverbial:|Proporcional|Temporal|Causal|Final|"À medida que" e "à proporção que" indicam proporção.
+5|Em "O trabalho, pois, deve ser refeito", a palavra "pois" é conjunção:|Conclusiva|Explicativa|Causal|Adversativa|Depois do verbo e entre vírgulas, "pois" equivale a "portanto" (conclusiva).
+5|Em "Use o EPI, pois o ruído é intenso", "pois" é conjunção:|Explicativa|Conclusiva|Concessiva|Condicional|Antes da oração que justifica uma ordem ou afirmação, "pois" é explicativa.

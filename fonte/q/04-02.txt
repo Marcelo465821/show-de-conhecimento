@@ -20,7 +20,6 @@
 2|O que era a "moenda" num engenho?|Local onde a cana era esmagada para extrair o caldo|Casa do senhor|Igreja|Plantação de mandioca|O caldo era fervido nas caldeiras.
 2|O que foi a União Ibérica (1580-1640)?|Período em que Portugal e suas colônias ficaram sob o rei da Espanha|Aliança contra a França|Divisão do Brasil|Fim da escravidão|Facilitou a expansão para além de Tordesilhas.
 3|A Insurreição Pernambucana, que expulsou os holandeses em 1654, teve batalhas famosas em qual local?|Montes Guararapes|Ipiranga|Monte Pascoal|Serra da Barriga|A primeira batalha dos Guararapes é de 1648.
-3|Qual sociólogo escreveu "Casa-Grande & Senzala" (1933)?|Gilberto Freyre|Sérgio Buarque de Holanda|Caio Prado Júnior|Darcy Ribeiro|Obra clássica sobre a sociedade colonial açucareira.
 3|O declínio do açúcar brasileiro no fim do século XVII se deve principalmente:|À concorrência do açúcar produzido pelos holandeses nas Antilhas|À descoberta do petróleo|À abolição da escravidão|À seca do Nordeste|Os holandeses levaram técnicas aprendidas no Brasil.
 3|Qual atividade econômica ganhou destaque no Brasil no século XVIII?|Mineração de ouro e diamantes|Plantio de café|Extração de borracha|Cultivo de soja|O centro foi a região das Minas Gerais.
 3|Para onde foi transferida a capital da colônia em 1763?|Rio de Janeiro|São Paulo|Ouro Preto|Belém|O porto do Rio escoava o ouro das Minas.
@@ -40,7 +39,6 @@
 4|Os "lavradores de cana" eram:|Plantadores que não tinham engenho e moíam a cana no engenho de outro|Escravizados domésticos|Padres jesuítas|Comerciantes do porto|Pagavam ao senhor parte da produção.
 4|Qual escultor e arquiteto é o maior nome do barroco mineiro?|Aleijadinho|Mestre Ataíde|Debret|Victor Meirelles|Esculpiu os profetas de Congonhas.
 5|Os Doze Profetas do Aleijadinho estão em qual santuário?|Bom Jesus de Matosinhos, em Congonhas|Igreja de São Francisco, em Ouro Preto|Catedral de Salvador|Mosteiro de São Bento, no Rio|São esculpidos em pedra-sabão.
-5|Qual padre jesuíta escreveu os famosos "Sermões" no século XVII?|Antônio Vieira|José de Anchieta|Manuel da Nóbrega|Bartolomeu de Gusmão|Defendeu os indígenas e criticou a escravidão indígena.
 5|O "Regimento" de 1548 serviu para:|Instituir o governo-geral e definir suas atribuições|Abolir a escravidão|Criar as capitanias|Expulsar os franceses|Foi entregue a Tomé de Sousa.
 5|A França Antártica (1555-1560) foi uma tentativa francesa de colonizar:|A Baía de Guanabara|O Maranhão|Pernambuco|A Bahia|Liderada por Villegagnon.
 5|A França Equinocial (1612-1615) deixou como legado a fundação de:|São Luís|Fortaleza|Belém|Natal|O nome homenageia o rei Luís XIII.

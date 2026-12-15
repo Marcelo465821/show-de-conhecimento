@@ -23,7 +23,6 @@
 3|O que é o "Saco de Carvão", ao lado do Cruzeiro do Sul?|Uma nebulosa escura que bloqueia a luz das estrelas atrás dela|Um buraco negro|Uma região sem estrelas de verdade|Uma galáxia|É bem visível em céus escuros.
 3|Na astronomia dos povos Guarani, qual grande ave é formada com o Cruzeiro do Sul e as nuvens escuras da Via Láctea?|Ema|Arara|Tucano|Gavião|Seu aparecimento ao anoitecer marca a chegada do inverno no Sul do Brasil.
 3|Qual é a estrela azulada brilhante no "pé" de Órion?|Rigel|Betelgeuse|Bellatrix|Saiph|É uma supergigante azul.
-3|Quem catalogou 48 constelações clássicas no livro Almagesto, no século II?|Ptolomeu|Galileu|Copérnico|Hiparco|Muitas foram mantidas na lista oficial moderna.
 3|Qual astrônomo francês criou várias constelações do céu austral no século XVIII, como Telescópio e Microscópio?|Nicolas-Louis de Lacaille|Charles Messier|Edmond Halley|Tycho Brahe|Ele observou o céu a partir da Cidade do Cabo.
 3|Qual é a 13ª constelação pela qual o Sol passa, fora dos signos tradicionais?|Serpentário (Ofiúco)|Órion|Baleia|Pégaso|O Sol a atravessa no fim de novembro e início de dezembro.
 3|Qual estrela brilhante marca o "olho" do Touro?|Aldebarã|Antares|Sírius|Arcturo|É uma gigante alaranjada.

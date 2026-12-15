@@ -35,8 +35,6 @@
 4|Qual era o nome do grande templo duplo de Tenochtitlán, escavado no centro da Cidade do México?|Templo Mayor|Templo do Sol|Coricancha|El Castillo|Foi redescoberto em 1978 por trabalhadores de uma companhia elétrica.
 4|Qual templo de Cusco era revestido de placas de ouro dedicadas ao Sol?|Coricancha|Sacsayhuamán|Templo Mayor|Ollantaytambo|Sobre ele os espanhóis construíram o convento de São Domingos.
 4|Qual fortaleza inca, perto de Cusco, tem enormes pedras encaixadas sem argamassa?|Sacsayhuamán|Machu Picchu|Coricancha|Tiwanaku|Algumas pedras pesam mais de 100 toneladas.
-4|Qual frade espanhol escreveu uma grande obra sobre a cultura asteca com informantes nativos?|Bernardino de Sahagún|Bartolomé de las Casas|Diego de Landa|José de Anchieta|É o "Códice Florentino".
-4|Qual bispo espanhol queimou códices maias em 1562, mas depois escreveu sobre a cultura maia?|Diego de Landa|Bernardino de Sahagún|Bartolomé de las Casas|Juan de Zumárraga|Restam apenas quatro códices maias pré-hispânicos reconhecidos.
 4|Qual cidade maia da Guatemala, com templos altos na selva, foi uma das maiores do período clássico?|Tikal|Chichén Itzá|Teotihuacan|Cusco|Chegou a ter dezenas de milhares de habitantes.
 4|Qual cidade, anterior aos astecas, tem as Pirâmides do Sol e da Lua?|Teotihuacan|Tenochtitlán|Tikal|Palenque|Os astecas a encontraram já abandonada e lhe deram esse nome.
 5|Qual soberano maia de Palenque tinha um famoso sarcófago com tampa esculpida?|Pakal, o Grande|Kukulcán|Montezuma|Pachacuti|Sua tumba foi descoberta em 1952, no Templo das Inscrições.
@@ -47,5 +45,4 @@
 5|Qual era a moeda de troca comum entre astecas, além das sementes de cacau?|Mantas de algodão (quachtli)|Moedas de ouro cunhadas|Papel-moeda|Conchas de ostra apenas|Havia uma tabela de equivalência entre mantas e sementes.
 5|Qual era o nome do grande mercado de Tlatelolco, que impressionou os espanhóis?|Mercado de Tlatelolco|Ágora|Fórum|Bazar de Istambul|Cronistas relataram dezenas de milhares de pessoas por dia.
 5|Qual explorador americano divulgou Machu Picchu ao mundo em 1911?|Hiram Bingham|Howard Carter|Heinrich Schliemann|Alexander von Humboldt|Moradores locais já conheciam o lugar.
-5|Qual soldado espanhol escreveu a "História Verdadeira da Conquista da Nova Espanha"?|Bernal Díaz del Castillo|Hernán Cortés|Pedro de Alvarado|Francisco de Orellana|Descreveu Tenochtitlán com admiração.
 5|Qual sistema de escrita maia combinava sinais para palavras inteiras e para sílabas?|Escrita logossilábica maia|Alfabeto latino|Quipu|Cuneiforme|Foi decifrada em grande parte a partir dos anos 1950 a 1980.

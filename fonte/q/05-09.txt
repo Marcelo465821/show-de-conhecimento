@@ -22,7 +22,6 @@
 3|Por que a Linha Internacional de Data não é uma reta perfeita?|Desvia para não dividir países e arquipélagos em datas diferentes|Por erro de cálculo|Por causa das correntes marítimas|Por causa do Polo Norte|Contorna, por exemplo, partes da Rússia e de Kiribati.
 3|Qual país do Pacífico "pulou" o dia 30 de dezembro de 2011 ao mudar de lado na Linha de Data?|Samoa|Fiji|Tonga|Tuvalu|Queria ficar no mesmo dia que Austrália e Nova Zelândia, seus parceiros comerciais.
 3|Qual país é um dos primeiros do mundo a ver o Ano-Novo, por estar em UTC+14?|Kiribati (Ilhas da Linha)|Japão|Austrália|Nova Zelândia|Kiribati ajustou seu fuso em 1995.
-3|Na obra "A Volta ao Mundo em 80 Dias", de Júlio Verne, Phileas Fogg pensa ter perdido a aposta porque:|Não percebeu que, viajando para o leste, ganhou um dia|Perdeu o navio final|Errou o caminho|O relógio quebrou|Descobre a tempo e chega ao clube no prazo.
 3|A tripulação de Fernão de Magalhães notou, em 1522, que seu diário de bordo estava:|Um dia atrasado em relação ao calendário da Europa|Um dia adiantado|Uma semana adiantado|Correto|Foi a primeira circum-navegação, viajando para o oeste.
 3|Qual país, contando seus territórios ultramarinos, tem o maior número de fusos horários?|França|Rússia|Estados Unidos|China|São 12 fusos, graças a territórios no mundo todo.
 3|Quantos fusos horários tem a Rússia continental?|11|9|5|24|Vai de Kaliningrado ao estreito de Bering.
